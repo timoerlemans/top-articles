@@ -6,7 +6,7 @@ window.TOP_ARTICLES = {
     "complete": true,
     "profiles": {}
   },
-  "generatedAt": "2026-11-27T14:04:45.889Z",
+  "generatedAt": "2026-11-28T13:13:36.668Z",
   "families": [
     {
       "id": "algemeen",
@@ -61022,108 +61022,108 @@ window.TOP_ARTICLES = {
           "position": 4
         },
         {
+          "id": "01k7j6p8a88r4t4zarr6pqya82",
+          "title": "Writing as communion",
+          "position": 5
+        },
+        {
           "id": "01hzhvtw596p747p5hysvhdndz",
           "title": "Manage Your Energy, Not Your Time",
-          "position": 5
+          "position": 6
         },
         {
           "id": "01m1nbjzntew83f16xt14m9r2w",
           "title": "There is always a demand for more jobs. But what makes a job good? For that, Immanuel Kant has an answer",
-          "position": 6
+          "position": 7
         },
         {
           "id": "01m3c9fqw050mxx7dsfhet3t6b",
           "title": "TL; DR: Estimates Are Useful, Just Ditch the Numbers",
-          "position": 7
+          "position": 8
         },
         {
           "id": "01m3cb3ajq0dynkav0s12cn8p9",
           "title": "The 4 Stages of Psychological Safety by Timothy Clark",
-          "position": 8
+          "position": 9
         },
         {
           "id": "01m3cb3dw9r8bbxaervxrhm68q",
           "title": "The GROW Model and the powerful questions",
-          "position": 9
+          "position": 10
         },
         {
           "id": "01m3c9fnft0jarpf74b77mrne2",
           "title": "Self-Organization Eats Agile at Scale for Breakfast",
-          "position": 10
+          "position": 11
         },
         {
           "id": "01m3fe92ymyskn9x20za5fda1b",
           "title": "Code of Ethical Conduct for Agile Coaching",
-          "position": 11
+          "position": 12
         },
         {
           "id": "01m3cb3gpqmpsv8vqrtrmk8mfa",
           "title": "Building trust, active listening and constructive feedback: 3 core tools in coaching",
-          "position": 12
+          "position": 13
         },
         {
           "id": "01m398yc7c60mgn63hvrfreqw8",
           "title": "Poetry Is Not a Luxury",
-          "position": 13
+          "position": 14
         },
         {
           "id": "01m2cwyrq374986jczh0y8x91b",
           "title": "When the Revolution Came for Amy Cuddy - The New York Times",
-          "position": 14
+          "position": 15
         },
         {
           "id": "01m3994zp56c3bka9grq2k98tp",
           "title": "Why We Need to Consider Switching to a 4-Day Workweek",
-          "position": 15
+          "position": 16
         },
         {
           "id": "01m3c9g48smpwj7954pkvpp2zq",
           "title": "Agile Planning Circles – the artifacts",
-          "position": 16
+          "position": 17
         },
         {
           "id": "01m3cb3whaaxfkqzwdh0snehej",
           "title": "How to run a retrospective meeting in 6 steps",
-          "position": 17
+          "position": 18
         },
         {
           "id": "01kyxyqrfvk85easc927qpwtns",
           "title": "The Ones Who Walk Away From Omelas",
-          "position": 18
+          "position": 19
         },
         {
           "id": "01krn1jdcn6b450yv1z0j92tz3",
           "title": "The Radical Sunzi",
-          "position": 19
+          "position": 20
         },
         {
           "id": "01m3d23yzdxhdbmn7g4xd0dszh",
           "title": "All You Need is INVEST? No!",
-          "position": 20
+          "position": 21
         },
         {
           "id": "01m3dtajmfqyrzqccbxx6gb63p",
           "title": "INVEST in Good Stories, and SMART Tasks",
-          "position": 21
+          "position": 22
         },
         {
           "id": "01m3xsf7y0hmmx9v9c5h5sak2f",
           "title": "Inventing and Implementing “The Scrum Master Dilemma Game”",
-          "position": 22
+          "position": 23
         },
         {
           "id": "01kc3qh6f73jpx7bkeq1j800wh",
           "title": "John Rawls--Modern Political Philosophy--Lecture 1 (audio only)",
-          "position": 23
+          "position": 24
         },
         {
           "id": "01ky7rxntf6dz2x70h2w6vgtqr",
           "title": "The Height Gap | The New Yorker",
-          "position": 24
-        },
-        {
-          "id": "01m1kscgrbsgy40tyeqfk38mb2",
-          "title": "Opinion | Was This Ancient Taoist the First Philosopher of Disability? - The New York Times",
           "position": 25
         }
       ]
