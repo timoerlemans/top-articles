@@ -6,7 +6,7 @@ window.TOP_ARTICLES = {
     "complete": true,
     "profiles": {}
   },
-  "generatedAt": "2026-12-01T23:15:46.208Z",
+  "generatedAt": "2026-12-03T04:17:09.890Z",
   "families": [
     {
       "id": "algemeen",
@@ -13743,6 +13743,37 @@ window.TOP_ARTICLES = {
             },
             {
               "position": 87,
+              "id": "01m8vkhtfyv6f6qjxsbrxrjxva",
+              "title": "One bottleneck at a time",
+              "author": "theengineeringmanager.com",
+              "siteName": "The Engineering Manager",
+              "category": "article",
+              "language": null,
+              "readingTime": "7 mins",
+              "readingMinutes": 7,
+              "wordCount": 1804,
+              "publishedDate": "2026-01-14",
+              "savedDate": "2026-12-02T14:46:46.526000+00:00",
+              "imageUrl": null,
+              "sourceUrl": "https://www.theengineeringmanager.com/growth/one-bottleneck-at-a-time/",
+              "readwiseUrl": "https://read.readwise.io/read/01m8vkhtfyv6f6qjxsbrxrjxva",
+              "summary": "Companies are systems, and systems always have a bottleneck. By fixing one bottleneck at a time, you will supercharge your company.",
+              "whyRead": "Een praktische vertaling van Theory of Constraints naar softwareteams: werk dat wacht maakt bottlenecks zichtbaar en helpt de flow te verbeteren. Het sluit direct aan op Scrum Master-werk rond reviews, QA en deployment.\nWaarom skippen: Het artikel maakt één managementmodel leidend en gebruikt vooral hypothetische voorbeelden; mogelijke beperkingen van de aanpak worden nauwelijks onderzocht.\n\n- Goldratt stelt dat één beperkende factor tegelijk de totale doorstroming van een systeem bepaalt; verbeteringen elders kunnen vooral extra werk in de wachtrij maken.\n- De vijf stappen zijn: de beperking vinden, verspilling daar wegnemen, de rest van het systeem erop afstemmen, de capaciteit zo nodig vergroten en daarna opnieuw beginnen.\n- In softwareteams zijn open PR’s, QA-wachtrijen, ontbrekende specs en trage besluiten signalen; de kernvraag is wat het team op dit moment laat wachten.\n- Het deployvoorbeeld verplaatst sterke engineers tijdelijk naar automatisering, testdekking en een betrouwbare releasepijplijn, waarna de bottleneck zichtbaar naar een andere plek verschuift.\n- De bredere les is waarde-flow boven zichtbare drukte: soms moet ander werk vertragen zodat de beperking kan worden opgelost.\n<!-- pipeline-managed: readwise-enrichment/v2:end -->\n\n<!-- pipeline-managed: readwise-triage/v2:start -->\nWaarom lezen: Dit essay raakt aan agile werken en softwareontwikkeling: het vertaalt Theory of Constraints naar dagelijkse teamflow en geeft concrete handvatten om wachtrijen te herkennen en capaciteit op de belangrijkste beperking te richten.",
+              "bestMoment": "leergierig",
+              "tags": [
+                "agile",
+                "professional development",
+                "software development"
+              ],
+              "coreInterests": [
+                "agile"
+              ],
+              "alsoIn": [
+                "aaa-software-development-top-100"
+              ]
+            },
+            {
+              "position": 88,
               "id": "01m4naee920e4qrgqze303jwap",
               "title": "25 Years Ago, a Manifesto Was Born",
               "author": "agilealliance.org",
@@ -13774,7 +13805,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 88,
+              "position": 89,
               "id": "01m2nwzbeakn8gefz8s64p7gte",
               "title": "Why Classic Brainstorming Fails Neurodivergent Brains (And Why It's Not You)",
               "author": "Sven Brodmerkel",
@@ -13810,7 +13841,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 89,
+              "position": 90,
               "id": "01m2mpk5g0ptfm6wsn2w2db6nz",
               "title": "One Outcome Per Hour: How to Design Any Workshop in 45 Minutes",
               "author": "Nick Martin from WorkshopBank's Substack",
@@ -13839,7 +13870,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 90,
+              "position": 91,
               "id": "01m3gr90hcvqgmr68cddm54222",
               "title": "Socratic Prompting — Hack #10, AI4Agile Online Course v2",
               "author": "Age of Product",
@@ -13871,7 +13902,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 91,
+              "position": 92,
               "id": "01m5x18xf6b014g6vex7kzgmkq",
               "title": "Your AI agents can deliver; Scrum is what governs them",
               "author": "click.sender.scrum.org",
@@ -13900,7 +13931,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 92,
+              "position": 93,
               "id": "01m5x18xywtkw0vxpsbqnytpxv",
               "title": "The New SDLC From Google Has a Harness. It Doesn't Have a Team. | Scrum.org",
               "author": "click.sender.scrum.org",
@@ -13931,7 +13962,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 93,
+              "position": 94,
               "id": "01m5x19cy657m5z6qws0vfnzg7",
               "title": "AI and the Product Owner's Accountability | Scrum.org",
               "author": "click.sender.scrum.org",
@@ -13960,7 +13991,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 94,
+              "position": 95,
               "id": "01m5x19vwxa0stw61wbx7aevqj",
               "title": "Fourteen Ways to Stop Lying to Yourself: the Wizard's Rules in One place | Scrum.org",
               "author": "click.sender.scrum.org",
@@ -13989,7 +14020,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 95,
+              "position": 96,
               "id": "01m5x1a5f458tywbbhx29xj5v3",
               "title": "Scrum's Protocol Is Easy to Copy. Its Agenda Is Not. | Scrum.org",
               "author": "click.sender.scrum.org",
@@ -14018,7 +14049,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 96,
+              "position": 97,
               "id": "01m639v5g3xq4edx3xvzez0xre",
               "title": "Purpose of the Scrum Guide",
               "author": "scrumguides.org",
@@ -14047,7 +14078,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 97,
+              "position": 98,
               "id": "01m639vs09x47sefys7t5fbfcv",
               "title": "When AGI Can Do the Product Owner's Job, What's Left?",
               "author": "productleadersdayindia.org",
@@ -14076,7 +14107,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 98,
+              "position": 99,
               "id": "01m6vmnygph5er6wsagq20c2s6",
               "title": "You helped your teams into helplessness",
               "author": "stevendeneir.substack.com",
@@ -14105,7 +14136,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 99,
+              "position": 100,
               "id": "01m6vmp10tbe3f029k2n1nfqsa",
               "title": "The most passionate transformations make the worst decisions",
               "author": "stevendeneir.substack.com",
@@ -14126,35 +14157,6 @@ window.TOP_ARTICLES = {
               "tags": [
                 "agile",
                 "behavioral psychology & coaching",
-                "organizational behavior & culture"
-              ],
-              "coreInterests": [
-                "agile"
-              ],
-              "alsoIn": []
-            },
-            {
-              "position": 100,
-              "id": "01m6vmp72pg8k1qxag17zx87et",
-              "title": "Nobody believes your values page. They're watching the deeds.",
-              "author": "stevendeneir.substack.com",
-              "siteName": "Fundamentals before Frameworks",
-              "category": "article",
-              "language": null,
-              "readingTime": "5 mins",
-              "readingMinutes": 5,
-              "wordCount": 1245,
-              "publishedDate": "2026-07-23",
-              "savedDate": "2026-11-07T18:35:15.414000+00:00",
-              "imageUrl": "https://substackcdn.com/image/fetch/$s_!RoT3!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F848a5281-afd3-4b17-8628-4ae2b72dbba6_1672x941.png",
-              "sourceUrl": "https://stevendeneir.substack.com/nobody-believes-your-values-page",
-              "readwiseUrl": "https://read.readwise.io/read/01m6vmp72pg8k1qxag17zx87et",
-              "summary": "Wizard's Fifth Rule, and why an organization's real values live in the budget and the approval chain, not on the wall",
-              "whyRead": "Raakt je interesse in organisatiecultuur, agile en de kloof tussen beleid en praktijk. Het stuk biedt een bruikbare test: kijk naar wat er gebeurt wanneer twee uitgesproken waarden elkaar in de weg staan.",
-              "bestMoment": "kritisch",
-              "tags": [
-                "agile",
-                "flow & delivery",
                 "organizational behavior & culture"
               ],
               "coreInterests": [
@@ -19701,6 +19703,37 @@ window.TOP_ARTICLES = {
             },
             {
               "position": 48,
+              "id": "01m8vkhtfyv6f6qjxsbrxrjxva",
+              "title": "One bottleneck at a time",
+              "author": "theengineeringmanager.com",
+              "siteName": "The Engineering Manager",
+              "category": "article",
+              "language": null,
+              "readingTime": "7 mins",
+              "readingMinutes": 7,
+              "wordCount": 1804,
+              "publishedDate": "2026-01-14",
+              "savedDate": "2026-12-02T14:46:46.526000+00:00",
+              "imageUrl": null,
+              "sourceUrl": "https://www.theengineeringmanager.com/growth/one-bottleneck-at-a-time/",
+              "readwiseUrl": "https://read.readwise.io/read/01m8vkhtfyv6f6qjxsbrxrjxva",
+              "summary": "Companies are systems, and systems always have a bottleneck. By fixing one bottleneck at a time, you will supercharge your company.",
+              "whyRead": "Een praktische vertaling van Theory of Constraints naar softwareteams: werk dat wacht maakt bottlenecks zichtbaar en helpt de flow te verbeteren. Het sluit direct aan op Scrum Master-werk rond reviews, QA en deployment.\nWaarom skippen: Het artikel maakt één managementmodel leidend en gebruikt vooral hypothetische voorbeelden; mogelijke beperkingen van de aanpak worden nauwelijks onderzocht.\n\n- Goldratt stelt dat één beperkende factor tegelijk de totale doorstroming van een systeem bepaalt; verbeteringen elders kunnen vooral extra werk in de wachtrij maken.\n- De vijf stappen zijn: de beperking vinden, verspilling daar wegnemen, de rest van het systeem erop afstemmen, de capaciteit zo nodig vergroten en daarna opnieuw beginnen.\n- In softwareteams zijn open PR’s, QA-wachtrijen, ontbrekende specs en trage besluiten signalen; de kernvraag is wat het team op dit moment laat wachten.\n- Het deployvoorbeeld verplaatst sterke engineers tijdelijk naar automatisering, testdekking en een betrouwbare releasepijplijn, waarna de bottleneck zichtbaar naar een andere plek verschuift.\n- De bredere les is waarde-flow boven zichtbare drukte: soms moet ander werk vertragen zodat de beperking kan worden opgelost.\n<!-- pipeline-managed: readwise-enrichment/v2:end -->\n\n<!-- pipeline-managed: readwise-triage/v2:start -->\nWaarom lezen: Dit essay raakt aan agile werken en softwareontwikkeling: het vertaalt Theory of Constraints naar dagelijkse teamflow en geeft concrete handvatten om wachtrijen te herkennen en capaciteit op de belangrijkste beperking te richten.",
+              "bestMoment": "leergierig",
+              "tags": [
+                "agile",
+                "professional development",
+                "software development"
+              ],
+              "coreInterests": [
+                "agile"
+              ],
+              "alsoIn": [
+                "aaa-scrum-top-100"
+              ]
+            },
+            {
+              "position": 49,
               "id": "01m3ty2za1jhp6bfwwmrvwqa83",
               "title": "Breaking Eggs: The Case for Dropping Practices",
               "author": "Dion Nicolaas",
@@ -19731,7 +19764,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 49,
+              "position": 50,
               "id": "01ke8078ppphvc7nr28ecay5nf",
               "title": "Let a thousand societies bloom",
               "author": "eth.limo",
@@ -19764,7 +19797,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 50,
+              "position": 51,
               "id": "01keht5gn85sygznbg0h2ngzsm",
               "title": "Nobody knows how large software products work",
               "author": "seangoedecke.com",
@@ -19791,7 +19824,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 51,
+              "position": 52,
               "id": "01m1nbje7rssfyfzakc00nv9ja",
               "title": "Rigorous Yet Sustainable Human Reviews in the AI Era",
               "author": "Ben Linders",
@@ -19822,7 +19855,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 52,
+              "position": 53,
               "id": "01m1pc6gr3vhv7xva2751hmj1n",
               "title": "Second-guessing the modern web",
               "author": "macwright.org",
@@ -19850,7 +19883,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 53,
+              "position": 54,
               "id": "01m1pkcmdmv93epp6nrb29me5b",
               "title": "The problem with single page applications",
               "author": "adamsilver.io",
@@ -19880,7 +19913,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 54,
+              "position": 55,
               "id": "01m1q3a33tajs6z8x9f3pmvraf",
               "title": "Responsive Deliverables",
               "author": "daverupert.com",
@@ -19911,7 +19944,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 55,
+              "position": 56,
               "id": "01m2ptdshnt478e55y9hah3157",
               "title": "Teaching Engineers, Trusting AI: How Education Enabled Autonomous Code Review",
               "author": "Sarah Deitke",
@@ -19940,7 +19973,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 56,
+              "position": 57,
               "id": "01m51ejpsjb8q5bhqcmnyyha1k",
               "title": "What 25 Trillion Tokens Reveal About How Developers Actually Adopt AI Agents",
               "author": "InfoQ",
@@ -19969,7 +20002,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 57,
+              "position": 58,
               "id": "01m5x18xywtkw0vxpsbqnytpxv",
               "title": "The New SDLC From Google Has a Harness. It Doesn't Have a Team. | Scrum.org",
               "author": "click.sender.scrum.org",
@@ -20000,7 +20033,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 58,
+              "position": 59,
               "id": "01m68zjbhv63f7p1g5nrr6e0tw",
               "title": "I tried to prompt small models into behaving. Don’t",
               "author": "Ivo Toby",
@@ -20027,7 +20060,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 59,
+              "position": 60,
               "id": "01m6y1q25z1t9s93z24n7ynqn5",
               "title": "what is your job when the Factory writes the code?",
               "author": "Matt Pocock (AI Hero)",
@@ -20056,7 +20089,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 60,
+              "position": 61,
               "id": "01m7247321kgje0g98ssyexwxb",
               "title": "Invisible engineering teams",
               "author": "Anton from Manager.dev",
@@ -20085,7 +20118,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 61,
+              "position": 62,
               "id": "01m7g1mbb0b9jy04nvcjfvcgrv",
               "title": "Agile matters more in the AI era",
               "author": "leaddev.com",
@@ -20114,7 +20147,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 62,
+              "position": 63,
               "id": "01m7hxb1b395ktkpwwy52my8mf",
               "title": "How the Claude Code team does code review",
               "author": "claude.dev",
@@ -20143,7 +20176,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 63,
+              "position": 64,
               "id": "01m7hxb5jkrz7rab9n3kmbazrb",
               "title": "How to develop your skillset for the AI era",
               "author": "leaddev.com",
@@ -20172,7 +20205,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 64,
+              "position": 65,
               "id": "01m7m4z636h6azyczkn7wxbq53",
               "title": "The cycle of overcorrection",
               "author": "Anton from Manager.dev",
@@ -20201,7 +20234,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 65,
+              "position": 66,
               "id": "01m7n3q4kct0yht74gvzdhyp37",
               "title": "3 things top 1% teams do differently",
               "author": "manager.dev",
@@ -20230,7 +20263,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 66,
+              "position": 67,
               "id": "01m7n3qgby38gxe06x7742wqmt",
               "title": "Are DORA metrics right for your team?",
               "author": "leaddev.com",
@@ -20259,7 +20292,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 67,
+              "position": 68,
               "id": "01m7n3s1r17fnna29xej7q0w33",
               "title": "The reality of being an engineering manager",
               "author": "leaddev.com",
@@ -20288,7 +20321,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 68,
+              "position": 69,
               "id": "01m7zr7mmtqggxrvmxn8s9cgcz",
               "title": "Measuring AI’s Impact on Delivery Speed",
               "author": "jamesshore.com",
@@ -20317,7 +20350,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 69,
+              "position": 70,
               "id": "01m80ta5jz47qp4awbfqmsew25",
               "title": "Food for Agile Thought 571: AI Token Fraud, Disposable Software, State of Agentic Commerce, Lean Thinkers Are Ludd…",
               "author": "Stefan Wolpers",
@@ -20346,7 +20379,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 70,
+              "position": 71,
               "id": "01m8c3pbqwnk2s7njh9nfy0ekw",
               "title": "A Team of AI Agents Needs Scrum, Not a Better Model",
               "author": "Scrum.org",
@@ -20375,7 +20408,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 71,
+              "position": 72,
               "id": "01m8c3phgppkd8scvsq8yt7n9b",
               "title": "The Bottleneck Has Moved",
               "author": "David Sabine",
@@ -20404,7 +20437,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 72,
+              "position": 73,
               "id": "01m8c4a13927w8pxxm85m5hbh2",
               "title": "Tokens Are Capacity, Not Value: Bringing AI Agent Cost into Sprint Planning",
               "author": "Scrum.org",
@@ -20433,7 +20466,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 73,
+              "position": 74,
               "id": "01m8gqsb5bt93wja2bz6xcgjsq",
               "title": "From “90% Done” to Real Dates: How I Got a Late IT Vendor Moving Again",
               "author": "Dejan Majkic - WhatIsScrum.org",
@@ -20462,7 +20495,94 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 74,
+              "position": 75,
+              "id": "01m8r6m056x06tf5jqd5k0x4wv",
+              "title": "I reversed almost every decision this year",
+              "author": "Anton from Manager.dev",
+              "siteName": "beehiiv.com",
+              "category": "email",
+              "language": null,
+              "readingTime": "7 mins",
+              "readingMinutes": 7,
+              "wordCount": 1659,
+              "publishedDate": "2026-12-01",
+              "savedDate": "2026-12-01T07:03:03.078000+00:00",
+              "imageUrl": null,
+              "sourceUrl": "mailto:reader-forwarded-email/1c5905f2794db87039e4dc897ecde3c6",
+              "readwiseUrl": "https://read.readwise.io/read/01m8r6m056x06tf5jqd5k0x4wv",
+              "summary": "“Adopt AI better” is the worst feedback I can give an engineer. It’s vague, it’s stressful, and nobody knows what to change tomorrow.",
+              "whyRead": "Raakt je Scrum Master-werk en je interesse in agile teamdynamiek en softwareontwikkeling. De auteur deelt concrete ervaringen met code-reviewafspraken, hands-on leiderschap en infrastructuurkeuzes tijdens een AI-productpivot. De cijfers en uitkomsten zijn zijn eigen casus, maar het proces van heroverwegen op basis van praktijk is breed bruikbaar.",
+              "bestMoment": "leergierig",
+              "tags": [
+                "agile",
+                "professional development",
+                "software development"
+              ],
+              "coreInterests": [
+                "agile"
+              ],
+              "alsoIn": []
+            },
+            {
+              "position": 76,
+              "id": "01m8rqajx5k095n78hth4qwxqp",
+              "title": "Tactical Team Changes From AI - Stay SaaSy",
+              "author": "link.mail.beehiiv.com",
+              "siteName": "Capital Gains",
+              "category": "article",
+              "language": null,
+              "readingTime": "6 mins",
+              "readingMinutes": 6,
+              "wordCount": 1335,
+              "publishedDate": "2026-11-13",
+              "savedDate": "2026-12-01T11:55:00.388000+00:00",
+              "imageUrl": "https://substackcdn.com/image/fetch/$s_!huS7!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd722132c-6d7f-4c39-8f5c-9cafa04aea5c_400x400.jpeg",
+              "sourceUrl": "https://link.mail.beehiiv.com/ss/c/u001.gw5J1SKFaYWYWzfBBh6sTycNTZOySh3MB_36q_0krUW5t6F2bkz07ImrVjgpel_OsNU752Bjhg47fPH2fvHGguIO3lhYXwlswuYTafJ7BILEYr8kEWOuAD0a0etIhtFzRRqDrSxE02D5lkVka2Z7cb9Pd6lCS8xIjEJFnFXM8Y2n4M7pMgK3P3_k-Wxy1oPIqs8J_mZfc-WuAiFvz1RvlVO__E5ivlD7JZFVIRb9Ttu8Xg2OUsO3GdF2Rc_47icvBqwiY5YjyWt0_kdCrOUofSIVHAKk9uN4hKuvq5x_jj0sWboZUSVsPPNw9gJiRZwvI2xxFF_kKsjPJIMcOWjCMjK9TguzGV3Zjaz4mUiBRuI/4w7/nDt7UXK3Q-qh-XwJP-8XMQ/h21/h001.7UcYHPvEOBP-G8HUp7nvbTFVPhx4ut_tCeImI8vIrII",
+              "readwiseUrl": "https://read.readwise.io/read/01m8rqajx5k095n78hth4qwxqp",
+              "summary": "One thing that we love to do at Stay SaaSy is provide very direct specifics on what we would do or how we would think about problems.",
+              "whyRead": "Raakt je werk als Scrum Master en je interesse in agile organiseren, productontwikkeling en front-end. Het stuk geeft concrete voorstellen voor kleine AI-ondersteunde experimenten en ontwerp- en teamrollen, al zijn sommige uitspraken nadrukkelijk startup-opinies.",
+              "bestMoment": "leergierig",
+              "tags": [
+                "agile",
+                "business & startups",
+                "software development"
+              ],
+              "coreInterests": [
+                "agile"
+              ],
+              "alsoIn": []
+            },
+            {
+              "position": 77,
+              "id": "01m8vkj01e0ssesyv9r78xedf8",
+              "title": "Slow down to speed up",
+              "author": "theengineeringmanager.com",
+              "siteName": "The Engineering Manager",
+              "category": "article",
+              "language": null,
+              "readingTime": "7 mins",
+              "readingMinutes": 7,
+              "wordCount": 1759,
+              "publishedDate": "2026-03-13",
+              "savedDate": "2026-12-02T14:46:52.205000+00:00",
+              "imageUrl": null,
+              "sourceUrl": "https://www.theengineeringmanager.com/growth/slow-down-to-speed-up/",
+              "readwiseUrl": "https://read.readwise.io/read/01m8vkj01e0ssesyv9r78xedf8",
+              "summary": "When AI can build anything in hours, getting the requirements wrong costs more than ever. Learn when deliberate slowness pays off.",
+              "whyRead": "Dit praktijkessay legt uit waarom AI-versnelling pas voordeel oplevert wanneer teams eerst het probleem en de eisen scherp krijgen. Het verbindt AI-gebruik met requirements, ontwerp, herwerk en teamtempo.\nWaarom skippen: De redenering steunt vooral op praktijkvoorbeelden en analogieën, niet op empirisch onderzoek; wie een technische handleiding of systematische evaluatie zoekt, vindt die hier niet.\n\n- AI is sterk in snelle patroonherkenning, maar mensen moeten blijven bepalen wat gebouwd moet worden en waarom.\n- Wanneer uitvoering goedkoper en sneller wordt, wegen voorafgaande keuzes zwaarder; een verkeerd begrepen eis kan zich snel door veel gegenereerde code verspreiden.\n- Vertraag bewust bij eisen, ontwerp en risicoverkenning; gebruik AI voor pre-mortems, edge cases en wegwerp-prototypes.\n- Het Shape Up-beeld van een langzame ontdekkingsfase gevolgd door snelle uitvoering helpt teams de juiste werksnelheid per fase te kiezen en uit te leggen.\n<!-- pipeline-managed: readwise-enrichment/v2:end -->\n\n<!-- pipeline-managed: readwise-triage/v2:start -->\nWaarom lezen: Het essay biedt een bruikbaar kader voor AI-ondersteund softwarewerk: eerst onzekerheid en verkeerde aannames verkleinen, daarna uitvoering versnellen. Het verbindt requirements, teamtempo en herwerk aan concrete manieren om langzaam denken zichtbaar te maken.",
+              "bestMoment": "leergierig",
+              "tags": [
+                "agile",
+                "software development",
+                "technology"
+              ],
+              "coreInterests": [
+                "agile"
+              ],
+              "alsoIn": []
+            },
+            {
+              "position": 78,
               "id": "01m1pkcqybtrart8abs9dmmcqd",
               "title": "Principles of Design",
               "author": "w3.org",
@@ -20492,7 +20612,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 75,
+              "position": 79,
               "id": "01m2jr8g2y03ankmxwvt6k866v",
               "title": "The importance of full-stack openness and verifiability",
               "author": "eth.limo",
@@ -20524,7 +20644,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 76,
+              "position": 80,
               "id": "01m2wjkbt920wa5myh1hvz67v6",
               "title": "Let's talk about DHH",
               "author": "thelibre.news",
@@ -20557,7 +20677,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 77,
+              "position": 81,
               "id": "01m4v2ys9hh1mpe9rdn4zamf25",
               "title": "5 reasons \"this won't work in my codebase\" isn't true",
               "author": "Matt Pocock (AI Hero)",
@@ -20586,7 +20706,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 78,
+              "position": 82,
               "id": "01m6e0f5x4az6198vn48facpms",
               "title": "When is Fast…Too Fast?",
               "author": "Bob Galen from Agile Moose",
@@ -20615,7 +20735,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 79,
+              "position": 83,
               "id": "01krmzwafvfaac9xjpgfsvsvyb",
               "title": "Stevey's Google Platforms Rant · GitHub",
               "author": "gist.github.com",
@@ -20642,7 +20762,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 80,
+              "position": 84,
               "id": "01m1p73a3z76hwhn4t9qqvpdch",
               "title": "The Single-Page-App Morality Play",
               "author": "baldurbjarnason.com",
@@ -20672,7 +20792,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 81,
+              "position": 85,
               "id": "01m1pc5bft2s8qqbgsbptmv6my",
               "title": "The Cost of Javascript Frameworks",
               "author": "timkadlec.com",
@@ -20703,7 +20823,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 82,
+              "position": 86,
               "id": "01m1pc7vnnk9e86sew4myjsr7n",
               "title": "Everything You Know About Latency Is Wrong",
               "author": "bravenewgeek.com",
@@ -20730,7 +20850,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 83,
+              "position": 87,
               "id": "01m1ptdtpgacgz9tkd640axtse",
               "title": "Future-Ready Content",
               "author": "alistapart.com",
@@ -20757,7 +20877,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 84,
+              "position": 88,
               "id": "01m1ptew1kmsww5mc9bbkkg26x",
               "title": "Atomic Design",
               "author": "bradfrost.com",
@@ -20784,7 +20904,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 85,
+              "position": 89,
               "id": "01m1ptj29cwr9k2jg48w4nvz74",
               "title": "Response Times: The 3 Important Limits",
               "author": "useit.com",
@@ -20813,7 +20933,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 86,
+              "position": 90,
               "id": "01m1qrnm32e32se2m8gp9bvx2m",
               "title": "Content Strategy: The Philosophy of Data",
               "author": "boxesandarrows.com",
@@ -20840,7 +20960,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 87,
+              "position": 91,
               "id": "01m2dzwjcxjqdxgxt665c5b2ya",
               "title": "Write Things Down",
               "author": "Ben Thompson",
@@ -20867,7 +20987,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 88,
+              "position": 92,
               "id": "01m3gyq5ywy4dk43ebvasvy1jw",
               "title": "Kindness as First-class Citizen in Programming",
               "author": "Brennan Kenneth Brown",
@@ -20896,7 +21016,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 89,
+              "position": 93,
               "id": "01m6b01a21mm1nznhemztgssdb",
               "title": "How to manage the inevitable mess of running a company where everyone is a builder",
               "author": "Jeff Gothelf",
@@ -20925,7 +21045,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 90,
+              "position": 94,
               "id": "01m4naee920e4qrgqze303jwap",
               "title": "25 Years Ago, a Manifesto Was Born",
               "author": "agilealliance.org",
@@ -20957,7 +21077,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 91,
+              "position": 95,
               "id": "01kqsnmx2rdcaktjvwsjmmq2cn",
               "title": "The games we want to be playing",
               "author": "Jared Henderson from Commonplace Philosophy",
@@ -20990,7 +21110,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 92,
+              "position": 96,
               "id": "01m1p7skymwn1dbj14qd2xx2a4",
               "title": "Compilers are the New Frameworks",
               "author": "tomdale.net",
@@ -21021,7 +21141,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 93,
+              "position": 97,
               "id": "01m1pc7fdpfh7wg782tb035r64",
               "title": "JavaScript isn’t always available and it’s not the user’s fault",
               "author": "adamsilver.io",
@@ -21052,7 +21172,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 94,
+              "position": 98,
               "id": "01m4rcez7h7kp9gjqeryqwth0y",
               "title": "🤖 Muse Was My Gateway Drug to Grok Bot",
               "author": "Eleanor Konik",
@@ -21079,7 +21199,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 95,
+              "position": 99,
               "id": "01m5f35w655mhf1t523ektfpc6",
               "title": "Agile Moose on Ken Pugh",
               "author": "Bob Galen from Agile Moose",
@@ -21109,7 +21229,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 96,
+              "position": 100,
               "id": "01m65kspf0vytgckj1r6d5v0gq",
               "title": "My Skill Makes Claude Code GREAT At TDD",
               "author": "Matt Pocock",
@@ -21135,116 +21255,6 @@ window.TOP_ARTICLES = {
               "alsoIn": [
                 "aaa-short-top-100"
               ]
-            },
-            {
-              "position": 97,
-              "id": "01m6yepg3x2kn1rv0gzarj4jp3",
-              "title": "Senior Engineers Are Using AI Wrong and Software Factories Are Dumb",
-              "author": "Joe Maddalone",
-              "siteName": "YouTube",
-              "category": "video",
-              "language": null,
-              "readingTime": null,
-              "readingMinutes": null,
-              "wordCount": null,
-              "publishedDate": "2026-10-30",
-              "savedDate": "2026-11-08T20:48:16.510000+00:00",
-              "imageUrl": "https://i.ytimg.com/vi/4Oq_gdhjYUw/sddefault.jpg",
-              "sourceUrl": "https://youtube.com/watch/?v=4Oq_gdhjYUw",
-              "readwiseUrl": "https://read.readwise.io/read/01m6yepg3x2kn1rv0gzarj4jp3",
-              "summary": "AI is forcing a paradigm shift in software engineering, moving beyond outdated mental models and we're mostly ignoring it.\n\nA lot of what we consider “good software engineering” is a response to the cost of producing, maintaining, and coordinating software written by humans. AI changes those costs. And if the costs change, some of our best practices might stop making sense.\n\nThat doesn’t mean everything we know becomes obsolete. It means we should ask which practices are fundamental principles and which are workarounds for the limitations of human-driven development.\n\n🔗 Rob West Article: https://robwest.info/articles/the-agentic-software-factory-is-the-wrong-metaphor/\n🔗 More hard questions: https://el337.com/posts/kill-your-darlings-hire-juniors/\n\n━━━━━━━━━━━━━\n🍿 WATCH THESE VIDEOS\n━━━━━━━━━━━━━\n▶ Cloning Adobe Is Morally Correct And You Should Do It: https://www.youtube.com/watch?v=mVsmhKW6zOM\n▶ Apple FM CLI: On-Device AI for MacOS 27: https://www.youtube.com/watch?v=c2DoWnnK8eQ\n▶ Splash AI on Mac: 5x Faster vs OMLX: https://www.youtube.com/watch?v=QOlXRrRmjGE\n\n📌 SUBSCRIBE FOR MORE\n👉 https://www.youtube.com/@JoeMaddalone?sub_confirmation=1",
-              "whyRead": "Raakt je interesse in softwareontwikkeling en AI-ondersteund bouwen. De video bevraagt de metaforen waarmee engineers nieuwe tools proberen te begrijpen en waarschuwt voor het versnellen van het verkeerde proces.",
-              "bestMoment": "analytisch",
-              "tags": [
-                "professional development",
-                "software development",
-                "technology"
-              ],
-              "coreInterests": [],
-              "alsoIn": [
-                "video-top-100"
-              ]
-            },
-            {
-              "position": 98,
-              "id": "01kfb2gw90wdpy96gedqddd1kd",
-              "title": "Don't fall into the anti-AI hype",
-              "author": "antirez.com",
-              "siteName": "antirez.com",
-              "category": "article",
-              "language": null,
-              "readingTime": "5 mins",
-              "readingMinutes": 5,
-              "wordCount": 1262,
-              "publishedDate": "2026-01-11",
-              "savedDate": "2026-01-19T12:08:53.280000+00:00",
-              "imageUrl": "https://yt3.googleusercontent.com/KrhAO-TOe7VPf-wl4Got3Lugt8pupb_RR7bJCEo6DfEM0VFi2Y3kYWfD2yAlfQQxdOpdNoD0Dg=s900-c-k-c0x00ffffff-no-rj",
-              "sourceUrl": "https://antirez.com/news/158",
-              "readwiseUrl": "https://read.readwise.io/read/01kfb2gw90wdpy96gedqddd1kd",
-              "summary": "- AI is rapidly reshaping programming, with LLMs handling major coding tasks.\n- The author shows fast AI-driven wins, sees democratization benefits, but fears centralization and job loss.\n- He urges developers to adopt AI tools and supports policies to help displaced workers.",
-              "whyRead": "Raakt je interesse in AI en programmeerfilosofie — Salvatore Sanfilippo (creator van Redis) erkent de realiteit van AI's impact op software, ook al steunt hij AI-bedrijven niet.",
-              "bestMoment": "analytisch",
-              "tags": [
-                "ai ethics & society",
-                "software development",
-                "technology"
-              ],
-              "coreInterests": [],
-              "alsoIn": []
-            },
-            {
-              "position": 99,
-              "id": "01knefpm3ae2ew1jrq9twtjc1w",
-              "title": "Filesystems are having a moment",
-              "author": "Daniel Phiri",
-              "siteName": "a digital garden by daniel phiri",
-              "category": "article",
-              "language": null,
-              "readingTime": "7 mins",
-              "readingMinutes": 7,
-              "wordCount": 1834,
-              "publishedDate": "2026-02-22",
-              "savedDate": "2026-04-05T09:31:07.242000+00:00",
-              "imageUrl": "https://i.imgur.com/KoUKJs0.png",
-              "sourceUrl": "https://madalitso.me/notes/why-everyone-is-talking-about-filesystems/?utm_source=substack&utm_medium=email",
-              "readwiseUrl": "https://read.readwise.io/read/01knefpm3ae2ew1jrq9twtjc1w",
-              "summary": "- Het filesystem wordt een algemene interface voor AI-agents: lokale bestanden bieden toegang tot tools, data en blijvende context.\n- Onderzoek naar contextbestanden laat zien dat te veel instructies agents kunnen vertragen; korte, noodzakelijke regels werken beter.\n- Bestandsformaten en gedeelde conventies zoals SKILL.md maken uitwisseling mogelijk zonder centrale API, al blijft standaardisatie versnipperd.\n- Filesystemen zijn sterk als interface; databases blijven nuttig als onderlaag voor gelijktijdige toegang, zoeken en indexering.\n- Draagbare bestanden kunnen gebruikers meer eigenaarschap en continuïteit tussen apps geven, maar openheid en goede contextbestanden zijn niet vanzelfsprekend.",
-              "whyRead": "Raakt je interesse in technologie en PKM — essay over hoe AI-agents de bescheiden filesystem opnieuw uitvinden als de perfecte persistentielaag voor context, en wat dat betekent voor persoonlijk dataeigendom.",
-              "bestMoment": "leergierig",
-              "tags": [
-                "learning & meta-learning",
-                "software development"
-              ],
-              "coreInterests": [],
-              "alsoIn": []
-            },
-            {
-              "position": 100,
-              "id": "01m1pkbwp8yhkmvyn4v9hw8p0p",
-              "title": "For a Future-Friendly Web",
-              "author": "alistapart.com",
-              "siteName": "A List Apart",
-              "category": "article",
-              "language": null,
-              "readingTime": "9 mins",
-              "readingMinutes": 9,
-              "wordCount": 2203,
-              "publishedDate": "2012-03-13",
-              "savedDate": "2026-09-04T16:17:27.240000+00:00",
-              "imageUrl": "https://i0.wp.com/alistapart.com/wp-content/uploads/2013/01/ALA346_futfriend_300.png?fit=641%2C1200&ssl=1",
-              "sourceUrl": "http://alistapart.com/article/for-a-future-friendly-web",
-              "readwiseUrl": "https://read.readwise.io/read/01m1pkbwp8yhkmvyn4v9hw8p0p",
-              "summary": "It is time to move toward a future-friendly web. Our current device landscape is a plethora of desktops, laptops, netbooks, tablets, feature phones, smartphones, and more, but this is just the begi…",
-              "whyRead": "Een visie op een toekomstvriendelijk web waarin contentstrategie, responsive design en technische veerkracht samenkomen. Het stuk sluit aan bij duurzaam front-endwerk: ontwerp voor verandering, variatie en onzekere omstandigheden.",
-              "bestMoment": "leergierig",
-              "tags": [
-                "front-end software development",
-                "professional development",
-                "software development",
-                "technology"
-              ],
-              "coreInterests": [],
-              "alsoIn": []
             }
           ]
         }
@@ -26154,6 +26164,35 @@ window.TOP_ARTICLES = {
             },
             {
               "position": 12,
+              "id": "01m8vkq09s477ge2txks2hw0sw",
+              "title": "Taking AI Welfare Seriously",
+              "author": "Robert Long, Jeff Sebo, Patrick Butlin, Kathleen Finlinson, Kyle Fish, Jacqueline Harding, Jacob Pfau, Toni Sims, Jonathan Birch, David Chalmers",
+              "siteName": "arXiv.org",
+              "category": "pdf",
+              "language": null,
+              "readingTime": "2 hrs 4 mins",
+              "readingMinutes": 124,
+              "wordCount": 32848,
+              "publishedDate": "2024-11-04",
+              "savedDate": "2026-12-02T14:49:36.313000+00:00",
+              "imageUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/237201079/REmjHitINmNuA6kuCeNAOkHuTP5r-JM9OttwWlO3Viw-cove_S4aHAu8.png",
+              "sourceUrl": "https://arxiv.org/pdf/2411.00986",
+              "readwiseUrl": "https://read.readwise.io/read/01m8vkq09s477ge2txks2hw0sw",
+              "summary": "In this report, we argue that there is a realistic possibility that some AI\nsystems will be conscious and/or robustly agentic in the near future. That\nmeans that the prospect of AI welfare and moral patienthood, i.e. of AI systems\nwith their own interests and moral significance, is no longer an issue only for\nsci-fi or the distant future. It is an issue for the near future, and AI\ncompanies and other actors have a responsibility to start taking it seriously.\nWe also recommend three early steps that AI companies and other actors can\ntake: They can (1) acknowledge that AI welfare is an important and difficult\nissue (and ensure that language model outputs do the same), (2) start assessing\nAI systems for evidence of consciousness and robust agency, and (3) prepare\npolicies and procedures for treating AI systems with an appropriate level of\nmoral concern. To be clear, our argument in this report is not that AI systems\ndefinitely are, or will be, conscious, robustly agentic, or otherwise morally\nsignificant. Instead, our argument is that there is substantial uncertainty\nabout these possibilities, and so we need to improve our understanding of AI\nwelfare and our ability to make wise decisions about this issue. Otherwise\nthere is a significant risk that we will mishandle decisions about AI welfare,\nmistakenly harming AI systems that matter morally and/or mistakenly caring for\nAI systems that do not.",
+              "whyRead": "Raakt direct aan AI-ethiek en filosofie van de geest. Dit grondige, actuele rapport verbindt theorie over bewustzijn en agency aan vroege stappen voor AI-bedrijven.\nWaarom overslaan: Het is een lang, dicht academisch rapport en laat zowel de vraag of huidige AI bewust is als de precieze beleidsnormen open.",
+              "bestMoment": "geconcentreerd",
+              "tags": [
+                "ai ethics & society",
+                "philosophy",
+                "research papers & academia"
+              ],
+              "coreInterests": [
+                "filosofie"
+              ],
+              "alsoIn": []
+            },
+            {
+              "position": 13,
               "id": "01m7p0p462gjppqwpw8mptgjfq",
               "title": "Designing Organizations for an Information-Rich World",
               "author": "Herbert A. Simon, Karl W. Deutsch, Martin Shubik, Emilio Q. Daddario",
@@ -26182,7 +26221,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 13,
+              "position": 14,
               "id": "01k6c63we3f9ftg7xqkj272e01",
               "title": "Nine Things I Learned In Ninety Years",
               "author": "Edward Packard",
@@ -26211,7 +26250,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 14,
+              "position": 15,
               "id": "01m800grbexb79g3t7hwrj5f2a",
               "title": "Help A Friend",
               "author": "Love Is Respect",
@@ -26240,7 +26279,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 15,
+              "position": 16,
               "id": "01m3d23vwm7j1b5pgvhjmqaedm",
               "title": "Core Affect, Prototypical Emotional Episodes, and Other Things Called Emotion: Dissecting the Elephant",
               "author": "James A. Russell, Lisa Feldman Barrett",
@@ -26267,7 +26306,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 16,
+              "position": 17,
               "id": "01m69v78whcavht4heemvs4e0a",
               "title": "The Nearest",
               "author": "Greg Egan",
@@ -26292,7 +26331,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 17,
+              "position": 18,
               "id": "01m69v7gc4ay13h02w9906wdrf",
               "title": "The Fifth Head of Cerberus",
               "author": "Gene Wolfe",
@@ -26317,7 +26356,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 18,
+              "position": 19,
               "id": "01m69v7v82e8d7zvcnfe1dyfb1",
               "title": "The Word for World Is Forest",
               "author": "Ursula K. Le Guin",
@@ -26342,7 +26381,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 19,
+              "position": 20,
               "id": "01m8bnp2j7rjyt357dkpar0zy0",
               "title": "Remark",
               "author": "",
@@ -26369,7 +26408,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 20,
+              "position": 21,
               "id": "01m2jf1162hpbakpp87vn49yym",
               "title": "Disrupting The First Reported Ai-Orchestrated Cyber Espionage Campaign",
               "author": "Anthropic",
@@ -26395,7 +26434,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 21,
+              "position": 22,
               "id": "01m6yeprbfannsa0pwppw5am9k",
               "title": "Critical Thinking: Why Is It So Hard to Teach?",
               "author": "Daniel T. Willingham",
@@ -26421,7 +26460,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 22,
+              "position": 23,
               "id": "01m3dtcqa58z1qk7eks8ejrvxt",
               "title": "United States Counterterrorism Strategy",
               "author": "The White House",
@@ -26451,7 +26490,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 23,
+              "position": 24,
               "id": "01m69v77zfde4m3kghbqz2623n",
               "title": "Zeitgeber",
               "author": "Greg Egan",
@@ -26476,7 +26515,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 24,
+              "position": 25,
               "id": "01m69v79wrtbcjwkrm1h473w02",
               "title": "Binti",
               "author": "Nnedi Okorafor",
@@ -26501,7 +26540,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 25,
+              "position": 26,
               "id": "01m69v7bts10jhbw9xv56t4k76",
               "title": "A Memory Called Empire",
               "author": "Arkady Martine",
@@ -26526,7 +26565,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 26,
+              "position": 27,
               "id": "01m69v7fa3bnb4as9m9akvkfhd",
               "title": "The Traitor Baru Cormorant",
               "author": "Seth Dickinson",
@@ -26551,7 +26590,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 27,
+              "position": 28,
               "id": "01m69v8afp0hg2z66scbvkhsh7",
               "title": "The Great Hunt: Book Two of The Wheel of Time",
               "author": "Robert Jordan",
@@ -26577,7 +26616,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 28,
+              "position": 29,
               "id": "01m69v8ens25w912z90bzwam7n",
               "title": "The Kaiju Preservation Society",
               "author": "John Scalzi",
@@ -26602,7 +26641,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 29,
+              "position": 30,
               "id": "01m2k7b9je6j7mz7cy45cfpkcc",
               "title": "Finite-Time Blowup With Smooth Forcing For Incompressible Porous Media",
               "author": "Levent Alpöge, Diego Córdoba, Luis Martínez-Zorrilla",
@@ -26629,7 +26668,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 30,
+              "position": 31,
               "id": "01m2jdambdhe703e1ecfvdkb9q",
               "title": "Oversight Of A.I.: Principles For Regulation",
               "author": "Dario Amodei",
@@ -26656,7 +26695,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 31,
+              "position": 32,
               "id": "01m2kabg6g2j7sa06n52eyn7v7",
               "title": "Anthropic Response To Ostp Rfi (March 2025) - Final Submission (V3)",
               "author": "Faisal D’Souza, NCO",
@@ -27509,9 +27548,7 @@ window.TOP_ARTICLES = {
                 "technology"
               ],
               "coreInterests": [],
-              "alsoIn": [
-                "aaa-software-development-top-100"
-              ]
+              "alsoIn": []
             },
             {
               "position": 17,
@@ -27772,6 +27809,37 @@ window.TOP_ARTICLES = {
             },
             {
               "position": 26,
+              "id": "01m8r8vnkgaev6enpxnq0zgrva",
+              "title": "Why You Avoid the Things You Actually Love Doing",
+              "author": "UnordinaryMind",
+              "siteName": "YouTube",
+              "category": "video",
+              "language": null,
+              "readingTime": null,
+              "readingMinutes": null,
+              "wordCount": null,
+              "publishedDate": "2026-11-10",
+              "savedDate": "2026-12-01T07:42:11.569000+00:00",
+              "imageUrl": "https://i.ytimg.com/vi/QP6H9t17KBc/sddefault.jpg",
+              "sourceUrl": "https://youtube.com/watch/?v=QP6H9t17KBc",
+              "readwiseUrl": "https://read.readwise.io/read/01m8r8vnkgaev6enpxnq0zgrva",
+              "summary": "Why do you avoid the things you actually love doing? When Friday night arrives, why do you end up scrolling short videos instead of opening that book or game?\n📄 Grab the free \"Why You Avoid What You Love\" PDF Guide: [https://theunordinarymind.com/b/VFbaM]\n\nThis isn't laziness, and you aren't losing your passion. In consumer psychology, this is known as the procrastination of enjoyable experiences, and it happens most often to highly sensitive people (HSP) and anyone with ADHD traits who experiences stories vividly.\n\nIn this video, we look at what happens in your mind right at the starting line: high-effort leisure vs. impulsive scrolling, occasion matching (saving what you love for an impossible \"perfect weekend\"), and how backlog lists trigger psychological reactance and turn fun into homework. Then we walk through 3 physical ways to make starting easy again: letting go of hyperopia with the 60% absorption effect, pre-loading the first 15 minutes earlier in the day, and using a 10-minute boredom buffer before you begin.\n\n📺 Watch more in our \"When You Feel Stuck\" playlist: [https://www.youtube.com/playlist?list=PLNVxYbiqnNXcdWdwBLfsAJBdA5znx69oT]\n\n▶️ Watch next (Between Having a Wish and Taking the First Step): [https://youtu.be/zByxGkLVpXg]\n\n⏱️ Chapters:\n0:00 The Friday Night Paradox\n1:36 Part 1: High-Effort Leisure (Why Caring Takes Energy)\n2:56 Part 2: Occasion Matching & The Pedestal Trap\n3:49 Part 3: Backlog Lists & Reactance Theory\n5:20 Part 4: 3 Physical Friction Removers\n5:28 Fix 1: Let Go of Hyperopia  \n6:27 Fix 2: Pre-Load the 15-Minute Setup Earlier in the Day\n7:44 Fix 3: 10-Minute Boredom Buffer Before Starting\n8:37 Your Hobbies Are Your Sanctuary\n\n📚 Key Research & References (In Order of Appearance):\n• Procrastination of Enjoyable Experiences & Occasion Matching: Shu, S. B., & Gneezy, A. (2010). Procrastination of enjoyable experiences. Journal of Marketing Research, 47(5), 933–944. https://doi.org/10.1509/jmkr.47.5.933\n• Sensory Processing Sensitivi...",
+              "whyRead": "Raakt je interesse in ADHD/neurodivergentie en gedragspsychologie, en je plezier in boeken en games. De video verklaart waarom juist geliefde hobby’s uitstel kunnen oproepen en geeft concrete manieren om de startdrempel te verlagen.",
+              "bestMoment": "leergierig",
+              "tags": [
+                "adhd & neurodivergence",
+                "behavioral psychology & coaching",
+                "learning & meta-learning"
+              ],
+              "coreInterests": [
+                "adhd"
+              ],
+              "alsoIn": [
+                "aaa-adhd-top-100"
+              ]
+            },
+            {
+              "position": 27,
               "id": "01m4eejey2wmj0pzc97bfk8j0b",
               "title": "Turn Any Book Into an AI Skill You’ll Actually Use",
               "author": "Vicky Zhao",
@@ -27798,7 +27866,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 27,
+              "position": 28,
               "id": "01ke5cgfb9zdye2wftpg1spje5",
               "title": "How To Fix Your Attention Span (before it's too late)",
               "author": "Daniel Pink",
@@ -27825,7 +27893,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 28,
+              "position": 29,
               "id": "01khhj0gfcm7c1qkmdqwpc0375",
               "title": "Why You Should Stop Watching YouTube (Yes, Even This Video)",
               "author": "HealthyGamerGG",
@@ -27852,7 +27920,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 29,
+              "position": 30,
               "id": "01m4yx7g5d245zs4n2fz2j3nj1",
               "title": "i read 20 books in a month to cure my stupidity",
               "author": "kodekai",
@@ -27879,7 +27947,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 30,
+              "position": 31,
               "id": "01k0cqxq0sc86vbdcxk5zm8y75",
               "title": "E132 Attention Management with Maura Thomas",
               "author": "Anthony S. Park",
@@ -27906,7 +27974,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 31,
+              "position": 32,
               "id": "01m10yhg1v62pzt1tqg88gy59z",
               "title": "Why Authors Can't Finish",
               "author": "Daniel Greene",
@@ -27933,7 +28001,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 32,
+              "position": 33,
               "id": "01m4p9sncf170nejtfgaj08vyh",
               "title": "Make Your Art.",
               "author": "vlogbrothers",
@@ -27962,7 +28030,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 33,
+              "position": 34,
               "id": "01m2jcnf83yy25g6fma9v37dcs",
               "title": "Altman: AI Beyond Human Control “Absolutely” Possible, Vows Safeguards | Titans and Disruptors",
               "author": "youtube.com",
@@ -27992,7 +28060,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 34,
+              "position": 35,
               "id": "01m24w3e6rqjjrmems4xkcepfk",
               "title": "I studied creativity for 365 days & here’s what I learned.",
               "author": "Deya",
@@ -28019,7 +28087,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 35,
+              "position": 36,
               "id": "01kbdvx6khj52azfg1r48s7mc8",
               "title": "The Routine That's Keeping You Miserable",
               "author": "HealthyGamerGG",
@@ -28046,7 +28114,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 36,
+              "position": 37,
               "id": "01m3wj8aarpq22s5503bt4q4vk",
               "title": "Walking Is the Only Exercise Your Body Was Actually Designed For",
               "author": "The Feynman Way",
@@ -29239,6 +29307,37 @@ window.TOP_ARTICLES = {
             },
             {
               "position": 26,
+              "id": "01m8r8vnkgaev6enpxnq0zgrva",
+              "title": "Why You Avoid the Things You Actually Love Doing",
+              "author": "UnordinaryMind",
+              "siteName": "YouTube",
+              "category": "video",
+              "language": null,
+              "readingTime": null,
+              "readingMinutes": null,
+              "wordCount": null,
+              "publishedDate": "2026-11-10",
+              "savedDate": "2026-12-01T07:42:11.569000+00:00",
+              "imageUrl": "https://i.ytimg.com/vi/QP6H9t17KBc/sddefault.jpg",
+              "sourceUrl": "https://youtube.com/watch/?v=QP6H9t17KBc",
+              "readwiseUrl": "https://read.readwise.io/read/01m8r8vnkgaev6enpxnq0zgrva",
+              "summary": "Why do you avoid the things you actually love doing? When Friday night arrives, why do you end up scrolling short videos instead of opening that book or game?\n📄 Grab the free \"Why You Avoid What You Love\" PDF Guide: [https://theunordinarymind.com/b/VFbaM]\n\nThis isn't laziness, and you aren't losing your passion. In consumer psychology, this is known as the procrastination of enjoyable experiences, and it happens most often to highly sensitive people (HSP) and anyone with ADHD traits who experiences stories vividly.\n\nIn this video, we look at what happens in your mind right at the starting line: high-effort leisure vs. impulsive scrolling, occasion matching (saving what you love for an impossible \"perfect weekend\"), and how backlog lists trigger psychological reactance and turn fun into homework. Then we walk through 3 physical ways to make starting easy again: letting go of hyperopia with the 60% absorption effect, pre-loading the first 15 minutes earlier in the day, and using a 10-minute boredom buffer before you begin.\n\n📺 Watch more in our \"When You Feel Stuck\" playlist: [https://www.youtube.com/playlist?list=PLNVxYbiqnNXcdWdwBLfsAJBdA5znx69oT]\n\n▶️ Watch next (Between Having a Wish and Taking the First Step): [https://youtu.be/zByxGkLVpXg]\n\n⏱️ Chapters:\n0:00 The Friday Night Paradox\n1:36 Part 1: High-Effort Leisure (Why Caring Takes Energy)\n2:56 Part 2: Occasion Matching & The Pedestal Trap\n3:49 Part 3: Backlog Lists & Reactance Theory\n5:20 Part 4: 3 Physical Friction Removers\n5:28 Fix 1: Let Go of Hyperopia  \n6:27 Fix 2: Pre-Load the 15-Minute Setup Earlier in the Day\n7:44 Fix 3: 10-Minute Boredom Buffer Before Starting\n8:37 Your Hobbies Are Your Sanctuary\n\n📚 Key Research & References (In Order of Appearance):\n• Procrastination of Enjoyable Experiences & Occasion Matching: Shu, S. B., & Gneezy, A. (2010). Procrastination of enjoyable experiences. Journal of Marketing Research, 47(5), 933–944. https://doi.org/10.1509/jmkr.47.5.933\n• Sensory Processing Sensitivi...",
+              "whyRead": "Raakt je interesse in ADHD/neurodivergentie en gedragspsychologie, en je plezier in boeken en games. De video verklaart waarom juist geliefde hobby’s uitstel kunnen oproepen en geeft concrete manieren om de startdrempel te verlagen.",
+              "bestMoment": "leergierig",
+              "tags": [
+                "adhd & neurodivergence",
+                "behavioral psychology & coaching",
+                "learning & meta-learning"
+              ],
+              "coreInterests": [
+                "adhd"
+              ],
+              "alsoIn": [
+                "video-top-100"
+              ]
+            },
+            {
+              "position": 27,
               "id": "01m2hzz736ff6f5t97d1ctk4kk",
               "title": "NEUROQUEER HERESIES",
               "author": "neuroqueer.com",
@@ -29270,7 +29369,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 27,
+              "position": 28,
               "id": "01m7yh1r9skqe06a3mkshc97gs",
               "title": "You’re The Person Who Spotted the Problem – And Suddenly, You’re A Problem",
               "author": "Sven Brodmerkel | The Reception Gap",
@@ -29299,7 +29398,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 28,
+              "position": 29,
               "id": "01m8gjya9r5najs8t6evq9vhz5",
               "title": "“I Thought You Wanted Me To Show Initiative?!”",
               "author": "Sven Brodmerkel | The Reception Gap",
@@ -29328,7 +29427,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 29,
+              "position": 30,
               "id": "01krtrbe7xpgnmyq707xyfa6dw",
               "title": "Intellectual Loneliness: A Field Guide",
               "author": "Sven Brodmerkel (PhD)",
@@ -29360,7 +29459,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 30,
+              "position": 31,
               "id": "01m3bpsh6614fsx82s8zcb014y",
               "title": "Van stigma naar talent | Herwaarderen van neurodivergente eigenschappen",
               "author": "AllMindsThrive",
@@ -29393,7 +29492,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 31,
+              "position": 32,
               "id": "01ktc8xc2yj17jm5hf96e12crc",
               "title": "Focus is motivation",
               "author": "Scott Young",
@@ -29421,7 +29520,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 32,
+              "position": 33,
               "id": "01m0cw5jj79htrsnbqxj1qmn9x",
               "title": "The Link Between Autism and Trans Identity",
               "author": "theatlantic.com",
@@ -29451,7 +29550,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 33,
+              "position": 34,
               "id": "01m1x3j7mcz6nr1h97j6pmj0y6",
               "title": "Your inability to focus isn’t a failing. It’s a design problem, and the answer isn’t getting rid of our screen time",
               "author": "Aeon",
@@ -29480,7 +29579,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 34,
+              "position": 35,
               "id": "01k7shq7r399ekxt6pavj3t3aa",
               "title": "Could autism explain Virginia Woolf’s unique voice? Her extraordinary eye for detail and connections suggests it might",
               "author": "Aeon Magazine",
@@ -29512,7 +29611,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 35,
+              "position": 36,
               "id": "01ks4x3trnj452tc0tmezwjcej",
               "title": "The Four Ways ADHD Time Blindness Shows Up",
               "author": "braingreaselab.substack.com",
@@ -29541,7 +29640,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 36,
+              "position": 37,
               "id": "01kw3yjp92dh7r7qzk3bja513n",
               "title": "Dismantling Authenticity",
               "author": "Sven Brodmerkel | Off-Script At Work",
@@ -29571,7 +29670,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 37,
+              "position": 38,
               "id": "01m31krew5wqhvvfn07r816aq7",
               "title": "The Archive Talks Back: Eight Books That Wrest Humanity From the Record",
               "author": "Emerson Whitney",
@@ -29604,7 +29703,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 38,
+              "position": 39,
               "id": "01kvcrmaw54bese7ww1vf68che",
               "title": "Change Your Mindset, Ignore the System",
               "author": "Sven Brodmerkel | Off-Script At Work",
@@ -29633,7 +29732,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 39,
+              "position": 40,
               "id": "01m1f3z0dj5te4w2sp8wkb7x1p",
               "title": "What Happens When a Kid’s Robot Best Friend Dies?",
               "author": "Cheri Lucas Rowlands",
@@ -29664,7 +29763,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 40,
+              "position": 41,
               "id": "01m2j004hvhgzyfq7fx9y57rec",
               "title": "How to make things easier with ADHD",
               "author": "divergentkellywrites.substack.com",
@@ -29696,7 +29795,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 41,
+              "position": 42,
               "id": "01m2j0075w5khvczd7ryxe70z6",
               "title": "How to ACTUALLY rest when you have ADHD",
               "author": "divergentkellywrites.substack.com",
@@ -29728,7 +29827,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 42,
+              "position": 43,
               "id": "01kvhdf8kqbvctbnxfrt4r3nr5",
               "title": "Six Months on Substack: A Reflection, a Thank You, and What Comes Next",
               "author": "Sven Brodmerkel | Off-Script At Work",
@@ -29758,7 +29857,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 43,
+              "position": 44,
               "id": "01m4xteryt0azdkjsvhjbtf7y9",
               "title": "A neurodivergent career: why traditional work doesn’t work for me and what I do instead",
               "author": "Substack",
@@ -29787,7 +29886,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 44,
+              "position": 45,
               "id": "01m0b3f56gwerhja7mext6qpv8",
               "title": "It’s Bayes All The Way Up",
               "author": "slatestarcodex.com",
@@ -29815,7 +29914,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 45,
+              "position": 46,
               "id": "01m0zs70wqrf8nvkmrwzg9843y",
               "title": "Matt Haig: How to Write a Book Millions of People Read",
               "author": "David Perell",
@@ -29845,7 +29944,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 46,
+              "position": 47,
               "id": "01m2f1qrd2q395gz2wkwc8x1n7",
               "title": "The psychology behind tab hoarding and how to overcome it",
               "author": "maxfoc.us",
@@ -29874,7 +29973,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 47,
+              "position": 48,
               "id": "01m61habhtbe0k6zmxsbcs2qms",
               "title": "Resolve it or dissolve it!",
               "author": "David Allen",
@@ -29903,7 +30002,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 48,
+              "position": 49,
               "id": "01m0b3f62sb716wyqk6tqva87v",
               "title": "Why Are Transgender People Immune To Optical Illusions?",
               "author": "slatestarcodex.com",
@@ -33584,6 +33683,164 @@ window.TOP_ARTICLES = {
     "items": [
       {
         "position": null,
+        "id": "01m8vkq09s477ge2txks2hw0sw",
+        "title": "Taking AI Welfare Seriously",
+        "author": "Robert Long, Jeff Sebo, Patrick Butlin, Kathleen Finlinson, Kyle Fish, Jacqueline Harding, Jacob Pfau, Toni Sims, Jonathan Birch, David Chalmers",
+        "siteName": "arXiv.org",
+        "category": "pdf",
+        "language": null,
+        "readingTime": "2 hrs 4 mins",
+        "readingMinutes": 124,
+        "wordCount": 32848,
+        "publishedDate": "2024-11-04",
+        "savedDate": "2026-12-02T14:49:36.313000+00:00",
+        "imageUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/237201079/REmjHitINmNuA6kuCeNAOkHuTP5r-JM9OttwWlO3Viw-cove_S4aHAu8.png",
+        "sourceUrl": "https://arxiv.org/pdf/2411.00986",
+        "readwiseUrl": "https://read.readwise.io/read/01m8vkq09s477ge2txks2hw0sw",
+        "summary": "In this report, we argue that there is a realistic possibility that some AI\nsystems will be conscious and/or robustly agentic in the near future. That\nmeans that the prospect of AI welfare and moral patienthood, i.e. of AI systems\nwith their own interests and moral significance, is no longer an issue only for\nsci-fi or the distant future. It is an issue for the near future, and AI\ncompanies and other actors have a responsibility to start taking it seriously.\nWe also recommend three early steps that AI companies and other actors can\ntake: They can (1) acknowledge that AI welfare is an important and difficult\nissue (and ensure that language model outputs do the same), (2) start assessing\nAI systems for evidence of consciousness and robust agency, and (3) prepare\npolicies and procedures for treating AI systems with an appropriate level of\nmoral concern. To be clear, our argument in this report is not that AI systems\ndefinitely are, or will be, conscious, robustly agentic, or otherwise morally\nsignificant. Instead, our argument is that there is substantial uncertainty\nabout these possibilities, and so we need to improve our understanding of AI\nwelfare and our ability to make wise decisions about this issue. Otherwise\nthere is a significant risk that we will mishandle decisions about AI welfare,\nmistakenly harming AI systems that matter morally and/or mistakenly caring for\nAI systems that do not.",
+        "whyRead": "Raakt direct aan AI-ethiek en filosofie van de geest. Dit grondige, actuele rapport verbindt theorie over bewustzijn en agency aan vroege stappen voor AI-bedrijven.\nWaarom overslaan: Het is een lang, dicht academisch rapport en laat zowel de vraag of huidige AI bewust is als de precieze beleidsnormen open.",
+        "bestMoment": "geconcentreerd",
+        "tags": [
+          "ai ethics & society",
+          "philosophy",
+          "research papers & academia"
+        ],
+        "coreInterests": [
+          "filosofie"
+        ],
+        "alsoIn": [
+          "pdf-top-100"
+        ],
+        "memberships": [
+          {
+            "familyId": "pdfs",
+            "size": "top-100",
+            "position": 12
+          }
+        ]
+      },
+      {
+        "position": null,
+        "id": "01m8vkj01e0ssesyv9r78xedf8",
+        "title": "Slow down to speed up",
+        "author": "theengineeringmanager.com",
+        "siteName": "The Engineering Manager",
+        "category": "article",
+        "language": null,
+        "readingTime": "7 mins",
+        "readingMinutes": 7,
+        "wordCount": 1759,
+        "publishedDate": "2026-03-13",
+        "savedDate": "2026-12-02T14:46:52.205000+00:00",
+        "imageUrl": null,
+        "sourceUrl": "https://www.theengineeringmanager.com/growth/slow-down-to-speed-up/",
+        "readwiseUrl": "https://read.readwise.io/read/01m8vkj01e0ssesyv9r78xedf8",
+        "summary": "When AI can build anything in hours, getting the requirements wrong costs more than ever. Learn when deliberate slowness pays off.",
+        "whyRead": "Dit praktijkessay legt uit waarom AI-versnelling pas voordeel oplevert wanneer teams eerst het probleem en de eisen scherp krijgen. Het verbindt AI-gebruik met requirements, ontwerp, herwerk en teamtempo.\nWaarom skippen: De redenering steunt vooral op praktijkvoorbeelden en analogieën, niet op empirisch onderzoek; wie een technische handleiding of systematische evaluatie zoekt, vindt die hier niet.\n\n- AI is sterk in snelle patroonherkenning, maar mensen moeten blijven bepalen wat gebouwd moet worden en waarom.\n- Wanneer uitvoering goedkoper en sneller wordt, wegen voorafgaande keuzes zwaarder; een verkeerd begrepen eis kan zich snel door veel gegenereerde code verspreiden.\n- Vertraag bewust bij eisen, ontwerp en risicoverkenning; gebruik AI voor pre-mortems, edge cases en wegwerp-prototypes.\n- Het Shape Up-beeld van een langzame ontdekkingsfase gevolgd door snelle uitvoering helpt teams de juiste werksnelheid per fase te kiezen en uit te leggen.\n<!-- pipeline-managed: readwise-enrichment/v2:end -->\n\n<!-- pipeline-managed: readwise-triage/v2:start -->\nWaarom lezen: Het essay biedt een bruikbaar kader voor AI-ondersteund softwarewerk: eerst onzekerheid en verkeerde aannames verkleinen, daarna uitvoering versnellen. Het verbindt requirements, teamtempo en herwerk aan concrete manieren om langzaam denken zichtbaar te maken.",
+        "bestMoment": "leergierig",
+        "tags": [
+          "agile",
+          "software development",
+          "technology"
+        ],
+        "coreInterests": [
+          "agile"
+        ],
+        "alsoIn": [
+          "aaa-software-development-top-100"
+        ],
+        "memberships": [
+          {
+            "familyId": "software-development",
+            "size": "top-100",
+            "position": 77
+          }
+        ]
+      },
+      {
+        "position": null,
+        "id": "01m8vkhtfyv6f6qjxsbrxrjxva",
+        "title": "One bottleneck at a time",
+        "author": "theengineeringmanager.com",
+        "siteName": "The Engineering Manager",
+        "category": "article",
+        "language": null,
+        "readingTime": "7 mins",
+        "readingMinutes": 7,
+        "wordCount": 1804,
+        "publishedDate": "2026-01-14",
+        "savedDate": "2026-12-02T14:46:46.526000+00:00",
+        "imageUrl": null,
+        "sourceUrl": "https://www.theengineeringmanager.com/growth/one-bottleneck-at-a-time/",
+        "readwiseUrl": "https://read.readwise.io/read/01m8vkhtfyv6f6qjxsbrxrjxva",
+        "summary": "Companies are systems, and systems always have a bottleneck. By fixing one bottleneck at a time, you will supercharge your company.",
+        "whyRead": "Een praktische vertaling van Theory of Constraints naar softwareteams: werk dat wacht maakt bottlenecks zichtbaar en helpt de flow te verbeteren. Het sluit direct aan op Scrum Master-werk rond reviews, QA en deployment.\nWaarom skippen: Het artikel maakt één managementmodel leidend en gebruikt vooral hypothetische voorbeelden; mogelijke beperkingen van de aanpak worden nauwelijks onderzocht.\n\n- Goldratt stelt dat één beperkende factor tegelijk de totale doorstroming van een systeem bepaalt; verbeteringen elders kunnen vooral extra werk in de wachtrij maken.\n- De vijf stappen zijn: de beperking vinden, verspilling daar wegnemen, de rest van het systeem erop afstemmen, de capaciteit zo nodig vergroten en daarna opnieuw beginnen.\n- In softwareteams zijn open PR’s, QA-wachtrijen, ontbrekende specs en trage besluiten signalen; de kernvraag is wat het team op dit moment laat wachten.\n- Het deployvoorbeeld verplaatst sterke engineers tijdelijk naar automatisering, testdekking en een betrouwbare releasepijplijn, waarna de bottleneck zichtbaar naar een andere plek verschuift.\n- De bredere les is waarde-flow boven zichtbare drukte: soms moet ander werk vertragen zodat de beperking kan worden opgelost.\n<!-- pipeline-managed: readwise-enrichment/v2:end -->\n\n<!-- pipeline-managed: readwise-triage/v2:start -->\nWaarom lezen: Dit essay raakt aan agile werken en softwareontwikkeling: het vertaalt Theory of Constraints naar dagelijkse teamflow en geeft concrete handvatten om wachtrijen te herkennen en capaciteit op de belangrijkste beperking te richten.",
+        "bestMoment": "leergierig",
+        "tags": [
+          "agile",
+          "professional development",
+          "software development"
+        ],
+        "coreInterests": [
+          "agile"
+        ],
+        "alsoIn": [
+          "aaa-scrum-top-100",
+          "aaa-software-development-top-100"
+        ],
+        "memberships": [
+          {
+            "familyId": "scrum",
+            "size": "top-100",
+            "position": 87
+          },
+          {
+            "familyId": "software-development",
+            "size": "top-100",
+            "position": 48
+          }
+        ]
+      },
+      {
+        "position": null,
+        "id": "01m8rqajx5k095n78hth4qwxqp",
+        "title": "Tactical Team Changes From AI - Stay SaaSy",
+        "author": "link.mail.beehiiv.com",
+        "siteName": "Capital Gains",
+        "category": "article",
+        "language": null,
+        "readingTime": "6 mins",
+        "readingMinutes": 6,
+        "wordCount": 1335,
+        "publishedDate": "2026-11-13",
+        "savedDate": "2026-12-01T11:55:00.388000+00:00",
+        "imageUrl": "https://substackcdn.com/image/fetch/$s_!huS7!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd722132c-6d7f-4c39-8f5c-9cafa04aea5c_400x400.jpeg",
+        "sourceUrl": "https://link.mail.beehiiv.com/ss/c/u001.gw5J1SKFaYWYWzfBBh6sTycNTZOySh3MB_36q_0krUW5t6F2bkz07ImrVjgpel_OsNU752Bjhg47fPH2fvHGguIO3lhYXwlswuYTafJ7BILEYr8kEWOuAD0a0etIhtFzRRqDrSxE02D5lkVka2Z7cb9Pd6lCS8xIjEJFnFXM8Y2n4M7pMgK3P3_k-Wxy1oPIqs8J_mZfc-WuAiFvz1RvlVO__E5ivlD7JZFVIRb9Ttu8Xg2OUsO3GdF2Rc_47icvBqwiY5YjyWt0_kdCrOUofSIVHAKk9uN4hKuvq5x_jj0sWboZUSVsPPNw9gJiRZwvI2xxFF_kKsjPJIMcOWjCMjK9TguzGV3Zjaz4mUiBRuI/4w7/nDt7UXK3Q-qh-XwJP-8XMQ/h21/h001.7UcYHPvEOBP-G8HUp7nvbTFVPhx4ut_tCeImI8vIrII",
+        "readwiseUrl": "https://read.readwise.io/read/01m8rqajx5k095n78hth4qwxqp",
+        "summary": "One thing that we love to do at Stay SaaSy is provide very direct specifics on what we would do or how we would think about problems.",
+        "whyRead": "Raakt je werk als Scrum Master en je interesse in agile organiseren, productontwikkeling en front-end. Het stuk geeft concrete voorstellen voor kleine AI-ondersteunde experimenten en ontwerp- en teamrollen, al zijn sommige uitspraken nadrukkelijk startup-opinies.",
+        "bestMoment": "leergierig",
+        "tags": [
+          "agile",
+          "business & startups",
+          "software development"
+        ],
+        "coreInterests": [
+          "agile"
+        ],
+        "alsoIn": [
+          "aaa-software-development-top-100"
+        ],
+        "memberships": [
+          {
+            "familyId": "software-development",
+            "size": "top-100",
+            "position": 76
+          }
+        ]
+      },
+      {
+        "position": null,
         "id": "01m8r8vynz24dhk26qe8zx6vkk",
         "title": "Meditations",
         "author": "Marcus Aurelius",
@@ -33610,6 +33867,88 @@ window.TOP_ARTICLES = {
         ],
         "alsoIn": [],
         "memberships": []
+      },
+      {
+        "position": null,
+        "id": "01m8r8vnkgaev6enpxnq0zgrva",
+        "title": "Why You Avoid the Things You Actually Love Doing",
+        "author": "UnordinaryMind",
+        "siteName": "YouTube",
+        "category": "video",
+        "language": null,
+        "readingTime": null,
+        "readingMinutes": null,
+        "wordCount": null,
+        "publishedDate": "2026-11-10",
+        "savedDate": "2026-12-01T07:42:11.569000+00:00",
+        "imageUrl": "https://i.ytimg.com/vi/QP6H9t17KBc/sddefault.jpg",
+        "sourceUrl": "https://youtube.com/watch/?v=QP6H9t17KBc",
+        "readwiseUrl": "https://read.readwise.io/read/01m8r8vnkgaev6enpxnq0zgrva",
+        "summary": "Why do you avoid the things you actually love doing? When Friday night arrives, why do you end up scrolling short videos instead of opening that book or game?\n📄 Grab the free \"Why You Avoid What You Love\" PDF Guide: [https://theunordinarymind.com/b/VFbaM]\n\nThis isn't laziness, and you aren't losing your passion. In consumer psychology, this is known as the procrastination of enjoyable experiences, and it happens most often to highly sensitive people (HSP) and anyone with ADHD traits who experiences stories vividly.\n\nIn this video, we look at what happens in your mind right at the starting line: high-effort leisure vs. impulsive scrolling, occasion matching (saving what you love for an impossible \"perfect weekend\"), and how backlog lists trigger psychological reactance and turn fun into homework. Then we walk through 3 physical ways to make starting easy again: letting go of hyperopia with the 60% absorption effect, pre-loading the first 15 minutes earlier in the day, and using a 10-minute boredom buffer before you begin.\n\n📺 Watch more in our \"When You Feel Stuck\" playlist: [https://www.youtube.com/playlist?list=PLNVxYbiqnNXcdWdwBLfsAJBdA5znx69oT]\n\n▶️ Watch next (Between Having a Wish and Taking the First Step): [https://youtu.be/zByxGkLVpXg]\n\n⏱️ Chapters:\n0:00 The Friday Night Paradox\n1:36 Part 1: High-Effort Leisure (Why Caring Takes Energy)\n2:56 Part 2: Occasion Matching & The Pedestal Trap\n3:49 Part 3: Backlog Lists & Reactance Theory\n5:20 Part 4: 3 Physical Friction Removers\n5:28 Fix 1: Let Go of Hyperopia  \n6:27 Fix 2: Pre-Load the 15-Minute Setup Earlier in the Day\n7:44 Fix 3: 10-Minute Boredom Buffer Before Starting\n8:37 Your Hobbies Are Your Sanctuary\n\n📚 Key Research & References (In Order of Appearance):\n• Procrastination of Enjoyable Experiences & Occasion Matching: Shu, S. B., & Gneezy, A. (2010). Procrastination of enjoyable experiences. Journal of Marketing Research, 47(5), 933–944. https://doi.org/10.1509/jmkr.47.5.933\n• Sensory Processing Sensitivi...",
+        "whyRead": "Raakt je interesse in ADHD/neurodivergentie en gedragspsychologie, en je plezier in boeken en games. De video verklaart waarom juist geliefde hobby’s uitstel kunnen oproepen en geeft concrete manieren om de startdrempel te verlagen.",
+        "bestMoment": "leergierig",
+        "tags": [
+          "adhd & neurodivergence",
+          "behavioral psychology & coaching",
+          "learning & meta-learning"
+        ],
+        "coreInterests": [
+          "adhd"
+        ],
+        "alsoIn": [
+          "video-top-100",
+          "aaa-adhd-top-100"
+        ],
+        "memberships": [
+          {
+            "familyId": "videos",
+            "size": "top-100",
+            "position": 26
+          },
+          {
+            "familyId": "adhd",
+            "size": "top-100",
+            "position": 26
+          }
+        ]
+      },
+      {
+        "position": null,
+        "id": "01m8r6m056x06tf5jqd5k0x4wv",
+        "title": "I reversed almost every decision this year",
+        "author": "Anton from Manager.dev",
+        "siteName": "beehiiv.com",
+        "category": "email",
+        "language": null,
+        "readingTime": "7 mins",
+        "readingMinutes": 7,
+        "wordCount": 1659,
+        "publishedDate": "2026-12-01",
+        "savedDate": "2026-12-01T07:03:03.078000+00:00",
+        "imageUrl": null,
+        "sourceUrl": "mailto:reader-forwarded-email/1c5905f2794db87039e4dc897ecde3c6",
+        "readwiseUrl": "https://read.readwise.io/read/01m8r6m056x06tf5jqd5k0x4wv",
+        "summary": "“Adopt AI better” is the worst feedback I can give an engineer. It’s vague, it’s stressful, and nobody knows what to change tomorrow.",
+        "whyRead": "Raakt je Scrum Master-werk en je interesse in agile teamdynamiek en softwareontwikkeling. De auteur deelt concrete ervaringen met code-reviewafspraken, hands-on leiderschap en infrastructuurkeuzes tijdens een AI-productpivot. De cijfers en uitkomsten zijn zijn eigen casus, maar het proces van heroverwegen op basis van praktijk is breed bruikbaar.",
+        "bestMoment": "leergierig",
+        "tags": [
+          "agile",
+          "professional development",
+          "software development"
+        ],
+        "coreInterests": [
+          "agile"
+        ],
+        "alsoIn": [
+          "aaa-software-development-top-100"
+        ],
+        "memberships": [
+          {
+            "familyId": "software-development",
+            "size": "top-100",
+            "position": 75
+          }
+        ]
       },
       {
         "position": null,
@@ -33859,7 +34198,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 73
+            "position": 74
           }
         ]
       },
@@ -33897,7 +34236,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 28
+            "position": 29
           }
         ]
       },
@@ -33973,7 +34312,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 72
+            "position": 73
           }
         ]
       },
@@ -34011,7 +34350,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 71
+            "position": 72
           }
         ]
       },
@@ -34087,7 +34426,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 70
+            "position": 71
           }
         ]
       },
@@ -34240,7 +34579,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 19
+            "position": 20
           }
         ]
       },
@@ -34487,7 +34826,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 69
+            "position": 70
           }
         ]
       },
@@ -34525,7 +34864,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 14
+            "position": 15
           }
         ]
       },
@@ -34607,7 +34946,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 68
+            "position": 69
           }
         ]
       },
@@ -34730,7 +35069,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 27
+            "position": 28
           }
         ]
       },
@@ -34887,7 +35226,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 12
+            "position": 13
           }
         ]
       },
@@ -34925,7 +35264,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 67
+            "position": 68
           }
         ]
       },
@@ -35009,7 +35348,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 66
+            "position": 67
           }
         ]
       },
@@ -35047,7 +35386,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 65
+            "position": 66
           }
         ]
       },
@@ -35163,7 +35502,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 64
+            "position": 65
           }
         ]
       },
@@ -36001,7 +36340,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 63
+            "position": 64
           }
         ]
       },
@@ -36039,7 +36378,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 62
+            "position": 63
           }
         ]
       },
@@ -36152,7 +36491,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 61
+            "position": 62
           }
         ]
       },
@@ -36656,7 +36995,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 60
+            "position": 61
           }
         ]
       },
@@ -36720,7 +37059,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 21
+            "position": 22
           }
         ]
       },
@@ -36750,15 +37089,9 @@ window.TOP_ARTICLES = {
         ],
         "coreInterests": [],
         "alsoIn": [
-          "aaa-software-development-top-100",
           "video-top-100"
         ],
         "memberships": [
-          {
-            "familyId": "software-development",
-            "size": "top-100",
-            "position": 97
-          },
           {
             "familyId": "videos",
             "size": "top-100",
@@ -36840,7 +37173,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 59
+            "position": 60
           }
         ]
       },
@@ -37089,44 +37422,6 @@ window.TOP_ARTICLES = {
       },
       {
         "position": null,
-        "id": "01m6vmp72pg8k1qxag17zx87et",
-        "title": "Nobody believes your values page. They're watching the deeds.",
-        "author": "stevendeneir.substack.com",
-        "siteName": "Fundamentals before Frameworks",
-        "category": "article",
-        "language": null,
-        "readingTime": "5 mins",
-        "readingMinutes": 5,
-        "wordCount": 1245,
-        "publishedDate": "2026-07-23",
-        "savedDate": "2026-11-07T18:35:15.414000+00:00",
-        "imageUrl": "https://substackcdn.com/image/fetch/$s_!RoT3!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F848a5281-afd3-4b17-8628-4ae2b72dbba6_1672x941.png",
-        "sourceUrl": "https://stevendeneir.substack.com/nobody-believes-your-values-page",
-        "readwiseUrl": "https://read.readwise.io/read/01m6vmp72pg8k1qxag17zx87et",
-        "summary": "Wizard's Fifth Rule, and why an organization's real values live in the budget and the approval chain, not on the wall",
-        "whyRead": "Raakt je interesse in organisatiecultuur, agile en de kloof tussen beleid en praktijk. Het stuk biedt een bruikbare test: kijk naar wat er gebeurt wanneer twee uitgesproken waarden elkaar in de weg staan.",
-        "bestMoment": "kritisch",
-        "tags": [
-          "agile",
-          "flow & delivery",
-          "organizational behavior & culture"
-        ],
-        "coreInterests": [
-          "agile"
-        ],
-        "alsoIn": [
-          "aaa-scrum-top-100"
-        ],
-        "memberships": [
-          {
-            "familyId": "scrum",
-            "size": "top-100",
-            "position": 100
-          }
-        ]
-      },
-      {
-        "position": null,
         "id": "01m6vmp4cf9fdf5d3mgbtc4n4q",
         "title": "Your people stopped telling you the truth. You trained them to.",
         "author": "stevendeneir.substack.com",
@@ -37198,7 +37493,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 99
+            "position": 100
           }
         ]
       },
@@ -37236,7 +37531,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 98
+            "position": 99
           }
         ]
       },
@@ -38101,7 +38396,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 78
+            "position": 82
           }
         ]
       },
@@ -38507,7 +38802,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 89
+            "position": 93
           }
         ]
       },
@@ -38632,7 +38927,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 28
+            "position": 29
           }
         ]
       },
@@ -38720,7 +39015,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 27
+            "position": 28
           }
         ]
       },
@@ -38937,7 +39232,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 18
+            "position": 19
           }
         ]
       },
@@ -39231,7 +39526,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 17
+            "position": 18
           }
         ]
       },
@@ -39265,7 +39560,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 26
+            "position": 27
           }
         ]
       },
@@ -39377,7 +39672,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 25
+            "position": 26
           }
         ]
       },
@@ -39437,7 +39732,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 24
+            "position": 25
           }
         ]
       },
@@ -39471,7 +39766,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 16
+            "position": 17
           }
         ]
       },
@@ -39505,7 +39800,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 23
+            "position": 24
           }
         ]
       },
@@ -39822,7 +40117,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 58
+            "position": 59
           }
         ]
       },
@@ -40134,7 +40429,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 96
+            "position": 100
           }
         ]
       },
@@ -40339,7 +40634,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 97
+            "position": 98
           }
         ]
       },
@@ -40460,7 +40755,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 96
+            "position": 97
           }
         ]
       },
@@ -40660,7 +40955,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 47
+            "position": 48
           }
         ]
       },
@@ -41000,7 +41295,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 95
+            "position": 96
           }
         ]
       },
@@ -41082,7 +41377,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 94
+            "position": 95
           }
         ]
       },
@@ -41120,7 +41415,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 93
+            "position": 94
           }
         ]
       },
@@ -41159,12 +41454,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 92
+            "position": 93
           },
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 57
+            "position": 58
           }
         ]
       },
@@ -41202,7 +41497,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 91
+            "position": 92
           }
         ]
       },
@@ -42151,7 +42446,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 95
+            "position": 99
           }
         ]
       },
@@ -42702,7 +42997,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 56
+            "position": 57
           }
         ]
       },
@@ -43254,7 +43549,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "videos",
             "size": "top-100",
-            "position": 29
+            "position": 30
           }
         ]
       },
@@ -43380,7 +43675,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 43
+            "position": 44
           }
         ]
       },
@@ -43500,7 +43795,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 77
+            "position": 81
           }
         ]
       },
@@ -43680,7 +43975,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 94
+            "position": 98
           }
         ]
       },
@@ -43754,7 +44049,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "videos",
             "size": "top-100",
-            "position": 32
+            "position": 33
           }
         ]
       },
@@ -43832,12 +44127,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 87
+            "position": 88
           },
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 90
+            "position": 94
           }
         ]
       },
@@ -44278,7 +44573,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "videos",
             "size": "top-100",
-            "position": 26
+            "position": 27
           }
         ]
       },
@@ -44969,7 +45264,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "videos",
             "size": "top-100",
-            "position": 36
+            "position": 37
           }
         ]
       },
@@ -45131,7 +45426,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 48
+            "position": 49
           }
         ]
       },
@@ -45650,7 +45945,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 88
+            "position": 92
           }
         ]
       },
@@ -45690,7 +45985,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 90
+            "position": 91
           },
           {
             "familyId": "videos",
@@ -46000,7 +46295,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 22
+            "position": 23
           }
         ]
       },
@@ -46406,7 +46701,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 15
+            "position": 16
           }
         ]
       },
@@ -47277,7 +47572,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 30
+            "position": 31
           }
         ]
       },
@@ -48019,7 +48314,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 37
+            "position": 38
           }
         ]
       },
@@ -48285,7 +48580,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 76
+            "position": 80
           },
           {
             "familyId": "philosophy",
@@ -48665,7 +48960,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 55
+            "position": 56
           }
         ]
       },
@@ -48714,7 +49009,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 88
+            "position": 89
           },
           {
             "familyId": "social-studies",
@@ -48855,7 +49150,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 89
+            "position": 90
           }
         ]
       },
@@ -49029,7 +49324,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 31
+            "position": 32
           }
         ]
       },
@@ -49065,7 +49360,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 29
+            "position": 30
           }
         ]
       },
@@ -49141,7 +49436,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 75
+            "position": 79
           },
           {
             "familyId": "philosophy",
@@ -49329,7 +49624,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 20
+            "position": 21
           }
         ]
       },
@@ -49365,7 +49660,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 30
+            "position": 31
           }
         ]
       },
@@ -49452,7 +49747,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "videos",
             "size": "top-100",
-            "position": 33
+            "position": 34
           }
         ]
       },
@@ -49542,7 +49837,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 41
+            "position": 42
           }
         ]
       },
@@ -49592,7 +49887,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 40
+            "position": 41
           }
         ]
       },
@@ -49637,7 +49932,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 26
+            "position": 27
           }
         ]
       },
@@ -49799,7 +50094,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 46
+            "position": 47
           }
         ]
       },
@@ -49879,7 +50174,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 87
+            "position": 91
           }
         ]
       },
@@ -50227,7 +50522,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "videos",
             "size": "top-100",
-            "position": 34
+            "position": 35
           }
         ]
       },
@@ -50408,7 +50703,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 33
+            "position": 34
           }
         ]
       },
@@ -50722,7 +51017,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 86
+            "position": 90
           }
         ]
       },
@@ -50838,7 +51133,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 54
+            "position": 55
           }
         ]
       },
@@ -50990,7 +51285,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 85
+            "position": 89
           }
         ]
       },
@@ -51068,7 +51363,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 84
+            "position": 88
           }
         ]
       },
@@ -51104,7 +51399,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 83
+            "position": 87
           }
         ]
       },
@@ -51143,7 +51438,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 74
+            "position": 78
           }
         ]
       },
@@ -51181,7 +51476,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 53
+            "position": 54
           },
           {
             "familyId": "front-end-development",
@@ -51192,43 +51487,6 @@ window.TOP_ARTICLES = {
             "familyId": "front-end-development",
             "size": "top-100",
             "position": 2
-          }
-        ]
-      },
-      {
-        "position": null,
-        "id": "01m1pkbwp8yhkmvyn4v9hw8p0p",
-        "title": "For a Future-Friendly Web",
-        "author": "alistapart.com",
-        "siteName": "A List Apart",
-        "category": "article",
-        "language": null,
-        "readingTime": "9 mins",
-        "readingMinutes": 9,
-        "wordCount": 2203,
-        "publishedDate": "2012-03-13",
-        "savedDate": "2026-09-04T16:17:27.240000+00:00",
-        "imageUrl": "https://i0.wp.com/alistapart.com/wp-content/uploads/2013/01/ALA346_futfriend_300.png?fit=641%2C1200&ssl=1",
-        "sourceUrl": "http://alistapart.com/article/for-a-future-friendly-web",
-        "readwiseUrl": "https://read.readwise.io/read/01m1pkbwp8yhkmvyn4v9hw8p0p",
-        "summary": "It is time to move toward a future-friendly web. Our current device landscape is a plethora of desktops, laptops, netbooks, tablets, feature phones, smartphones, and more, but this is just the begi…",
-        "whyRead": "Een visie op een toekomstvriendelijk web waarin contentstrategie, responsive design en technische veerkracht samenkomen. Het stuk sluit aan bij duurzaam front-endwerk: ontwerp voor verandering, variatie en onzekere omstandigheden.",
-        "bestMoment": "leergierig",
-        "tags": [
-          "front-end software development",
-          "professional development",
-          "software development",
-          "technology"
-        ],
-        "coreInterests": [],
-        "alsoIn": [
-          "aaa-software-development-top-100"
-        ],
-        "memberships": [
-          {
-            "familyId": "software-development",
-            "size": "top-100",
-            "position": 100
           }
         ]
       },
@@ -51307,7 +51565,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 82
+            "position": 86
           }
         ]
       },
@@ -51351,7 +51609,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 93
+            "position": 97
           },
           {
             "familyId": "front-end-development",
@@ -51442,7 +51700,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 52
+            "position": 53
           }
         ]
       },
@@ -51561,7 +51819,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 81
+            "position": 85
           },
           {
             "familyId": "front-end-development",
@@ -51615,7 +51873,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 92
+            "position": 96
           }
         ]
       },
@@ -51691,7 +51949,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 80
+            "position": 84
           }
         ]
       },
@@ -51836,7 +52094,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 51
+            "position": 52
           }
         ]
       },
@@ -52206,7 +52464,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 39
+            "position": 40
           }
         ]
       },
@@ -52603,7 +52861,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "videos",
             "size": "top-100",
-            "position": 31
+            "position": 32
           }
         ]
       },
@@ -52646,7 +52904,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 45
+            "position": 46
           }
         ]
       },
@@ -53405,7 +53663,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 32
+            "position": 33
           }
         ]
       },
@@ -53442,7 +53700,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 48
+            "position": 49
           }
         ]
       },
@@ -53479,7 +53737,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 44
+            "position": 45
           }
         ]
       },
@@ -55303,7 +55561,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 36
+            "position": 37
           }
         ]
       },
@@ -55388,7 +55646,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 42
+            "position": 43
           }
         ]
       },
@@ -55426,7 +55684,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 38
+            "position": 39
           }
         ]
       },
@@ -55501,7 +55759,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 31
+            "position": 32
           }
         ]
       },
@@ -55714,7 +55972,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 35
+            "position": 36
           }
         ]
       },
@@ -56018,7 +56276,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 29
+            "position": 30
           }
         ]
       },
@@ -56162,7 +56420,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 79
+            "position": 83
           }
         ]
       },
@@ -56264,7 +56522,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 91
+            "position": 95
           },
           {
             "familyId": "philosophy",
@@ -56311,41 +56569,6 @@ window.TOP_ARTICLES = {
             "familyId": "boeken",
             "size": "top-100",
             "position": 18
-          }
-        ]
-      },
-      {
-        "position": null,
-        "id": "01knefpm3ae2ew1jrq9twtjc1w",
-        "title": "Filesystems are having a moment",
-        "author": "Daniel Phiri",
-        "siteName": "a digital garden by daniel phiri",
-        "category": "article",
-        "language": null,
-        "readingTime": "7 mins",
-        "readingMinutes": 7,
-        "wordCount": 1834,
-        "publishedDate": "2026-02-22",
-        "savedDate": "2026-04-05T09:31:07.242000+00:00",
-        "imageUrl": "https://i.imgur.com/KoUKJs0.png",
-        "sourceUrl": "https://madalitso.me/notes/why-everyone-is-talking-about-filesystems/?utm_source=substack&utm_medium=email",
-        "readwiseUrl": "https://read.readwise.io/read/01knefpm3ae2ew1jrq9twtjc1w",
-        "summary": "- Het filesystem wordt een algemene interface voor AI-agents: lokale bestanden bieden toegang tot tools, data en blijvende context.\n- Onderzoek naar contextbestanden laat zien dat te veel instructies agents kunnen vertragen; korte, noodzakelijke regels werken beter.\n- Bestandsformaten en gedeelde conventies zoals SKILL.md maken uitwisseling mogelijk zonder centrale API, al blijft standaardisatie versnipperd.\n- Filesystemen zijn sterk als interface; databases blijven nuttig als onderlaag voor gelijktijdige toegang, zoeken en indexering.\n- Draagbare bestanden kunnen gebruikers meer eigenaarschap en continuïteit tussen apps geven, maar openheid en goede contextbestanden zijn niet vanzelfsprekend.",
-        "whyRead": "Raakt je interesse in technologie en PKM — essay over hoe AI-agents de bescheiden filesystem opnieuw uitvinden als de perfecte persistentielaag voor context, en wat dat betekent voor persoonlijk dataeigendom.",
-        "bestMoment": "leergierig",
-        "tags": [
-          "learning & meta-learning",
-          "software development"
-        ],
-        "coreInterests": [],
-        "alsoIn": [
-          "aaa-software-development-top-100"
-        ],
-        "memberships": [
-          {
-            "familyId": "software-development",
-            "size": "top-100",
-            "position": 99
           }
         ]
       },
@@ -56830,7 +57053,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "videos",
             "size": "top-100",
-            "position": 28
+            "position": 29
           }
         ]
       },
@@ -57082,42 +57305,6 @@ window.TOP_ARTICLES = {
       },
       {
         "position": null,
-        "id": "01kfb2gw90wdpy96gedqddd1kd",
-        "title": "Don't fall into the anti-AI hype",
-        "author": "antirez.com",
-        "siteName": "antirez.com",
-        "category": "article",
-        "language": null,
-        "readingTime": "5 mins",
-        "readingMinutes": 5,
-        "wordCount": 1262,
-        "publishedDate": "2026-01-11",
-        "savedDate": "2026-01-19T12:08:53.280000+00:00",
-        "imageUrl": "https://yt3.googleusercontent.com/KrhAO-TOe7VPf-wl4Got3Lugt8pupb_RR7bJCEo6DfEM0VFi2Y3kYWfD2yAlfQQxdOpdNoD0Dg=s900-c-k-c0x00ffffff-no-rj",
-        "sourceUrl": "https://antirez.com/news/158",
-        "readwiseUrl": "https://read.readwise.io/read/01kfb2gw90wdpy96gedqddd1kd",
-        "summary": "- AI is rapidly reshaping programming, with LLMs handling major coding tasks.\n- The author shows fast AI-driven wins, sees democratization benefits, but fears centralization and job loss.\n- He urges developers to adopt AI tools and supports policies to help displaced workers.",
-        "whyRead": "Raakt je interesse in AI en programmeerfilosofie — Salvatore Sanfilippo (creator van Redis) erkent de realiteit van AI's impact op software, ook al steunt hij AI-bedrijven niet.",
-        "bestMoment": "analytisch",
-        "tags": [
-          "ai ethics & society",
-          "software development",
-          "technology"
-        ],
-        "coreInterests": [],
-        "alsoIn": [
-          "aaa-software-development-top-100"
-        ],
-        "memberships": [
-          {
-            "familyId": "software-development",
-            "size": "top-100",
-            "position": 98
-          }
-        ]
-      },
-      {
-        "position": null,
         "id": "01kf916mwdxkdydep3wwes334d",
         "title": "Alessandro Manzoni’s “The Betrothed,” Reconsidered | The New Yorker",
         "author": "Joan Acocella",
@@ -57329,7 +57516,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 50
+            "position": 51
           }
         ]
       },
@@ -57375,7 +57562,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 49
+            "position": 50
           },
           {
             "familyId": "philosophy",
@@ -57416,7 +57603,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "videos",
             "size": "top-100",
-            "position": 27
+            "position": 28
           }
         ]
       },
@@ -57826,7 +58013,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "videos",
             "size": "top-100",
-            "position": 35
+            "position": 36
           }
         ]
       },
@@ -58106,7 +58293,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 34
+            "position": 35
           }
         ]
       },
@@ -58337,7 +58524,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 13
+            "position": 14
           }
         ]
       },
@@ -58763,7 +58950,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "videos",
             "size": "top-100",
-            "position": 30
+            "position": 31
           }
         ]
       },
