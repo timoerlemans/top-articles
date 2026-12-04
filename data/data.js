@@ -6,7 +6,7 @@ window.TOP_ARTICLES = {
     "complete": true,
     "profiles": {}
   },
-  "generatedAt": "2026-12-03T04:17:09.890Z",
+  "generatedAt": "2026-12-04T05:45:25.065Z",
   "families": [
     {
       "id": "algemeen",
@@ -5946,9 +5946,7 @@ window.TOP_ARTICLES = {
                 "software development"
               ],
               "coreInterests": [],
-              "alsoIn": [
-                "aaa-software-development-top-100"
-              ]
+              "alsoIn": []
             },
             {
               "position": 60,
@@ -13743,6 +13741,35 @@ window.TOP_ARTICLES = {
             },
             {
               "position": 87,
+              "id": "01m8v8beqakzjftdky5sxgsh2s",
+              "title": "When BAD is GOOD",
+              "author": "Bob Galen from Agile Moose",
+              "siteName": "Substack",
+              "category": "email",
+              "language": null,
+              "readingTime": "2 mins",
+              "readingMinutes": 2,
+              "wordCount": 474,
+              "publishedDate": "2026-12-02",
+              "savedDate": "2026-12-02T11:31:03.530000+00:00",
+              "imageUrl": null,
+              "sourceUrl": "mailto:reader-forwarded-email/02edf128e1e706f367494323c8cb536c",
+              "readwiseUrl": "https://read.readwise.io/read/01m8v8beqakzjftdky5sxgsh2s",
+              "summary": "So, if you’re in a challenging place in your life, I recommend you sit with the challenge.",
+              "whyRead": "Raakt je werk als Scrum Master en je interesse in persoonlijke groei: Bob Galen verschuift de aandacht van het wegwerken van tegenslag naar nieuwsgierig onderzoeken wat die kan leren. Zijn ervaring als fulltime mantelzorger voor zijn vrouw geeft dit persoonlijke reflectiestuk een concreet en kwetsbaar voorbeeld.",
+              "bestMoment": "reflectief",
+              "tags": [
+                "agile",
+                "personal growth & life philosophy",
+                "professional development"
+              ],
+              "coreInterests": [
+                "agile"
+              ],
+              "alsoIn": []
+            },
+            {
+              "position": 88,
               "id": "01m8vkhtfyv6f6qjxsbrxrjxva",
               "title": "One bottleneck at a time",
               "author": "theengineeringmanager.com",
@@ -13773,7 +13800,35 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 88,
+              "position": 89,
+              "id": "01m8vq4t176gjf8wgc90gqhxtr",
+              "title": "The Effects of Stand-Up and Sit-Down Meeting Formats on Meeting Outcomes",
+              "author": "Jorge Aranda",
+              "siteName": "neverworkintheory.org",
+              "category": "article",
+              "language": null,
+              "readingTime": "2 mins",
+              "readingMinutes": 2,
+              "wordCount": 399,
+              "publishedDate": "2012-01-05",
+              "savedDate": "2026-12-02T15:49:34.295000+00:00",
+              "imageUrl": null,
+              "sourceUrl": "https://neverworkintheory.org/2012/01/05/the-effects-of-stand-up-and-sit-down-meeting-formats-on-meeting-outcomes.html?utm_source=substack&utm_medium=email",
+              "readwiseUrl": "https://read.readwise.io/read/01m8vq4t176gjf8wgc90gqhxtr",
+              "summary": "[Bluedorn1999] Allen C. Bluedorn, Daniel B.",
+              "whyRead": "Deze bespreking verbindt een gecontroleerde studie over staande en zittende meetings met de Agile dagelijkse stand-up. Dat sluit direct aan bij je werk als Scrum Master en je interesse in teampraktijken die vergadertijd beperken zonder de besluitkwaliteit op te offeren.",
+              "bestMoment": "analytisch",
+              "tags": [
+                "agile",
+                "scrum"
+              ],
+              "coreInterests": [
+                "agile"
+              ],
+              "alsoIn": []
+            },
+            {
+              "position": 90,
               "id": "01m4naee920e4qrgqze303jwap",
               "title": "25 Years Ago, a Manifesto Was Born",
               "author": "agilealliance.org",
@@ -13805,7 +13860,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 89,
+              "position": 91,
               "id": "01m2nwzbeakn8gefz8s64p7gte",
               "title": "Why Classic Brainstorming Fails Neurodivergent Brains (And Why It's Not You)",
               "author": "Sven Brodmerkel",
@@ -13841,7 +13896,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 90,
+              "position": 92,
               "id": "01m2mpk5g0ptfm6wsn2w2db6nz",
               "title": "One Outcome Per Hour: How to Design Any Workshop in 45 Minutes",
               "author": "Nick Martin from WorkshopBank's Substack",
@@ -13870,7 +13925,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 91,
+              "position": 93,
               "id": "01m3gr90hcvqgmr68cddm54222",
               "title": "Socratic Prompting — Hack #10, AI4Agile Online Course v2",
               "author": "Age of Product",
@@ -13902,7 +13957,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 92,
+              "position": 94,
               "id": "01m5x18xf6b014g6vex7kzgmkq",
               "title": "Your AI agents can deliver; Scrum is what governs them",
               "author": "click.sender.scrum.org",
@@ -13931,7 +13986,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 93,
+              "position": 95,
               "id": "01m5x18xywtkw0vxpsbqnytpxv",
               "title": "The New SDLC From Google Has a Harness. It Doesn't Have a Team. | Scrum.org",
               "author": "click.sender.scrum.org",
@@ -13962,7 +14017,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 94,
+              "position": 96,
               "id": "01m5x19cy657m5z6qws0vfnzg7",
               "title": "AI and the Product Owner's Accountability | Scrum.org",
               "author": "click.sender.scrum.org",
@@ -13991,7 +14046,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 95,
+              "position": 97,
               "id": "01m5x19vwxa0stw61wbx7aevqj",
               "title": "Fourteen Ways to Stop Lying to Yourself: the Wizard's Rules in One place | Scrum.org",
               "author": "click.sender.scrum.org",
@@ -14020,7 +14075,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 96,
+              "position": 98,
               "id": "01m5x1a5f458tywbbhx29xj5v3",
               "title": "Scrum's Protocol Is Easy to Copy. Its Agenda Is Not. | Scrum.org",
               "author": "click.sender.scrum.org",
@@ -14049,7 +14104,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 97,
+              "position": 99,
               "id": "01m639v5g3xq4edx3xvzez0xre",
               "title": "Purpose of the Scrum Guide",
               "author": "scrumguides.org",
@@ -14078,7 +14133,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 98,
+              "position": 100,
               "id": "01m639vs09x47sefys7t5fbfcv",
               "title": "When AGI Can Do the Product Owner's Job, What's Left?",
               "author": "productleadersdayindia.org",
@@ -14100,64 +14155,6 @@ window.TOP_ARTICLES = {
                 "ai ethics & society",
                 "product management",
                 "scrum"
-              ],
-              "coreInterests": [
-                "agile"
-              ],
-              "alsoIn": []
-            },
-            {
-              "position": 99,
-              "id": "01m6vmnygph5er6wsagq20c2s6",
-              "title": "You helped your teams into helplessness",
-              "author": "stevendeneir.substack.com",
-              "siteName": "Fundamentals before Frameworks",
-              "category": "article",
-              "language": null,
-              "readingTime": "7 mins",
-              "readingMinutes": 7,
-              "wordCount": 1724,
-              "publishedDate": "2026-07-02",
-              "savedDate": "2026-11-07T18:35:06.646000+00:00",
-              "imageUrl": "https://substackcdn.com/image/fetch/$s_!iPMQ!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F72cdfb69-271e-42b4-8f2c-1c92d3065432_1672x941.png",
-              "sourceUrl": "https://stevendeneir.substack.com/you-helped-your-teams-into-helplessness",
-              "readwiseUrl": "https://read.readwise.io/read/01m6vmnygph5er6wsagq20c2s6",
-              "summary": "Wizard's Second Rule, and why the most well-meaning people build the most dependent teams",
-              "whyRead": "Raakt je interesse in teamcoaching, Scrum en zelforganisatie. Het stuk maakt zichtbaar hoe goedbedoelde hulp teams afhankelijk kan maken wanneer anderen steeds het moeilijke werk voor hen blijven doen.",
-              "bestMoment": "kritisch",
-              "tags": [
-                "scrum",
-                "team coaching",
-                "team dynamics & collaboration"
-              ],
-              "coreInterests": [
-                "agile"
-              ],
-              "alsoIn": []
-            },
-            {
-              "position": 100,
-              "id": "01m6vmp10tbe3f029k2n1nfqsa",
-              "title": "The most passionate transformations make the worst decisions",
-              "author": "stevendeneir.substack.com",
-              "siteName": "Fundamentals before Frameworks",
-              "category": "article",
-              "language": null,
-              "readingTime": "6 mins",
-              "readingMinutes": 6,
-              "wordCount": 1488,
-              "publishedDate": "2026-07-09",
-              "savedDate": "2026-11-07T18:35:09.207000+00:00",
-              "imageUrl": "https://substackcdn.com/image/fetch/$s_!kTO9!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F95b4e151-32d4-4e27-84a7-94a2c71ea168_1672x941.png",
-              "sourceUrl": "https://stevendeneir.substack.com/the-most-passionate-transformations",
-              "readwiseUrl": "https://read.readwise.io/read/01m6vmp10tbe3f029k2n1nfqsa",
-              "summary": "Wizard's Third Rule, and why conviction quietly switches off the evidence",
-              "whyRead": "Raakt je interesse in agile, besluitvorming en organisatiepsychologie. Het stuk laat zien hoe passie voor een feature, framework of transformatie evidence-based aanpassen kan verdringen.",
-              "bestMoment": "kritisch",
-              "tags": [
-                "agile",
-                "behavioral psychology & coaching",
-                "organizational behavior & culture"
               ],
               "coreInterests": [
                 "agile"
@@ -20583,6 +20580,35 @@ window.TOP_ARTICLES = {
             },
             {
               "position": 78,
+              "id": "01m8vq4wzzrrr4ac9ryhn120ka",
+              "title": "It's Not Just Standing Up: Patterns for Daily Standup Meetings",
+              "author": "Jason Yip",
+              "siteName": "martinfowler.com",
+              "category": "article",
+              "language": null,
+              "readingTime": "23 mins",
+              "readingMinutes": 23,
+              "wordCount": 5900,
+              "publishedDate": "2016-02-21",
+              "savedDate": "2026-12-02T15:49:37.343000+00:00",
+              "imageUrl": "https://martinfowler.com/articles/itsNotJustStandingUp/standingup.jpg",
+              "sourceUrl": "https://www.martinfowler.com/articles/itsNotJustStandingUp.html?utm_source=substack&utm_medium=email",
+              "readwiseUrl": "https://read.readwise.io/read/01m8vq4wzzrrr4ac9ryhn120ka",
+              "summary": "Daily stand-up meetings have become a common ritual of many teams. However, there are many subtle details that distinguish effective stand-ups and a waste of time.",
+              "whyRead": "Dit uitgebreide praktijkartikel geeft een samenhangende verzameling patronen voor dagelijkse stand-ups. Het sluit direct aan bij je werk als Scrum Master en behandelt hoe teams werk synchroniseren, obstakels zichtbaar maken, gesprekken kort houden en eigenaarschap delen.",
+              "bestMoment": "leergierig",
+              "tags": [
+                "agile",
+                "scrum",
+                "software development"
+              ],
+              "coreInterests": [
+                "agile"
+              ],
+              "alsoIn": []
+            },
+            {
+              "position": 79,
               "id": "01m1pkcqybtrart8abs9dmmcqd",
               "title": "Principles of Design",
               "author": "w3.org",
@@ -20612,7 +20638,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 79,
+              "position": 80,
               "id": "01m2jr8g2y03ankmxwvt6k866v",
               "title": "The importance of full-stack openness and verifiability",
               "author": "eth.limo",
@@ -20644,7 +20670,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 80,
+              "position": 81,
               "id": "01m2wjkbt920wa5myh1hvz67v6",
               "title": "Let's talk about DHH",
               "author": "thelibre.news",
@@ -20677,7 +20703,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 81,
+              "position": 82,
               "id": "01m4v2ys9hh1mpe9rdn4zamf25",
               "title": "5 reasons \"this won't work in my codebase\" isn't true",
               "author": "Matt Pocock (AI Hero)",
@@ -20706,7 +20732,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 82,
+              "position": 83,
               "id": "01m6e0f5x4az6198vn48facpms",
               "title": "When is Fast…Too Fast?",
               "author": "Bob Galen from Agile Moose",
@@ -20735,7 +20761,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 83,
+              "position": 84,
               "id": "01krmzwafvfaac9xjpgfsvsvyb",
               "title": "Stevey's Google Platforms Rant · GitHub",
               "author": "gist.github.com",
@@ -20762,7 +20788,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 84,
+              "position": 85,
               "id": "01m1p73a3z76hwhn4t9qqvpdch",
               "title": "The Single-Page-App Morality Play",
               "author": "baldurbjarnason.com",
@@ -20792,7 +20818,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 85,
+              "position": 86,
               "id": "01m1pc5bft2s8qqbgsbptmv6my",
               "title": "The Cost of Javascript Frameworks",
               "author": "timkadlec.com",
@@ -20823,7 +20849,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 86,
+              "position": 87,
               "id": "01m1pc7vnnk9e86sew4myjsr7n",
               "title": "Everything You Know About Latency Is Wrong",
               "author": "bravenewgeek.com",
@@ -20850,7 +20876,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 87,
+              "position": 88,
               "id": "01m1ptdtpgacgz9tkd640axtse",
               "title": "Future-Ready Content",
               "author": "alistapart.com",
@@ -20877,7 +20903,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 88,
+              "position": 89,
               "id": "01m1ptew1kmsww5mc9bbkkg26x",
               "title": "Atomic Design",
               "author": "bradfrost.com",
@@ -20904,7 +20930,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 89,
+              "position": 90,
               "id": "01m1ptj29cwr9k2jg48w4nvz74",
               "title": "Response Times: The 3 Important Limits",
               "author": "useit.com",
@@ -20933,7 +20959,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 90,
+              "position": 91,
               "id": "01m1qrnm32e32se2m8gp9bvx2m",
               "title": "Content Strategy: The Philosophy of Data",
               "author": "boxesandarrows.com",
@@ -20960,7 +20986,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 91,
+              "position": 92,
               "id": "01m2dzwjcxjqdxgxt665c5b2ya",
               "title": "Write Things Down",
               "author": "Ben Thompson",
@@ -20987,7 +21013,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 92,
+              "position": 93,
               "id": "01m3gyq5ywy4dk43ebvasvy1jw",
               "title": "Kindness as First-class Citizen in Programming",
               "author": "Brennan Kenneth Brown",
@@ -21016,7 +21042,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 93,
+              "position": 94,
               "id": "01m6b01a21mm1nznhemztgssdb",
               "title": "How to manage the inevitable mess of running a company where everyone is a builder",
               "author": "Jeff Gothelf",
@@ -21045,7 +21071,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 94,
+              "position": 95,
               "id": "01m4naee920e4qrgqze303jwap",
               "title": "25 Years Ago, a Manifesto Was Born",
               "author": "agilealliance.org",
@@ -21077,7 +21103,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 95,
+              "position": 96,
               "id": "01kqsnmx2rdcaktjvwsjmmq2cn",
               "title": "The games we want to be playing",
               "author": "Jared Henderson from Commonplace Philosophy",
@@ -21110,7 +21136,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 96,
+              "position": 97,
               "id": "01m1p7skymwn1dbj14qd2xx2a4",
               "title": "Compilers are the New Frameworks",
               "author": "tomdale.net",
@@ -21141,7 +21167,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 97,
+              "position": 98,
               "id": "01m1pc7fdpfh7wg782tb035r64",
               "title": "JavaScript isn’t always available and it’s not the user’s fault",
               "author": "adamsilver.io",
@@ -21172,7 +21198,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 98,
+              "position": 99,
               "id": "01m4rcez7h7kp9gjqeryqwth0y",
               "title": "🤖 Muse Was My Gateway Drug to Grok Bot",
               "author": "Eleanor Konik",
@@ -21199,7 +21225,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 99,
+              "position": 100,
               "id": "01m5f35w655mhf1t523ektfpc6",
               "title": "Agile Moose on Ken Pugh",
               "author": "Bob Galen from Agile Moose",
@@ -21226,34 +21252,6 @@ window.TOP_ARTICLES = {
               "alsoIn": [
                 "aaa-short-top-100",
                 "aaa-luchtig-top-100"
-              ]
-            },
-            {
-              "position": 100,
-              "id": "01m65kspf0vytgckj1r6d5v0gq",
-              "title": "My Skill Makes Claude Code GREAT At TDD",
-              "author": "Matt Pocock",
-              "siteName": "AI Hero",
-              "category": "article",
-              "language": null,
-              "readingTime": "4 mins",
-              "readingMinutes": 4,
-              "wordCount": 985,
-              "publishedDate": "2026-02-10",
-              "savedDate": "2026-10-30T05:16:23.393000+00:00",
-              "imageUrl": "https://www.aihero.dev/api/og?resource=skill-test-driven-development-claude-code&updatedAt=2026-02-10T11:42:14.095Z",
-              "sourceUrl": "https://go.drovr.sh/leO0cz8V7P/hi7iwD6c9w",
-              "readwiseUrl": "https://read.readwise.io/read/01m65kspf0vytgckj1r6d5v0gq",
-              "summary": "Here's my TDD skill for getting Claude to write honest tests and real implementations using red-green-refactor and vertical slicing.",
-              "whyRead": "Praktische uitleg waarom test-driven development met één test per cyclus betrouwbaarder werkt bij LLM-ondersteunde softwareontwikkeling. Dit sluit direct aan op software development, testontwerp, agent-workflows en leren via feedback.",
-              "bestMoment": "toepassen",
-              "tags": [
-                "learning & meta-learning",
-                "software development"
-              ],
-              "coreInterests": [],
-              "alsoIn": [
-                "aaa-short-top-100"
               ]
             }
           ]
@@ -33683,6 +33681,81 @@ window.TOP_ARTICLES = {
     "items": [
       {
         "position": null,
+        "id": "01m8vq4wzzrrr4ac9ryhn120ka",
+        "title": "It's Not Just Standing Up: Patterns for Daily Standup Meetings",
+        "author": "Jason Yip",
+        "siteName": "martinfowler.com",
+        "category": "article",
+        "language": null,
+        "readingTime": "23 mins",
+        "readingMinutes": 23,
+        "wordCount": 5900,
+        "publishedDate": "2016-02-21",
+        "savedDate": "2026-12-02T15:49:37.343000+00:00",
+        "imageUrl": "https://martinfowler.com/articles/itsNotJustStandingUp/standingup.jpg",
+        "sourceUrl": "https://www.martinfowler.com/articles/itsNotJustStandingUp.html?utm_source=substack&utm_medium=email",
+        "readwiseUrl": "https://read.readwise.io/read/01m8vq4wzzrrr4ac9ryhn120ka",
+        "summary": "Daily stand-up meetings have become a common ritual of many teams. However, there are many subtle details that distinguish effective stand-ups and a waste of time.",
+        "whyRead": "Dit uitgebreide praktijkartikel geeft een samenhangende verzameling patronen voor dagelijkse stand-ups. Het sluit direct aan bij je werk als Scrum Master en behandelt hoe teams werk synchroniseren, obstakels zichtbaar maken, gesprekken kort houden en eigenaarschap delen.",
+        "bestMoment": "leergierig",
+        "tags": [
+          "agile",
+          "scrum",
+          "software development"
+        ],
+        "coreInterests": [
+          "agile"
+        ],
+        "alsoIn": [
+          "aaa-software-development-top-100"
+        ],
+        "memberships": [
+          {
+            "familyId": "software-development",
+            "size": "top-100",
+            "position": 78
+          }
+        ]
+      },
+      {
+        "position": null,
+        "id": "01m8vq4t176gjf8wgc90gqhxtr",
+        "title": "The Effects of Stand-Up and Sit-Down Meeting Formats on Meeting Outcomes",
+        "author": "Jorge Aranda",
+        "siteName": "neverworkintheory.org",
+        "category": "article",
+        "language": null,
+        "readingTime": "2 mins",
+        "readingMinutes": 2,
+        "wordCount": 399,
+        "publishedDate": "2012-01-05",
+        "savedDate": "2026-12-02T15:49:34.295000+00:00",
+        "imageUrl": null,
+        "sourceUrl": "https://neverworkintheory.org/2012/01/05/the-effects-of-stand-up-and-sit-down-meeting-formats-on-meeting-outcomes.html?utm_source=substack&utm_medium=email",
+        "readwiseUrl": "https://read.readwise.io/read/01m8vq4t176gjf8wgc90gqhxtr",
+        "summary": "[Bluedorn1999] Allen C. Bluedorn, Daniel B.",
+        "whyRead": "Deze bespreking verbindt een gecontroleerde studie over staande en zittende meetings met de Agile dagelijkse stand-up. Dat sluit direct aan bij je werk als Scrum Master en je interesse in teampraktijken die vergadertijd beperken zonder de besluitkwaliteit op te offeren.",
+        "bestMoment": "analytisch",
+        "tags": [
+          "agile",
+          "scrum"
+        ],
+        "coreInterests": [
+          "agile"
+        ],
+        "alsoIn": [
+          "aaa-scrum-top-100"
+        ],
+        "memberships": [
+          {
+            "familyId": "scrum",
+            "size": "top-100",
+            "position": 89
+          }
+        ]
+      },
+      {
+        "position": null,
         "id": "01m8vkq09s477ge2txks2hw0sw",
         "title": "Taking AI Welfare Seriously",
         "author": "Robert Long, Jeff Sebo, Patrick Butlin, Kathleen Finlinson, Kyle Fish, Jacqueline Harding, Jacob Pfau, Toni Sims, Jonathan Birch, David Chalmers",
@@ -33792,12 +33865,50 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 87
+            "position": 88
           },
           {
             "familyId": "software-development",
             "size": "top-100",
             "position": 48
+          }
+        ]
+      },
+      {
+        "position": null,
+        "id": "01m8v8beqakzjftdky5sxgsh2s",
+        "title": "When BAD is GOOD",
+        "author": "Bob Galen from Agile Moose",
+        "siteName": "Substack",
+        "category": "email",
+        "language": null,
+        "readingTime": "2 mins",
+        "readingMinutes": 2,
+        "wordCount": 474,
+        "publishedDate": "2026-12-02",
+        "savedDate": "2026-12-02T11:31:03.530000+00:00",
+        "imageUrl": null,
+        "sourceUrl": "mailto:reader-forwarded-email/02edf128e1e706f367494323c8cb536c",
+        "readwiseUrl": "https://read.readwise.io/read/01m8v8beqakzjftdky5sxgsh2s",
+        "summary": "So, if you’re in a challenging place in your life, I recommend you sit with the challenge.",
+        "whyRead": "Raakt je werk als Scrum Master en je interesse in persoonlijke groei: Bob Galen verschuift de aandacht van het wegwerken van tegenslag naar nieuwsgierig onderzoeken wat die kan leren. Zijn ervaring als fulltime mantelzorger voor zijn vrouw geeft dit persoonlijke reflectiestuk een concreet en kwetsbaar voorbeeld.",
+        "bestMoment": "reflectief",
+        "tags": [
+          "agile",
+          "personal growth & life philosophy",
+          "professional development"
+        ],
+        "coreInterests": [
+          "agile"
+        ],
+        "alsoIn": [
+          "aaa-scrum-top-100"
+        ],
+        "memberships": [
+          {
+            "familyId": "scrum",
+            "size": "top-100",
+            "position": 87
           }
         ]
       },
@@ -37461,82 +37572,6 @@ window.TOP_ARTICLES = {
       },
       {
         "position": null,
-        "id": "01m6vmp10tbe3f029k2n1nfqsa",
-        "title": "The most passionate transformations make the worst decisions",
-        "author": "stevendeneir.substack.com",
-        "siteName": "Fundamentals before Frameworks",
-        "category": "article",
-        "language": null,
-        "readingTime": "6 mins",
-        "readingMinutes": 6,
-        "wordCount": 1488,
-        "publishedDate": "2026-07-09",
-        "savedDate": "2026-11-07T18:35:09.207000+00:00",
-        "imageUrl": "https://substackcdn.com/image/fetch/$s_!kTO9!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F95b4e151-32d4-4e27-84a7-94a2c71ea168_1672x941.png",
-        "sourceUrl": "https://stevendeneir.substack.com/the-most-passionate-transformations",
-        "readwiseUrl": "https://read.readwise.io/read/01m6vmp10tbe3f029k2n1nfqsa",
-        "summary": "Wizard's Third Rule, and why conviction quietly switches off the evidence",
-        "whyRead": "Raakt je interesse in agile, besluitvorming en organisatiepsychologie. Het stuk laat zien hoe passie voor een feature, framework of transformatie evidence-based aanpassen kan verdringen.",
-        "bestMoment": "kritisch",
-        "tags": [
-          "agile",
-          "behavioral psychology & coaching",
-          "organizational behavior & culture"
-        ],
-        "coreInterests": [
-          "agile"
-        ],
-        "alsoIn": [
-          "aaa-scrum-top-100"
-        ],
-        "memberships": [
-          {
-            "familyId": "scrum",
-            "size": "top-100",
-            "position": 100
-          }
-        ]
-      },
-      {
-        "position": null,
-        "id": "01m6vmnygph5er6wsagq20c2s6",
-        "title": "You helped your teams into helplessness",
-        "author": "stevendeneir.substack.com",
-        "siteName": "Fundamentals before Frameworks",
-        "category": "article",
-        "language": null,
-        "readingTime": "7 mins",
-        "readingMinutes": 7,
-        "wordCount": 1724,
-        "publishedDate": "2026-07-02",
-        "savedDate": "2026-11-07T18:35:06.646000+00:00",
-        "imageUrl": "https://substackcdn.com/image/fetch/$s_!iPMQ!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F72cdfb69-271e-42b4-8f2c-1c92d3065432_1672x941.png",
-        "sourceUrl": "https://stevendeneir.substack.com/you-helped-your-teams-into-helplessness",
-        "readwiseUrl": "https://read.readwise.io/read/01m6vmnygph5er6wsagq20c2s6",
-        "summary": "Wizard's Second Rule, and why the most well-meaning people build the most dependent teams",
-        "whyRead": "Raakt je interesse in teamcoaching, Scrum en zelforganisatie. Het stuk maakt zichtbaar hoe goedbedoelde hulp teams afhankelijk kan maken wanneer anderen steeds het moeilijke werk voor hen blijven doen.",
-        "bestMoment": "kritisch",
-        "tags": [
-          "scrum",
-          "team coaching",
-          "team dynamics & collaboration"
-        ],
-        "coreInterests": [
-          "agile"
-        ],
-        "alsoIn": [
-          "aaa-scrum-top-100"
-        ],
-        "memberships": [
-          {
-            "familyId": "scrum",
-            "size": "top-100",
-            "position": 99
-          }
-        ]
-      },
-      {
-        "position": null,
         "id": "01m6tqfc309dsa303dxwv37m0y",
         "title": "Hoe de paniek rond AI-teksten ons slechtere schrijvers maakt",
         "author": "AI Report",
@@ -38396,7 +38431,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 82
+            "position": 83
           }
         ]
       },
@@ -38802,7 +38837,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 93
+            "position": 94
           }
         ]
       },
@@ -40417,19 +40452,13 @@ window.TOP_ARTICLES = {
         ],
         "coreInterests": [],
         "alsoIn": [
-          "aaa-short-top-100",
-          "aaa-software-development-top-100"
+          "aaa-short-top-100"
         ],
         "memberships": [
           {
             "familyId": "kort",
             "size": "top-100",
             "position": 59
-          },
-          {
-            "familyId": "software-development",
-            "size": "top-100",
-            "position": 100
           }
         ]
       },
@@ -40634,7 +40663,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 98
+            "position": 100
           }
         ]
       },
@@ -40755,7 +40784,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 97
+            "position": 99
           }
         ]
       },
@@ -41295,7 +41324,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 96
+            "position": 98
           }
         ]
       },
@@ -41377,7 +41406,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 95
+            "position": 97
           }
         ]
       },
@@ -41415,7 +41444,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 94
+            "position": 96
           }
         ]
       },
@@ -41454,7 +41483,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 93
+            "position": 95
           },
           {
             "familyId": "software-development",
@@ -41497,7 +41526,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 92
+            "position": 94
           }
         ]
       },
@@ -42446,7 +42475,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 99
+            "position": 100
           }
         ]
       },
@@ -43795,7 +43824,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 81
+            "position": 82
           }
         ]
       },
@@ -43975,7 +44004,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 98
+            "position": 99
           }
         ]
       },
@@ -44127,12 +44156,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 88
+            "position": 90
           },
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 94
+            "position": 95
           }
         ]
       },
@@ -45945,7 +45974,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 92
+            "position": 93
           }
         ]
       },
@@ -45985,7 +46014,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 91
+            "position": 93
           },
           {
             "familyId": "videos",
@@ -48580,7 +48609,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 80
+            "position": 81
           },
           {
             "familyId": "philosophy",
@@ -49009,7 +49038,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 89
+            "position": 91
           },
           {
             "familyId": "social-studies",
@@ -49150,7 +49179,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 90
+            "position": 92
           }
         ]
       },
@@ -49436,7 +49465,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 79
+            "position": 80
           },
           {
             "familyId": "philosophy",
@@ -50174,7 +50203,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 91
+            "position": 92
           }
         ]
       },
@@ -51017,7 +51046,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 90
+            "position": 91
           }
         ]
       },
@@ -51285,7 +51314,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 89
+            "position": 90
           }
         ]
       },
@@ -51363,7 +51392,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 88
+            "position": 89
           }
         ]
       },
@@ -51399,7 +51428,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 87
+            "position": 88
           }
         ]
       },
@@ -51438,7 +51467,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 78
+            "position": 79
           }
         ]
       },
@@ -51565,7 +51594,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 86
+            "position": 87
           }
         ]
       },
@@ -51609,7 +51638,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 97
+            "position": 98
           },
           {
             "familyId": "front-end-development",
@@ -51819,7 +51848,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 85
+            "position": 86
           },
           {
             "familyId": "front-end-development",
@@ -51873,7 +51902,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 96
+            "position": 97
           }
         ]
       },
@@ -51949,7 +51978,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 84
+            "position": 85
           }
         ]
       },
@@ -56420,7 +56449,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 83
+            "position": 84
           }
         ]
       },
@@ -56522,7 +56551,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 95
+            "position": 96
           },
           {
             "familyId": "philosophy",
@@ -61526,88 +61555,88 @@ window.TOP_ARTICLES = {
           "position": 8
         },
         {
-          "id": "01m1nbjzntew83f16xt14m9r2w",
-          "title": "There is always a demand for more jobs. But what makes a job good? For that, Immanuel Kant has an answer",
-          "position": 9
-        },
-        {
           "id": "01m4mxpxrevf72qey9pd30habf",
           "title": "Difficult Team Member? Change the Situation, Not the Person",
-          "position": 10
+          "position": 9
         },
         {
           "id": "01m4mxqnhzkjb13x7bdxszs4pa",
           "title": "Mapping power in a matrix organisation: Seeing who can really make things happen",
-          "position": 11
+          "position": 10
         },
         {
           "id": "01m33sv6k8pxz000kd3nv0jm5j",
           "title": "The visitor",
-          "position": 12
+          "position": 11
         },
         {
           "id": "01m43dhx8the2g12ar1anpr3na",
           "title": "Communication Is ... Translation",
-          "position": 13
+          "position": 12
         },
         {
           "id": "01m4sk7xbev0csngrkw7ezxfh0",
           "title": "Welcome to the Workplace. Good Luck Figuring It Out.",
-          "position": 14
+          "position": 13
         },
         {
           "id": "01m1xy92em8n4jbgr4g35t97vt",
           "title": "The Agile Coaching Growth Wheel",
-          "position": 15
+          "position": 14
         },
         {
           "id": "01m3c9fqw050mxx7dsfhet3t6b",
           "title": "TL; DR: Estimates Are Useful, Just Ditch the Numbers",
-          "position": 16
+          "position": 15
         },
         {
           "id": "01m3c9ghtxbpfsjny1mvs5epae",
           "title": "Four Kinds of Power, and How They Work in Organisations",
-          "position": 17
+          "position": 16
         },
         {
           "id": "01m3cb3ajq0dynkav0s12cn8p9",
           "title": "The 4 Stages of Psychological Safety by Timothy Clark",
-          "position": 18
+          "position": 17
         },
         {
           "id": "01m3cb3dw9r8bbxaervxrhm68q",
           "title": "The GROW Model and the powerful questions",
-          "position": 19
+          "position": 18
         },
         {
           "id": "01m3cb3m7rq080qjdpzyeyd7v4",
           "title": "Stages of team development: Tuckman’s 5 stages explained",
-          "position": 20
+          "position": 19
         },
         {
           "id": "01m3c9fnft0jarpf74b77mrne2",
           "title": "Self-Organization Eats Agile at Scale for Breakfast",
-          "position": 21
+          "position": 20
         },
         {
           "id": "01m3fe92ymyskn9x20za5fda1b",
           "title": "Code of Ethical Conduct for Agile Coaching",
-          "position": 22
+          "position": 21
         },
         {
           "id": "01m34102prbcxcpgdx41yrr863",
           "title": "The Power That Subtly Shapes What You Want (Before You Know What You Really, Really Want)",
-          "position": 23
+          "position": 22
         },
         {
           "id": "01m3cb3gpqmpsv8vqrtrmk8mfa",
           "title": "Building trust, active listening and constructive feedback: 3 core tools in coaching",
-          "position": 24
+          "position": 23
         },
         {
           "id": "01m2nwzbeakn8gefz8s64p7gte",
           "title": "Why Classic Brainstorming Fails Neurodivergent Brains (And Why It's Not You)",
+          "position": 24
+        },
+        {
+          "id": "01m33svedqc2ndenjb8zzp9wqw",
+          "title": "How the biblical King David and Machiavelli’s Prince can help us understand the dominant view of leaders as individualists",
           "position": 25
         }
       ]
