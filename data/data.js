@@ -6,7 +6,7 @@ window.TOP_ARTICLES = {
     "complete": true,
     "profiles": {}
   },
-  "generatedAt": "2026-12-04T05:45:25.065Z",
+  "generatedAt": "2026-12-05T13:48:44.284Z",
   "families": [
     {
       "id": "algemeen",
@@ -24808,6 +24808,7 @@ window.TOP_ARTICLES = {
               "bestMoment": null,
               "tags": [
                 "arts & culture",
+                "personal growth & life philosophy",
                 "philosophy"
               ],
               "coreInterests": [
@@ -33971,7 +33972,8 @@ window.TOP_ARTICLES = {
         "bestMoment": null,
         "tags": [
           "personal growth & life philosophy",
-          "philosophy"
+          "philosophy",
+          "stoicism"
         ],
         "coreInterests": [
           "filosofie"
@@ -36514,6 +36516,7 @@ window.TOP_ARTICLES = {
         "bestMoment": null,
         "tags": [
           "arts & culture",
+          "personal growth & life philosophy",
           "philosophy"
         ],
         "coreInterests": [
@@ -37131,7 +37134,8 @@ window.TOP_ARTICLES = {
         "bestMoment": null,
         "tags": [
           "personal growth & life philosophy",
-          "philosophy"
+          "philosophy",
+          "stoicism"
         ],
         "coreInterests": [
           "filosofie"
@@ -61736,38 +61740,38 @@ window.TOP_ARTICLES = {
           "position": 18
         },
         {
+          "id": "01m4jp40rkevzjv5xyngmtthj0",
+          "title": "How to make your team read your mind",
+          "position": 19
+        },
+        {
           "id": "01kzks5qkzbprr9awnp29vvk7g",
           "title": "🌲Sensemaking Through Fiction",
-          "position": 19
+          "position": 20
         },
         {
           "id": "01kyxyqrfvk85easc927qpwtns",
           "title": "The Ones Who Walk Away From Omelas",
-          "position": 20
+          "position": 21
         },
         {
           "id": "01krn1jdcn6b450yv1z0j92tz3",
           "title": "The Radical Sunzi",
-          "position": 21
+          "position": 22
         },
         {
           "id": "01m3d23yzdxhdbmn7g4xd0dszh",
           "title": "All You Need is INVEST? No!",
-          "position": 22
+          "position": 23
         },
         {
           "id": "01m3dtajmfqyrzqccbxx6gb63p",
           "title": "INVEST in Good Stories, and SMART Tasks",
-          "position": 23
+          "position": 24
         },
         {
           "id": "01m3xsf7y0hmmx9v9c5h5sak2f",
           "title": "Inventing and Implementing “The Scrum Master Dilemma Game”",
-          "position": 24
-        },
-        {
-          "id": "01kc3qh6f73jpx7bkeq1j800wh",
-          "title": "John Rawls--Modern Political Philosophy--Lecture 1 (audio only)",
           "position": 25
         }
       ]

@@ -1,11 +1,11 @@
 // Automatisch gegenereerd door scripts/build-data.ts — niet handmatig bewerken.
 window.TOP_ARTICLE_PRIORITY = {
-  "generatedAt": "2026-12-04T05:45:25.065Z",
+  "generatedAt": "2026-12-05T13:48:44.284Z",
   "model": "readwise-priority-v8",
   "scope": "later",
   "coreInterestPriority": {
     "version": 1,
-    "generatedAt": "2026-12-04T05:45:25.065Z",
+    "generatedAt": "2026-12-05T13:48:44.284Z",
     "order": [
       "agile",
       "adhd",
@@ -278,10 +278,10 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 218
       },
       "actualPositions": {
-        "lees": 436,
-        "scrum": 117,
+        "lees": 431,
+        "scrum": 114,
         "software-development": 78,
-        "social-studies": 223
+        "social-studies": 218
       }
     },
     "01m8vq4t176gjf8wgc90gqhxtr": {
@@ -405,7 +405,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 163
       },
       "actualPositions": {
-        "lees": 406,
+        "lees": 404,
         "short": 113,
         "scrum": 89,
         "social-studies": 163
@@ -499,7 +499,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "pdf": 12,
-        "philosophy": 149
+        "philosophy": 147
       }
     },
     "01m8vkj01e0ssesyv9r78xedf8": {
@@ -629,10 +629,10 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 217
       },
       "actualPositions": {
-        "lees": 435,
-        "scrum": 116,
+        "lees": 430,
+        "scrum": 113,
         "software-development": 77,
-        "social-studies": 222
+        "social-studies": 217
       }
     },
     "01m8vkhtfyv6f6qjxsbrxrjxva": {
@@ -762,7 +762,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 162
       },
       "actualPositions": {
-        "lees": 405,
+        "lees": 403,
         "scrum": 88,
         "software-development": 48,
         "social-studies": 162
@@ -884,7 +884,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 161
       },
       "actualPositions": {
-        "lees": 404,
+        "lees": 402,
         "short": 112,
         "scrum": 87,
         "social-studies": 161
@@ -1017,10 +1017,10 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 216
       },
       "actualPositions": {
-        "lees": 433,
-        "scrum": 114,
+        "lees": 429,
+        "scrum": 112,
         "software-development": 76,
-        "social-studies": 220
+        "social-studies": 216
       }
     },
     "01m8r8vynz24dhk26qe8zx6vkk": {
@@ -1057,7 +1057,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "nederlandse_taal": [],
         "aftrek": [],
         "kerninteresse": [
-          "Filosofie: +12 (filosofie)."
+          "Filosofie: +12 (filosofie, Stoicism)."
         ]
       },
       "judgmentSource": "fallback",
@@ -1070,6 +1070,11 @@ window.TOP_ARTICLE_PRIORITY = {
               "kind": "readwise-tag",
               "source": "philosophy",
               "label": "filosofie"
+            },
+            {
+              "kind": "readwise-tag",
+              "source": "stoicism",
+              "label": "Stoicism"
             }
           ],
           "qualityScore": 72,
@@ -1201,7 +1206,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "video": 26,
-        "social-studies": 186,
+        "social-studies": 184,
         "adhd": 26
       }
     },
@@ -1332,10 +1337,10 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 215
       },
       "actualPositions": {
-        "lees": 432,
-        "scrum": 113,
+        "lees": 428,
+        "scrum": 111,
         "software-development": 75,
-        "social-studies": 219
+        "social-studies": 215
       }
     },
     "01m8pck4q75ra2cvywefxm4pfd": {
@@ -1563,7 +1568,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 160
       },
       "actualPositions": {
-        "lees": 403,
+        "lees": 401,
         "short": 111,
         "scrum": 86,
         "social-studies": 160
@@ -1705,11 +1710,11 @@ window.TOP_ARTICLE_PRIORITY = {
         "philosophy": 146
       },
       "actualPositions": {
-        "lees": 402,
+        "lees": 400,
         "short": 110,
         "scrum": 85,
         "social-studies": 159,
-        "philosophy": 148
+        "philosophy": 146
       }
     },
     "01m8mj0hg28dk0g8fzgsmz7ctw": {
@@ -1832,7 +1837,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "adhd": 20
       },
       "actualPositions": {
-        "lees": 351,
+        "lees": 350,
         "social-studies": 139,
         "adhd": 20
       }
@@ -2123,10 +2128,10 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 214
       },
       "actualPositions": {
-        "lees": 431,
-        "scrum": 112,
+        "lees": 427,
+        "scrum": 110,
         "software-development": 74,
-        "social-studies": 218
+        "social-studies": 214
       }
     },
     "01m8gjya9r5najs8t6evq9vhz5": {
@@ -2236,8 +2241,8 @@ window.TOP_ARTICLE_PRIORITY = {
         "adhd": 29
       },
       "actualPositions": {
-        "lees": 440,
-        "social-studies": 239,
+        "lees": 434,
+        "social-studies": 234,
         "adhd": 29
       }
     },
@@ -2362,7 +2367,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 158
       },
       "actualPositions": {
-        "lees": 401,
+        "lees": 399,
         "short": 109,
         "scrum": 84,
         "social-studies": 158
@@ -2500,10 +2505,10 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 213
       },
       "actualPositions": {
-        "lees": 430,
-        "scrum": 111,
+        "lees": 426,
+        "scrum": 109,
         "software-development": 73,
-        "social-studies": 217
+        "social-studies": 213
       }
     },
     "01m8c3phgppkd8scvsq8yt7n9b": {
@@ -2638,10 +2643,10 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 212
       },
       "actualPositions": {
-        "lees": 429,
-        "scrum": 110,
+        "lees": 425,
+        "scrum": 108,
         "software-development": 72,
-        "social-studies": 216
+        "social-studies": 212
       }
     },
     "01m8c3pdhnf4kyxge9vejd4yvh": {
@@ -2765,7 +2770,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 157
       },
       "actualPositions": {
-        "lees": 400,
+        "lees": 398,
         "short": 108,
         "scrum": 83,
         "social-studies": 157
@@ -2903,10 +2908,10 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 211
       },
       "actualPositions": {
-        "lees": 428,
-        "scrum": 109,
+        "lees": 424,
+        "scrum": 107,
         "software-development": 71,
-        "social-studies": 215
+        "social-studies": 211
       }
     },
     "01m8c3p6s24s5xtn03mnde8503": {
@@ -3030,7 +3035,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 156
       },
       "actualPositions": {
-        "lees": 399,
+        "lees": 397,
         "short": 107,
         "scrum": 82,
         "social-studies": 156
@@ -3240,7 +3245,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "philosophy": 89
       },
       "actualPositions": {
-        "lees": 324,
+        "lees": 323,
         "philosophy": 89
       }
     },
@@ -3527,7 +3532,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 126
       },
       "actualPositions": {
-        "lees": 380,
+        "lees": 378,
         "short": 86,
         "software-development": 32,
         "social-studies": 126
@@ -3653,7 +3658,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "adhd": 19
       },
       "actualPositions": {
-        "lees": 350,
+        "lees": 349,
         "social-studies": 138,
         "adhd": 19
       }
@@ -3934,11 +3939,11 @@ window.TOP_ARTICLE_PRIORITY = {
         "philosophy": 145
       },
       "actualPositions": {
-        "lees": 398,
+        "lees": 396,
         "short": 106,
         "scrum": 81,
         "social-studies": 155,
-        "philosophy": 147
+        "philosophy": 145
       }
     },
     "01m80ta5jz47qp4awbfqmsew25": {
@@ -4088,11 +4093,11 @@ window.TOP_ARTICLE_PRIORITY = {
         "philosophy": 155
       },
       "actualPositions": {
-        "lees": 427,
-        "scrum": 108,
+        "lees": 423,
+        "scrum": 106,
         "software-development": 70,
-        "social-studies": 214,
-        "philosophy": 158
+        "social-studies": 210,
+        "philosophy": 156
       }
     },
     "01m800grbexb79g3t7hwrj5f2a": {
@@ -4201,7 +4206,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "pdf": 15,
         "short": 114,
         "luchtig": 107,
-        "social-studies": 227
+        "social-studies": 222
       }
     },
     "01m7zraqka1mg3w7ec5h2vy7zt": {
@@ -4340,7 +4345,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 154
       },
       "actualPositions": {
-        "lees": 397,
+        "lees": 395,
         "short": 105,
         "scrum": 80,
         "software-development": 47,
@@ -4474,10 +4479,10 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 209
       },
       "actualPositions": {
-        "lees": 426,
-        "scrum": 107,
+        "lees": 422,
+        "scrum": 105,
         "software-development": 69,
-        "social-studies": 213
+        "social-studies": 209
       }
     },
     "01m7zqn1cggppp0tdkjyzwq0mx": {
@@ -4742,10 +4747,10 @@ window.TOP_ARTICLE_PRIORITY = {
         "philosophy": 150
       },
       "actualPositions": {
-        "lees": 372,
+        "lees": 371,
         "luchtig": 97,
         "social-studies": 181,
-        "philosophy": 152
+        "philosophy": 150
       }
     },
     "01m7yh1r9skqe06a3mkshc97gs": {
@@ -4855,8 +4860,8 @@ window.TOP_ARTICLE_PRIORITY = {
         "adhd": 28
       },
       "actualPositions": {
-        "lees": 439,
-        "social-studies": 238,
+        "lees": 433,
+        "social-studies": 233,
         "adhd": 28
       }
     },
@@ -5085,10 +5090,10 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 208
       },
       "actualPositions": {
-        "lees": 379,
+        "lees": 377,
         "short": 85,
         "luchtig": 102,
-        "social-studies": 212
+        "social-studies": 208
       }
     },
     "01m7pas37dx1ptw1kkzebtdcpj": {
@@ -5434,10 +5439,10 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 207
       },
       "actualPositions": {
-        "lees": 425,
-        "scrum": 106,
+        "lees": 421,
+        "scrum": 104,
         "software-development": 68,
-        "social-studies": 211
+        "social-studies": 207
       }
     },
     "01m7n3rd3wyq83004zq9ag5q31": {
@@ -5700,10 +5705,10 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 206
       },
       "actualPositions": {
-        "lees": 424,
-        "scrum": 105,
+        "lees": 420,
+        "scrum": 103,
         "software-development": 67,
-        "social-studies": 210
+        "social-studies": 206
       }
     },
     "01m7n3q4kct0yht74gvzdhyp37": {
@@ -5833,10 +5838,10 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 205
       },
       "actualPositions": {
-        "lees": 423,
-        "scrum": 104,
+        "lees": 419,
+        "scrum": 102,
         "software-development": 66,
-        "social-studies": 209
+        "social-studies": 205
       }
     },
     "01m7mcvq20nhn5dkakjkf4qgcs": {
@@ -5946,7 +5951,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 153
       },
       "actualPositions": {
-        "lees": 396,
+        "lees": 394,
         "software-development": 46,
         "social-studies": 153
       }
@@ -6141,9 +6146,9 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 204
       },
       "actualPositions": {
-        "lees": 422,
+        "lees": 418,
         "software-development": 65,
-        "social-studies": 208
+        "social-studies": 204
       }
     },
     "01m7k2qg0b9q66p5fb1a88026d": {
@@ -7848,7 +7853,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 152
       },
       "actualPositions": {
-        "lees": 395,
+        "lees": 393,
         "short": 104,
         "software-development": 45,
         "social-studies": 152
@@ -7961,9 +7966,9 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 203
       },
       "actualPositions": {
-        "lees": 421,
+        "lees": 417,
         "software-development": 64,
-        "social-studies": 207
+        "social-studies": 203
       }
     },
     "01m7hxb1b395ktkpwwy52my8mf": {
@@ -8073,9 +8078,9 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 202
       },
       "actualPositions": {
-        "lees": 420,
+        "lees": 416,
         "software-development": 63,
-        "social-studies": 206
+        "social-studies": 202
       }
     },
     "01m7hpgsa5fh0sbwh2sedezrvq": {
@@ -8264,7 +8269,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 151
       },
       "actualPositions": {
-        "lees": 394,
+        "lees": 392,
         "short": 103,
         "scrum": 79,
         "social-studies": 151
@@ -8397,10 +8402,10 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 201
       },
       "actualPositions": {
-        "lees": 419,
-        "scrum": 103,
+        "lees": 415,
+        "scrum": 101,
         "software-development": 62,
-        "social-studies": 205
+        "social-studies": 201
       }
     },
     "01m7f66hx7672k4f9v444ccjhc": {
@@ -8585,9 +8590,9 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 200
       },
       "actualPositions": {
-        "lees": 418,
+        "lees": 414,
         "front-end-development": 3,
-        "social-studies": 204
+        "social-studies": 200
       }
     },
     "01m7b460s5pn2xhdb8wkqdvqhs": {
@@ -8719,9 +8724,9 @@ window.TOP_ARTICLE_PRIORITY = {
         "philosophy": 101
       },
       "actualPositions": {
-        "lees": 348,
+        "lees": 347,
         "short": 69,
-        "social-studies": 235,
+        "social-studies": 230,
         "philosophy": 101
       }
     },
@@ -8852,9 +8857,9 @@ window.TOP_ARTICLE_PRIORITY = {
         "philosophy": 108
       },
       "actualPositions": {
-        "lees": 370,
+        "lees": 369,
         "luchtig": 95,
-        "social-studies": 258,
+        "social-studies": 253,
         "philosophy": 108
       }
     },
@@ -8965,7 +8970,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "philosophy": 115
       },
       "actualPositions": {
-        "lees": 334,
+        "lees": 333,
         "social-studies": 81,
         "philosophy": 115
       }
@@ -9087,7 +9092,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 80
       },
       "actualPositions": {
-        "lees": 333,
+        "lees": 332,
         "scrum": 45,
         "social-studies": 80
       }
@@ -9334,7 +9339,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 79
       },
       "actualPositions": {
-        "lees": 332,
+        "lees": 331,
         "scrum": 44,
         "social-studies": 79
       }
@@ -9836,9 +9841,9 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 199
       },
       "actualPositions": {
-        "lees": 417,
+        "lees": 413,
         "software-development": 61,
-        "social-studies": 203
+        "social-studies": 199
       }
     },
     "01m6yepwj6r0fee689k77enmqf": {
@@ -9875,7 +9880,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "nederlandse_taal": [],
         "aftrek": [],
         "kerninteresse": [
-          "Filosofie: +12 (filosofie)."
+          "Filosofie: +12 (filosofie, Stoicism)."
         ]
       },
       "judgmentSource": "fallback",
@@ -9888,6 +9893,11 @@ window.TOP_ARTICLE_PRIORITY = {
               "kind": "readwise-tag",
               "source": "philosophy",
               "label": "filosofie"
+            },
+            {
+              "kind": "readwise-tag",
+              "source": "stoicism",
+              "label": "Stoicism"
             }
           ],
           "qualityScore": 72,
@@ -10276,9 +10286,9 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 198
       },
       "actualPositions": {
-        "lees": 416,
+        "lees": 412,
         "software-development": 60,
-        "social-studies": 202
+        "social-studies": 198
       }
     },
     "01m6xjr6nbyn9c08dktm79h0t8": {
@@ -10402,7 +10412,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 125
       },
       "actualPositions": {
-        "lees": 331,
+        "lees": 330,
         "short": 63,
         "luchtig": 71,
         "social-studies": 125
@@ -10605,7 +10615,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 150
       },
       "actualPositions": {
-        "lees": 393,
+        "lees": 391,
         "short": 102,
         "scrum": 78,
         "software-development": 44,
@@ -10728,7 +10738,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 124
       },
       "actualPositions": {
-        "lees": 378,
+        "lees": 376,
         "short": 84,
         "software-development": 31,
         "social-studies": 124
@@ -10850,7 +10860,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 123
       },
       "actualPositions": {
-        "lees": 377,
+        "lees": 375,
         "short": 83,
         "software-development": 30,
         "social-studies": 123
@@ -10982,7 +10992,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 122
       },
       "actualPositions": {
-        "lees": 330,
+        "lees": 329,
         "scrum": 65,
         "social-studies": 122
       }
@@ -11113,7 +11123,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 121
       },
       "actualPositions": {
-        "lees": 329,
+        "lees": 328,
         "scrum": 64,
         "social-studies": 121
       }
@@ -11200,7 +11210,7 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 295,
         "luchtig": 64,
-        "philosophy": 146
+        "philosophy": 144
       }
     },
     "01m6sch2svmtwggpfbqtysc41d": {
@@ -11405,7 +11415,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 101
       },
       "actualPositions": {
-        "lees": 359,
+        "lees": 358,
         "short": 71,
         "social-studies": 101
       }
@@ -11520,9 +11530,9 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 255
       },
       "actualPositions": {
-        "lees": 375,
+        "lees": 373,
         "short": 82,
-        "social-studies": 262
+        "social-studies": 256
       }
     },
     "01m6s30erxntyas758dayd4y8y": {
@@ -11653,7 +11663,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 78
       },
       "actualPositions": {
-        "lees": 328,
+        "lees": 327,
         "scrum": 43,
         "software-development": 16,
         "social-studies": 78
@@ -11771,7 +11781,7 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 310,
         "short": 61,
-        "social-studies": 303
+        "social-studies": 297
       }
     },
     "01m6phcnk63qwn0xp5e71hgxfj": {
@@ -11882,7 +11892,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "philosophy": 111
       },
       "actualPositions": {
-        "lees": 323,
+        "lees": 322,
         "luchtig": 69,
         "philosophy": 111
       }
@@ -12290,7 +12300,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 77
       },
       "actualPositions": {
-        "lees": 327,
+        "lees": 326,
         "scrum": 42,
         "software-development": 15,
         "social-studies": 77
@@ -12448,7 +12458,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "luchtig": 81
       },
       "actualPositions": {
-        "lees": 358,
+        "lees": 357,
         "luchtig": 81
       }
     },
@@ -12547,7 +12557,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "philosophy": 131
       },
       "actualPositions": {
-        "lees": 369,
+        "lees": 368,
         "luchtig": 94,
         "philosophy": 131
       }
@@ -12669,10 +12679,10 @@ window.TOP_ARTICLE_PRIORITY = {
         "philosophy": 166
       },
       "actualPositions": {
-        "lees": 388,
+        "lees": 386,
         "short": 93,
-        "social-studies": 346,
-        "philosophy": 172
+        "social-studies": 336,
+        "philosophy": 167
       }
     },
     "01m6jzfg5wdcs3hvzsat1trtgn": {
@@ -12790,7 +12800,7 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 237,
         "scrum": 54,
-        "social-studies": 319
+        "social-studies": 313
       }
     },
     "01m6h5r2r0pyyht8p7vhbfs63y": {
@@ -12890,7 +12900,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "philosophy": 130
       },
       "actualPositions": {
-        "lees": 368,
+        "lees": 367,
         "short": 80,
         "philosophy": 130
       }
@@ -13397,9 +13407,9 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "lees": 285,
-        "scrum": 132,
+        "scrum": 129,
         "software-development": 83,
-        "social-studies": 315
+        "social-studies": 309
       }
     },
     "01m6dahydg800t0wj21evmkja5": {
@@ -13905,9 +13915,9 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 315
       },
       "actualPositions": {
-        "lees": 367,
+        "lees": 366,
         "short": 79,
-        "social-studies": 323
+        "social-studies": 316
       }
     },
     "01m6b0768zn0gg3ewwdm1x4pgz": {
@@ -14114,7 +14124,7 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 284,
         "short": 45,
-        "social-studies": 234
+        "social-studies": 229
       }
     },
     "01m6b01z1h24ztwc841c49a588": {
@@ -14336,10 +14346,10 @@ window.TOP_ARTICLE_PRIORITY = {
         "philosophy": 135
       },
       "actualPositions": {
-        "lees": 385,
+        "lees": 383,
         "short": 91,
         "social-studies": 127,
-        "philosophy": 137
+        "philosophy": 135
       }
     },
     "01m6b01a21mm1nznhemztgssdb": {
@@ -14457,7 +14467,7 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 236,
         "software-development": 94,
-        "social-studies": 247
+        "social-studies": 242
       }
     },
     "01m6b0153cmr7tccy5vqtdm1g8": {
@@ -14725,7 +14735,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "pdf": 29,
-        "luchtig": 120
+        "luchtig": 119
       }
     },
     "01m69v8cxnpz8y0mttx6thjap3": {
@@ -15349,7 +15359,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "pdf": 19,
-        "luchtig": 111
+        "luchtig": 110
       }
     },
     "01m69v7tdmgx6k6dzq5qswy02a": {
@@ -15973,7 +15983,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "pdf": 18,
-        "luchtig": 110
+        "luchtig": 109
       }
     },
     "01m69v7fa3bnb4as9m9akvkfhd": {
@@ -16037,7 +16047,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "pdf": 27,
-        "luchtig": 119
+        "luchtig": 118
       }
     },
     "01m69v7e4mbfb863nzkyrswzv6": {
@@ -16269,7 +16279,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "pdf": 26,
-        "luchtig": 118
+        "luchtig": 117
       }
     },
     "01m69v7ak3bdnf899tjanzne7w": {
@@ -16389,7 +16399,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "pdf": 25,
-        "luchtig": 117
+        "luchtig": 116
       }
     },
     "01m69v78whcavht4heemvs4e0a": {
@@ -16453,7 +16463,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "pdf": 17,
-        "luchtig": 109
+        "luchtig": 108
       }
     },
     "01m69v77zfde4m3kghbqz2623n": {
@@ -16517,7 +16527,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "pdf": 24,
-        "luchtig": 116
+        "luchtig": 115
       }
     },
     "01m69v76ywwvnb9wxbbr9tt32b": {
@@ -17258,7 +17268,7 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 270,
         "software-development": 59,
-        "philosophy": 170
+        "philosophy": 165
       }
     },
     "01m68bad6b7r2vc5ms3a3hxbgv": {
@@ -17847,7 +17857,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "philosophy": 129
       },
       "actualPositions": {
-        "lees": 366,
+        "lees": 365,
         "luchtig": 93,
         "philosophy": 129
       }
@@ -17974,7 +17984,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "lees": 209,
-        "social-studies": 233,
+        "social-studies": 228,
         "philosophy": 100
       }
     },
@@ -18312,9 +18322,9 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 244
       },
       "actualPositions": {
-        "lees": 347,
+        "lees": 346,
         "luchtig": 98,
-        "social-studies": 250
+        "social-studies": 245
       }
     },
     "01m639w33trd4f76bf834pm1w1": {
@@ -18441,8 +18451,8 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 312,
         "short": 68,
-        "scrum": 129,
-        "social-studies": 329
+        "scrum": 126,
+        "social-studies": 320
       }
     },
     "01m639vxnmqfn2c6q5bbgxkh4s": {
@@ -18574,8 +18584,8 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 272,
         "short": 47,
-        "scrum": 121,
-        "social-studies": 279
+        "scrum": 118,
+        "social-studies": 273
       }
     },
     "01m639vs09x47sefys7t5fbfcv": {
@@ -18713,8 +18723,8 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 273,
         "scrum": 100,
-        "social-studies": 324,
-        "philosophy": 135
+        "social-studies": 317,
+        "philosophy": 133
       }
     },
     "01m639vkv58dmakfm7pnyedren": {
@@ -18969,8 +18979,8 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 271,
         "short": 46,
-        "scrum": 120,
-        "social-studies": 316
+        "scrum": 117,
+        "social-studies": 310
       }
     },
     "01m639v5g3xq4edx3xvzez0xre": {
@@ -19091,9 +19101,9 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 197
       },
       "actualPositions": {
-        "lees": 413,
+        "lees": 411,
         "scrum": 99,
-        "social-studies": 199
+        "social-studies": 197
       }
     },
     "01m630n1qbyvwk2m7e32eefkbv": {
@@ -19543,7 +19553,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "adhd": 48
       },
       "actualPositions": {
-        "lees": 387,
+        "lees": 385,
         "short": 101,
         "adhd": 48
       }
@@ -19652,7 +19662,7 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 154,
         "short": 16,
-        "social-studies": 198
+        "social-studies": 196
       }
     },
     "01m60ynpvc0gfx60p3ake0bh6x": {
@@ -20323,7 +20333,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 149
       },
       "actualPositions": {
-        "lees": 392,
+        "lees": 390,
         "short": 100,
         "scrum": 77,
         "software-development": 43,
@@ -20442,9 +20452,9 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 195
       },
       "actualPositions": {
-        "lees": 412,
+        "lees": 410,
         "scrum": 98,
-        "social-studies": 197
+        "social-studies": 195
       }
     },
     "01m5x19xt9b6pmpc0xkdddpdc5": {
@@ -20573,7 +20583,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 148
       },
       "actualPositions": {
-        "lees": 391,
+        "lees": 389,
         "short": 99,
         "scrum": 76,
         "social-studies": 148
@@ -20696,9 +20706,9 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 194
       },
       "actualPositions": {
-        "lees": 411,
+        "lees": 409,
         "scrum": 97,
-        "social-studies": 196
+        "social-studies": 194
       }
     },
     "01m5x19cy657m5z6qws0vfnzg7": {
@@ -20833,10 +20843,10 @@ window.TOP_ARTICLE_PRIORITY = {
         "philosophy": 154
       },
       "actualPositions": {
-        "lees": 410,
+        "lees": 408,
         "scrum": 96,
-        "social-studies": 195,
-        "philosophy": 157
+        "social-studies": 193,
+        "philosophy": 155
       }
     },
     "01m5x18xywtkw0vxpsbqnytpxv": {
@@ -20986,11 +20996,11 @@ window.TOP_ARTICLE_PRIORITY = {
         "philosophy": 153
       },
       "actualPositions": {
-        "lees": 409,
+        "lees": 407,
         "scrum": 95,
         "software-development": 58,
-        "social-studies": 194,
-        "philosophy": 156
+        "social-studies": 192,
+        "philosophy": 154
       }
     },
     "01m5x18xf6b014g6vex7kzgmkq": {
@@ -21125,10 +21135,10 @@ window.TOP_ARTICLE_PRIORITY = {
         "philosophy": 152
       },
       "actualPositions": {
-        "lees": 408,
+        "lees": 406,
         "scrum": 94,
-        "social-studies": 193,
-        "philosophy": 155
+        "social-studies": 191,
+        "philosophy": 153
       }
     },
     "01m5vybq0ht9t33pyk9gcmz48d": {
@@ -21213,7 +21223,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "software-development": 105
       },
       "actualPositions": {
-        "lees": 339,
+        "lees": 338,
         "short": 78,
         "software-development": 105
       }
@@ -21360,11 +21370,11 @@ window.TOP_ARTICLE_PRIORITY = {
         "philosophy": 165
       },
       "actualPositions": {
-        "lees": 376,
+        "lees": 374,
         "short": 92,
-        "scrum": 139,
-        "social-studies": 334,
-        "philosophy": 171
+        "scrum": 136,
+        "social-studies": 325,
+        "philosophy": 166
       }
     },
     "01m5vafph5qpkpeb8xgs237qsa": {
@@ -21441,7 +21451,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "pdf": 8,
-        "social-studies": 336
+        "social-studies": 327
       }
     },
     "01m5vaf82j22pw6m0y7kbadyxb": {
@@ -21876,7 +21886,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "lees": 153,
         "short": 22,
         "software-development": 29,
-        "social-studies": 192,
+        "social-studies": 190,
         "philosophy": 114
       }
     },
@@ -22188,7 +22198,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "lees": 293,
-        "social-studies": 257
+        "social-studies": 252
       }
     },
     "01m5pvkcdex7j8ycvxnyg3zsrd": {
@@ -22288,7 +22298,7 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 246,
         "luchtig": 53,
-        "philosophy": 143
+        "philosophy": 141
       }
     },
     "01m5pjg0w7090h1rpxgn62420x": {
@@ -22643,7 +22653,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "philosophy": 120
       },
       "actualPositions": {
-        "lees": 357,
+        "lees": 356,
         "luchtig": 91,
         "philosophy": 120
       }
@@ -22897,7 +22907,7 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 198,
         "short": 43,
-        "social-studies": 256,
+        "social-studies": 251,
         "philosophy": 80
       }
     },
@@ -22998,7 +23008,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "philosophy": 124
       },
       "actualPositions": {
-        "lees": 360,
+        "lees": 359,
         "short": 81,
         "philosophy": 124
       }
@@ -23111,7 +23121,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "philosophy": 116
       },
       "actualPositions": {
-        "lees": 322,
+        "lees": 321,
         "luchtig": 80,
         "philosophy": 116
       }
@@ -23304,7 +23314,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "lees": 262,
         "luchtig": 62,
         "software-development": 104,
-        "philosophy": 162
+        "philosophy": 159
       }
     },
     "01m5f3r12kh3x5fyhkkevzb97a": {
@@ -23407,10 +23417,10 @@ window.TOP_ARTICLE_PRIORITY = {
         "philosophy": 143
       },
       "actualPositions": {
-        "lees": 321,
+        "lees": 320,
         "luchtig": 90,
-        "social-studies": 293,
-        "philosophy": 145
+        "social-studies": 287,
+        "philosophy": 143
       }
     },
     "01m5f35w655mhf1t523ektfpc6": {
@@ -23526,7 +23536,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "short": 67,
         "luchtig": 76,
         "software-development": 100,
-        "philosophy": 174
+        "philosophy": 168
       }
     },
     "01m5f0n37p6t9shndn140t02ye": {
@@ -23631,10 +23641,10 @@ window.TOP_ARTICLE_PRIORITY = {
         "philosophy": 162
       },
       "actualPositions": {
-        "lees": 390,
+        "lees": 388,
         "short": 98,
-        "social-studies": 322,
-        "philosophy": 166
+        "social-studies": 315,
+        "philosophy": 163
       }
     },
     "01m5d012s33q4wxrzeyj7y5phy": {
@@ -23754,7 +23764,7 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 219,
         "luchtig": 52,
-        "social-studies": 191,
+        "social-studies": 189,
         "philosophy": 113
       }
     },
@@ -23897,9 +23907,9 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 192,
         "short": 35,
-        "scrum": 144,
-        "social-studies": 314,
-        "philosophy": 142
+        "scrum": 141,
+        "social-studies": 308,
+        "philosophy": 140
       }
     },
     "01m5a9ptck05yjm72kwx5j1e7t": {
@@ -24021,7 +24031,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "lees": 292,
         "short": 58,
         "luchtig": 61,
-        "social-studies": 292
+        "social-studies": 286
       }
     },
     "01m57q748ckep9x7ma8d1fqjsk": {
@@ -24369,10 +24379,10 @@ window.TOP_ARTICLE_PRIORITY = {
         "philosophy": 171
       },
       "actualPositions": {
-        "lees": 320,
+        "lees": 319,
         "short": 77,
-        "social-studies": 318,
-        "philosophy": 180
+        "social-studies": 312,
+        "philosophy": 172
       }
     },
     "01m56pcg1mnefzyy8geb24p9bg": {
@@ -24505,8 +24515,8 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "video": 5,
         "scrum": 75,
-        "social-studies": 291,
-        "philosophy": 144
+        "social-studies": 285,
+        "philosophy": 142
       }
     },
     "01m56pa85xwwv9nzyqz2kf4pkv": {
@@ -24608,7 +24618,7 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 152,
         "short": 31,
-        "social-studies": 190
+        "social-studies": 188
       }
     },
     "01m56p9757qs78686smx9cvxrp": {
@@ -24995,7 +25005,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "software-development": 103
       },
       "actualPositions": {
-        "lees": 356,
+        "lees": 355,
         "short": 76,
         "software-development": 103
       }
@@ -25110,7 +25120,7 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 216,
         "software-development": 57,
-        "social-studies": 273
+        "social-studies": 267
       }
     },
     "01m51ejm0qgx622x0rx7jbbbjf": {
@@ -25257,9 +25267,9 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 185,
         "short": 33,
-        "scrum": 142,
+        "scrum": 139,
         "software-development": 42,
-        "social-studies": 290
+        "social-studies": 284
       }
     },
     "01m50n6gx619wydjfjq1wbc4ke": {
@@ -26303,10 +26313,10 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 332
       },
       "actualPositions": {
-        "lees": 386,
+        "lees": 384,
         "short": 97,
         "luchtig": 105,
-        "social-studies": 342
+        "social-studies": 333
       }
     },
     "01m4zdf56rnw5djf4a7sm0x5ex": {
@@ -26434,7 +26444,7 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 287,
         "short": 57,
-        "philosophy": 134
+        "philosophy": 132
       }
     },
     "01m4z5q54rtrdm9myd5phvam7t": {
@@ -26598,7 +26608,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "video": 30,
-        "luchtig": 112
+        "luchtig": 111
       }
     },
     "01m4yx5npjwtgz3dq2xbg55xcw": {
@@ -26720,8 +26730,8 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "video": 19,
-        "scrum": 131,
-        "social-studies": 333
+        "scrum": 128,
+        "social-studies": 324
       }
     },
     "01m4yvw2405j0m7sdqs200ng1s": {
@@ -26971,8 +26981,8 @@ window.TOP_ARTICLE_PRIORITY = {
         "adhd": 44
       },
       "actualPositions": {
-        "lees": 362,
-        "social-studies": 321,
+        "lees": 361,
+        "social-studies": 314,
         "adhd": 44
       }
     },
@@ -27104,10 +27114,10 @@ window.TOP_ARTICLE_PRIORITY = {
         "philosophy": 139
       },
       "actualPositions": {
-        "lees": 346,
+        "lees": 345,
         "luchtig": 86,
-        "social-studies": 278,
-        "philosophy": 141
+        "social-studies": 272,
+        "philosophy": 139
       }
     },
     "01m4x6088bqcrhfh2jyjg4amt0": {
@@ -27438,7 +27448,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "lees": 147,
         "scrum": 48,
         "software-development": 17,
-        "social-studies": 232
+        "social-studies": 227
       }
     },
     "01m4sk7xbev0csngrkw7ezxfh0": {
@@ -27762,7 +27772,7 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 255,
         "software-development": 99,
-        "philosophy": 151
+        "philosophy": 149
       }
     },
     "01m4p9vrm6q6hzcbh8mgm9m7qs": {
@@ -27921,8 +27931,8 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "video": 33,
-        "luchtig": 113,
-        "social-studies": 332
+        "luchtig": 112,
+        "social-studies": 323
       }
     },
     "01m4ny01vqj9zf6y2qc6s2v79r": {
@@ -28053,8 +28063,8 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 302,
         "short": 74,
-        "scrum": 138,
-        "social-studies": 277
+        "scrum": 135,
+        "social-studies": 271
       }
     },
     "01m4naee920e4qrgqze303jwap": {
@@ -28201,7 +28211,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "lees": 299,
         "scrum": 90,
         "software-development": 95,
-        "social-studies": 294
+        "social-studies": 288
       }
     },
     "01m4nabx3t8bxk1n54pqnv3daz": {
@@ -28326,10 +28336,10 @@ window.TOP_ARTICLE_PRIORITY = {
         "philosophy": 161
       },
       "actualPositions": {
-        "lees": 365,
+        "lees": 364,
         "short": 90,
-        "social-studies": 302,
-        "philosophy": 165
+        "social-studies": 296,
+        "philosophy": 162
       }
     },
     "01m4mxqnhzkjb13x7bdxszs4pa": {
@@ -28824,7 +28834,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "lees": 235,
         "scrum": 74,
         "software-development": 41,
-        "social-studies": 289
+        "social-studies": 283
       }
     },
     "01m4mtzabe83c0yjy7rxnwha7b": {
@@ -28919,7 +28929,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "lees": 178,
         "short": 23,
         "luchtig": 35,
-        "social-studies": 255
+        "social-studies": 250
       }
     },
     "01m4krhezn8xrsbp9evcf5y6k3": {
@@ -29226,10 +29236,10 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 331
       },
       "actualPositions": {
-        "lees": 364,
+        "lees": 363,
         "short": 89,
         "software-development": 107,
-        "social-studies": 341
+        "social-studies": 332
       }
     },
     "01m4eejey2wmj0pzc97bfk8j0b": {
@@ -31042,7 +31052,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "video": 37,
-        "luchtig": 126
+        "luchtig": 122
       }
     },
     "01m3v78rp47de54c59j26vxrnn": {
@@ -31162,10 +31172,10 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 302
       },
       "actualPositions": {
-        "lees": 384,
+        "lees": 382,
         "short": 96,
-        "scrum": 136,
-        "social-studies": 309
+        "scrum": 133,
+        "social-studies": 303
       }
     },
     "01m3v78ns6nxcvnznp14pxqxw7": {
@@ -31438,7 +31448,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "lees": 176,
         "scrum": 59,
         "software-development": 49,
-        "social-studies": 254
+        "social-studies": 249
       }
     },
     "01m3tst948q776hmwh8rct7gp3": {
@@ -31645,9 +31655,9 @@ window.TOP_ARTICLE_PRIORITY = {
         "philosophy": 109
       },
       "actualPositions": {
-        "lees": 371,
+        "lees": 370,
         "luchtig": 96,
-        "social-studies": 259,
+        "social-studies": 254,
         "philosophy": 109
       }
     },
@@ -31991,7 +32001,7 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 282,
         "luchtig": 55,
-        "social-studies": 231
+        "social-studies": 226
       }
     },
     "01m3ks4gkwdvbpmnvzf5h5p3ww": {
@@ -32131,11 +32141,11 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 318
       },
       "actualPositions": {
-        "lees": 383,
+        "lees": 381,
         "short": 95,
         "luchtig": 104,
-        "scrum": 135,
-        "social-studies": 328
+        "scrum": 132,
+        "social-studies": 319
       }
     },
     "01m3kq1j9rwm5dcer9vhmvbncx": {
@@ -32252,8 +32262,8 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "pdf": 11,
-        "scrum": 134,
-        "social-studies": 340
+        "scrum": 131,
+        "social-studies": 331
       }
     },
     "01m3kkcj89h3jbvvghxdtyf1jc": {
@@ -32449,10 +32459,10 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 294
       },
       "actualPositions": {
-        "lees": 363,
+        "lees": 362,
         "short": 88,
         "software-development": 106,
-        "social-studies": 301
+        "social-studies": 295
       }
     },
     "01m3hr7cf5azvex6ja40dky9n4": {
@@ -32528,7 +32538,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "front-end-development": 6
       },
       "actualPositions": {
-        "lees": 345,
+        "lees": 344,
         "front-end-development": 6
       }
     },
@@ -32798,7 +32808,7 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 252,
         "software-development": 22,
-        "social-studies": 253,
+        "social-studies": 248,
         "philosophy": 126
       }
     },
@@ -33035,7 +33045,7 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "video": 9,
         "scrum": 93,
-        "social-studies": 272
+        "social-studies": 266
       }
     },
     "01m3gr6gfvpw8z714qvbjnrf43": {
@@ -33258,7 +33268,7 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 234,
         "software-development": 40,
-        "social-studies": 288
+        "social-studies": 282
       }
     },
     "01m3fe92ymyskn9x20za5fda1b": {
@@ -33528,7 +33538,7 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 208,
         "scrum": 67,
-        "social-studies": 230
+        "social-studies": 225
       }
     },
     "01m3fb9vd5qc5gaw8dzcre20m6": {
@@ -33690,7 +33700,7 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 306,
         "luchtig": 74,
-        "social-studies": 300
+        "social-studies": 294
       }
     },
     "01m3dtcqa58z1qk7eks8ejrvxt": {
@@ -33782,7 +33792,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "pdf": 23,
-        "philosophy": 176
+        "philosophy": 169
       }
     },
     "01m3dtbcfzynemz3jy47ymq61h": {
@@ -33887,7 +33897,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "video": 22,
-        "philosophy": 164
+        "philosophy": 161
       }
     },
     "01m3dtarte45rdkdm6vgwmdf92": {
@@ -34036,7 +34046,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "short": 29,
         "scrum": 63,
         "software-development": 27,
-        "social-studies": 307
+        "social-studies": 301
       }
     },
     "01m3dtap1scx5019b5hgytbygy": {
@@ -34180,7 +34190,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "short": 28,
         "scrum": 62,
         "software-development": 26,
-        "social-studies": 271
+        "social-studies": 265
       }
     },
     "01m3dtajmfqyrzqccbxx6gb63p": {
@@ -34581,7 +34591,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "lees": 233,
         "scrum": 73,
         "software-development": 39,
-        "social-studies": 287
+        "social-studies": 281
       }
     },
     "01m3d23y59bjbbg4m0fmbrv68n": {
@@ -34720,7 +34730,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "lees": 232,
         "scrum": 72,
         "software-development": 38,
-        "social-studies": 317
+        "social-studies": 311
       }
     },
     "01m3d23wkezka5t8rkdmaes1kd": {
@@ -34869,7 +34879,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "short": 27,
         "scrum": 61,
         "software-development": 25,
-        "social-studies": 306
+        "social-studies": 300
       }
     },
     "01m3d23vwm7j1b5pgvhjmqaedm": {
@@ -34946,7 +34956,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "pdf": 16,
-        "social-studies": 296
+        "social-studies": 290
       }
     },
     "01m3d23rpk52c2w0wbveaf1ywq": {
@@ -35167,9 +35177,9 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 269
       },
       "actualPositions": {
-        "lees": 344,
+        "lees": 343,
         "luchtig": 85,
-        "social-studies": 276
+        "social-studies": 270
       }
     },
     "01m3cb40jc9x524gherhdhpg3w": {
@@ -36360,8 +36370,8 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "video": 18,
-        "scrum": 137,
-        "social-studies": 345
+        "scrum": 134,
+        "social-studies": 335
       }
     },
     "01m3c9fqw050mxx7dsfhet3t6b": {
@@ -37009,7 +37019,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "video": 12,
-        "social-studies": 286,
+        "social-studies": 280,
         "adhd": 31
       }
     },
@@ -37138,7 +37148,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "lees": 231,
         "short": 39,
         "software-development": 37,
-        "social-studies": 246
+        "social-studies": 241
       }
     },
     "01m3994zp56c3bka9grq2k98tp": {
@@ -37545,12 +37555,12 @@ window.TOP_ARTICLE_PRIORITY = {
         "philosophy": 169
       },
       "actualPositions": {
-        "lees": 343,
+        "lees": 342,
         "short": 73,
-        "scrum": 143,
+        "scrum": 140,
         "software-development": 109,
-        "social-studies": 331,
-        "philosophy": 177
+        "social-studies": 322,
+        "philosophy": 170
       }
     },
     "01m38wkhc074q82fv1g1vzd2d4": {
@@ -37663,7 +37673,7 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 269,
         "luchtig": 51,
-        "social-studies": 189
+        "social-studies": 187
       }
     },
     "01m37agy1w7er7trr8w91gpwwb": {
@@ -38023,8 +38033,8 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 305,
         "short": 65,
-        "scrum": 127,
-        "social-studies": 299
+        "scrum": 124,
+        "social-studies": 293
       }
     },
     "01m34k3sy8z3axkjz3rsy0t06a": {
@@ -38124,7 +38134,7 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "video": 21,
         "luchtig": 101,
-        "social-studies": 270
+        "social-studies": 264
       }
     },
     "01m342p2njkgrn1qpn8acvxf52": {
@@ -38772,10 +38782,10 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 262
       },
       "actualPositions": {
-        "lees": 326,
+        "lees": 325,
         "luchtig": 78,
         "front-end-development": 19,
-        "social-studies": 269
+        "social-studies": 263
       }
     },
     "01m31krew5wqhvvfn07r816aq7": {
@@ -39026,10 +39036,10 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 306
       },
       "actualPositions": {
-        "lees": 342,
+        "lees": 341,
         "luchtig": 84,
-        "scrum": 147,
-        "social-studies": 313
+        "scrum": 144,
+        "social-studies": 307
       }
     },
     "01m2yyxf6wvce5ek4b7rgq0knv": {
@@ -39516,7 +39526,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "lees": 59,
-        "scrum": 125,
+        "scrum": 122,
         "social-studies": 55
       }
     },
@@ -39806,9 +39816,9 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 230,
         "short": 38,
-        "scrum": 145,
+        "scrum": 142,
         "software-development": 36,
-        "social-studies": 335
+        "social-studies": 326
       }
     },
     "01m2w4wa0sspde6x1j82q8jhrd": {
@@ -40053,7 +40063,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "lees": 100,
-        "scrum": 124,
+        "scrum": 121,
         "social-studies": 54
       }
     },
@@ -40272,7 +40282,7 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 290,
         "luchtig": 59,
-        "social-studies": 245
+        "social-studies": 240
       }
     },
     "01m2sj3crywpy57w2k9nd8x35d": {
@@ -40648,7 +40658,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "lees": 58,
-        "scrum": 123,
+        "scrum": 120,
         "social-studies": 31
       }
     },
@@ -40782,8 +40792,8 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 268,
         "software-development": 56,
-        "social-studies": 268,
-        "philosophy": 169
+        "social-studies": 262,
+        "philosophy": 164
       }
     },
     "01m2nwzbeakn8gefz8s64p7gte": {
@@ -41082,7 +41092,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "lees": 127,
         "scrum": 60,
         "software-development": 13,
-        "social-studies": 188
+        "social-studies": 186
       }
     },
     "01m2msap2g98nwk78n4yxf36tf": {
@@ -41219,7 +41229,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "lees": 157,
-        "scrum": 122,
+        "scrum": 119,
         "software-development": 21,
         "social-studies": 94
       }
@@ -41751,7 +41761,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "pdf": 32,
-        "philosophy": 188
+        "philosophy": 177
       }
     },
     "01m2k7b9je6j7mz7cy45cfpkcc": {
@@ -41889,8 +41899,8 @@ window.TOP_ARTICLE_PRIORITY = {
         "front-end-development": 22
       },
       "actualPositions": {
-        "lees": 466,
-        "luchtig": 124,
+        "lees": 444,
+        "luchtig": 120,
         "front-end-development": 22
       }
     },
@@ -42297,8 +42307,8 @@ window.TOP_ARTICLE_PRIORITY = {
         "front-end-development": 23
       },
       "actualPositions": {
-        "lees": 465,
-        "short": 123,
+        "lees": 443,
+        "short": 117,
         "front-end-development": 23
       }
     },
@@ -42384,8 +42394,8 @@ window.TOP_ARTICLE_PRIORITY = {
         "front-end-development": 21
       },
       "actualPositions": {
-        "lees": 459,
-        "short": 122,
+        "lees": 440,
+        "short": 116,
         "front-end-development": 21
       }
     },
@@ -42463,7 +42473,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "pdf": 21,
-        "philosophy": 179
+        "philosophy": 171
       }
     },
     "01m2jdambdhe703e1ecfvdkb9q": {
@@ -42540,7 +42550,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "pdf": 31,
-        "philosophy": 187
+        "philosophy": 176
       }
     },
     "01m2jd6aqkd7b84hw7sbwcdfvr": {
@@ -42708,7 +42718,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "video": 34,
-        "philosophy": 186
+        "philosophy": 175
       }
     },
     "01m2jbf3n6p58de83t7hsz1t95": {
@@ -42848,11 +42858,11 @@ window.TOP_ARTICLE_PRIORITY = {
         "philosophy": 134
       },
       "actualPositions": {
-        "lees": 382,
+        "lees": 380,
         "short": 94,
         "luchtig": 103,
-        "social-studies": 308,
-        "philosophy": 136
+        "social-studies": 302,
+        "philosophy": 134
       }
     },
     "01m2j0075w5khvczd7ryxe70z6": {
@@ -43204,7 +43214,7 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 174,
         "short": 36,
-        "social-studies": 237,
+        "social-studies": 232,
         "adhd": 27
       }
     },
@@ -43446,9 +43456,9 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 260
       },
       "actualPositions": {
-        "lees": 349,
+        "lees": 348,
         "luchtig": 100,
-        "social-studies": 267
+        "social-studies": 261
       }
     },
     "01m2gbthqrjaxjh99tqkckbc8f": {
@@ -43581,7 +43591,7 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 245,
         "luchtig": 48,
-        "social-studies": 295,
+        "social-studies": 289,
         "adhd": 24
       }
     },
@@ -43673,7 +43683,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "adhd": 47
       },
       "actualPositions": {
-        "lees": 407,
+        "lees": 405,
         "adhd": 47
       }
     },
@@ -44378,7 +44388,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "video": 13,
-        "social-studies": 266
+        "social-studies": 260
       }
     },
     "01m2a8v1prarfgvmkgwy4ercs4": {
@@ -44644,7 +44654,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "lees": 274,
-        "social-studies": 225,
+        "social-studies": 220,
         "philosophy": 95
       }
     },
@@ -44826,10 +44836,10 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 305
       },
       "actualPositions": {
-        "lees": 341,
+        "lees": 340,
         "short": 72,
-        "scrum": 130,
-        "social-studies": 312
+        "scrum": 127,
+        "social-studies": 306
       }
     },
     "01m207r5gtkhknjq6ezh237a4s": {
@@ -44975,7 +44985,7 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 203,
         "luchtig": 47,
-        "social-studies": 261,
+        "social-studies": 255,
         "philosophy": 110
       }
     },
@@ -45458,7 +45468,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "lees": 164,
         "short": 32,
         "software-development": 33,
-        "philosophy": 138
+        "philosophy": 136
       }
     },
     "01m1v3gmjamae3pe9yj4zdykh4": {
@@ -46004,7 +46014,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "front-end-development": 20
       },
       "actualPositions": {
-        "lees": 453,
+        "lees": 439,
         "software-development": 124,
         "front-end-development": 20
       }
@@ -46102,7 +46112,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "front-end-development": 16
       },
       "actualPositions": {
-        "lees": 448,
+        "lees": 437,
         "software-development": 123,
         "front-end-development": 16
       }
@@ -46227,7 +46237,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "lees": 187,
         "short": 26,
         "software-development": 55,
-        "social-studies": 305
+        "social-studies": 299
       }
     },
     "01m1q39c2bg52c45zpapazahcw": {
@@ -46323,7 +46333,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "front-end-development": 11
       },
       "actualPositions": {
-        "lees": 361,
+        "lees": 360,
         "software-development": 118,
         "front-end-development": 11
       }
@@ -46421,7 +46431,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "front-end-development": 10
       },
       "actualPositions": {
-        "lees": 355,
+        "lees": 354,
         "software-development": 116,
         "front-end-development": 10
       }
@@ -46528,8 +46538,8 @@ window.TOP_ARTICLE_PRIORITY = {
         "front-end-development": 18
       },
       "actualPositions": {
-        "lees": 445,
-        "short": 118,
+        "lees": 436,
+        "short": 115,
         "software-development": 122,
         "front-end-development": 18
       }
@@ -46644,7 +46654,7 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 226,
         "software-development": 90,
-        "social-studies": 285
+        "social-studies": 279
       }
     },
     "01m1ptghcfvreqe0a796mr3f0z": {
@@ -46740,7 +46750,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "front-end-development": 9
       },
       "actualPositions": {
-        "lees": 354,
+        "lees": 353,
         "software-development": 115,
         "front-end-development": 9
       }
@@ -47009,7 +47019,7 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 281,
         "software-development": 79,
-        "philosophy": 140
+        "philosophy": 138
       }
     },
     "01m1pkcmdmv93epp6nrb29me5b": {
@@ -47203,7 +47213,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "front-end-development": 8
       },
       "actualPositions": {
-        "lees": 353,
+        "lees": 352,
         "software-development": 114,
         "front-end-development": 8
       }
@@ -47513,7 +47523,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "lees": 186,
         "short": 25,
         "software-development": 24,
-        "social-studies": 304
+        "social-studies": 298
       }
     },
     "01m1pc6gr3vhv7xva2751hmj1n": {
@@ -47686,7 +47696,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "front-end-development": 17
       },
       "actualPositions": {
-        "lees": 441,
+        "lees": 435,
         "software-development": 121,
         "front-end-development": 17
       }
@@ -47784,7 +47794,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "front-end-development": 7
       },
       "actualPositions": {
-        "lees": 352,
+        "lees": 351,
         "software-development": 113,
         "front-end-development": 7
       }
@@ -48007,7 +48017,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "lees": 304,
         "short": 64,
         "software-development": 97,
-        "social-studies": 339
+        "social-studies": 330
       }
     },
     "01m1p7414hg20qvstgwygjwdhv": {
@@ -48103,7 +48113,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "front-end-development": 15
       },
       "actualPositions": {
-        "lees": 389,
+        "lees": 387,
         "software-development": 112,
         "front-end-development": 15
       }
@@ -48242,9 +48252,9 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "lees": 258,
-        "scrum": 141,
+        "scrum": 138,
         "software-development": 85,
-        "social-studies": 244
+        "social-studies": 239
       }
     },
     "01m1p7327vfsy0dqn6zk81hgja": {
@@ -48340,7 +48350,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "front-end-development": 14
       },
       "actualPositions": {
-        "lees": 374,
+        "lees": 372,
         "software-development": 119,
         "front-end-development": 14
       }
@@ -48643,10 +48653,10 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 265,
         "short": 44,
-        "scrum": 128,
+        "scrum": 125,
         "software-development": 52,
-        "social-studies": 265,
-        "philosophy": 154
+        "social-studies": 259,
+        "philosophy": 152
       }
     },
     "01m1kscgrbsgy40tyeqfk38mb2": {
@@ -48908,7 +48918,7 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 223,
         "scrum": 71,
-        "social-studies": 284
+        "social-studies": 278
       }
     },
     "01m1ksc86m5k1hmr9avtmtw1eb": {
@@ -49031,7 +49041,7 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 222,
         "scrum": 70,
-        "social-studies": 243
+        "social-studies": 238
       }
     },
     "01m1kppkgrbrrg09crtnnhtnr2": {
@@ -49149,7 +49159,7 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 221,
         "scrum": 69,
-        "social-studies": 283
+        "social-studies": 277
       }
     },
     "01m1kpjvpkpjy10c0zp09d0hty": {
@@ -49367,7 +49377,7 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 220,
         "scrum": 68,
-        "social-studies": 242
+        "social-studies": 237
       }
     },
     "01m1k4njhg2tq0hr2s2c7q8mc2": {
@@ -49655,9 +49665,9 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "lees": 121,
-        "scrum": 133,
+        "scrum": 130,
         "software-development": 20,
-        "social-studies": 241,
+        "social-studies": 236,
         "philosophy": 119
       }
     },
@@ -50081,7 +50091,7 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 264,
         "luchtig": 68,
-        "social-studies": 249
+        "social-studies": 244
       }
     },
     "01m17hcyt40k1nn13p6cp7eyr9": {
@@ -50566,7 +50576,7 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 144,
         "scrum": 46,
-        "social-studies": 229
+        "social-studies": 224
       }
     },
     "01m110gbsyqc7vv1ejwtptm5rf": {
@@ -50791,8 +50801,8 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "video": 32,
-        "luchtig": 114,
-        "social-studies": 349
+        "luchtig": 113,
+        "social-studies": 339
       }
     },
     "01m0zs70wqrf8nvkmrwzg9843y": {
@@ -50890,7 +50900,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "adhd": 46
       },
       "actualPositions": {
-        "lees": 319,
+        "lees": 318,
         "luchtig": 77,
         "adhd": 46
       }
@@ -51131,7 +51141,7 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 239,
         "short": 48,
-        "scrum": 119,
+        "scrum": 116,
         "social-studies": 129
       }
     },
@@ -51375,8 +51385,8 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 303,
         "luchtig": 73,
-        "scrum": 126,
-        "social-studies": 298
+        "scrum": 123,
+        "social-studies": 292
       }
     },
     "01m0pngvw1pq8s12ss8bgyz5hj": {
@@ -51488,8 +51498,8 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "pdf": 10,
-        "scrum": 146,
-        "social-studies": 338
+        "scrum": 143,
+        "social-studies": 329
       }
     },
     "01m0phz82jsqawszgfebvkggxm": {
@@ -51825,7 +51835,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "video": 8,
-        "social-studies": 264
+        "social-studies": 258
       }
     },
     "01m0kzws6tp6edn1k4t1dmr1rq": {
@@ -51930,7 +51940,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "video": 3,
-        "social-studies": 187
+        "social-studies": 185
       }
     },
     "01m0kzwkwp6cjx5m2jn5stztex": {
@@ -52022,7 +52032,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "video": 11,
-        "social-studies": 282
+        "social-studies": 276
       }
     },
     "01m0kzvhp90e4w4ycfaqv26f31": {
@@ -52119,7 +52129,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "video": 14,
-        "social-studies": 297
+        "social-studies": 291
       }
     },
     "01m0kzvbj6t6crzagc9kw1n43f": {
@@ -52224,7 +52234,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "video": 7,
-        "social-studies": 252
+        "social-studies": 247
       }
     },
     "01m0kzv38gdmh51b4kzqg40mw9": {
@@ -52426,7 +52436,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "video": 17,
-        "social-studies": 311
+        "social-studies": 305
       }
     },
     "01m0kztgwcc1d43t3sdahzhg08": {
@@ -52536,7 +52546,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "video": 10,
-        "social-studies": 275
+        "social-studies": 269
       }
     },
     "01m0kztar8p0q02aet41a6xn7w": {
@@ -52646,7 +52656,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "video": 4,
-        "social-studies": 240
+        "social-studies": 235
       }
     },
     "01m0d9rt9b3a66m87wr62cjx7g": {
@@ -52876,7 +52886,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "lees": 202,
-        "social-studies": 185,
+        "social-studies": 183,
         "adhd": 33
       }
     },
@@ -52968,7 +52978,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "adhd": 49
       },
       "actualPositions": {
-        "lees": 381,
+        "lees": 379,
         "adhd": 49
       }
     },
@@ -53172,9 +53182,9 @@ window.TOP_ARTICLE_PRIORITY = {
         "philosophy": 159
       },
       "actualPositions": {
-        "lees": 325,
+        "lees": 324,
         "luchtig": 83,
-        "philosophy": 163
+        "philosophy": 160
       }
     },
     "01m059vqea4t02392f7364m2jr": {
@@ -53287,7 +53297,7 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 263,
         "luchtig": 67,
-        "social-studies": 248
+        "social-studies": 243
       }
     },
     "01m059vn29v5bjn4nbhe0efecg": {
@@ -53420,7 +53430,7 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 243,
         "luchtig": 54,
-        "social-studies": 228,
+        "social-studies": 223,
         "philosophy": 97
       }
     },
@@ -54160,7 +54170,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "lees": 201,
-        "social-studies": 184,
+        "social-studies": 182,
         "adhd": 14
       }
     },
@@ -54538,7 +54548,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "lees": 184,
-        "social-studies": 226,
+        "social-studies": 221,
         "adhd": 16
       }
     },
@@ -54896,10 +54906,10 @@ window.TOP_ARTICLE_PRIORITY = {
         "philosophy": 156
       },
       "actualPositions": {
-        "lees": 340,
+        "lees": 339,
         "luchtig": 82,
-        "social-studies": 274,
-        "philosophy": 159
+        "social-studies": 268,
+        "philosophy": 157
       }
     },
     "01kxy1qnae4npandc4x9mv4aw0": {
@@ -55139,10 +55149,10 @@ window.TOP_ARTICLE_PRIORITY = {
         "philosophy": 148
       },
       "actualPositions": {
-        "lees": 337,
+        "lees": 336,
         "short": 87,
         "luchtig": 89,
-        "philosophy": 150
+        "philosophy": 148
       }
     },
     "01kxrwf09cedgmcejrqnnjbdbn": {
@@ -57358,7 +57368,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "lees": 286,
-        "social-studies": 251,
+        "social-studies": 246,
         "adhd": 43
       }
     },
@@ -57471,7 +57481,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "lees": 194,
-        "social-studies": 236,
+        "social-studies": 231,
         "adhd": 39
       }
     },
@@ -58213,8 +58223,8 @@ window.TOP_ARTICLE_PRIORITY = {
         "adhd": 36
       },
       "actualPositions": {
-        "lees": 318,
-        "social-studies": 344,
+        "lees": 317,
+        "social-studies": 334,
         "adhd": 36
       }
     },
@@ -58537,7 +58547,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "lees": 183,
-        "social-studies": 310,
+        "social-studies": 304,
         "adhd": 15
       }
     },
@@ -60229,10 +60239,10 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 274
       },
       "actualPositions": {
-        "lees": 336,
+        "lees": 335,
         "luchtig": 88,
-        "scrum": 140,
-        "social-studies": 281
+        "scrum": 137,
+        "social-studies": 275
       }
     },
     "01kj5a1mnca55881qyj3jzm64b": {
@@ -60640,7 +60650,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "video": 29,
-        "social-studies": 347
+        "social-studies": 337
       }
     },
     "01kh225h5t6y7800yd56j6mrkk": {
@@ -60745,10 +60755,10 @@ window.TOP_ARTICLE_PRIORITY = {
         "philosophy": 157
       },
       "actualPositions": {
-        "lees": 317,
+        "lees": 316,
         "short": 75,
         "software-development": 111,
-        "philosophy": 161
+        "philosophy": 158
       }
     },
     "01kh1ypdtsb1f1nafttcy8qdmn": {
@@ -61912,7 +61922,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "video": 28,
-        "social-studies": 337
+        "social-studies": 328
       }
     },
     "01kd1canjswg2k0ey5cgtz3fa4": {
@@ -62797,8 +62807,8 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "video": 36,
-        "luchtig": 125,
-        "social-studies": 350
+        "luchtig": 121,
+        "social-studies": 340
       }
     },
     "01kbdvvwhgdyvavjfx3ey7ysak": {
@@ -62911,7 +62921,7 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 111,
         "software-development": 19,
-        "social-studies": 280
+        "social-studies": 274
       }
     },
     "01k9p5pa1athkkdm2j2nxfhf26": {
@@ -63854,7 +63864,7 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "lees": 166,
         "software-development": 23,
-        "social-studies": 263
+        "social-studies": 257
       }
     },
     "01k6c63we3f9ftg7xqkj272e01": {
@@ -63966,8 +63976,8 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "pdf": 14,
-        "social-studies": 330,
-        "philosophy": 139
+        "social-studies": 321,
+        "philosophy": 137
       }
     },
     "01k5r4d6q3vkqnk8tn09k2eqrd": {
@@ -64822,7 +64832,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "video": 31,
-        "social-studies": 348
+        "social-studies": 338
       }
     },
     "01k04hd67cscrapj1n35btr6tg": {
@@ -65546,7 +65556,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "philosophy": 121
       },
       "actualPositions": {
-        "lees": 338,
+        "lees": 337,
         "luchtig": 92,
         "philosophy": 121
       }
@@ -69138,10 +69148,10 @@ window.TOP_ARTICLE_PRIORITY = {
         "social-studies": 317
       },
       "actualPositions": {
-        "lees": 335,
+        "lees": 334,
         "short": 70,
         "luchtig": 79,
-        "social-studies": 327
+        "social-studies": 318
       }
     },
     "01hzhvw6ytx5jnvzs4ppx7zc38": {
