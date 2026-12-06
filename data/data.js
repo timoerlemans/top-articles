@@ -6,7 +6,7 @@ window.TOP_ARTICLES = {
     "complete": true,
     "profiles": {}
   },
-  "generatedAt": "2026-12-05T13:48:44.284Z",
+  "generatedAt": "2026-12-06T13:28:43.811Z",
   "families": [
     {
       "id": "algemeen",
@@ -61584,63 +61584,63 @@ window.TOP_ARTICLES = {
           "position": 13
         },
         {
-          "id": "01m1xy92em8n4jbgr4g35t97vt",
-          "title": "The Agile Coaching Growth Wheel",
-          "position": 14
-        },
-        {
           "id": "01m3c9fqw050mxx7dsfhet3t6b",
           "title": "TL; DR: Estimates Are Useful, Just Ditch the Numbers",
-          "position": 15
+          "position": 14
         },
         {
           "id": "01m3c9ghtxbpfsjny1mvs5epae",
           "title": "Four Kinds of Power, and How They Work in Organisations",
-          "position": 16
+          "position": 15
         },
         {
           "id": "01m3cb3ajq0dynkav0s12cn8p9",
           "title": "The 4 Stages of Psychological Safety by Timothy Clark",
-          "position": 17
+          "position": 16
         },
         {
           "id": "01m3cb3dw9r8bbxaervxrhm68q",
           "title": "The GROW Model and the powerful questions",
-          "position": 18
+          "position": 17
         },
         {
           "id": "01m3cb3m7rq080qjdpzyeyd7v4",
           "title": "Stages of team development: Tuckman’s 5 stages explained",
-          "position": 19
+          "position": 18
         },
         {
           "id": "01m3c9fnft0jarpf74b77mrne2",
           "title": "Self-Organization Eats Agile at Scale for Breakfast",
-          "position": 20
+          "position": 19
         },
         {
           "id": "01m3fe92ymyskn9x20za5fda1b",
           "title": "Code of Ethical Conduct for Agile Coaching",
-          "position": 21
+          "position": 20
         },
         {
           "id": "01m34102prbcxcpgdx41yrr863",
           "title": "The Power That Subtly Shapes What You Want (Before You Know What You Really, Really Want)",
-          "position": 22
+          "position": 21
         },
         {
           "id": "01m3cb3gpqmpsv8vqrtrmk8mfa",
           "title": "Building trust, active listening and constructive feedback: 3 core tools in coaching",
-          "position": 23
+          "position": 22
         },
         {
           "id": "01m2nwzbeakn8gefz8s64p7gte",
           "title": "Why Classic Brainstorming Fails Neurodivergent Brains (And Why It's Not You)",
-          "position": 24
+          "position": 23
         },
         {
           "id": "01m33svedqc2ndenjb8zzp9wqw",
           "title": "How the biblical King David and Machiavelli’s Prince can help us understand the dominant view of leaders as individualists",
+          "position": 24
+        },
+        {
+          "id": "01m398yc7c60mgn63hvrfreqw8",
+          "title": "Poetry Is Not a Luxury",
           "position": 25
         }
       ]
