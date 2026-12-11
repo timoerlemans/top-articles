@@ -6,7 +6,7 @@ window.TOP_ARTICLES = {
     "complete": true,
     "profiles": {}
   },
-  "generatedAt": "2026-12-10T19:49:11.819Z",
+  "generatedAt": "2026-12-11T21:19:11.270Z",
   "families": [
     {
       "id": "algemeen",
@@ -24504,6 +24504,35 @@ window.TOP_ARTICLES = {
             },
             {
               "position": 67,
+              "id": "01m9js599bkqk051kz6exgvcah",
+              "title": "PSM II Studiegids",
+              "author": "",
+              "siteName": "readwise-upload-epub",
+              "category": "epub",
+              "language": null,
+              "readingTime": "5 hrs 30 mins",
+              "readingMinutes": 330,
+              "wordCount": 87265,
+              "publishedDate": null,
+              "savedDate": "2026-12-11T14:47:19.103000+00:00",
+              "imageUrl": "",
+              "sourceUrl": "private://read/01m9js599bkqk051kz6exgvcah",
+              "readwiseUrl": "https://read.readwise.io/read/01m9js599bkqk051kz6exgvcah",
+              "summary": "Persoonlijke Nederlandse vertaling van de PSM II-studiegids van OpenExamPrep (open-exam-prep.com), uitsluitend voor eigen studiegebruik.",
+              "whyRead": "Voor je PSM II-voorbereiding en je werk als Scrum Master. De scenario’s laten je oefenen met ingrijpen bij een patroon zonder het werk of de beslissingen van het team over te nemen.",
+              "bestMoment": "geconcentreerd",
+              "tags": [
+                "agile",
+                "scrum",
+                "team coaching"
+              ],
+              "coreInterests": [
+                "agile"
+              ],
+              "alsoIn": []
+            },
+            {
+              "position": 68,
               "id": "01j29b7tpmzr9ms5g74w2v2s5s",
               "title": "The 12 Week Year",
               "author": "Brian P. Moran",
@@ -24532,7 +24561,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 68,
+              "position": 69,
               "id": "01j2pppkbaxn15tdt0yj02g52k",
               "title": "Het boek waarvan je baas niet wil dat je het leest",
               "author": "Roland Grootenboer",
@@ -24561,7 +24590,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 69,
+              "position": 70,
               "id": "01j39ztxxknjf83wz26vwx4mz4",
               "title": "Mindset",
               "author": "Dr Carol S. Dweck",
@@ -24588,7 +24617,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 70,
+              "position": 71,
               "id": "01j29arv27jhq09z72ajwp9kjy",
               "title": "The Pathless Path: Imagining a New Story for Work and Life",
               "author": "Paul Millerd",
@@ -24617,7 +24646,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 71,
+              "position": 72,
               "id": "01j29b7rm4eskpwwc52cxc3029",
               "title": "Mind Mapping: Improve Memory, Concentration, Communication, Organization, Creativity, and Time Management",
               "author": "Kam Knight",
@@ -24647,7 +24676,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 72,
+              "position": 73,
               "id": "01k5450gkevfxv0ag824t5vmk1",
               "title": "Rapt",
               "author": "Winifred Gallagher",
@@ -24674,7 +24703,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 73,
+              "position": 74,
               "id": "01j29d38xxr3gp6z4x14nzw6es",
               "title": "How to Win Friends and Influence People",
               "author": "Dale Carnegie",
@@ -24701,7 +24730,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 74,
+              "position": 75,
               "id": "01j29d3cds6c9f3v6jjbwjd0m8",
               "title": "Never Binge Again(tm): Reprogram Yourself to Think Like a Permanently Thin Person. Stop Overeating and Binge Eating and Stick to the Food Plan of Your Choice!",
               "author": "Glenn Livingston, Ph.d.",
@@ -24730,7 +24759,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 75,
+              "position": 76,
               "id": "01kxh3cs7g026yxg2v0sfmvjby",
               "title": "The Road to Character",
               "author": "read.readwise.io",
@@ -24760,7 +24789,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 76,
+              "position": 77,
               "id": "01m7f66hx7672k4f9v444ccjhc",
               "title": "Op een andere planeet kunnen ze me redden",
               "author": "Lieke Marsman",
@@ -24788,7 +24817,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 77,
+              "position": 78,
               "id": "01m7hpgsa5fh0sbwh2sedezrvq",
               "title": "Essays",
               "author": "Ralph Waldo Emerson",
@@ -24817,7 +24846,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 78,
+              "position": 79,
               "id": "01m7k2q1g9hqd88cmjtftk6760",
               "title": "Demon in White",
               "author": "Christopher Ruocchio",
@@ -24845,7 +24874,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 79,
+              "position": 80,
               "id": "01m7k2q2639kjaep8aw4pbxcwb",
               "title": "Kingdoms of Death",
               "author": "Christopher Ruocchio",
@@ -24875,7 +24904,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 80,
+              "position": 81,
               "id": "01m7k2q6ytn81ac1mr3avqzvxk",
               "title": "Shadows Upon Time",
               "author": "Christopher Ruocchio",
@@ -24905,7 +24934,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 81,
+              "position": 82,
               "id": "01m7k2q7x8k00m40e2g2418s18",
               "title": "Tales of the Sun Eater, Vol. 2",
               "author": "Christopher Ruocchio",
@@ -24935,7 +24964,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 82,
+              "position": 83,
               "id": "01m7k2q4cf823e7cg1tpsnf3rs",
               "title": "Empire of Silence",
               "author": "Christopher Ruocchio",
@@ -24965,7 +24994,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 83,
+              "position": 84,
               "id": "01m7k2qba3mnqw92yxq6nnexhd",
               "title": "Ancillary Mercy",
               "author": "Ann Leckie",
@@ -24995,7 +25024,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 84,
+              "position": 85,
               "id": "01kxh3ct67mq72nz251bvhx6dq",
               "title": "The Second Mountain",
               "author": "David Brooks",
@@ -25023,7 +25052,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 85,
+              "position": 86,
               "id": "01kxh3cwavw31x7t8azkzf0fcn",
               "title": "The Social Animal_ The Hidden Sources of Love, Character, and Achievement",
               "author": "read.readwise.io",
@@ -25051,7 +25080,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 86,
+              "position": 87,
               "id": "01m6p8vtja4m4rc3ena3scq4gp",
               "title": "Dad Brain",
               "author": "Darby Saxbe, Darby Saxbe, PhD",
@@ -25080,7 +25109,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 87,
+              "position": 88,
               "id": "01m7k2qak93cnm3rmjxy9813fk",
               "title": "Tales of the Sun Eater, Vol. 1",
               "author": "Christopher Ruocchio",
@@ -25109,7 +25138,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 88,
+              "position": 89,
               "id": "01j29d3hp212xny83jkj13kan8",
               "title": "Think and Grow Rich",
               "author": "Napoleon Hill",
@@ -25136,7 +25165,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 89,
+              "position": 90,
               "id": "01m6dahydg800t0wj21evmkja5",
               "title": "The Commanding Heights",
               "author": "Will Manidis",
@@ -25164,7 +25193,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 90,
+              "position": 91,
               "id": "01k04hd67cscrapj1n35btr6tg",
               "title": "The Inner Compass: Cultivating the Courage to Trust Yourself",
               "author": "Lawrence Yeo",
@@ -25192,7 +25221,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 91,
+              "position": 92,
               "id": "01j29d3tbesb7m09zyn0z78vjr",
               "title": "Wait But Why Year One: We finally figured out how to put a blog onto an e-reader",
               "author": "Tim Urban",
@@ -25218,7 +25247,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 92,
+              "position": 93,
               "id": "01j422ay10wfm6whm7md7qny8s",
               "title": "Vertel me het einde",
               "author": "Valeria Luiselli",
@@ -25246,7 +25275,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 93,
+              "position": 94,
               "id": "01j29d3bqtx49g937cc5fnz2dc",
               "title": "Mind Management, Not Time Management",
               "author": "David Kadavy",
@@ -25276,7 +25305,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 94,
+              "position": 95,
               "id": "01j28vk6sshcs4s85dctd96np2",
               "title": "Hoe we een klimaatramp kunnen vermijden",
               "author": "Bill Gates",
@@ -25303,7 +25332,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 95,
+              "position": 96,
               "id": "01kc0e4wxqhr18yfp4mf49hg2n",
               "title": "Short Science Fiction",
               "author": "Isaac Asimov",
@@ -25330,7 +25359,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 96,
+              "position": 97,
               "id": "01m4p9vrm6q6hzcbh8mgm9m7qs",
               "title": "Anatomy of a Breakthrough: How to Get Unstuck When It Matters Most",
               "author": "Adam Alter",
@@ -25357,7 +25386,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 97,
+              "position": 98,
               "id": "01keqeq7nyxjpnsd031e66kmej",
               "title": "As I Lay Dying",
               "author": "William Faulkner",
@@ -25386,7 +25415,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 98,
+              "position": 99,
               "id": "01j29b7q4wm936424r1keh3kz8",
               "title": "How to Read a Book",
               "author": "Mortimer J. Adler",
@@ -25413,7 +25442,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 99,
+              "position": 100,
               "id": "01jjc89qwjr4ry5xp4wneehw5x",
               "title": "Ondernemingsraad voor Dummies",
               "author": "Ruben Houweling",
@@ -25433,32 +25462,6 @@ window.TOP_ARTICLES = {
               "bestMoment": "leergierig",
               "tags": [
                 "business & startups"
-              ],
-              "coreInterests": [],
-              "alsoIn": []
-            },
-            {
-              "position": 100,
-              "id": "01k4d2kxngyzjt0vzg9sav4hbn",
-              "title": "Traumasporen in lichaam, brein en geest",
-              "author": "Bessel van der Kolk",
-              "siteName": "readwise-upload-epub",
-              "category": "epub",
-              "language": null,
-              "readingTime": "12 hrs 21 mins",
-              "readingMinutes": 741,
-              "wordCount": 196105,
-              "publishedDate": "2024-02-13",
-              "savedDate": "2025-09-05T13:56:21.825000+00:00",
-              "imageUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/359654392/tn3CMWTRwMi0aohChGFQjr3bfecIqz_C455wIEGS8YY-cover-cover.jpg",
-              "sourceUrl": "private://read/01k4d2kxngyzjt0vzg9sav4hbn",
-              "readwiseUrl": "https://read.readwise.io/read/01k4d2kxngyzjt0vzg9sav4hbn",
-              "summary": "Trauma verandert lichaam, brein en geest en neemt levensvreugde weg.  \nGetroffenen herbeleven angst en machteloosheid, voelen zich vaak niet present en kunnen hun emoties niet verwoorden.  \nHerstel vraagt veilige relaties, wederkerige steun en tijd om opnieuw gevoelens en verbinding te leren.",
-              "whyRead": "Raakt je interesse in psychologie en het lichaam als drager van trauma — Van der Kolk laat zien hoe traumaverwerking verder gaat dan praten.",
-              "bestMoment": "analytisch",
-              "tags": [
-                "behavioral psychology & coaching",
-                "health & wellness"
               ],
               "coreInterests": [],
               "alsoIn": []
@@ -33682,6 +33685,44 @@ window.TOP_ARTICLES = {
     "items": [
       {
         "position": null,
+        "id": "01m9js599bkqk051kz6exgvcah",
+        "title": "PSM II Studiegids",
+        "author": "",
+        "siteName": "readwise-upload-epub",
+        "category": "epub",
+        "language": null,
+        "readingTime": "5 hrs 30 mins",
+        "readingMinutes": 330,
+        "wordCount": 87265,
+        "publishedDate": null,
+        "savedDate": "2026-12-11T14:47:19.103000+00:00",
+        "imageUrl": "",
+        "sourceUrl": "private://read/01m9js599bkqk051kz6exgvcah",
+        "readwiseUrl": "https://read.readwise.io/read/01m9js599bkqk051kz6exgvcah",
+        "summary": "Persoonlijke Nederlandse vertaling van de PSM II-studiegids van OpenExamPrep (open-exam-prep.com), uitsluitend voor eigen studiegebruik.",
+        "whyRead": "Voor je PSM II-voorbereiding en je werk als Scrum Master. De scenario’s laten je oefenen met ingrijpen bij een patroon zonder het werk of de beslissingen van het team over te nemen.",
+        "bestMoment": "geconcentreerd",
+        "tags": [
+          "agile",
+          "scrum",
+          "team coaching"
+        ],
+        "coreInterests": [
+          "agile"
+        ],
+        "alsoIn": [
+          "boek-top-100"
+        ],
+        "memberships": [
+          {
+            "familyId": "boeken",
+            "size": "top-100",
+            "position": 67
+          }
+        ]
+      },
+      {
+        "position": null,
         "id": "01m8vq4wzzrrr4ac9ryhn120ka",
         "title": "It's Not Just Standing Up: Patterns for Daily Standup Meetings",
         "author": "Jason Yip",
@@ -35812,7 +35853,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 83
+            "position": 84
           }
         ]
       },
@@ -35850,7 +35891,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 87
+            "position": 88
           }
         ]
       },
@@ -35958,7 +35999,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 81
+            "position": 82
           }
         ]
       },
@@ -35997,7 +36038,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 80
+            "position": 81
           }
         ]
       },
@@ -36094,7 +36135,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 82
+            "position": 83
           }
         ]
       },
@@ -36200,7 +36241,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 79
+            "position": 80
           }
         ]
       },
@@ -36237,7 +36278,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 78
+            "position": 79
           }
         ]
       },
@@ -36529,7 +36570,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 77
+            "position": 78
           }
         ]
       },
@@ -36642,7 +36683,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 76
+            "position": 77
           }
         ]
       },
@@ -37929,7 +37970,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 86
+            "position": 87
           }
         ]
       },
@@ -38472,7 +38513,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 89
+            "position": 90
           }
         ]
       },
@@ -44044,7 +44085,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 96
+            "position": 97
           }
         ]
       },
@@ -55194,7 +55235,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 85
+            "position": 86
           }
         ]
       },
@@ -55270,7 +55311,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 84
+            "position": 85
           }
         ]
       },
@@ -55309,7 +55350,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 75
+            "position": 76
           }
         ]
       },
@@ -57460,7 +57501,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 97
+            "position": 98
           }
         ]
       },
@@ -57914,7 +57955,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 95
+            "position": 96
           }
         ]
       },
@@ -58773,7 +58814,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 72
+            "position": 73
           }
         ]
       },
@@ -58904,16 +58945,8 @@ window.TOP_ARTICLES = {
           "health & wellness"
         ],
         "coreInterests": [],
-        "alsoIn": [
-          "boek-top-100"
-        ],
-        "memberships": [
-          {
-            "familyId": "boeken",
-            "size": "top-100",
-            "position": 100
-          }
-        ]
+        "alsoIn": [],
+        "memberships": []
       },
       {
         "position": null,
@@ -59020,7 +59053,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 90
+            "position": 91
           }
         ]
       },
@@ -59231,7 +59264,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 99
+            "position": 100
           }
         ]
       },
@@ -59610,7 +59643,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 92
+            "position": 93
           }
         ]
       },
@@ -59731,7 +59764,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 69
+            "position": 70
           }
         ]
       },
@@ -59882,7 +59915,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 68
+            "position": 69
           }
         ]
       },
@@ -59993,7 +60026,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 91
+            "position": 92
           }
         ]
       },
@@ -60029,7 +60062,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 88
+            "position": 89
           }
         ]
       },
@@ -60252,7 +60285,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 74
+            "position": 75
           }
         ]
       },
@@ -60291,7 +60324,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 93
+            "position": 94
           }
         ]
       },
@@ -60401,7 +60434,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 73
+            "position": 74
           }
         ]
       },
@@ -60759,7 +60792,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 67
+            "position": 68
           }
         ]
       },
@@ -60836,7 +60869,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 71
+            "position": 72
           }
         ]
       },
@@ -60872,7 +60905,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 98
+            "position": 99
           }
         ]
       },
@@ -60995,7 +61028,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 70
+            "position": 71
           }
         ]
       },
@@ -61168,7 +61201,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 94
+            "position": 95
           }
         ]
       },

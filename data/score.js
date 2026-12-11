@@ -1,11 +1,11 @@
 // Automatisch gegenereerd door scripts/build-data.ts — niet handmatig bewerken.
 window.TOP_ARTICLE_PRIORITY = {
-  "generatedAt": "2026-12-10T19:49:11.819Z",
+  "generatedAt": "2026-12-11T21:19:11.270Z",
   "model": "readwise-priority-v8",
   "scope": "later",
   "coreInterestPriority": {
     "version": 1,
-    "generatedAt": "2026-12-10T19:49:11.819Z",
+    "generatedAt": "2026-12-11T21:19:11.270Z",
     "order": [
       "agile",
       "adhd",
@@ -41,7 +41,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "rank": 1,
         "weight": 20,
         "source": "manual",
-        "evidenceDocumentCount": 230,
+        "evidenceDocumentCount": 231,
         "evidenceScore": 0
       },
       {
@@ -146,6 +146,86 @@ window.TOP_ARTICLE_PRIORITY = {
     ]
   },
   "items": {
+    "01m9js599bkqk051kz6exgvcah": {
+      "baseScore": 102,
+      "adjustment": 0,
+      "adjustmentReason": null,
+      "score": 102,
+      "tier": "hoog",
+      "components": {
+        "kerninteresse": 20,
+        "relevantie": 10,
+        "substantie": 32,
+        "duurzaamheid": 20,
+        "bruikbaarheid": 20,
+        "leeskans": 0,
+        "nederlandse_taal": 0,
+        "aftrek": 0
+      },
+      "rationale": {
+        "relevantie": [
+          "inhoudelijke relevantie uit de low-confidence inhoudsbeoordeling.",
+          "Bewijs: fallback-no-label, explicit-interest-tag, substance-signal, usefulness-signal."
+        ],
+        "substantie": [
+          "substantie uit de low-confidence inhoudsbeoordeling."
+        ],
+        "duurzaamheid": [
+          "duurzaamheid uit de low-confidence inhoudsbeoordeling."
+        ],
+        "bruikbaarheid": [
+          "bruikbaarheid uit de low-confidence inhoudsbeoordeling."
+        ],
+        "leeskans": [],
+        "nederlandse_taal": [],
+        "aftrek": [],
+        "kerninteresse": [
+          "Agile: +20 (Agile, Scrum, Team Coaching)."
+        ]
+      },
+      "judgmentSource": "fallback",
+      "judgmentConfidence": "low",
+      "coreInterestMatches": [
+        {
+          "interest": "agile",
+          "evidence": [
+            {
+              "kind": "readwise-tag",
+              "source": "agile",
+              "label": "Agile"
+            },
+            {
+              "kind": "readwise-tag",
+              "source": "scrum",
+              "label": "Scrum"
+            },
+            {
+              "kind": "readwise-tag",
+              "source": "team coaching",
+              "label": "Team Coaching"
+            }
+          ],
+          "qualityScore": 82,
+          "weight": 20
+        }
+      ],
+      "sequences": [
+        "boek"
+      ],
+      "sequenceScores": {
+        "boek": {
+          "score": 108,
+          "tier": "hoog",
+          "mode": "global"
+        }
+      },
+      "positions": {
+        "boek": 67
+      },
+      "actualPositions": {
+        "boek": 67
+      }
+    },
     "01m8vq4wzzrrr4ac9ryhn120ka": {
       "baseScore": 89,
       "adjustment": 0,
@@ -1092,10 +1172,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 109
+        "boek": 110
       },
       "actualPositions": {
-        "boek": 109
+        "boek": 110
       }
     },
     "01m8r8vnkgaev6enpxnq0zgrva": {
@@ -6366,10 +6446,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 165
+        "boek": 166
       },
       "actualPositions": {
-        "boek": 165
+        "boek": 166
       }
     },
     "01m7k2qd77jg3cjaefy43wagjz": {
@@ -6421,10 +6501,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 164
+        "boek": 165
       },
       "actualPositions": {
-        "boek": 164
+        "boek": 165
       }
     },
     "01m7k2qc0t5j8st29w0sg1k2v3": {
@@ -6476,10 +6556,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 137
+        "boek": 138
       },
       "actualPositions": {
-        "boek": 137
+        "boek": 138
       }
     },
     "01m7k2qba3mnqw92yxq6nnexhd": {
@@ -6546,10 +6626,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 83
+        "boek": 84
       },
       "actualPositions": {
-        "boek": 83
+        "boek": 84
       }
     },
     "01m7k2qak93cnm3rmjxy9813fk": {
@@ -6616,10 +6696,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 87
+        "boek": 88
       },
       "actualPositions": {
-        "boek": 87
+        "boek": 88
       }
     },
     "01m7k2q9x2k4bsad283y1f5erc": {
@@ -6686,10 +6766,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 136
+        "boek": 137
       },
       "actualPositions": {
-        "boek": 136
+        "boek": 137
       }
     },
     "01m7k2q9773xp9c0rxad6ddh6p": {
@@ -6836,10 +6916,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 81
+        "boek": 82
       },
       "actualPositions": {
-        "boek": 81
+        "boek": 82
       }
     },
     "01m7k2q6ytn81ac1mr3avqzvxk": {
@@ -6911,10 +6991,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 80
+        "boek": 81
       },
       "actualPositions": {
-        "boek": 80
+        "boek": 81
       }
     },
     "01m7k2q629ph38a58856pb59ja": {
@@ -6981,10 +7061,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 108
+        "boek": 109
       },
       "actualPositions": {
-        "boek": 108
+        "boek": 109
       }
     },
     "01m7k2q5b1hpr0djdgwgr10x8z": {
@@ -7051,10 +7131,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 107
+        "boek": 108
       },
       "actualPositions": {
-        "boek": 107
+        "boek": 108
       }
     },
     "01m7k2q4cf823e7cg1tpsnf3rs": {
@@ -7126,10 +7206,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 82
+        "boek": 83
       },
       "actualPositions": {
-        "boek": 82
+        "boek": 83
       }
     },
     "01m7k2q3nqpbhhcx7z5mx6snkp": {
@@ -7266,10 +7346,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 106
+        "boek": 107
       },
       "actualPositions": {
-        "boek": 106
+        "boek": 107
       }
     },
     "01m7k2q2639kjaep8aw4pbxcwb": {
@@ -7341,10 +7421,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 79
+        "boek": 80
       },
       "actualPositions": {
-        "boek": 79
+        "boek": 80
       }
     },
     "01m7k2q1g9hqd88cmjtftk6760": {
@@ -7411,10 +7491,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 78
+        "boek": 79
       },
       "actualPositions": {
-        "boek": 78
+        "boek": 79
       }
     },
     "01m7k2q0fp4pvks3t0g21kdmcr": {
@@ -7481,10 +7561,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 105
+        "boek": 106
       },
       "actualPositions": {
-        "boek": 105
+        "boek": 106
       }
     },
     "01m7jwdaddt4bpa70xsfdr91sz": {
@@ -7551,10 +7631,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 104
+        "boek": 105
       },
       "actualPositions": {
-        "boek": 104
+        "boek": 105
       }
     },
     "01m7jw2czwxztgg3jhr6y46bb7": {
@@ -7606,10 +7686,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 135
+        "boek": 136
       },
       "actualPositions": {
-        "boek": 135
+        "boek": 136
       }
     },
     "01m7jw2aex41242tjgrazje9nb": {
@@ -7676,10 +7756,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 103
+        "boek": 104
       },
       "actualPositions": {
-        "boek": 103
+        "boek": 104
       }
     },
     "01m7jw25c6an1n3dyr47hn8r6f": {
@@ -7731,10 +7811,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 134
+        "boek": 135
       },
       "actualPositions": {
-        "boek": 134
+        "boek": 135
       }
     },
     "01m7hxbbkpxcjgdqhgm0tdqyzb": {
@@ -8147,10 +8227,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 77
+        "boek": 78
       },
       "actualPositions": {
-        "boek": 77
+        "boek": 78
       }
     },
     "01m7gpe1vfb4dfj4eyrs71vffq": {
@@ -8472,10 +8552,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 76
+        "boek": 77
       },
       "actualPositions": {
-        "boek": 76
+        "boek": 77
       }
     },
     "01m7f3gf77568bhwtgj0wcy0v0": {
@@ -9915,10 +9995,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 102
+        "boek": 103
       },
       "actualPositions": {
-        "boek": 102
+        "boek": 103
       }
     },
     "01m6yeprbfannsa0pwppw5am9k": {
@@ -10467,10 +10547,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 163
+        "boek": 164
       },
       "actualPositions": {
-        "boek": 163
+        "boek": 164
       }
     },
     "01m6w8hpewhyakgy2bw5379431": {
@@ -12061,10 +12141,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 86
+        "boek": 87
       },
       "actualPositions": {
-        "boek": 86
+        "boek": 87
       }
     },
     "01m6m9gqd12whecmf6esgnbnd9": {
@@ -13476,10 +13556,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 89
+        "boek": 90
       },
       "actualPositions": {
-        "boek": 89
+        "boek": 90
       }
     },
     "01m6dah9d2n78v8y9ykcrhd7zr": {
@@ -14612,10 +14692,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 162
+        "boek": 163
       },
       "actualPositions": {
-        "boek": 162
+        "boek": 163
       }
     },
     "01m69v8ff23551hwq9cn32wy96": {
@@ -14668,10 +14748,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 161
+        "boek": 162
       },
       "actualPositions": {
-        "boek": 161
+        "boek": 162
       }
     },
     "01m69v8ens25w912z90bzwam7n": {
@@ -14788,10 +14868,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 160
+        "boek": 161
       },
       "actualPositions": {
-        "boek": 160
+        "boek": 161
       }
     },
     "01m69v8bcxf54d6f4sc5wdc4bc": {
@@ -14844,10 +14924,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 133
+        "boek": 134
       },
       "actualPositions": {
-        "boek": 133
+        "boek": 134
       }
     },
     "01m69v8afp0hg2z66scbvkhsh7": {
@@ -14956,10 +15036,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 132
+        "boek": 133
       },
       "actualPositions": {
-        "boek": 132
+        "boek": 133
       }
     },
     "01m69v888a17rh64f2kwr5p2da": {
@@ -15012,10 +15092,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 159
+        "boek": 160
       },
       "actualPositions": {
-        "boek": 159
+        "boek": 160
       }
     },
     "01m69v8360dj5fks0qqee26wjy": {
@@ -15068,10 +15148,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 131
+        "boek": 132
       },
       "actualPositions": {
-        "boek": 131
+        "boek": 132
       }
     },
     "01m69v80zz5jmbw3xbnqwfgngw": {
@@ -15124,10 +15204,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 130
+        "boek": 131
       },
       "actualPositions": {
-        "boek": 130
+        "boek": 131
       }
     },
     "01m69v7yqsw0cssey169dv4k66": {
@@ -15180,10 +15260,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 129
+        "boek": 130
       },
       "actualPositions": {
-        "boek": 129
+        "boek": 130
       }
     },
     "01m69v7y09z58gwvmq9522q1y6": {
@@ -15236,10 +15316,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 128
+        "boek": 129
       },
       "actualPositions": {
-        "boek": 128
+        "boek": 129
       }
     },
     "01m69v7x9j2fs92xhj3sexvv9j": {
@@ -15292,10 +15372,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 127
+        "boek": 128
       },
       "actualPositions": {
-        "boek": 127
+        "boek": 128
       }
     },
     "01m69v7v82e8d7zvcnfe1dyfb1": {
@@ -15412,10 +15492,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 125
+        "boek": 126
       },
       "actualPositions": {
-        "boek": 125
+        "boek": 126
       }
     },
     "01m69v7sbddvrmsy2j54yczd6m": {
@@ -15468,10 +15548,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 124
+        "boek": 125
       },
       "actualPositions": {
-        "boek": 124
+        "boek": 125
       }
     },
     "01m69v7rkqqyd8yvjsb3wjh0hh": {
@@ -15524,10 +15604,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 126
+        "boek": 127
       },
       "actualPositions": {
-        "boek": 126
+        "boek": 127
       }
     },
     "01m69v7q2ddpdm3ks173ry5vw9": {
@@ -15580,10 +15660,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 122
+        "boek": 123
       },
       "actualPositions": {
-        "boek": 122
+        "boek": 123
       }
     },
     "01m69v7p7ebyvvrpacwa89sjge": {
@@ -15636,10 +15716,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 121
+        "boek": 122
       },
       "actualPositions": {
-        "boek": 121
+        "boek": 122
       }
     },
     "01m69v7nenq47prfygx975063t": {
@@ -15692,10 +15772,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 120
+        "boek": 121
       },
       "actualPositions": {
-        "boek": 120
+        "boek": 121
       }
     },
     "01m69v7m92kwqvqzv1dpqa4atn": {
@@ -15748,10 +15828,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 119
+        "boek": 120
       },
       "actualPositions": {
-        "boek": 119
+        "boek": 120
       }
     },
     "01m69v7kfk61k793epzwj39b6q": {
@@ -15804,10 +15884,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 123
+        "boek": 124
       },
       "actualPositions": {
-        "boek": 123
+        "boek": 124
       }
     },
     "01m69v7jkmxnbgva4qbf3rssn6": {
@@ -15860,10 +15940,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 118
+        "boek": 119
       },
       "actualPositions": {
-        "boek": 118
+        "boek": 119
       }
     },
     "01m69v7htjq8zjgayyy6as51sm": {
@@ -15916,10 +15996,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 117
+        "boek": 118
       },
       "actualPositions": {
-        "boek": 117
+        "boek": 118
       }
     },
     "01m69v7gc4ay13h02w9906wdrf": {
@@ -16100,10 +16180,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 158
+        "boek": 159
       },
       "actualPositions": {
-        "boek": 158
+        "boek": 159
       }
     },
     "01m69v7dce7z83931537b6s2nj": {
@@ -16156,10 +16236,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 157
+        "boek": 158
       },
       "actualPositions": {
-        "boek": 157
+        "boek": 158
       }
     },
     "01m69v7cmj64yxkvc7n8cj7xhs": {
@@ -16212,10 +16292,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 156
+        "boek": 157
       },
       "actualPositions": {
-        "boek": 156
+        "boek": 157
       }
     },
     "01m69v7bts10jhbw9xv56t4k76": {
@@ -16332,10 +16412,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 155
+        "boek": 156
       },
       "actualPositions": {
-        "boek": 155
+        "boek": 156
       }
     },
     "01m69v79wrtbcjwkrm1h473w02": {
@@ -16580,10 +16660,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 154
+        "boek": 155
       },
       "actualPositions": {
-        "boek": 154
+        "boek": 155
       }
     },
     "01m69v763pebmw6168emxcv66p": {
@@ -16636,10 +16716,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 153
+        "boek": 154
       },
       "actualPositions": {
-        "boek": 153
+        "boek": 154
       }
     },
     "01m69v75ag5b235mkakcy00ejz": {
@@ -16692,10 +16772,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 152
+        "boek": 153
       },
       "actualPositions": {
-        "boek": 152
+        "boek": 153
       }
     },
     "01m69v74g2w5z2xjk42vb15cxj": {
@@ -16748,10 +16828,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 151
+        "boek": 152
       },
       "actualPositions": {
-        "boek": 151
+        "boek": 152
       }
     },
     "01m69v73gncwjvh7y8jqth7vj6": {
@@ -16804,10 +16884,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 150
+        "boek": 151
       },
       "actualPositions": {
-        "boek": 150
+        "boek": 151
       }
     },
     "01m69v72f28stq4cyrjhz6wwf6": {
@@ -16860,10 +16940,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 149
+        "boek": 150
       },
       "actualPositions": {
-        "boek": 149
+        "boek": 150
       }
     },
     "01m69p19mkt5dnrgreerj9gk4d": {
@@ -16916,10 +16996,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 116
+        "boek": 117
       },
       "actualPositions": {
-        "boek": 116
+        "boek": 117
       }
     },
     "01m69nd867hdx03sxe4bcvcdxg": {
@@ -16972,10 +17052,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 148
+        "boek": 149
       },
       "actualPositions": {
-        "boek": 148
+        "boek": 149
       }
     },
     "01m69eegkcypqe5s10sy3hcb6g": {
@@ -17167,10 +17247,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 147
+        "boek": 148
       },
       "actualPositions": {
-        "boek": 147
+        "boek": 148
       }
     },
     "01m68zjbhv63f7p1g5nrr6e0tw": {
@@ -20186,10 +20266,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 115
+        "boek": 116
       },
       "actualPositions": {
-        "boek": 115
+        "boek": 116
       }
     },
     "01m5x1abf7081g3wf00yma4zkz": {
@@ -24382,7 +24462,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "lees": 319,
         "short": 77,
         "social-studies": 311,
-        "philosophy": 171
+        "philosophy": 172
       }
     },
     "01m56pcg1mnefzyy8geb24p9bg": {
@@ -27824,10 +27904,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 96
+        "boek": 97
       },
       "actualPositions": {
-        "boek": 96
+        "boek": 97
       }
     },
     "01m4p9sncf170nejtfgaj08vyh": {
@@ -37560,7 +37640,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "scrum": 139,
         "software-development": 109,
         "social-studies": 321,
-        "philosophy": 169
+        "philosophy": 170
       }
     },
     "01m38wkhc074q82fv1g1vzd2d4": {
@@ -41761,7 +41841,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "pdf": 32,
-        "philosophy": 174
+        "philosophy": 175
       }
     },
     "01m2k7b9je6j7mz7cy45cfpkcc": {
@@ -42473,7 +42553,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "pdf": 21,
-        "philosophy": 170
+        "philosophy": 171
       }
     },
     "01m2jdambdhe703e1ecfvdkb9q": {
@@ -42550,7 +42630,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "pdf": 31,
-        "philosophy": 173
+        "philosophy": 174
       }
     },
     "01m2jd6aqkd7b84hw7sbwcdfvr": {
@@ -42718,7 +42798,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "video": 34,
-        "philosophy": 172
+        "philosophy": 173
       }
     },
     "01m2jbf3n6p58de83t7hsz1t95": {
@@ -49842,10 +49922,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 146
+        "boek": 147
       },
       "actualPositions": {
-        "boek": 146
+        "boek": 147
       }
     },
     "01m19mp23fe6k9kgv4ca02h3nc": {
@@ -55564,10 +55644,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 114
+        "boek": 115
       },
       "actualPositions": {
-        "boek": 114
+        "boek": 115
       }
     },
     "01kxh3de9mx3etpeb0vtg4cz7d": {
@@ -55868,10 +55948,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 113
+        "boek": 114
       },
       "actualPositions": {
-        "boek": 113
+        "boek": 114
       }
     },
     "01kxh3d3s4z22xfj6gfratdzr3": {
@@ -55923,10 +56003,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 112
+        "boek": 113
       },
       "actualPositions": {
-        "boek": 112
+        "boek": 113
       }
     },
     "01kxh3d2n0y4xzmz2rvatkatm6": {
@@ -56061,10 +56141,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 111
+        "boek": 112
       },
       "actualPositions": {
-        "boek": 111
+        "boek": 112
       }
     },
     "01kxh3czjr80mzr8pvskbk9jb8": {
@@ -56116,10 +56196,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 110
+        "boek": 111
       },
       "actualPositions": {
-        "boek": 110
+        "boek": 111
       }
     },
     "01kxh3cyaq8vgrybrcg1c5kz91": {
@@ -56241,10 +56321,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 85
+        "boek": 86
       },
       "actualPositions": {
-        "boek": 85
+        "boek": 86
       }
     },
     "01kxh3cv21q7mnt54x3w2y1b19": {
@@ -56394,10 +56474,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 84
+        "boek": 85
       },
       "actualPositions": {
-        "boek": 84
+        "boek": 85
       }
     },
     "01kxh3cs7g026yxg2v0sfmvjby": {
@@ -56469,10 +56549,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 75
+        "boek": 76
       },
       "actualPositions": {
-        "boek": 75
+        "boek": 76
       }
     },
     "01kxh3cr3pknc3hxnhsx33xdcx": {
@@ -56596,10 +56676,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 140
+        "boek": 141
       },
       "actualPositions": {
-        "boek": 140
+        "boek": 141
       }
     },
     "01kxh3cnkmne0bwxm5vvjzsnvy": {
@@ -59958,10 +60038,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 139
+        "boek": 140
       },
       "actualPositions": {
-        "boek": 139
+        "boek": 140
       }
     },
     "01kksm80zx4vk4cskkm9r0nddv": {
@@ -60956,10 +61036,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 143
+        "boek": 144
       },
       "actualPositions": {
-        "boek": 143
+        "boek": 144
       }
     },
     "01kgdfp777bge0tsbfpzway43h": {
@@ -61509,10 +61589,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 97
+        "boek": 98
       },
       "actualPositions": {
-        "boek": 97
+        "boek": 98
       }
     },
     "01kehtft7xyq5df0c78mbcgnd0": {
@@ -62505,10 +62585,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 95
+        "boek": 96
       },
       "actualPositions": {
-        "boek": 95
+        "boek": 96
       }
     },
     "01kc0e03njf627g8qc72g98z28": {
@@ -64355,10 +64435,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 168
+        "boek": 169
       },
       "actualPositions": {
-        "boek": 168
+        "boek": 169
       }
     },
     "01k5450gkevfxv0ag824t5vmk1": {
@@ -64410,10 +64490,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 72
+        "boek": 73
       },
       "actualPositions": {
-        "boek": 72
+        "boek": 73
       }
     },
     "01k544vnd6tt5zdpkvyvvkv0hy": {
@@ -64641,10 +64721,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 101
+        "boek": 102
       },
       "actualPositions": {
-        "boek": 101
+        "boek": 102
       }
     },
     "01k4d2kxngyzjt0vzg9sav4hbn": {
@@ -64697,10 +64777,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 100
+        "boek": 101
       },
       "actualPositions": {
-        "boek": 100
+        "boek": 101
       }
     },
     "01k0mdvkd0e8bgcq04s7nky4wb": {
@@ -64899,10 +64979,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 90
+        "boek": 91
       },
       "actualPositions": {
-        "boek": 90
+        "boek": 91
       }
     },
     "01jzcewgkt8vr8w5y9c16rq55v": {
@@ -65290,10 +65370,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 99
+        "boek": 100
       },
       "actualPositions": {
-        "boek": 99
+        "boek": 100
       }
     },
     "01jaraxstjdzrdw2zs4r638p2v": {
@@ -65345,10 +65425,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 142
+        "boek": 143
       },
       "actualPositions": {
-        "boek": 142
+        "boek": 143
       }
     },
     "01j9hge0y4p2at8emp4c3kkhwp": {
@@ -65470,10 +65550,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 167
+        "boek": 168
       },
       "actualPositions": {
-        "boek": 167
+        "boek": 168
       }
     },
     "01j79kewgmtnzh90zqn8ecv0at": {
@@ -65695,10 +65775,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 141
+        "boek": 142
       },
       "actualPositions": {
-        "boek": 141
+        "boek": 142
       }
     },
     "01j5m80ektv0bcx45xmy2a5kdy": {
@@ -66004,10 +66084,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 138
+        "boek": 139
       },
       "actualPositions": {
-        "boek": 138
+        "boek": 139
       }
     },
     "01j422ay10wfm6whm7md7qny8s": {
@@ -66074,10 +66154,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 92
+        "boek": 93
       },
       "actualPositions": {
-        "boek": 92
+        "boek": 93
       }
     },
     "01j3xagwbegqfdev85fvd1v6f7": {
@@ -66303,10 +66383,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 69
+        "boek": 70
       },
       "actualPositions": {
-        "boek": 69
+        "boek": 70
       }
     },
     "01j3530y8vbksg0q6pbjw4dvt7": {
@@ -66589,10 +66669,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 68
+        "boek": 69
       },
       "actualPositions": {
-        "boek": 68
+        "boek": 69
       }
     },
     "01j29d3vyb3g8h2zwk7t0gcyrs": {
@@ -66787,10 +66867,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 91
+        "boek": 92
       },
       "actualPositions": {
-        "boek": 91
+        "boek": 92
       }
     },
     "01j29d3hp212xny83jkj13kan8": {
@@ -66843,10 +66923,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 88
+        "boek": 89
       },
       "actualPositions": {
-        "boek": 88
+        "boek": 89
       }
     },
     "01j29d3gwr2rypyn0gyfn4dym7": {
@@ -67181,10 +67261,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 144
+        "boek": 145
       },
       "actualPositions": {
-        "boek": 144
+        "boek": 145
       }
     },
     "01j29d3cds6c9f3v6jjbwjd0m8": {
@@ -67252,10 +67332,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 74
+        "boek": 75
       },
       "actualPositions": {
-        "boek": 74
+        "boek": 75
       }
     },
     "01j29d3bqtx49g937cc5fnz2dc": {
@@ -67323,10 +67403,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 93
+        "boek": 94
       },
       "actualPositions": {
-        "boek": 93
+        "boek": 94
       }
     },
     "01j29d3aw87yzcwsjrejygem67": {
@@ -67511,10 +67591,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 73
+        "boek": 74
       },
       "actualPositions": {
-        "boek": 73
+        "boek": 74
       }
     },
     "01j29d37x3cztmzd8trte1m38n": {
@@ -67836,10 +67916,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 145
+        "boek": 146
       },
       "actualPositions": {
-        "boek": 145
+        "boek": 146
       }
     },
     "01j29d329ferdddmnja3ywxwye": {
@@ -67907,10 +67987,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 169
+        "boek": 170
       },
       "actualPositions": {
-        "boek": 169
+        "boek": 170
       }
     },
     "01j29b7xf9vas2b7q4308ts4bb": {
@@ -68208,10 +68288,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 67
+        "boek": 68
       },
       "actualPositions": {
-        "boek": 67
+        "boek": 68
       }
     },
     "01j29b7stf12s2wpwzqdtfzme7": {
@@ -68373,10 +68453,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 71
+        "boek": 72
       },
       "actualPositions": {
-        "boek": 71
+        "boek": 72
       }
     },
     "01j29b7q4wm936424r1keh3kz8": {
@@ -68429,10 +68509,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 98
+        "boek": 99
       },
       "actualPositions": {
-        "boek": 98
+        "boek": 99
       }
     },
     "01j29b7ntzajr6pssz3xz0h0gd": {
@@ -68667,10 +68747,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 70
+        "boek": 71
       },
       "actualPositions": {
-        "boek": 70
+        "boek": 71
       }
     },
     "01j28vse5rr7e97cxrbf3jh4h1": {
@@ -68850,10 +68930,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 166
+        "boek": 167
       },
       "actualPositions": {
-        "boek": 166
+        "boek": 167
       }
     },
     "01j28vk7ysb2em2twbr7zmfv0b": {
@@ -68977,10 +69057,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 94
+        "boek": 95
       },
       "actualPositions": {
-        "boek": 94
+        "boek": 95
       }
     },
     "01j28vhxyk558cnpcqjsy3p80p": {
