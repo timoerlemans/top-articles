@@ -1,11 +1,11 @@
 // Automatisch gegenereerd door scripts/build-data.ts — niet handmatig bewerken.
 window.TOP_ARTICLE_PRIORITY = {
-  "generatedAt": "2026-12-11T21:19:11.270Z",
+  "generatedAt": "2026-12-12T19:50:28.879Z",
   "model": "readwise-priority-v8",
   "scope": "later",
   "coreInterestPriority": {
     "version": 1,
-    "generatedAt": "2026-12-11T21:19:11.270Z",
+    "generatedAt": "2026-12-12T19:50:28.879Z",
     "order": [
       "agile",
       "adhd",
@@ -24462,7 +24462,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "lees": 319,
         "short": 77,
         "social-studies": 311,
-        "philosophy": 172
+        "philosophy": 171
       }
     },
     "01m56pcg1mnefzyy8geb24p9bg": {
@@ -37640,7 +37640,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "scrum": 139,
         "software-development": 109,
         "social-studies": 321,
-        "philosophy": 170
+        "philosophy": 169
       }
     },
     "01m38wkhc074q82fv1g1vzd2d4": {
@@ -41841,7 +41841,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "pdf": 32,
-        "philosophy": 175
+        "philosophy": 174
       }
     },
     "01m2k7b9je6j7mz7cy45cfpkcc": {
@@ -42553,7 +42553,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "pdf": 21,
-        "philosophy": 171
+        "philosophy": 170
       }
     },
     "01m2jdambdhe703e1ecfvdkb9q": {
@@ -42630,7 +42630,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "pdf": 31,
-        "philosophy": 174
+        "philosophy": 173
       }
     },
     "01m2jd6aqkd7b84hw7sbwcdfvr": {
@@ -42798,7 +42798,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "video": 34,
-        "philosophy": 173
+        "philosophy": 172
       }
     },
     "01m2jbf3n6p58de83t7hsz1t95": {
