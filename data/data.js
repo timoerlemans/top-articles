@@ -6,7 +6,7 @@ window.TOP_ARTICLES = {
     "complete": true,
     "profiles": {}
   },
-  "generatedAt": "2026-12-12T19:50:28.879Z",
+  "generatedAt": "2026-12-13T19:22:06.807Z",
   "families": [
     {
       "id": "algemeen",
@@ -33683,6 +33683,33 @@ window.TOP_ARTICLES = {
   ],
   "catalog": {
     "items": [
+      {
+        "position": null,
+        "id": "01m9p35hnjbz17s0v28g3dm0db",
+        "title": "De Enceladus missie: Harde Science Fiction",
+        "author": "Brandon Q. Morris",
+        "siteName": "readwise-upload-epub",
+        "category": "epub",
+        "language": null,
+        "readingTime": "7 hrs 28 mins",
+        "readingMinutes": 448,
+        "wordCount": 118580,
+        "publishedDate": null,
+        "savedDate": "2026-12-12T21:40:13.329000+00:00",
+        "imageUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/531061378/nUZ0nf0x9Vfw6J8wG-XF6EmFnYTcCyow8FsK9OFZkqk-cove_TQdIEK1.jpg",
+        "sourceUrl": "private://read/01m9p35hnjbz17s0v28g3dm0db",
+        "readwiseUrl": "https://read.readwise.io/read/01m9p35hnjbz17s0v28g3dm0db",
+        "summary": "De zaal zweeg afwachtend. Alle ogen in Mission Control waren gericht op de vrouw die iedereen MOM noemde.",
+        "whyRead": "Raakt je interesse in sciencefiction die een wetenschappelijk idee gebruikt om een morele vraag te stellen. De zoektocht naar leven op Enceladus draait uit op de vraag wie mag bepalen wat als leven telt en hoe je ermee omgaat.",
+        "bestMoment": "geconcentreerd",
+        "tags": [
+          "fiction",
+          "science"
+        ],
+        "coreInterests": [],
+        "alsoIn": [],
+        "memberships": []
+      },
       {
         "position": null,
         "id": "01m9js599bkqk051kz6exgvcah",
