@@ -6,7 +6,7 @@ window.TOP_ARTICLES = {
     "complete": true,
     "profiles": {}
   },
-  "generatedAt": "2026-12-16T00:34:22.789Z",
+  "generatedAt": "2026-12-16T15:40:16.962Z",
   "families": [
     {
       "id": "algemeen",
