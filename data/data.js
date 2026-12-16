@@ -6,7 +6,7 @@ window.TOP_ARTICLES = {
     "complete": true,
     "profiles": {}
   },
-  "generatedAt": "2026-12-14T21:03:12.555Z",
+  "generatedAt": "2026-12-16T00:34:22.789Z",
   "families": [
     {
       "id": "algemeen",
@@ -61689,18 +61689,18 @@ window.TOP_ARTICLES = {
           "position": 22
         },
         {
-          "id": "01m2nwzbeakn8gefz8s64p7gte",
-          "title": "Why Classic Brainstorming Fails Neurodivergent Brains (And Why It's Not You)",
-          "position": 23
-        },
-        {
           "id": "01m33svedqc2ndenjb8zzp9wqw",
           "title": "How the biblical King David and Machiavelli’s Prince can help us understand the dominant view of leaders as individualists",
-          "position": 24
+          "position": 23
         },
         {
           "id": "01m398yc7c60mgn63hvrfreqw8",
           "title": "Poetry Is Not a Luxury",
+          "position": 24
+        },
+        {
+          "id": "01m3994zp56c3bka9grq2k98tp",
+          "title": "Why We Need to Consider Switching to a 4-Day Workweek",
           "position": 25
         }
       ]
