@@ -1,11 +1,11 @@
 // Automatisch gegenereerd door scripts/build-data.ts — niet handmatig bewerken.
 window.TOP_ARTICLE_PRIORITY = {
-  "generatedAt": "2026-12-19T10:22:33.057Z",
+  "generatedAt": "2026-12-20T10:25:42.476Z",
   "model": "readwise-priority-v8",
   "scope": "later",
   "coreInterestPriority": {
     "version": 1,
-    "generatedAt": "2026-12-19T10:22:33.057Z",
+    "generatedAt": "2026-12-20T10:25:42.476Z",
     "order": [
       "agile",
       "adhd",
