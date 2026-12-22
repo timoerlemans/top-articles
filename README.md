@@ -224,7 +224,8 @@ nieuwe database, backend, token in de browser of dagelijks AI-proces nodig.
 
 Codex leest de bronnen en bepaalt inhoudelijke ratings en confidence. De CLI bereidt
 evidence voor, controleert vastgelegde onderbouwing en berekent lijsten; zij roept geen AI aan.
-De bronreview omvat **alle actuele Later-documenten**, inclusief boeken, PDF's en video's:
+De bronreview omvat alle actuele artikelen (inclusief RSS), e-mails en PDF's in Later. Boeken/EPUB's en
+video's worden nooit gereviewd:
 
 ```bash
 npm run priority:judge -- prepare-review --all-later --run-dir .tmp/readwise/source-review

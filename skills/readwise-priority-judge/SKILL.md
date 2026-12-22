@@ -17,8 +17,9 @@ Before preparing evidence or judging a document, read the complete canonical
 [reading preferences](../../config/readwise-reading-preferences.md).
 
 Follow that contract for preparation, private review attempts, incremental reuse, confidence,
-local import and coverage reporting. Review all current Later documents across categories and
-priority levels. Every explicit Later review is also a publication job: establish the remote
+local import and coverage reporting. Review only current Later articles (including RSS),
+emails and PDFs, at every priority level. Never fetch, read or judge books (EPUBs, book-tagged
+documents) or videos; they stay out of scope and never block completion or publication. Every explicit Later review is also a publication job: establish the remote
 baseline before judging, produce isolated proposed configs, pass both validators, merge only the
 run-produced IDs, commit/push the isolated result, and verify the remote SHA. If those gates cannot
 be completed, stop the semantic review before accepting partial work and report it as blocked;

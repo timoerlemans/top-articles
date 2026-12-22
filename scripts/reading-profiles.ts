@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-import { isBook } from "./lib/priority-document.js";
+import { isSourceReviewable } from "./lib/priority-document.js";
 import { execFile } from "node:child_process";
 import { promisify } from "node:util";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
@@ -102,7 +102,7 @@ async function main(): Promise<void> {
     let content: string | null = record(prior) && prior.sourceFingerprint === profileSourceFingerprint(doc) && typeof prior.content === "string" ? prior.content : null;
     if (!content && record(cache) && cache.sourceFingerprint === profileSourceFingerprint(doc) && typeof cache.full_content === "string") { content = cache.full_content; }
     let contentError: string | null = null;
-    if (!content && flags.includes("--fetch-content") && ["article", "email", "rss", "pdf"].includes(doc.category ?? "") && !isBook(doc) && (migration || profileNeedsSource(current, doc, preferences))) {
+    if (!content && flags.includes("--fetch-content") && isSourceReviewable(doc) && (migration || profileNeedsSource(current, doc, preferences))) {
       try {
         const details: unknown = JSON.parse((await run(["reader-get-document-details", "--document-id", doc.id, "--json"])).stdout);
         if (record(details) && details.id === doc.id && typeof details.content === "string") { content = details.content; }
@@ -110,7 +110,7 @@ async function main(): Promise<void> {
       } catch (error) { contentError = error instanceof Error ? error.message : String(error); }
     }
     // Category/book exclusions are decided from metadata; body changes cannot change that outcome.
-    if (!["article", "email", "rss", "pdf"].includes(doc.category ?? "") || isBook(doc)) { content = null; }
+    if (!isSourceReviewable(doc)) { content = null; }
     const base = buildPriorityEvidence(doc);
     const sourceFingerprint = profileSourceFingerprint(doc);
     const evidenceFingerprint = fingerprint(JSON.stringify({ sourceFingerprint, summary: base.summary, notes: base.notes, content }));

@@ -171,7 +171,7 @@ test("falls back to details for a missing bulk body and fingerprints sanitized c
   await createSnapshot(directory, [{ id: "needs-details", title: "Old" }]);
   const calls: string[][] = [];
   await refreshPriorityReviewSources(executorFor({
-    "needs-details": [{ id: "needs-details", location: "later", title: "New", notes: "Private context\n\nFeedback: don't score this", content: "" }],
+    "needs-details": [{ id: "needs-details", location: "later", title: "New", category: "article", notes: "Private context\n\nFeedback: don't score this", content: "" }],
     "details:needs-details": { id: "needs-details", content: "Details body.\n" },
   }, calls), directory, ["needs-details"]);
   assert.equal(calls.length, 2);
@@ -181,6 +181,20 @@ test("falls back to details for a missing bulk body and fingerprints sanitized c
   assert.equal(context.document.notes, "Private context");
   assert.equal(source.content, "Details body.\n");
   assert.equal(source.sourceFingerprint, judgmentSourceFingerprint(context.document));
+});
+
+test("refuses to refresh books and videos and keeps their existing records", async (t) => {
+  for (const category of ["epub", "video"]) {
+    const f = await temporaryRun();
+    t.after(f.cleanup);
+    await createSnapshot(f.directory, [{ id: "excluded", title: "Frozen", category }]);
+    await putActiveRecords(f.directory, "excluded");
+    const before = await readFile(join(f.directory, "sources", "excluded.json"), "utf8");
+    await assert.rejects(refreshPriorityReviewSources(executorFor({
+      excluded: [{ id: "excluded", location: "later", title: "Current", category, content: "Body." }],
+    }), f.directory, ["excluded"]), /buiten de bronreview/);
+    assert.equal(await readFile(join(f.directory, "sources", "excluded.json"), "utf8"), before);
+  }
 });
 
 test("archives the old assessment and removes stale active Markdown when refreshed source is missing or errors", async (t) => {
@@ -195,7 +209,7 @@ test("archives the old assessment and removes stale active Markdown when refresh
     await putActiveRecords(directory, id);
     const run: ReadwiseExecutor<{ stdout: string }> = (args) => {
       if (args[0] === "reader-list-documents") {
-        return Promise.resolve({ stdout: JSON.stringify([{ id, location: "later", title: "Refreshed" }]) });
+        return Promise.resolve({ stdout: JSON.stringify([{ id, location: "later", category: "article", title: "Refreshed" }]) });
       }
       if (expected === "error") { return Promise.reject(details); }
       return Promise.resolve({ stdout: JSON.stringify(details) });

@@ -138,6 +138,13 @@ export function isPdf(doc: PriorityDocument): boolean {
   return categoryFor(doc) === "pdf";
 }
 
+const SOURCE_REVIEW_CATEGORIES = new Set(["article", "email", "rss", "pdf"]);
+
+/** Full-source review reads articles (including RSS), emails and PDFs; never books or videos. */
+export function isSourceReviewable(doc: PriorityDocument): boolean {
+  return SOURCE_REVIEW_CATEGORIES.has(categoryFor(doc)) && !isBook(doc);
+}
+
 export function detectDutch(doc: PriorityDocument): boolean {
   const language = normalize(doc.language);
   if (["nl", "nld", "dut", "dutch", "nederlands"].includes(language)) {

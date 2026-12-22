@@ -1,6 +1,7 @@
 import { copyFile, mkdir, readFile, rename, unlink, writeFile } from "node:fs/promises";
 import { resolve } from "node:path";
 
+import { isSourceReviewable } from "./priority-document.js";
 import type { PriorityDocument } from "./priority-document.js";
 import { readwiseDocumentSchema } from "./external-schemas.js";
 import { fetchReadwiseDocuments } from "./readwise-documents.js";
@@ -147,6 +148,7 @@ export async function refreshPriorityReviewSources(
     if (item.location !== "later") {throw new Error("Reviewbron staat niet meer in Later");}
 
     const document = metadataDocument(item, id);
+    if (!isSourceReviewable(document)) {throw new Error("Boeken, video's en overige categorieën vallen buiten de bronreview");}
     const preparedAt = new Date().toISOString();
     let source = reviewSourceFromDetails(document, item, preparedAt);
     if (source.availability !== "available") {

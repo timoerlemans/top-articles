@@ -1,6 +1,8 @@
 # Semantische priority-review
 
-Dit is het canonieke contract voor de lokale Codex-review van **alle actuele Later-documenten**.
+Dit is het canonieke contract voor de lokale Codex-review van alle actuele **artikelen (inclusief RSS), e-mails en PDF's in Later**.
+Boeken (EPUB's en documenten met een boektag) en video's worden **nooit** gereviewd: niet ophalen,
+niet lezen, niet beoordelen. `isSourceReviewable` in `scripts/lib/priority-document.ts` dwingt dit af.
 Codex leest de bronnen en geeft het semantische oordeel. TypeScript haalt bronnen op, controleert
 herkomst, schema en dekking, verwerkt lokale judgments en berekent deterministisch v8-scores en
 rangschikking. Scripts genereren geen AI-scores en bewijzen geen inhoudelijk begrip.
@@ -28,8 +30,10 @@ npm run priority:judge -- import-review --run-dir PAD
 ```
 
 1. `prepare-review` haalt gepagineerd heel actueel Later op, bewaart de run-startbaseline en maakt
-   een bronmanifest en reviewwerkvoorraad. Alle categorieën en prioriteitsniveaus tellen mee,
-   inclusief boeken en video's; huidige top-100-lidmaatschappen beperken de scope niet.
+   een bronmanifest en reviewwerkvoorraad. Artikelen, RSS, e-mails en PDF's tellen
+   op alle prioriteitsniveaus mee; top-100-lidmaatschappen beperken de scope niet. Boeken en
+   video's staan alleen als `excluded` in `selection.json`. Een bestaande runmap met boeken of
+   video's blijft bruikbaar: vervolgstappen slaan die documenten over.
 2. Codex beoordeelt de geselecteerde documenten en bewaart pogingen in de runmap. Werk lokaal
    autonoom door zonder toestemming per batch. De opdracht autoriseert deze volledige review.
    Als de bulkroute lege bodies geeft, vult `fetch-review-sources` de bronmap vanuit passende
@@ -95,8 +99,6 @@ Een niet-lege response of downloadstatus `complete` bewijst dat laatste niet.
 | --- | --- |
 | Artikel | Alle relevante bodysecties, inclusief inhoudelijke noten, tabellen en afbeeldingen. Titel, samenvatting, highlights en verrijkingsnotities vervangen de body niet. |
 | PDF | Alle relevante pagina's, inclusief figuren/tabellen die het betoog dragen; controleer tekstextractie op ontbrekende pagina's of inhoud. |
-| EPUB/boek | De volledige boektekst, met alle inhoudelijke hoofdstukken en relevante noten; excerpt, inhoudsopgave of losse highlights volstaan niet. |
-| Video | Het volledige transcript volstaat wanneer ontbrekend visueel materiaal het oordeel niet belemmert. Beoordeel dit expliciet; inhoudelijk noodzakelijke demonstraties of slides moeten ook beschikbaar en bekeken zijn. |
 
 Registreer tekorten als `partial`, `missing` of `error`, met oorzaak en gevolgen voor de beoordeling.
 Een afgeronde download met ontbrekende hoofdstukken blijft inhoudelijk onvolledig. Bewaar de cache
@@ -119,9 +121,9 @@ Leg per private poging minimaal vast:
 - Identiteit, reviewer, tijd, bronstandaard, rubric en bron-/evidence-/voorkeurenfingerprints.
 - De centrale thesis in eigen woorden; per dimensie een eigen reason met specifieke bronoffsetrefs.
   Verwijs naar de gehashte bron en controleerbare bereiken: tekstoffsets, PDF-pagina plus bereik,
-  EPUB-hoofdstuk plus bereik of transcripttijdcodes. Motiveer ook lage/afwezige aansluiting.
+  of een ander controleerbaar bereik. Motiveer ook lage/afwezige aansluiting.
 - Bronbeschikbaarheid én Codex' volledigheidsoordeel, met een concrete reden waarom de gelezen
-  inhoud het hele werk dekt of welke delen ontbreken. Bij video: de betekenis van ontbrekende beelden.
+  inhoud het hele werk dekt of welke delen ontbreken.
 - Onzekerheden afzonderlijk onder `source`, `interpretation` en `personalFit`, met impact op het
   oordeel en eventuele gerichte herlezing. Noteer expliciet wanneer een categorie geen onzekerheid bevat.
 - Scores voor zover onderbouwd, confidence, status en reden voor accepteren, draft of afwijzen.
@@ -208,11 +210,11 @@ metadata-matching geldig is. Het geldt zonder nieuwe provenance niet als gecontr
 verwijdering of onbedoelde fallback/rangwijziging veroorzaken. Houd die import tegen en rapporteer
 het probleem; houd bestaand operationeel fallbackgedrag afzonderlijk zichtbaar.
 
-Rapporteer de totale actuele Later-ID-set en afzonderlijk hergebruikte en nieuw accepted beoordelingen
+Rapporteer de actuele Later-ID-set binnen de reviewscope, het aantal uitgesloten boeken/video's en afzonderlijk hergebruikte en nieuw accepted beoordelingen
 (medium/high), targeted/open, draft, rejected, missing, stale, fallbacks, incomplete topics en
 bronstatussen. Deze categorieën kunnen overlappen; specificeer hun betekenis per ID. Administratief
 alle IDs afgehandeld, ook met draft/rejected, betekent niet dat alle documenten bruikbaar semantisch
-beoordeeld zijn. Claim volledige bruikbare dekking pas als elk actueel Later-ID een geldig compleet
+beoordeeld zijn. Claim volledige bruikbare dekking pas als elk actueel Later-ID binnen de reviewscope een geldig compleet
 accepted oordeel heeft. Geef overige uitkomsten en blokkades expliciet aan.
 
 ## Synthetische kalibratieankers — GEEN echte beoordelingen
@@ -223,5 +225,5 @@ of te importeren scores.
 | Geval | Voorbeeld van onderbouwing | Uitkomst |
 | --- | --- | --- |
 | Fictief artikel over facilitation | Hele body gelezen; offsets 120–640 dragen de thesis, 900–1600 de methode en 1800–2200 de beperkingen. Elke rating is aan zulke passages gekoppeld; persoonlijke aansluiting is duidelijk en er rest geen materiële onzekerheid. | `high`/`accepted` is mogelijk; lengte of onderwerp alleen rechtvaardigt dit niet. |
-| Fictieve filosofische video | Volledig transcript gelezen, inclusief tegenargumenten op 18:00–24:00; beelden voegen alleen decor toe. De thesis en alle dimensies zijn onderbouwd, maar de aansluiting bij de persoonlijke geest-/taalvragen blijft begrensd onzeker. | `medium`/`accepted`; noteer `personalFit`, hergebruik zonder jacht op high. |
+| Fictief filosofisch essay | Volledige tekst gelezen, inclusief tegenargumenten op offsets 5200–7400. De thesis en alle dimensies zijn onderbouwd, maar de aansluiting bij de persoonlijke geest-/taalvragen blijft begrensd onzeker. | `medium`/`accepted`; noteer `personalFit`, hergebruik zonder jacht op high. |
 | Fictieve PDF met extractiegaten | Alleen pagina's 1–3 en 9 beschikbaar; de methode en resultaten op 4–8 ontbreken. Een stellige samenvatting in metadata lost het gat niet op. | `partial`/`draft`; ontbrekende ratings blijven open en een bestaand accepted wordt niet overschreven. |

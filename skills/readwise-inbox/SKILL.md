@@ -63,6 +63,8 @@ Everything else in readwise-triage remains active:
 
 After the inbox documents have been routed, inspect the complete current `later` collection — not only IDs moved by this inbox run. This step is a publication job whenever semantic review is invoked. The inbox request itself is explicit authorization to publish the resulting validated review; do not ask for a second confirmation.
 
+**Scope:** review only articles (including RSS), emails and PDFs. Never review books (EPUBs, book-tagged documents) or videos: `prepare-review` excludes them, and they never count as missing coverage or block publication.
+
 ```bash
 npm run priority:judge -- prepare-review --all-later --run-dir <private-run-directory>
 npm run priority:judge -- fetch-review-sources --run-dir <private-run-directory>

@@ -132,17 +132,22 @@ function ratings(attempt: ReviewAssessment): Record<string, unknown> {
   return attempt.judgment as Record<string, unknown>;
 }
 
-test("prepare freezes ALL paginated Later IDs, including untagged books and videos, without mutating configs", async (t) => {
+test("prepare freezes all paginated reviewable Later IDs and excludes books and videos, without mutating configs", async (t) => {
   const f = await fixture(t);
   const article = document();
   const book = document("book", "epub");
   const video = document("video", "video");
+  const taggedBook = { ...document("tagged-book"), tags: { book: {} } };
+  const email = document("email", "email");
+  const pdf = document("pdf", "pdf");
+  const rss = document("rss", "rss");
+  const reviewable = [article, email, pdf, rss];
   const original = await readFile(f.judgmentPath, "utf8");
   const profiles = await readFile(f.profilePath, "utf8");
   const mock = reader(t, [
     { results: [article], nextPageCursor: "page-2" },
     { results: [], nextPageCursor: "page-3" },
-    { results: [book, video], nextPageCursor: null },
+    { results: [book, email, video, pdf, taggedBook, rss], nextPageCursor: null },
   ]);
   await prepareSourceReview(mock.run, f.root, f.directory);
   assert.equal(mock.calls.length, 3);
@@ -150,15 +155,16 @@ test("prepare freezes ALL paginated Later IDs, including untagged books and vide
   assert.ok(mock.calls[2]?.includes("page-3"));
   const selection = await readRecord(join(f.directory, "selection.json"));
   assert.equal(selection.scope, "all-later");
-  assert.deepEqual(selection.documentIds, [article.id, book.id, video.id]);
+  assert.deepEqual(selection.documentIds, reviewable.map((doc) => doc.id));
+  assert.deepEqual(selection.excluded, [book.id, video.id, taggedBook.id]);
   assert.deepEqual(selection.reused, []);
   const batch = await readRecord(join(f.directory, "batch-001.json"));
   assert.ok(Array.isArray(batch.documents));
   assert.deepEqual(batch.documents.map((entry: unknown) => {
     assert.ok(entry && typeof entry === "object" && "id" in entry);
     return entry.id;
-  }), [article.id, book.id, video.id]);
-  for (const doc of [article, book, video]) {
+  }), reviewable.map((doc) => doc.id));
+  for (const doc of reviewable) {
     assert.equal(await readFile(join(f.directory, "sources", `${doc.id}.md`), "utf8"), doc.content);
   }
   const snapshot = await readFile(join(f.directory, "snapshot.json"), "utf8");
@@ -170,10 +176,30 @@ test("prepare freezes ALL paginated Later IDs, including untagged books and vide
   await inspectSourceReview(f.root, f.directory);
   const report = await readRecord(join(f.directory, "report.json"));
   assert.equal(report.scope, "frozen-later-snapshot");
-  assert.equal(report.total, 3);
-  assert.equal(report.pending, 3);
+  for (const doc of [book, video, taggedBook]) {
+    await assert.rejects(readFile(join(f.directory, "sources", `${doc.id}.json`)), { code: "ENOENT" });
+  }
+  assert.equal(report.total, 4);
+  assert.equal(report.pending, 4);
   assert.equal(report.accepted, 0, "available content alone never proves a complete review");
   assert.deepEqual(await readdir(join(f.directory, "assessments")), []);
+});
+
+test("resuming an older run ignores frozen and live books and videos", async (t) => {
+  const f = await fixture(t);
+  const article = document();
+  const book = document("book", "epub");
+  const video = document("video", "video");
+  await prepareSourceReview(reader(t, [[article]]).run, f.root, f.directory);
+  const path = join(f.directory, "snapshot.json");
+  await writeJson(path, { ...await readRecord(path), documents: [article, book, video] });
+  await storeAssessment(f.directory, assessment(article));
+  await storeAssessment(f.directory, assessment(book));
+  await inspectSourceReview(f.root, f.directory, [article, book, video, document("new-video", "video")]);
+  const report = await readRecord(join(f.directory, "report.json"));
+  assert.deepEqual([report.total, report.liveTotal, report.excluded, report.added, report.accepted, report.pending], [1, 1, 3, 0, 1, 0]);
+  await importSourceReview(reader(t, [[article, book, video]]).run, f.root, f.directory);
+  assert.deepEqual(Object.keys((await readConfig(f.judgmentPath)).items), [article.id]);
 });
 
 test("a failed final Later page cannot publish a partial snapshot or baseline", async (t) => {
@@ -434,8 +460,8 @@ test("live status persists a resumable active ID selection without rewriting the
 });
 
 test("source hydration uses matching private caches, ignores stale caches, and batches by text size", async (t) => {
-  const cached = { ...document("cached", "epub"), content: `${document("cached").content}${"Chapter text. ".repeat(3_500)}` };
-  const detailed = { ...document("detailed", "video"), content: `${document("detailed").content}${"Transcript text. ".repeat(3_000)}` };
+  const cached = { ...document("cached", "pdf"), content: `${document("cached").content}${"Chapter text. ".repeat(3_500)}` };
+  const detailed = { ...document("detailed", "email"), content: `${document("detailed").content}${"Transcript text. ".repeat(3_000)}` };
   const f = await fixture(t);
   await prepareSourceReview(reader(t, [[{ ...cached, content: "" }, { ...detailed, content: "" }]]).run, f.root, f.directory);
   const cacheDir = join(f.root, ".tmp/readwise/reading-profiles");
@@ -614,7 +640,7 @@ for (const sameId of [false, true]) {
 
 test("a newly arrived Later ID does not turn frozen snapshot status into current Later coverage", async (t) => {
   const doc = document();
-  const newDoc = document("arrived-after-prepare", "epub");
+  const newDoc = document("arrived-after-prepare");
   const f = await fixture(t);
   await prepareSourceReview(reader(t, [[doc]]).run, f.root, f.directory);
   await storeAssessment(f.directory, assessment(doc));
