@@ -6,7 +6,7 @@ window.TOP_ARTICLES = {
     "complete": true,
     "profiles": {}
   },
-  "generatedAt": "2026-12-20T10:25:42.476Z",
+  "generatedAt": "2026-12-22T12:09:16.995Z",
   "families": [
     {
       "id": "algemeen",
@@ -2892,7 +2892,6 @@ window.TOP_ARTICLES = {
               ],
               "alsoIn": [
                 "aaa-scrum-top-100",
-                "aaa-social-studies-top-100",
                 "aaa-software-development-top-10",
                 "aaa-software-development-top-100"
               ]
@@ -2925,8 +2924,7 @@ window.TOP_ARTICLES = {
                 "agile"
               ],
               "alsoIn": [
-                "aaa-scrum-top-100",
-                "aaa-social-studies-top-100"
+                "aaa-scrum-top-100"
               ]
             },
             {
@@ -4603,6 +4601,39 @@ window.TOP_ARTICLES = {
             },
             {
               "position": 16,
+              "id": "01ma6ebtghs75mjke0xet2zphn",
+              "title": "Is This the First Corporate Psychopath?",
+              "author": "Jake Currie",
+              "siteName": "Nautilus",
+              "category": "article",
+              "language": null,
+              "readingTime": "3 mins",
+              "readingMinutes": 3,
+              "wordCount": 620,
+              "publishedDate": "2026-10-22",
+              "savedDate": "2026-12-19T06:03:27.633000+00:00",
+              "imageUrl": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/10/Page13image1804736.png",
+              "sourceUrl": "https://nautil.us/is-this-the-first-corporate-psychopath-1286033",
+              "readwiseUrl": "https://read.readwise.io/read/01ma6ebtghs75mjke0xet2zphn",
+              "summary": "A historical study makes a compelling case",
+              "whyRead": "Raakt je interesse in Nederlandse geschiedenis en teamdynamiek. De schipbreuk van de Batavia biedt een historische casus over wat leiders doen met een machtsvacuüm.",
+              "bestMoment": "analytisch",
+              "tags": [
+                "history",
+                "organizational behavior & culture",
+                "social psychology & interpersonal dynamics"
+              ],
+              "coreInterests": [
+                "geschiedenis",
+                "sociologie",
+                "agile"
+              ],
+              "alsoIn": [
+                "aaa-social-studies-top-100"
+              ]
+            },
+            {
+              "position": 17,
               "id": "01m612xs15enyrdczas1szjjxs",
               "title": "De urgentieval: de hele dag ben je druk, maar belangrijk werk blijft liggen",
               "author": "Lars Tummers - Werknotities",
@@ -4631,7 +4662,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 17,
+              "position": 18,
               "id": "01m60pwpz7sc0fps3rvxe9ws31",
               "title": "Schuilen in het enthousiasme over AI",
               "author": "Max Brouwer from Mensenwerk - De menselijke maat in een wereld vol AI",
@@ -4659,7 +4690,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 18,
+              "position": 19,
               "id": "01m6c62das6e2b03ewbfv5t2ss",
               "title": "🎙️#19 Prof. Jason Ā. Josephson Storm: Disenchantment is a Myth",
               "author": "The Living Philosophy",
@@ -4692,7 +4723,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 19,
+              "position": 20,
               "id": "01m6fxfea28zvchzpce15v3kxg",
               "title": "Wie durft er nog te verlangen?",
               "author": "Lena Bril",
@@ -4724,7 +4755,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 20,
+              "position": 21,
               "id": "01m3cb40jc9x524gherhdhpg3w",
               "title": "Understand a Team’s Maturity (Cog's Ladder)",
               "author": "linkedin.com",
@@ -4757,7 +4788,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 21,
+              "position": 22,
               "id": "01m3d23rpk52c2w0wbveaf1ywq",
               "title": "Why you should read Howard Zinn’s Artists in Times of War now.",
               "author": "lithub.com",
@@ -4791,7 +4822,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 22,
+              "position": 23,
               "id": "01m5rs37f667g3m8d0hxkn222n",
               "title": "Jeff Patton: AI Doesn't Change Product Management Fundamentals",
               "author": "PodBean Development",
@@ -4822,7 +4853,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 23,
+              "position": 24,
               "id": "01m4mtzabe83c0yjy7rxnwha7b",
               "title": "How to stop not starting.",
               "author": "Bob Shea",
@@ -4851,7 +4882,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 24,
+              "position": 25,
               "id": "01m6fraa3jk50k6cpxfbgps5bv",
               "title": "Quantity vs quality in pottery is a lie",
               "author": "becausecurious",
@@ -4879,7 +4910,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 25,
+              "position": 26,
               "id": "01m1pc72x702cayjqqyg82aer8",
               "title": "You can't reason about big balls of mud.",
               "author": "lethain.com",
@@ -4910,7 +4941,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 26,
+              "position": 27,
               "id": "01m1q3a33tajs6z8x9f3pmvraf",
               "title": "Responsive Deliverables",
               "author": "daverupert.com",
@@ -4941,7 +4972,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 27,
+              "position": 28,
               "id": "01m3d23wkezka5t8rkdmaes1kd",
               "title": "Independent Stories in the INVEST Model",
               "author": "xp123.com",
@@ -4973,7 +5004,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 28,
+              "position": 29,
               "id": "01m3dtap1scx5019b5hgytbygy",
               "title": "Essential XP: Card, Conversation, Confirmation",
               "author": "ronjeffries.com",
@@ -5004,7 +5035,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 29,
+              "position": 30,
               "id": "01m3dtarte45rdkdm6vgwmdf92",
               "title": "Twenty Ways to Split Stories",
               "author": "xp123.com",
@@ -5036,7 +5067,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 30,
+              "position": 31,
               "id": "01m4rqdgmsv1r1wzrt02j9f70c",
               "title": "9 Ways AI Coding Has Rewired My Brain",
               "author": "Matt Pocock",
@@ -5065,7 +5096,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 31,
+              "position": 32,
               "id": "01m56pa85xwwv9nzyqz2kf4pkv",
               "title": "Simonetta Batteiger: Product Managers Need to Understand the Financials... Not Just the Users",
               "author": "PodBean Development",
@@ -5094,7 +5125,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 32,
+              "position": 33,
               "id": "01m1w4fzwhgx8cz2g8nkap1pdq",
               "title": "ExploitGym: Can AI Agents Turn Security Vulnerabilities into Real Attacks?",
               "author": "arxiv.org",
@@ -5123,7 +5154,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 33,
+              "position": 34,
               "id": "01m51ejm0qgx622x0rx7jbbbjf",
               "title": "Optimizing Software Workflow: Exploring Fundamental Impacts in Technology",
               "author": "Ben Linders",
@@ -5154,7 +5185,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 34,
+              "position": 35,
               "id": "01m2e4kdpwh1a7869hvqwxmkh3",
               "title": "Intermezzo 'Inclusie anders berekenen: inclusie als oplossing.'",
               "author": "Pauline Gransier",
@@ -5185,7 +5216,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 35,
+              "position": 36,
               "id": "01m5cwnqaem9d87aapn8cay6gm",
               "title": "Should an AI Agent Decide What Your Team Builds?",
               "author": "Stefan Wolpers",
@@ -5214,7 +5245,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 36,
+              "position": 37,
               "id": "01m2hzz736ff6f5t97d1ctk4kk",
               "title": "NEUROQUEER HERESIES",
               "author": "neuroqueer.com",
@@ -5246,7 +5277,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 37,
+              "position": 38,
               "id": "01krtrbe7xpgnmyq707xyfa6dw",
               "title": "Intellectual Loneliness: A Field Guide",
               "author": "Sven Brodmerkel (PhD)",
@@ -5278,7 +5309,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 38,
+              "position": 39,
               "id": "01m2w4xmwcmgdcpkjyjpqrjyjb",
               "title": "DoorDash Uses Multi Agent LLMs to Clean up 60,000 Feature Flags",
               "author": "r.updates.infoq.com",
@@ -5309,7 +5340,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 39,
+              "position": 40,
               "id": "01m3bcvez8mhjr798chtpekmj1",
               "title": "Building a Collaborative Platform Culture in a Bank",
               "author": "Ben Linders",
@@ -5340,7 +5371,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 40,
+              "position": 41,
               "id": "01m7zqn1cggppp0tdkjyzwq0mx",
               "title": "“Leftists”, a Distinct and Meaningful Group?",
               "author": "jspp.psychopen.eu",
@@ -5373,7 +5404,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 41,
+              "position": 42,
               "id": "01m1pc7fdpfh7wg782tb035r64",
               "title": "JavaScript isn’t always available and it’s not the user’s fault",
               "author": "adamsilver.io",
@@ -5404,7 +5435,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 42,
+              "position": 43,
               "id": "01m3rbwfqmykrra79ycj6anysf",
               "title": "Case Study: How one company replaced micromanagement with team ownership",
               "author": "Joe Foley",
@@ -5435,7 +5466,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 43,
+              "position": 44,
               "id": "01m5hnfbyk6rm2rz9h5y3fvmea",
               "title": "Hell Is Other People: What Sartre Actually Meant",
               "author": "Philosophy Stuff from Philosophy Stuff",
@@ -5467,7 +5498,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 44,
+              "position": 45,
               "id": "01m1nbje7rssfyfzakc00nv9ja",
               "title": "Rigorous Yet Sustainable Human Reviews in the AI Era",
               "author": "Ben Linders",
@@ -5498,7 +5529,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 45,
+              "position": 46,
               "id": "01m6b04ajvb0jy3rzkscgp3m1q",
               "title": "Caveman leadership and the CDO*",
               "author": "Seth's Blog",
@@ -5528,7 +5559,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 46,
+              "position": 47,
               "id": "01m639v8040d24jtg2necc65hj",
               "title": "When Scrum becomes a Cargo Cult",
               "author": "lorique.net",
@@ -5557,7 +5588,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 47,
+              "position": 48,
               "id": "01m639vxnmqfn2c6q5bbgxkh4s",
               "title": "Balance of Leadership and Control in Scrum",
               "author": "engineering-leadership.hinshelwood.com",
@@ -5586,7 +5617,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 48,
+              "position": 49,
               "id": "01m0yzc4t547m4zm0yvgrk39xb",
               "title": "The Future of Agile Coaches: Do Large Companies Need a Standardized Agile Coach Certification and What Are the Alternatives?",
               "author": "doi.org",
@@ -5615,7 +5646,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 49,
+              "position": 50,
               "id": "01m2kdst8ak0jx01eg6p6jg97n",
               "title": "Operating Multi-Client Influence Networks Across Platforms",
               "author": "Anthropic",
@@ -5641,12 +5672,11 @@ window.TOP_ARTICLES = {
               "coreInterests": [],
               "alsoIn": [
                 "pdf-top-10",
-                "pdf-top-100",
-                "aaa-philosophy-top-100"
+                "pdf-top-100"
               ]
             },
             {
-              "position": 50,
+              "position": 51,
               "id": "01m6b01z1h24ztwc841c49a588",
               "title": "An 86-minute guide to finding PMF | Rob Snyder (Author, The Power of Pull)",
               "author": "Lenny Rachitsky",
@@ -5676,7 +5706,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 51,
+              "position": 52,
               "id": "01m77bhq8r02dst32fap1tf9yg",
               "title": "Introducing “Diversity, actually”.",
               "author": "Sven Brodmerkel | The Reception Gap",
@@ -5706,7 +5736,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 52,
+              "position": 53,
               "id": "01m81wzp91vwf4wjy4yprztgyv",
               "title": "Kantoorplicht lost de leegte niet op",
               "author": "Thought of the week | Annelies van Ek",
@@ -5736,7 +5766,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 53,
+              "position": 54,
               "id": "01m4v2ys9hh1mpe9rdn4zamf25",
               "title": "5 reasons \"this won't work in my codebase\" isn't true",
               "author": "Matt Pocock (AI Hero)",
@@ -5765,7 +5795,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 54,
+              "position": 55,
               "id": "01m1f3z0dj5te4w2sp8wkb7x1p",
               "title": "What Happens When a Kid’s Robot Best Friend Dies?",
               "author": "Cheri Lucas Rowlands",
@@ -5796,7 +5826,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 55,
+              "position": 56,
               "id": "01m2j004hvhgzyfq7fx9y57rec",
               "title": "How to make things easier with ADHD",
               "author": "divergentkellywrites.substack.com",
@@ -5828,7 +5858,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 56,
+              "position": 57,
               "id": "01m2j0075w5khvczd7ryxe70z6",
               "title": "How to ACTUALLY rest when you have ADHD",
               "author": "divergentkellywrites.substack.com",
@@ -5860,7 +5890,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 57,
+              "position": 58,
               "id": "01m4zdf56rnw5djf4a7sm0x5ex",
               "title": "Five Essential Books for Understanding North Korea’s Cult of Personality",
               "author": "Jonathan Cheng",
@@ -5891,7 +5921,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 58,
+              "position": 59,
               "id": "01m5a9ptck05yjm72kwx5j1e7t",
               "title": "Your job should not be a traumatic experience",
               "author": "Hustling Tortoise",
@@ -5923,7 +5953,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 59,
+              "position": 60,
               "id": "01m65kspf0vytgckj1r6d5v0gq",
               "title": "My Skill Makes Claude Code GREAT At TDD",
               "author": "Matt Pocock",
@@ -5949,7 +5979,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 60,
+              "position": 61,
               "id": "01m6egjxhp8983xtev5yhtf98c",
               "title": "Migration myth 5/22: Development in poor countries will reduce migration",
               "author": "Hein de Haas from Hein de Haas",
@@ -5978,7 +6008,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 61,
+              "position": 62,
               "id": "01m6qzwm572de8kkxcksrz4m1z",
               "title": "The Paradox of Collaboration: You Need Troublemakers",
               "author": "Maarten Dalmijn from Maarten’s Newsletter",
@@ -6007,7 +6037,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 62,
+              "position": 63,
               "id": "01ks0eq0r3x8h0fgzzn289mazj",
               "title": "Why neurodivergent people often feel like they started life 10 years late",
               "author": "Neurodivergent Geek Girl",
@@ -6039,7 +6069,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 63,
+              "position": 64,
               "id": "01m6xjr6nbyn9c08dktm79h0t8",
               "title": "De beste series van 2026 en hun veranderlessen - deel 2",
               "author": "Thought of the week | Annelies van Ek",
@@ -6071,7 +6101,40 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 64,
+              "position": 65,
+              "id": "01m9344bg71z97fjesga6hn14g",
+              "title": "De beste series van 2026 en hun veranderlessen - deel 3",
+              "author": "Annelies van Ek | Hoop, pop & paradoxen",
+              "siteName": "Substack",
+              "category": "email",
+              "language": null,
+              "readingTime": "4 mins",
+              "readingMinutes": 4,
+              "wordCount": 896,
+              "publishedDate": "2026-12-05",
+              "savedDate": "2026-12-05T12:51:12.007000+00:00",
+              "imageUrl": null,
+              "sourceUrl": "mailto:reader-forwarded-email/03382d054f3952d006073b1bbae69cad",
+              "readwiseUrl": "https://read.readwise.io/read/01m9344bg71z97fjesga6hn14g",
+              "summary": "Ja, ik kijk teveel series en heb teveel streamingabonnementen. Maar daardoor wel een leuk drieluik over de beste series van het jaar en hun veranderlessen.",
+              "whyRead": "Raakt direct aan je Scrum Master-werk en interesse in Agile-verandering, teamdynamiek en series als cultuurvorm. De meerwaarde is dat vijf tv-series concrete vragen opleveren over de mensen die een verandering moeten begrijpen, ondergaan en volhouden; het stuk is Nederlandstalig en essayistisch.",
+              "bestMoment": "ontspannen",
+              "tags": [
+                "agile",
+                "behavioral psychology & coaching",
+                "entertainment & pop culture"
+              ],
+              "coreInterests": [
+                "cultuur_games_film",
+                "agile"
+              ],
+              "alsoIn": [
+                "aaa-luchtig-top-100",
+                "aaa-scrum-top-100"
+              ]
+            },
+            {
+              "position": 66,
               "id": "01m1p7skymwn1dbj14qd2xx2a4",
               "title": "Compilers are the New Frameworks",
               "author": "tomdale.net",
@@ -6102,7 +6165,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 65,
+              "position": 67,
               "id": "01m36e0e1mne2my12ancjax0fj",
               "title": "[Case Study] Lessons from descaling 25 Scrum teams",
               "author": "Joe Foley",
@@ -6131,7 +6194,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 66,
+              "position": 68,
               "id": "01m57d8e3a9ne8da1thz27c8nz",
               "title": "The Pendulum of Existence: Why Life Swings Between Pain and Boredom? | Schopenhauer",
               "author": "Philosophy Stuff from Philosophy Stuff",
@@ -6160,7 +6223,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 67,
+              "position": 69,
               "id": "01m5f35w655mhf1t523ektfpc6",
               "title": "Agile Moose on Ken Pugh",
               "author": "Bob Galen from Agile Moose",
@@ -6185,12 +6248,11 @@ window.TOP_ARTICLES = {
               ],
               "coreInterests": [],
               "alsoIn": [
-                "aaa-luchtig-top-100",
-                "aaa-software-development-top-100"
+                "aaa-luchtig-top-100"
               ]
             },
             {
-              "position": 68,
+              "position": 70,
               "id": "01m639w33trd4f76bf834pm1w1",
               "title": "Stop normalizing unprofessional behaviour in the name of agility",
               "author": "engineering-leadership.hinshelwood.com",
@@ -6218,7 +6280,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 69,
+              "position": 71,
               "id": "01m7b460s5pn2xhdb8wkqdvqhs",
               "title": "Serbia’s Experiment: Combining Democracy & Meritocracy",
               "author": "Nathan Gardels",
@@ -6248,7 +6310,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 70,
+              "position": 72,
               "id": "01hzhvwh05p9f4hf86ghy6pnyw",
               "title": "Personal Energy Management (PEM)",
               "author": "Harisk",
@@ -6277,7 +6339,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 71,
+              "position": 73,
               "id": "01m6sapnhx0db2671gavkq579q",
               "title": "A new name for a familiar problem",
               "author": "Sven Brodmerkel | The Reception Gap",
@@ -6305,7 +6367,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 72,
+              "position": 74,
               "id": "01m227yg7yamdn2qq40a45gr71",
               "title": "The AI4Agile Practitioners Report 2026",
               "author": "Scrum.org",
@@ -6334,7 +6396,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 73,
+              "position": 75,
               "id": "01m391vyzc65eeqdk1cc0ftrrp",
               "title": "Waar is de 'flow' gebleven?",
               "author": "Max Brouwer from Mensenwerk - De menselijke maat in een wereld vol AI",
@@ -6363,7 +6425,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 74,
+              "position": 76,
               "id": "01m4ny01vqj9zf6y2qc6s2v79r",
               "title": "The Tech Lead said we only needed sixty percent of a Scrum Master",
               "author": "Vibhor Chandel",
@@ -6392,7 +6454,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 75,
+              "position": 77,
               "id": "01kh225h5t6y7800yd56j6mrkk",
               "title": "AI Doesn’t Reduce Work—It Intensifies It",
               "author": "Aruna Ranganathan, Xingqi Maggie Ye",
@@ -6419,7 +6481,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 76,
+              "position": 78,
               "id": "01m5317zs6sr7nr7d49as3yvgg",
               "title": "Watch me build a real feature with Claude Code",
               "author": "Matt Pocock (AI Hero)",
@@ -6446,7 +6508,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 77,
+              "position": 79,
               "id": "01m579emchn8k54ag4kb0v3yh2",
               "title": "AI, Rising Inequality and Rising Oligarchy",
               "author": "Paul Krugman",
@@ -6475,7 +6537,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 78,
+              "position": 80,
               "id": "01m5vybq0ht9t33pyk9gcmz48d",
               "title": "The future of large files in Git is Git",
               "author": "tylercipriani.com",
@@ -6502,7 +6564,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 79,
+              "position": 81,
               "id": "01m6bkym7s4p07cdae95yt1xax",
               "title": "Stop beating yourself up over impossible KPIs",
               "author": "Hustling Tortoise",
@@ -6531,7 +6593,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 80,
+              "position": 82,
               "id": "01m6h5r2r0pyyht8p7vhbfs63y",
               "title": "A Brief History of Courage",
               "author": "Odysseas",
@@ -6559,7 +6621,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 81,
+              "position": 83,
               "id": "01m5hjgkph09ab8rdqavngxtn0",
               "title": "It’s Time to Take Starlink Away from Elon Musk",
               "author": "Paul Krugman",
@@ -6589,7 +6651,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 82,
+              "position": 84,
               "id": "01m6s30wm16vpbywvyjfczb6av",
               "title": "Immigration, Migration, and \"100% Americanism\"",
               "author": "onlineexhibits.library.yale.edu",
@@ -6618,7 +6680,38 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 83,
+              "position": 85,
+              "id": "01m94tdg8s0saz8ztacsha1rys",
+              "title": "A Declaration of the Independence of Cyberspace",
+              "author": "eff.org",
+              "siteName": "Electronic Frontier Foundation",
+              "category": "article",
+              "language": null,
+              "readingTime": "4 mins",
+              "readingMinutes": 4,
+              "wordCount": 849,
+              "publishedDate": "2016-01-20",
+              "savedDate": "2026-12-06T04:39:54.905000+00:00",
+              "imageUrl": "https://www.eff.org/files/banner_library/barlow-og-cyberspace_0.jpg",
+              "sourceUrl": "https://www.eff.org/cyberspace-independence",
+              "readwiseUrl": "https://read.readwise.io/read/01m94tdg8s0saz8ztacsha1rys",
+              "summary": "by John Perry Barlow Governments of the Industrial World, you weary giants of flesh and steel, I come from Cyberspace, the new home of Mind. On behalf of the future, I ask you of the past to leave us alone. You are not welcome among us. You have no sovereignty where we gather.We have no elected...",
+              "whyRead": "Raakt je interesse in politieke filosofie en sociologie: John Perry Barlow presenteert cyberspace als een eigen sociale ruimte en betwist dat staten daar vanzelfsprekend zeggenschap over hebben. De meerwaarde is een invloedrijk voorbeeld van cyberlibertaire ideeën over toestemming, vrijheid en zelfbestuur.",
+              "bestMoment": "kritisch",
+              "tags": [
+                "political philosophy",
+                "sociology & social structures",
+                "technology"
+              ],
+              "coreInterests": [
+                "filosofie",
+                "ideologie",
+                "sociologie"
+              ],
+              "alsoIn": []
+            },
+            {
+              "position": 86,
               "id": "01m6w8hjde30wz9zbqa9ptc7ny",
               "title": "Why Do Multi-Agent LLM Systems Fail?",
               "author": "arxiv.org",
@@ -6649,7 +6742,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 84,
+              "position": 87,
               "id": "01m6w8hmejnbhpfrvj8wfddvve",
               "title": "Drop the Hierarchy and Roles: How Self-Organizing LLM Agents Outperform Designed Structures",
               "author": "arxiv.org",
@@ -6680,7 +6773,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 85,
+              "position": 88,
               "id": "01m7pm43vtf484eg47s34hgdja",
               "title": "Ik moest aan je denken.",
               "author": "Fouad El Hamdaoui",
@@ -6710,7 +6803,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 86,
+              "position": 89,
               "id": "01m8736jecgkay0k8vbqx59d2d",
               "title": "OSS Social Graph Builder: map how your engineering team actually collaborates",
               "author": "getunblocked.com",
@@ -6740,7 +6833,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 87,
+              "position": 90,
               "id": "01kxy1qkwpt5xkmvy06pz6bqvr",
               "title": "Technology and Barbarism",
               "author": "amazon.com",
@@ -6772,7 +6865,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 88,
+              "position": 91,
               "id": "01m3j80hydy92jffjmba3qynrb",
               "title": "the senior engineer death spiral",
               "author": "Sunil Pai",
@@ -6801,7 +6894,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 89,
+              "position": 92,
               "id": "01m4jp3xvpfnnr7d03trmxw5ny",
               "title": "The slow death of the hands-on engineering manager",
               "author": "Anton Zaides",
@@ -6830,7 +6923,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 90,
+              "position": 93,
               "id": "01m4nabx3t8bxk1n54pqnv3daz",
               "title": "Where do AI norms come from?",
               "author": "charity.wtf",
@@ -6859,7 +6952,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 91,
+              "position": 94,
               "id": "01m6b01e9q8w5gqzzdas6xbvqq",
               "title": "Defining What Good Looks Likes - All Things Product Podcast with Teresa Torres & Petra Wille",
               "author": "Teresa Torres",
@@ -6887,7 +6980,36 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 92,
+              "position": 95,
+              "id": "01m9kk5a7fgy86gkx84czfk6e7",
+              "title": "“Oh, I Thought We’d Agreed.”",
+              "author": "Sven Brodmerkel | The Reception Gap",
+              "siteName": "Substack",
+              "category": "email",
+              "language": null,
+              "readingTime": "4 mins",
+              "readingMinutes": 4,
+              "wordCount": 1058,
+              "publishedDate": "2026-12-11",
+              "savedDate": "2026-12-11T22:21:43.023000+00:00",
+              "imageUrl": null,
+              "sourceUrl": "mailto:reader-forwarded-email/121526071d29dbd0f10f86b634a50528",
+              "readwiseUrl": "https://read.readwise.io/read/01m9kk5a7fgy86gkx84czfk6e7",
+              "summary": "Continuing the series on what we can learn from ordinary, but potentially highly consequential little office dramas.",
+              "whyRead": "Raakt je Scrum Master-werk rond teamcommunicatie. De casus geeft je formuleringen waarmee je in een overleg het verschil tussen een verzoek, een actie en een besluit hoorbaar maakt.",
+              "bestMoment": "leergierig",
+              "tags": [
+                "social psychology & interpersonal dynamics",
+                "team dynamics & collaboration"
+              ],
+              "coreInterests": [
+                "sociologie",
+                "agile"
+              ],
+              "alsoIn": []
+            },
+            {
+              "position": 96,
               "id": "01m5vw7r6a3047mz2gm29n7x1n",
               "title": "My AI Conundrum",
               "author": "Bob Galen from Agile Moose",
@@ -6916,7 +7038,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 93,
+              "position": 97,
               "id": "01m6k58mttfa0z5yx1qv6yp4sh",
               "title": "A Woebegone Pivot?",
               "author": "Bob Galen from Agile Moose",
@@ -6945,7 +7067,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 94,
+              "position": 98,
               "id": "01m2jbf3n6p58de83t7hsz1t95",
               "title": "Alle kunst is politiek, zelfs die van Ed Sheeran",
               "author": "Rocher",
@@ -6976,7 +7098,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 95,
+              "position": 99,
               "id": "01m3ks4gkwdvbpmnvzf5h5p3ww",
               "title": "The Empathy Trap",
               "author": "Bob Galen from Agile Moose",
@@ -7006,7 +7128,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 96,
+              "position": 100,
               "id": "01m3v78rp47de54c59j26vxrnn",
               "title": "Reflections on the Digital Cleanup Gathering 2026",
               "author": "agilealliance.org",
@@ -7033,125 +7155,6 @@ window.TOP_ARTICLES = {
                 "agile"
               ],
               "alsoIn": []
-            },
-            {
-              "position": 97,
-              "id": "01m4zg4dat2md13drdkfq72gqa",
-              "title": "Hoe word je zo gestrest mogelijk?",
-              "author": "Lars Tummers - Werknotities",
-              "siteName": "Substack",
-              "category": "email",
-              "language": null,
-              "readingTime": "3 mins",
-              "readingMinutes": 3,
-              "wordCount": 745,
-              "publishedDate": "2026-10-15",
-              "savedDate": "2026-10-15T10:01:11.770000+00:00",
-              "imageUrl": null,
-              "sourceUrl": "mailto:reader-forwarded-email/0a4b99e93d06e61f3b014caa50ec2c73",
-              "readwiseUrl": "https://read.readwise.io/read/01m4zg4dat2md13drdkfq72gqa",
-              "summary": "De tips zijn concreet.",
-              "whyRead": "Een Nederlandstalige, humoristische boekentip over tijdsdruk en stress die individuele gewoonten verbindt met bredere maatschappelijke verschillen tussen groepen. De combinatie van concrete toepasbaarheid, sociologische context en essayistische toon past beter bij je interesses dan generieke productiviteitstips.",
-              "bestMoment": "ontspannen",
-              "tags": [
-                "health & wellness",
-                "personal growth & life philosophy",
-                "sociology & social structures"
-              ],
-              "coreInterests": [
-                "sociologie"
-              ],
-              "alsoIn": []
-            },
-            {
-              "position": 98,
-              "id": "01m5f0n37p6t9shndn140t02ye",
-              "title": "Trump is Destroying Americans’ Healthcare",
-              "author": "Paul Krugman",
-              "siteName": "Substack",
-              "category": "email",
-              "language": null,
-              "readingTime": "4 mins",
-              "readingMinutes": 4,
-              "wordCount": 806,
-              "publishedDate": "2026-10-21",
-              "savedDate": "2026-10-21T10:38:32.182000+00:00",
-              "imageUrl": null,
-              "sourceUrl": "mailto:reader-forwarded-email/a7ad0616831cf922337d25b6f70de6c7",
-              "readwiseUrl": "https://read.readwise.io/read/01m5f0n37p6t9shndn140t02ye",
-              "summary": "On the eve of the midterm election, American families are feeling financially stressed As the chart above shows, the percentage of families who say that their financial situation is good has plunged.",
-              "whyRead": "Raakt je interesse in technology en ai ethics & society; de bron geeft een concrete, inhoudelijke invalshoek.",
-              "bestMoment": "kritisch",
-              "tags": [
-                "ai ethics & society",
-                "behavioral psychology & coaching",
-                "technology"
-              ],
-              "coreInterests": [],
-              "alsoIn": []
-            },
-            {
-              "position": 99,
-              "id": "01m5x19xt9b6pmpc0xkdddpdc5",
-              "title": "Cognitive Trap: Accountability Diffusion | Scrum.org",
-              "author": "click.sender.scrum.org",
-              "siteName": "Scrum.org",
-              "category": "article",
-              "language": null,
-              "readingTime": "4 mins",
-              "readingMinutes": 4,
-              "wordCount": 936,
-              "publishedDate": null,
-              "savedDate": "2026-10-26T21:19:16.810000+00:00",
-              "imageUrl": "https://www.scrum.org/themes/custom/scrumorg_v2/assets/images/Scrumorg-Logo_tagline-200-ratio191.png",
-              "sourceUrl": "https://click.sender.scrum.org/?qs=ABp7ImQiOjUwNDEsInQiOjU5MTUsInMiOjEzfQANAAAAAAF_1NbEdvax-Srs-Vw6UAtDdISOOX80e6kyQrhm8wjL48AvGXPnxJ3uy_Dop-tPDYNi7kg9R6mchGjkAGKqbgyz-Doce35yJAWLQHPr3A",
-              "readwiseUrl": "https://read.readwise.io/read/01m5x19xt9b6pmpc0xkdddpdc5",
-              "summary": "Most mistakes in Scrum aren’t because people don’t understand the framework—they come from applying reasonable thinking in the wrong context.",
-              "whyRead": "Raakt je kerninteresse in Scrum, teamdynamiek en besluitvorming: bruikbaar om onduidelijk Product Ownership en steeds heropende prioriteiten bespreekbaar te maken.",
-              "bestMoment": "leergierig",
-              "tags": [
-                "organizational behavior & culture",
-                "scrum",
-                "team dynamics & collaboration"
-              ],
-              "coreInterests": [
-                "agile"
-              ],
-              "alsoIn": [
-                "aaa-scrum-top-100"
-              ]
-            },
-            {
-              "position": 100,
-              "id": "01m5x1abf7081g3wf00yma4zkz",
-              "title": "You Need Tighter WIP Limits With AI | Scrum.org",
-              "author": "click.sender.scrum.org",
-              "siteName": "Scrum.org",
-              "category": "article",
-              "language": null,
-              "readingTime": "3 mins",
-              "readingMinutes": 3,
-              "wordCount": 608,
-              "publishedDate": null,
-              "savedDate": "2026-10-26T21:19:30.791000+00:00",
-              "imageUrl": "https://static.wixstatic.com/media/4d79a1_ad1431ff41a24ebf900753b33400a133~mv2.jpg",
-              "sourceUrl": "https://click.sender.scrum.org/?qs=ABp7ImQiOjUwNDEsInQiOjU5MTUsInMiOjEzfQANAAAAAAF_1NbEeyNBn348iBsP3W3d2fksplHEGJbhyPuSeYLWhg7-Ng2YO0zFsCwgNulY4lsCsUW6giJ9WhLg6o-bgZhQfA7HZMaO1sYUiHJT1w",
-              "readwiseUrl": "https://read.readwise.io/read/01m5x1abf7081g3wf00yma4zkz",
-              "summary": "That question gets to the heart of a shift many Scrum Teams are experiencing right now. AI has changed the bottleneck.",
-              "whyRead": "Raakt je werk als Scrum Master en je interesse in flow: concrete aanknopingspunten om AI-snelheid om te zetten in afgerond klantresultaat.",
-              "bestMoment": "leergierig",
-              "tags": [
-                "flow & delivery",
-                "scrum",
-                "software development"
-              ],
-              "coreInterests": [
-                "agile"
-              ],
-              "alsoIn": [
-                "aaa-scrum-top-100",
-                "aaa-software-development-top-100"
-              ]
             }
           ]
         }
@@ -8518,6 +8521,35 @@ window.TOP_ARTICLES = {
             },
             {
               "position": 31,
+              "id": "01ma26e7r6br44w8vx725dmzrt",
+              "title": "📗 Some Real History Behind Herbert’s Dune",
+              "author": "Eleanor Konik",
+              "siteName": "Substack",
+              "category": "email",
+              "language": null,
+              "readingTime": "10 mins",
+              "readingMinutes": 10,
+              "wordCount": 2417,
+              "publishedDate": "2026-12-17",
+              "savedDate": "2026-12-17T14:28:00.390000+00:00",
+              "imageUrl": null,
+              "sourceUrl": "mailto:reader-forwarded-email/bd318224d5fd56c3bff6505fe733f1e4",
+              "readwiseUrl": "https://read.readwise.io/read/01ma26e7r6br44w8vx725dmzrt",
+              "summary": "A lot of folks I’ve talked to lately seem unaware that the resurgently-popular Dune is heavily based on the WWI era Middle East.",
+              "whyRead": "Raakt je interesse in sciencefictionlore en geschiedenis. Eleanor Konik gebruikt Dune als ingang tot Ottomaanse opvolging, de Arabische Opstand en het leven van een agronoom die een spionagenetwerk opzette.",
+              "bestMoment": "ontspannen",
+              "tags": [
+                "arts & culture",
+                "fiction",
+                "history"
+              ],
+              "coreInterests": [
+                "geschiedenis"
+              ],
+              "alsoIn": []
+            },
+            {
+              "position": 32,
               "id": "01m2ymxwfncx98gmphge27wnje",
               "title": "why we never finish \"the artists' way\"",
               "author": "Mel Mitchell-Jackson",
@@ -8548,7 +8580,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 32,
+              "position": 33,
               "id": "01kc53cvnp2fqe09v8vmbym5mx",
               "title": "🎓 On Teleportation & Understanding via Writing",
               "author": "Eleanor Konik",
@@ -8577,7 +8609,38 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 33,
+              "position": 34,
+              "id": "01m95ghnz1jxm7dv1w3pkxyar2",
+              "title": "Bliss—a-second-by-second joy and gratitude at the gift of being alive, conscious—lies on the other side of crushin…",
+              "author": "Henrik Karlsson",
+              "siteName": "Substack",
+              "category": "email",
+              "language": null,
+              "readingTime": "16 mins",
+              "readingMinutes": 16,
+              "wordCount": 4111,
+              "publishedDate": "2026-12-06",
+              "savedDate": "2026-12-06T11:06:40.482000+00:00",
+              "imageUrl": null,
+              "sourceUrl": "mailto:reader-forwarded-email/3a34081c6fd2b12ae5ee0bc7a95f5eaa",
+              "readwiseUrl": "https://read.readwise.io/read/01m95ghnz1jxm7dv1w3pkxyar2",
+              "summary": "I’ve had many mind-bending literary experiences in my life, but none comes close to the event on the night of November 13, 2010, when I was tasked to read seven binders in a windowless cubicle, four stories underground, at a medical factory.",
+              "whyRead": "Raakt je interesse in essays, zingeving en hoe schrijvers persoonlijke ervaringen laten meedenken. Karlsson legt een nachtdienst in een fabriek naast de verveling uit David Foster Wallace’ The Pale King.",
+              "bestMoment": "reflectief",
+              "tags": [
+                "arts & culture",
+                "personal growth & life philosophy",
+                "philosophy"
+              ],
+              "coreInterests": [
+                "filosofie"
+              ],
+              "alsoIn": [
+                "aaa-philosophy-top-100"
+              ]
+            },
+            {
+              "position": 35,
               "id": "01m3d23rpk52c2w0wbveaf1ywq",
               "title": "Why you should read Howard Zinn’s Artists in Times of War now.",
               "author": "lithub.com",
@@ -8611,7 +8674,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 34,
+              "position": 36,
               "id": "01m6m9gqd12whecmf6esgnbnd9",
               "title": "Why We Need Iris Murdoch Now",
               "author": "New York Journal of Philosophy",
@@ -8642,7 +8705,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 35,
+              "position": 37,
               "id": "01m4mtzabe83c0yjy7rxnwha7b",
               "title": "How to stop not starting.",
               "author": "Bob Shea",
@@ -8671,7 +8734,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 36,
+              "position": 38,
               "id": "01m5qct518h61qwc5sfpnzerb8",
               "title": "Religion in Fiction",
               "author": "Evan Þ from Papyrus Rampant",
@@ -8700,7 +8763,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 37,
+              "position": 39,
               "id": "01m6fraa3jk50k6cpxfbgps5bv",
               "title": "Quantity vs quality in pottery is a lie",
               "author": "becausecurious",
@@ -8728,7 +8791,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 38,
+              "position": 40,
               "id": "01m6phcnfq5nxz7z2h342ma8cf",
               "title": "You Wince Like a Girl",
               "author": "Kristin Grogan",
@@ -8756,7 +8819,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 39,
+              "position": 41,
               "id": "01m2sj3crywpy57w2k9nd8x35d",
               "title": "A 17th-century classic of Ethiopian philosophy might be a fake. Does it matter, or is that just how philosophy works?",
               "author": "Jonathan Egid",
@@ -8788,7 +8851,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 40,
+              "position": 42,
               "id": "01kxn6sfvvpwapf12145w6x7sv",
               "title": "Essays In Support of the Null Hypothesis",
               "author": "Tommy Blanchard from Cognitive Wonderland",
@@ -8819,7 +8882,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 41,
+              "position": 43,
               "id": "01m1kpjvpkpjy10c0zp09d0hty",
               "title": "How to be useless",
               "author": "psyche.co",
@@ -8850,7 +8913,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 42,
+              "position": 44,
               "id": "01kxrhtjs9wgt5ta83dd02hya3",
               "title": "The looting of science fiction",
               "author": "Aeon",
@@ -8877,12 +8940,10 @@ window.TOP_ARTICLES = {
                 "filosofie",
                 "ideologie"
               ],
-              "alsoIn": [
-                "aaa-philosophy-top-100"
-              ]
+              "alsoIn": []
             },
             {
-              "position": 43,
+              "position": 45,
               "id": "01k7shq7r399ekxt6pavj3t3aa",
               "title": "Could autism explain Virginia Woolf’s unique voice? Her extraordinary eye for detail and connections suggests it might",
               "author": "Aeon Magazine",
@@ -8914,7 +8975,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 44,
+              "position": 46,
               "id": "01k9p5pa1athkkdm2j2nxfhf26",
               "title": "A Modest Proposal for Life After Death",
               "author": "Brian Klaas",
@@ -8946,7 +9007,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 45,
+              "position": 47,
               "id": "01kf916mwdxkdydep3wwes334d",
               "title": "Alessandro Manzoni’s “The Betrothed,” Reconsidered | The New Yorker",
               "author": "Joan Acocella",
@@ -8977,7 +9038,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 46,
+              "position": 48,
               "id": "01m2v58bxx1vadmtdmrb95vdsm",
               "title": "Your Book Review: This Is Going To Hurt",
               "author": "Astral Codex Ten",
@@ -9007,7 +9068,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 47,
+              "position": 49,
               "id": "01m207r5gtkhknjq6ezh237a4s",
               "title": "The Thief Who Wanted to Save the World",
               "author": "Longreads",
@@ -9038,7 +9099,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 48,
+              "position": 50,
               "id": "01m2gbthqrjaxjh99tqkckbc8f",
               "title": "Dear ADHDer: Please stop solving capacity problems with character upgrades",
               "author": "Kelly Banks",
@@ -9071,7 +9132,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 49,
+              "position": 51,
               "id": "01m45j75m87y74yd60vb2hww00",
               "title": "Against popular culture",
               "author": "aeon.co",
@@ -9103,7 +9164,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 50,
+              "position": 52,
               "id": "01kvjbgrqsftb77gs496c0p12t",
               "title": "If the First Apocalypse Doesn’t Get You, the Second One Will",
               "author": "Miller’s Book Review 📚",
@@ -9136,7 +9197,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 51,
+              "position": 53,
               "id": "01m38wkhc074q82fv1g1vzd2d4",
               "title": "How to recover from burnout",
               "author": "Debbie Sorensen",
@@ -9166,7 +9227,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 52,
+              "position": 54,
               "id": "01m5d012s33q4wxrzeyj7y5phy",
               "title": "The Uncanny Catharsis of the AI Emomercial",
               "author": "Jean Garnett",
@@ -9195,7 +9256,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 53,
+              "position": 55,
               "id": "01m5pvkcdex7j8ycvxnyg3zsrd",
               "title": "The Seven Skills to Master Deep Reading",
               "author": "Odysseas",
@@ -9224,7 +9285,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 54,
+              "position": 56,
               "id": "01m059vn29v5bjn4nbhe0efecg",
               "title": "The Proletarian Writer",
               "author": "orwellfoundation.com",
@@ -9252,12 +9313,10 @@ window.TOP_ARTICLES = {
                 "ideologie",
                 "sociologie"
               ],
-              "alsoIn": [
-                "aaa-philosophy-top-100"
-              ]
+              "alsoIn": []
             },
             {
-              "position": 55,
+              "position": 57,
               "id": "01m3kv2jmg7pc5ttmc0yevfm8x",
               "title": "Managing with the Brain in Mind",
               "author": "strategy-business.com",
@@ -9286,7 +9345,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 56,
+              "position": 58,
               "id": "01m50n66d6sqs636zzz5fg2sqs",
               "title": "The Right Words in the Right Order",
               "author": "theideasletter.org",
@@ -9312,12 +9371,10 @@ window.TOP_ARTICLES = {
               "coreInterests": [
                 "filosofie"
               ],
-              "alsoIn": [
-                "aaa-philosophy-top-100"
-              ]
+              "alsoIn": []
             },
             {
-              "position": 57,
+              "position": 59,
               "id": "01m2j004hvhgzyfq7fx9y57rec",
               "title": "How to make things easier with ADHD",
               "author": "divergentkellywrites.substack.com",
@@ -9349,7 +9406,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 58,
+              "position": 60,
               "id": "01m2j0075w5khvczd7ryxe70z6",
               "title": "How to ACTUALLY rest when you have ADHD",
               "author": "divergentkellywrites.substack.com",
@@ -9381,7 +9438,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 59,
+              "position": 61,
               "id": "01m2trsgdcxhsc4gf0trmbfvzq",
               "title": "No, But",
               "author": "https://www.facebook.com/TheBafflerMagazine",
@@ -9410,7 +9467,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 60,
+              "position": 62,
               "id": "01m48ahd34prmsrfdgerqhjrj6",
               "title": "The Unforeseen Something",
               "author": "Longreads",
@@ -9439,7 +9496,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 61,
+              "position": 63,
               "id": "01m5a9ptck05yjm72kwx5j1e7t",
               "title": "Your job should not be a traumatic experience",
               "author": "Hustling Tortoise",
@@ -9471,7 +9528,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 62,
+              "position": 64,
               "id": "01m5gwp6ep6gvcf3xx3cb3y5p2",
               "title": "AI-Assisted Product Discovery",
               "author": "Stefan Wolpers",
@@ -9498,7 +9555,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 63,
+              "position": 65,
               "id": "01k8v9cz0ah2x4qddn265e4cnt",
               "title": "Everything Is Television",
               "author": "Derek Thompson",
@@ -9530,7 +9587,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 64,
+              "position": 66,
               "id": "01m6tqfc309dsa303dxwv37m0y",
               "title": "Hoe de paniek rond AI-teksten ons slechtere schrijvers maakt",
               "author": "AI Report",
@@ -9557,7 +9614,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 65,
+              "position": 67,
               "id": "01m76k13sz4ksx07m596ejxd5z",
               "title": "What is culture?",
               "author": "Lionel Page from Optimally Irrational",
@@ -9590,7 +9647,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 66,
+              "position": 68,
               "id": "01m7n3rd3wyq83004zq9ag5q31",
               "title": "‘My Job in the Revolution Is as a Storyteller.’ Akwaeke Emezi Is Writing New Possibilities Into Being",
               "author": "time.com",
@@ -9623,7 +9680,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 67,
+              "position": 69,
               "id": "01m059vqea4t02392f7364m2jr",
               "title": "The Spike",
               "author": "orwellfoundation.com",
@@ -9653,7 +9710,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 68,
+              "position": 70,
               "id": "01m1971j070aamhztgxr4k22jg",
               "title": "A Serious House | The Point Magazine",
               "author": "James Chappel",
@@ -9683,7 +9740,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 69,
+              "position": 71,
               "id": "01m6phcnk63qwn0xp5e71hgxfj",
               "title": "Mencken Agonistes",
               "author": "Andrew Holter",
@@ -9714,7 +9771,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 70,
+              "position": 72,
               "id": "01ks0eq0r3x8h0fgzzn289mazj",
               "title": "Why neurodivergent people often feel like they started life 10 years late",
               "author": "Neurodivergent Geek Girl",
@@ -9746,7 +9803,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 71,
+              "position": 73,
               "id": "01m6xjr6nbyn9c08dktm79h0t8",
               "title": "De beste series van 2026 en hun veranderlessen - deel 2",
               "author": "Thought of the week | Annelies van Ek",
@@ -9778,7 +9835,40 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 72,
+              "position": 74,
+              "id": "01m9344bg71z97fjesga6hn14g",
+              "title": "De beste series van 2026 en hun veranderlessen - deel 3",
+              "author": "Annelies van Ek | Hoop, pop & paradoxen",
+              "siteName": "Substack",
+              "category": "email",
+              "language": null,
+              "readingTime": "4 mins",
+              "readingMinutes": 4,
+              "wordCount": 896,
+              "publishedDate": "2026-12-05",
+              "savedDate": "2026-12-05T12:51:12.007000+00:00",
+              "imageUrl": null,
+              "sourceUrl": "mailto:reader-forwarded-email/03382d054f3952d006073b1bbae69cad",
+              "readwiseUrl": "https://read.readwise.io/read/01m9344bg71z97fjesga6hn14g",
+              "summary": "Ja, ik kijk teveel series en heb teveel streamingabonnementen. Maar daardoor wel een leuk drieluik over de beste series van het jaar en hun veranderlessen.",
+              "whyRead": "Raakt direct aan je Scrum Master-werk en interesse in Agile-verandering, teamdynamiek en series als cultuurvorm. De meerwaarde is dat vijf tv-series concrete vragen opleveren over de mensen die een verandering moeten begrijpen, ondergaan en volhouden; het stuk is Nederlandstalig en essayistisch.",
+              "bestMoment": "ontspannen",
+              "tags": [
+                "agile",
+                "behavioral psychology & coaching",
+                "entertainment & pop culture"
+              ],
+              "coreInterests": [
+                "cultuur_games_film",
+                "agile"
+              ],
+              "alsoIn": [
+                "aaa-short-top-100",
+                "aaa-scrum-top-100"
+              ]
+            },
+            {
+              "position": 75,
               "id": "01m0d9rt9b3a66m87wr62cjx7g",
               "title": "Elif Shafak and Robert Macfarlane: Two Novelists Have an Epic Conversation",
               "author": "David Perell",
@@ -9806,7 +9896,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 73,
+              "position": 76,
               "id": "01m0ps324qabpwbvdtsbnhmkw7",
               "title": "When Burnout Looks Like Productivity",
               "author": "Vasco Duarte",
@@ -9835,7 +9925,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 74,
+              "position": 77,
               "id": "01m3ezmenqtajbtydymt9cvamt",
               "title": "🏃‍♀️ On Achieving Goals By Ignoring Them",
               "author": "Eleanor Konik",
@@ -9862,7 +9952,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 75,
+              "position": 78,
               "id": "01m4krhezn8xrsbp9evcf5y6k3",
               "title": "15 low energy ways to sustain a writing life",
               "author": "Lydia Rose",
@@ -9889,7 +9979,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 76,
+              "position": 79,
               "id": "01m5f35w655mhf1t523ektfpc6",
               "title": "Agile Moose on Ken Pugh",
               "author": "Bob Galen from Agile Moose",
@@ -9914,12 +10004,11 @@ window.TOP_ARTICLES = {
               ],
               "coreInterests": [],
               "alsoIn": [
-                "aaa-short-top-100",
-                "aaa-software-development-top-100"
+                "aaa-short-top-100"
               ]
             },
             {
-              "position": 77,
+              "position": 80,
               "id": "01m0zs70wqrf8nvkmrwzg9843y",
               "title": "Matt Haig: How to Write a Book Millions of People Read",
               "author": "David Perell",
@@ -9949,7 +10038,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 78,
+              "position": 81,
               "id": "01m33evj29qt4x77m8ex32erc3",
               "title": "Proper English is a Myth: There's No 'Correct' Way to Write",
               "author": "Brennan Kenneth Brown",
@@ -9980,7 +10069,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 79,
+              "position": 82,
               "id": "01hzhvwh05p9f4hf86ghy6pnyw",
               "title": "Personal Energy Management (PEM)",
               "author": "Harisk",
@@ -10009,7 +10098,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 80,
+              "position": 83,
               "id": "01m5hgqy7bjb7vb33mebh1xejg",
               "title": "Holiness and Hedonism: On the Contradictory Duality of American Power",
               "author": "Thaddeus Russell",
@@ -10040,7 +10129,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 81,
+              "position": 84,
               "id": "01m6khb3tebqkeh9r2apnntgct",
               "title": "Malcolm Gladwell: The Most Useful Hour You'll Ever Spend on Storytelling",
               "author": "David Perell",
@@ -10066,7 +10155,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 82,
+              "position": 85,
               "id": "01ky7jr9fzhv4h5e988f76rxth",
               "title": "Has AI Already Killed How-To Nonfiction? Sales Trends, My Personal Data, and What It Might Mean for the Future",
               "author": "tim.blog",
@@ -10095,7 +10184,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 83,
+              "position": 86,
               "id": "01m05be2mdpdf3vg9xy5xr0kcz",
               "title": "The Art of Donald McGill",
               "author": "orwellfoundation.com",
@@ -10125,7 +10214,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 84,
+              "position": 87,
               "id": "01m31jcfg9vjf5zwbyszy0ab04",
               "title": "Your Middle Managers Need to Be Leaders Too",
               "author": "reworked.co",
@@ -10156,7 +10245,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 85,
+              "position": 88,
               "id": "01m3cw5hemq4cabx1jxksx7k14",
               "title": "Psychology’s Power Tools",
               "author": "David A. Sbarra",
@@ -10185,7 +10274,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 86,
+              "position": 89,
               "id": "01m4xcnv7egn77n0n13c5f5zna",
               "title": "Did publishers cause the decline of reading? I don’t think so.",
               "author": "Jared Henderson from Commonplace Philosophy",
@@ -10215,7 +10304,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 87,
+              "position": 90,
               "id": "01m4zgcewzqk1gt0q8qwsveyr2",
               "title": "Beyond the Glass",
               "author": "Daniel Barnum",
@@ -10245,7 +10334,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 88,
+              "position": 91,
               "id": "01kkh0xtww0ex0apwdnpkatc8s",
               "title": "Negative Pre-Game Speeches Don’t Work. Here’s What Does.",
               "author": "Steve Magness",
@@ -10274,7 +10363,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 89,
+              "position": 92,
               "id": "01kxy1qkwpt5xkmvy06pz6bqvr",
               "title": "Technology and Barbarism",
               "author": "amazon.com",
@@ -10306,7 +10395,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 90,
+              "position": 93,
               "id": "01m5f3r12kh3x5fyhkkevzb97a",
               "title": "What to do if you feel so, so angry at the state of the world",
               "author": "Casper ter Kuile",
@@ -10333,7 +10422,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 91,
+              "position": 94,
               "id": "01m5kh3405p49fvxq2rksg70e7",
               "title": "Essay: Het lege vakje - by Saskia Toonen",
               "author": "Substack",
@@ -10359,7 +10448,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 92,
+              "position": 95,
               "id": "01j79kewgmtnzh90zqn8ecv0at",
               "title": "Why A.I. Isn’t Going to Make Art | The New Yorker",
               "author": "Ted Chiang",
@@ -10386,7 +10475,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 93,
+              "position": 96,
               "id": "01m660y94f0w1zywfyhygbkdhw",
               "title": "An Interrogation of Reality: On the Legacy of Blade Runner",
               "author": "Joanne McNeil",
@@ -10415,7 +10504,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 94,
+              "position": 97,
               "id": "01m6kgdf12vf137vy60q6dzq11",
               "title": "Watch What You Say: Free Speech and ‘Problematic’ Lit",
               "author": "Miller’s Book Review 📚",
@@ -10444,7 +10533,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 95,
+              "position": 98,
               "id": "01m798ns7ejpk2s5pav3a2mj0f",
               "title": "Unmoored",
               "author": "The Ideas Letter",
@@ -10475,7 +10564,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 96,
+              "position": 99,
               "id": "01m3ss9w6j29b7yzcbtv7jkjhz",
               "title": "Caro Claire Burke on Tradwives, the Performance of Selfhood, and “The Good Old Days”",
               "author": "lithub.com",
@@ -10506,7 +10595,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 97,
+              "position": 100,
               "id": "01m7zqmvbeh243sxt1nz1adwkf",
               "title": "Naomi Kanakia you are WRONG about discourseposting!!!",
               "author": "wadapan.substack.com",
@@ -10532,95 +10621,6 @@ window.TOP_ARTICLES = {
               "coreInterests": [
                 "filosofie",
                 "sociologie"
-              ],
-              "alsoIn": []
-            },
-            {
-              "position": 98,
-              "id": "01m63dkcvhkhm8h5vhn0mxmkbe",
-              "title": "Why Are Women’s Biographies Often Told From a Man’s Point of View?",
-              "author": "Sarah Fritz",
-              "siteName": "Literary  Hub",
-              "category": "rss",
-              "language": null,
-              "readingTime": "5 mins",
-              "readingMinutes": 5,
-              "wordCount": 1103,
-              "publishedDate": "2026-10-29",
-              "savedDate": "2026-10-29T08:49:33.626000+00:00",
-              "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2026/10/clara-schumann-768x432.png",
-              "sourceUrl": "https://lithub.com/why-are-womens-biographies-often-told-from-a-mans-point-of-view/",
-              "readwiseUrl": "https://read.readwise.io/read/01m63dkcvhkhm8h5vhn0mxmkbe",
-              "summary": "Women’s historical fiction and historical romance are currently more popular than ever, but women’s historical nonfiction? Not so much. Despite being a biographer, when choosing books for pleasure, I’m still drawn again and again to fictional retellings of women’s history",
-              "whyRead": "Dit raakt je interesse in geschiedenis, cultuur en sociale ongelijkheid: Sarah Fritz onderzoekt waarom biografieën van vrouwen zo vaak door mannelijke perspectieven worden bepaald.",
-              "bestMoment": "analytisch",
-              "tags": [
-                "arts & culture",
-                "history",
-                "sociology & social structures"
-              ],
-              "coreInterests": [
-                "geschiedenis",
-                "sociologie"
-              ],
-              "alsoIn": []
-            },
-            {
-              "position": 99,
-              "id": "01kgdfp777bge0tsbfpzway43h",
-              "title": "Why Designers Can No Longer Trust the Design Process",
-              "author": "Hatch Conference",
-              "siteName": "YouTube",
-              "category": "video",
-              "language": null,
-              "readingTime": null,
-              "readingMinutes": null,
-              "wordCount": null,
-              "publishedDate": "2025-12-28",
-              "savedDate": "2026-02-01T20:53:10.504000+00:00",
-              "imageUrl": "https://i.ytimg.com/vi/4u94juYwLLM/maxresdefault.jpg?v=694d6af7",
-              "sourceUrl": "https://youtube.com/watch/?v=4u94juYwLLM",
-              "readwiseUrl": "https://read.readwise.io/read/01kgdfp777bge0tsbfpzway43h",
-              "summary": "The old step-by-step design process doesn’t fit today’s AI-driven tools and changing roles. Great work comes from care, fast prototyping, and strong intuition to choose and curate, not rigid steps. Designers should trust themselves, explore new capabilities, and tailor the process to each project.",
-              "whyRead": "Raakt je interesse in technologie en design — Jenny Wen (Design Lead bij Anthropic, voormalig Director of Design bij Figma) over hoe het klassieke designproces tekortschiet in een AI-gedreven wereld.",
-              "bestMoment": "analytisch",
-              "tags": [
-                "arts & culture",
-                "software development",
-                "technology"
-              ],
-              "coreInterests": [],
-              "alsoIn": [
-                "video-top-100"
-              ]
-            },
-            {
-              "position": 100,
-              "id": "01m2hndcfjrxtfc5b27zeaqcke",
-              "title": "Studio Ghibli’s Biggest Secret Is What Comes Next",
-              "author": "Bloomberg",
-              "siteName": "Bloomberg.com",
-              "category": "article",
-              "language": null,
-              "readingTime": "21 mins",
-              "readingMinutes": 21,
-              "wordCount": 5311,
-              "publishedDate": "2026-08-13",
-              "savedDate": "2026-09-15T04:32:42.994000+00:00",
-              "imageUrl": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i8_QwMk6OBqE/v3/-1x-1.webp",
-              "sourceUrl": "https://www.bloomberg.com/features/2026-studio-ghibli-future/?src=longreads",
-              "readwiseUrl": "https://read.readwise.io/read/01m2hndcfjrxtfc5b27zeaqcke",
-              "summary": "Hayao Miyazaki and his animators have had a legendary run of classics. They’re not in the biggest rush to make another.",
-              "whyRead": "Een reportage over de opvolgingscrisis bij Studio Ghibli en de spanning tussen persoonlijk kunstenaarschap, ambacht en een groeiend merk. De casus maakt zichtbaar wat er met cultuur gebeurt wanneer een uitzonderlijk individuele studio organisatorisch moet voortbestaan.",
-              "bestMoment": "reflectief",
-              "tags": [
-                "arts & culture",
-                "entertainment & pop culture",
-                "organizational behavior & culture"
-              ],
-              "coreInterests": [
-                "cultuur_games_film",
-                "agile"
               ],
               "alsoIn": []
             }
@@ -11920,9 +11920,7 @@ window.TOP_ARTICLES = {
               "coreInterests": [
                 "agile"
               ],
-              "alsoIn": [
-                "aaa-social-studies-top-100"
-              ]
+              "alsoIn": []
             },
             {
               "position": 28,
@@ -12015,7 +12013,6 @@ window.TOP_ARTICLES = {
               ],
               "alsoIn": [
                 "aaa-top-100",
-                "aaa-social-studies-top-100",
                 "aaa-software-development-top-10",
                 "aaa-software-development-top-100"
               ]
@@ -12588,6 +12585,39 @@ window.TOP_ARTICLES = {
             },
             {
               "position": 49,
+              "id": "01m92kkh9pw86h6yvhsmk2r39m",
+              "title": "“But It Was Still a Draft!”",
+              "author": "Sven Brodmerkel | The Reception Gap",
+              "siteName": "Substack",
+              "category": "email",
+              "language": null,
+              "readingTime": "5 mins",
+              "readingMinutes": 5,
+              "wordCount": 1318,
+              "publishedDate": "2026-12-05",
+              "savedDate": "2026-12-05T08:02:23.670000+00:00",
+              "imageUrl": null,
+              "sourceUrl": "mailto:reader-forwarded-email/4fa49b6242368506a2ebd59581c36b8c",
+              "readwiseUrl": "https://read.readwise.io/read/01m92kkh9pw86h6yvhsmk2r39m",
+              "summary": "This suits you rather well. You’re working on a campaign for a local theatre, and you’ve got two directions worth exploring.",
+              "whyRead": "Raakt je interesse in agile teamdynamiek, professionele ontwikkeling en neurodivergentie. Het essay laat zien hoe onduidelijke reviewafspraken extra, onzichtbaar werk veroorzaken en hoe concretere feedback dat kan beperken.",
+              "bestMoment": "leergierig",
+              "tags": [
+                "adhd & neurodivergence",
+                "agile",
+                "professional development"
+              ],
+              "coreInterests": [
+                "adhd",
+                "agile"
+              ],
+              "alsoIn": [
+                "aaa-social-studies-top-100",
+                "aaa-adhd-top-100"
+              ]
+            },
+            {
+              "position": 50,
               "id": "01m0yytgcbktcptzp46cf14p2x",
               "title": "The Agile Coach Role Decoded: What Agile Coaches Deliver Versus What Team Members Experience - Koumaditis - 2026 - Journal of Software: Evolution and Process - Wiley Online Library",
               "author": "onlinelibrary.wiley.com",
@@ -12619,7 +12649,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 50,
+              "position": 51,
               "id": "01m0yzc8acebxvxektbepqg0kc",
               "title": "Strengthening Large-Scale Agile Teams: The Interplay of High-Quality Relationships, Psychological Safety, and Learning From Failures",
               "author": "doi.org",
@@ -12651,7 +12681,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 51,
+              "position": 52,
               "id": "01m1k4njhg2tq0hr2s2c7q8mc2",
               "title": "The First Broken Window",
               "author": "Erwin Verweij from Agile Viking Galaxy",
@@ -12682,7 +12712,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 52,
+              "position": 53,
               "id": "01m3hmttdtjvcq110wjk0zw9sx",
               "title": "Team committed to 15 stories after delivering 9",
               "author": "Vibhor Chandel",
@@ -12711,7 +12741,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 53,
+              "position": 54,
               "id": "01m60ynpvc0gfx60p3ake0bh6x",
               "title": "How to Run a 30-Minute Weekly Team Meeting That Replaces the Hour You Have Now",
               "author": "Nick Martin from WorkshopBank's Substack",
@@ -12738,12 +12768,11 @@ window.TOP_ARTICLES = {
                 "agile"
               ],
               "alsoIn": [
-                "aaa-top-100",
-                "aaa-social-studies-top-100"
+                "aaa-top-100"
               ]
             },
             {
-              "position": 54,
+              "position": 55,
               "id": "01m6jzfg5wdcs3hvzsat1trtgn",
               "title": "The 60-Minute Project Kick-Off That Saves You Six Months of Arguments",
               "author": "Nick Martin from WorkshopBank's Substack",
@@ -12772,7 +12801,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 55,
+              "position": 56,
               "id": "01m56p9757qs78686smx9cvxrp",
               "title": "TBM 445: The Feature Factory: A 10-Year Retrospective",
               "author": "John Cutler",
@@ -12801,7 +12830,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 56,
+              "position": 57,
               "id": "01m17hcyt40k1nn13p6cp7eyr9",
               "title": "the tyranny of the measurable",
               "author": "erinmerylstudy",
@@ -12835,7 +12864,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 57,
+              "position": 58,
               "id": "01m36qahevs5n3f4wrdr0xegg2",
               "title": "8 Facilitation Rules Worth Unlearning (Especially If You're Good At This)",
               "author": "Nick Martin from WorkshopBank's Substack",
@@ -12865,7 +12894,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 58,
+              "position": 59,
               "id": "01m3rbwfqmykrra79ycj6anysf",
               "title": "Case Study: How one company replaced micromanagement with team ownership",
               "author": "Joe Foley",
@@ -12896,7 +12925,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 59,
+              "position": 60,
               "id": "01m3ty2za1jhp6bfwwmrvwqa83",
               "title": "Breaking Eggs: The Case for Dropping Practices",
               "author": "Dion Nicolaas",
@@ -12927,7 +12956,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 60,
+              "position": 61,
               "id": "01m2n023e21pj4j48m398wy215",
               "title": "Mastering the Four Abstraction Levels of Refinement",
               "author": "Maarten Dalmijn from Maarten’s Newsletter",
@@ -12958,7 +12987,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 61,
+              "position": 62,
               "id": "01m3d23wkezka5t8rkdmaes1kd",
               "title": "Independent Stories in the INVEST Model",
               "author": "xp123.com",
@@ -12990,7 +13019,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 62,
+              "position": 63,
               "id": "01m3dtap1scx5019b5hgytbygy",
               "title": "Essential XP: Card, Conversation, Confirmation",
               "author": "ronjeffries.com",
@@ -13021,7 +13050,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 63,
+              "position": 64,
               "id": "01m3dtarte45rdkdm6vgwmdf92",
               "title": "Twenty Ways to Split Stories",
               "author": "xp123.com",
@@ -13053,7 +13082,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 64,
+              "position": 65,
               "id": "01m6vmp4cf9fdf5d3mgbtc4n4q",
               "title": "Your people stopped telling you the truth. You trained them to.",
               "author": "stevendeneir.substack.com",
@@ -13083,7 +13112,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 65,
+              "position": 66,
               "id": "01m6vmppk19vq0m5sfhfwndknp",
               "title": "If you hate the organization, you can't help it change",
               "author": "stevendeneir.substack.com",
@@ -13113,7 +13142,40 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 66,
+              "position": 67,
+              "id": "01m9344bg71z97fjesga6hn14g",
+              "title": "De beste series van 2026 en hun veranderlessen - deel 3",
+              "author": "Annelies van Ek | Hoop, pop & paradoxen",
+              "siteName": "Substack",
+              "category": "email",
+              "language": null,
+              "readingTime": "4 mins",
+              "readingMinutes": 4,
+              "wordCount": 896,
+              "publishedDate": "2026-12-05",
+              "savedDate": "2026-12-05T12:51:12.007000+00:00",
+              "imageUrl": null,
+              "sourceUrl": "mailto:reader-forwarded-email/03382d054f3952d006073b1bbae69cad",
+              "readwiseUrl": "https://read.readwise.io/read/01m9344bg71z97fjesga6hn14g",
+              "summary": "Ja, ik kijk teveel series en heb teveel streamingabonnementen. Maar daardoor wel een leuk drieluik over de beste series van het jaar en hun veranderlessen.",
+              "whyRead": "Raakt direct aan je Scrum Master-werk en interesse in Agile-verandering, teamdynamiek en series als cultuurvorm. De meerwaarde is dat vijf tv-series concrete vragen opleveren over de mensen die een verandering moeten begrijpen, ondergaan en volhouden; het stuk is Nederlandstalig en essayistisch.",
+              "bestMoment": "ontspannen",
+              "tags": [
+                "agile",
+                "behavioral psychology & coaching",
+                "entertainment & pop culture"
+              ],
+              "coreInterests": [
+                "cultuur_games_film",
+                "agile"
+              ],
+              "alsoIn": [
+                "aaa-short-top-100",
+                "aaa-luchtig-top-100"
+              ]
+            },
+            {
+              "position": 68,
               "id": "01m2mdj11mkw42apwdqw2v6ev6",
               "title": "Team size and the Scrum master’s breaking point",
               "author": "Donald “Mark” Haynes",
@@ -13142,7 +13204,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 67,
+              "position": 69,
               "id": "01m3fe84fwzc84f7jtgs70hpj5",
               "title": "Agile Coaches need MORE than Coaching Skills",
               "author": "Robert Galen",
@@ -13171,7 +13233,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 68,
+              "position": 70,
               "id": "01m1kbpy0d4mhwm6pmkvkvf13z",
               "title": "Sprint Retrospective**",
               "author": "scrumbook.org.datasenter.no",
@@ -13200,7 +13262,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 69,
+              "position": 71,
               "id": "01m1kppkgrbrrg09crtnnhtnr2",
               "title": "One Step at a Time*",
               "author": "scrumbook.org.datasenter.no",
@@ -13229,7 +13291,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 70,
+              "position": 72,
               "id": "01m1ksc86m5k1hmr9avtmtw1eb",
               "title": "Testable Improvements",
               "author": "scrumbook.org.datasenter.no",
@@ -13258,7 +13320,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 71,
+              "position": 73,
               "id": "01m1ksca8b1devdvjcpj1ppqy1",
               "title": "Swarming: One-Piece Continuous Flow*",
               "author": "scrumbook.org.datasenter.no",
@@ -13287,7 +13349,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 72,
+              "position": 74,
               "id": "01m3d23y59bjbbg4m0fmbrv68n",
               "title": "Small – Scalable – Stories in the INVEST Model",
               "author": "xp123.com",
@@ -13318,7 +13380,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 73,
+              "position": 75,
               "id": "01m3d23yhmvpcn09xxn036jd3a",
               "title": "Testable Stories in the INVEST Model",
               "author": "xp123.com",
@@ -13349,7 +13411,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 74,
+              "position": 76,
               "id": "01m4mxbqftj1d6h8q7xvrq4xm4",
               "title": "The fake double diamond is dead. The real double diamond is immortal.",
               "author": "Pavel Samsonov",
@@ -13380,7 +13442,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 75,
+              "position": 77,
               "id": "01m56pcg1mnefzyy8geb24p9bg",
               "title": "Before You Switch the AI Model: The Hidden Cost of \"Updating\" Models",
               "author": "Age of Product",
@@ -13412,7 +13474,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 76,
+              "position": 78,
               "id": "01m5x19xt9b6pmpc0xkdddpdc5",
               "title": "Cognitive Trap: Accountability Diffusion | Scrum.org",
               "author": "click.sender.scrum.org",
@@ -13438,12 +13500,10 @@ window.TOP_ARTICLES = {
               "coreInterests": [
                 "agile"
               ],
-              "alsoIn": [
-                "aaa-short-top-100"
-              ]
+              "alsoIn": []
             },
             {
-              "position": 77,
+              "position": 79,
               "id": "01m5x1abf7081g3wf00yma4zkz",
               "title": "You Need Tighter WIP Limits With AI | Scrum.org",
               "author": "click.sender.scrum.org",
@@ -13470,12 +13530,11 @@ window.TOP_ARTICLES = {
                 "agile"
               ],
               "alsoIn": [
-                "aaa-short-top-100",
                 "aaa-software-development-top-100"
               ]
             },
             {
-              "position": 78,
+              "position": 80,
               "id": "01m6w8hpewhyakgy2bw5379431",
               "title": "Empiricism at Machine Speed Part 5: The Developer's Nexus",
               "author": "scrum.org",
@@ -13506,7 +13565,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 79,
+              "position": 81,
               "id": "01m7gpe1vfb4dfj4eyrs71vffq",
               "title": "Toyota’s Secret: The A3 Report",
               "author": "sloanreview.mit.edu",
@@ -13535,7 +13594,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 80,
+              "position": 82,
               "id": "01m7zraqka1mg3w7ec5h2vy7zt",
               "title": "DORA Report Finds AI Is an Amplifier in Software Development, But Trust Remains Low",
               "author": "infoq.com",
@@ -13566,7 +13625,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 81,
+              "position": 83,
               "id": "01m81ezes551b7kk541bbaywbf",
               "title": "Why Most AI Product Strategies Have No Clue What Kind of Work They’re Replacing",
               "author": "Mike Goitein",
@@ -13595,7 +13654,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 82,
+              "position": 84,
               "id": "01m8c3p6s24s5xtn03mnde8503",
               "title": "What is the Impact of AI on Scrum and the Scrum Master?",
               "author": "Scrum.org",
@@ -13624,7 +13683,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 83,
+              "position": 85,
               "id": "01m8c3pdhnf4kyxge9vejd4yvh",
               "title": "Beyond the Dam of Knowledge Hoarding",
               "author": "Scrum.org",
@@ -13653,7 +13712,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 84,
+              "position": 86,
               "id": "01m8c4a7vqmp21f8dehfh9y473",
               "title": "How Can Managers Support Team Learning in the Age of AI?",
               "author": "Scrum.org",
@@ -13682,7 +13741,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 85,
+              "position": 87,
               "id": "01m8nqhqdwjfj6574e8axqpjn0",
               "title": "The A3 Framework: Assist, Automate, Avoid - Age-of-Product.com",
               "author": "age-of-product.com",
@@ -13711,7 +13770,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 86,
+              "position": 88,
               "id": "01m8p3jhkk20gsq2tbq18nhk8b",
               "title": "Letting it fail is HARD",
               "author": "Bob Galen from Agile Moose",
@@ -13740,7 +13799,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 87,
+              "position": 89,
               "id": "01m8v8beqakzjftdky5sxgsh2s",
               "title": "When BAD is GOOD",
               "author": "Bob Galen from Agile Moose",
@@ -13769,7 +13828,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 88,
+              "position": 90,
               "id": "01m8vkhtfyv6f6qjxsbrxrjxva",
               "title": "One bottleneck at a time",
               "author": "theengineeringmanager.com",
@@ -13800,7 +13859,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 89,
+              "position": 91,
               "id": "01m8vq4t176gjf8wgc90gqhxtr",
               "title": "The Effects of Stand-Up and Sit-Down Meeting Formats on Meeting Outcomes",
               "author": "Jorge Aranda",
@@ -13828,7 +13887,65 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 90,
+              "position": 92,
+              "id": "01m9t5437hv7pe485kqd7br3e7",
+              "title": "Unlearning",
+              "author": "Bob Galen from Agile Moose",
+              "siteName": "Substack",
+              "category": "email",
+              "language": null,
+              "readingTime": "3 mins",
+              "readingMinutes": 3,
+              "wordCount": 759,
+              "publishedDate": "2026-12-14",
+              "savedDate": "2026-12-14T11:31:04.049000+00:00",
+              "imageUrl": null,
+              "sourceUrl": "mailto:reader-forwarded-email/e00892e6fc9b66824a2bdc3c6817fd6f",
+              "readwiseUrl": "https://read.readwise.io/read/01m9t5437hv7pe485kqd7br3e7",
+              "summary": "In my EBAC Masterclass, one of the ideas shared early on is that attendees need to unlearn to learn. To unlearn to challenge their status quo ideas.",
+              "whyRead": "Raakt je werk als Scrum Master en je interesse in leren. Galen geeft je een reflectievraag voor coaching of een retro: welke gewoonte moet ruimte maken voordat een nieuwe aanpak kan landen?",
+              "bestMoment": "reflectief",
+              "tags": [
+                "agile",
+                "learning & meta-learning",
+                "team coaching"
+              ],
+              "coreInterests": [
+                "agile"
+              ],
+              "alsoIn": []
+            },
+            {
+              "position": 93,
+              "id": "01ma6eaa840r5zbc1m5k2qxxqy",
+              "title": "The Sprint Validates Goals and Outcomes, Also with Agentic AI",
+              "author": "Scrum.org",
+              "siteName": "Scrum.org",
+              "category": "article",
+              "language": null,
+              "readingTime": "4 mins",
+              "readingMinutes": 4,
+              "wordCount": 1020,
+              "publishedDate": "2026-12-16",
+              "savedDate": "2026-12-19T06:02:38.208000+00:00",
+              "imageUrl": "https://www.scrum.org/themes/custom/scrumorg_v2/assets/images/Scrumorg-Logo_tagline-200-ratio191.png",
+              "sourceUrl": "https://www.scrum.org/node/113129",
+              "readwiseUrl": "https://read.readwise.io/read/01ma6eaa840r5zbc1m5k2qxxqy",
+              "summary": "In this article, PST Alex Ballarin explains that with AI agents, a team builds in an afternoon what used to take days, and it is tempting to shorten the Sprint. This article separates the two validations the Sprint tends to mix: that each feature was delivered well, and whether we got closer to the Sprint Goal and what outcome the deliveries had. Agents fit more features into a Sprint and shift people's time to analysis and validation, but learning still happens at human pace, and that pace is what sets the Sprint length.",
+              "whyRead": "Direct bruikbaar voor je Scrum Master-werk. Alex Ballarin geeft je vragen om met een team te bepalen of AI de doorlooptijd, de reviewcapaciteit of de snelheid van leren verandert.",
+              "bestMoment": "leergierig",
+              "tags": [
+                "agile",
+                "flow & delivery",
+                "scrum"
+              ],
+              "coreInterests": [
+                "agile"
+              ],
+              "alsoIn": []
+            },
+            {
+              "position": 94,
               "id": "01m4naee920e4qrgqze303jwap",
               "title": "25 Years Ago, a Manifesto Was Born",
               "author": "agilealliance.org",
@@ -13860,7 +13977,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 91,
+              "position": 95,
               "id": "01m2nwzbeakn8gefz8s64p7gte",
               "title": "Why Classic Brainstorming Fails Neurodivergent Brains (And Why It's Not You)",
               "author": "Sven Brodmerkel",
@@ -13896,7 +14013,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 92,
+              "position": 96,
               "id": "01m2mpk5g0ptfm6wsn2w2db6nz",
               "title": "One Outcome Per Hour: How to Design Any Workshop in 45 Minutes",
               "author": "Nick Martin from WorkshopBank's Substack",
@@ -13925,7 +14042,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 93,
+              "position": 97,
               "id": "01m3gr90hcvqgmr68cddm54222",
               "title": "Socratic Prompting — Hack #10, AI4Agile Online Course v2",
               "author": "Age of Product",
@@ -13957,7 +14074,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 94,
+              "position": 98,
               "id": "01m5x18xf6b014g6vex7kzgmkq",
               "title": "Your AI agents can deliver; Scrum is what governs them",
               "author": "click.sender.scrum.org",
@@ -13986,7 +14103,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 95,
+              "position": 99,
               "id": "01m5x18xywtkw0vxpsbqnytpxv",
               "title": "The New SDLC From Google Has a Harness. It Doesn't Have a Team. | Scrum.org",
               "author": "click.sender.scrum.org",
@@ -14017,7 +14134,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 96,
+              "position": 100,
               "id": "01m5x19cy657m5z6qws0vfnzg7",
               "title": "AI and the Product Owner's Accountability | Scrum.org",
               "author": "click.sender.scrum.org",
@@ -14035,122 +14152,6 @@ window.TOP_ARTICLES = {
               "summary": "It's Monday morning. Over the weekend, an AI system read every support ticket from the last quarter, every sales-call transcript and every competitor's release notes.",
               "whyRead": "Raakt je kerninteresse in Scrum, productmanagement en AI: het onderzoekt wat menselijke verantwoordelijkheid inhoudt zodra AI veel Product Owner-taken kan uitvoeren en geeft concrete manieren om die verantwoordelijkheid zichtbaar te houden.",
               "bestMoment": "leergierig",
-              "tags": [
-                "ai ethics & society",
-                "product management",
-                "scrum"
-              ],
-              "coreInterests": [
-                "agile"
-              ],
-              "alsoIn": []
-            },
-            {
-              "position": 97,
-              "id": "01m5x19vwxa0stw61wbx7aevqj",
-              "title": "Fourteen Ways to Stop Lying to Yourself: the Wizard's Rules in One place | Scrum.org",
-              "author": "click.sender.scrum.org",
-              "siteName": "Scrum.org",
-              "category": "article",
-              "language": null,
-              "readingTime": "8 mins",
-              "readingMinutes": 8,
-              "wordCount": 1956,
-              "publishedDate": null,
-              "savedDate": "2026-10-26T21:19:14.845000+00:00",
-              "imageUrl": "https://scrumorg-website-prod.s3.amazonaws.com/drupal/s3fs-public/styles/cke_media_resize_large/public/2026-06/WR999.png?itok=M5pHYGbd",
-              "sourceUrl": "https://click.sender.scrum.org/?qs=ABp7ImQiOjUwNDEsInQiOjU5MTUsInMiOjEzfQANAAAAAAF_1NbEdYrYqt5xofTL6xPE1TXITjKyCLFooLMA1uBRMY5zyy4M7ItVJKiNF1BgE5XSz8vJi-op_j-9yDjSlwb40ymp8oS7ugupXoJz3A",
-              "readwiseUrl": "https://read.readwise.io/read/01m5x19vwxa0stw61wbx7aevqj",
-              "summary": "Fourteen Wizard’s Rules ago, this series made a claim: most agile failures aren’t failures of process, they’re failures of honesty. An organization rarely breaks because it skipped a ceremony.",
-              "whyRead": "Raakt je interesse in agile, organisatiecultuur en fantasy: Goodkinds Wizard's Rules worden concrete diagnosevragen over zelfbedrog en veranderwerk.",
-              "bestMoment": "reflectief",
-              "tags": [
-                "agile",
-                "organizational behavior & culture",
-                "scrum"
-              ],
-              "coreInterests": [
-                "agile"
-              ],
-              "alsoIn": []
-            },
-            {
-              "position": 98,
-              "id": "01m5x1a5f458tywbbhx29xj5v3",
-              "title": "Scrum's Protocol Is Easy to Copy. Its Agenda Is Not. | Scrum.org",
-              "author": "click.sender.scrum.org",
-              "siteName": "Scrum.org",
-              "category": "article",
-              "language": null,
-              "readingTime": "7 mins",
-              "readingMinutes": 7,
-              "wordCount": 1721,
-              "publishedDate": null,
-              "savedDate": "2026-10-26T21:19:24.644000+00:00",
-              "imageUrl": "https://www.scrum.org/themes/custom/scrumorg_v2/assets/images/Scrumorg-Logo_tagline-200-ratio191.png",
-              "sourceUrl": "https://click.sender.scrum.org/?qs=ABp7ImQiOjUwNDEsInQiOjU5MTUsInMiOjEzfQANAAAAAAF_1NbEeek1TMHwy_O-gkA8cBWPdW-v_Sx2SQJxT6ripOElZxJo9tDqC_EOZqopLwNIJ-RgGtXKK05sjNf2I0Lfs2eNq_Udrg0AYS5P6Q",
-              "readwiseUrl": "https://read.readwise.io/read/01m5x1a5f458tywbbhx29xj5v3",
-              "summary": "I have been a Professional Scrum Trainer since 2010, which means I have sat in the room when organizations decide Scrum is not working.",
-              "whyRead": "Raakt je kerninteresse in Scrum en organisatieverandering: helpt onderscheiden of een team alleen de structuur uitvoert of ook werkelijk empirisch leert.",
-              "bestMoment": "analytisch",
-              "tags": [
-                "agile",
-                "professional development",
-                "scrum"
-              ],
-              "coreInterests": [
-                "agile"
-              ],
-              "alsoIn": []
-            },
-            {
-              "position": 99,
-              "id": "01m639v5g3xq4edx3xvzez0xre",
-              "title": "Purpose of the Scrum Guide",
-              "author": "scrumguides.org",
-              "siteName": "scrumguides.org",
-              "category": "article",
-              "language": null,
-              "readingTime": "15 mins",
-              "readingMinutes": 15,
-              "wordCount": 3885,
-              "publishedDate": null,
-              "savedDate": "2026-11-07T18:34:37.928000+00:00",
-              "imageUrl": null,
-              "sourceUrl": "https://scrumguides.org/scrum-guide.html",
-              "readwiseUrl": "https://read.readwise.io/read/01m639v5g3xq4edx3xvzez0xre",
-              "summary": "We developed Scrum in the early 1990s. We wrote the first version of the Scrum Guide in 2010 to help people worldwide understand Scrum.",
-              "whyRead": "Raakt je interesse in Scrum en teamcoaching als kennismaking met het primaire frameworkdocument. Het is vooral een heldere referentie voor empirisme, inspectie en adaptatie, minder een essay om van begin tot eind te lezen.",
-              "bestMoment": "leergierig",
-              "tags": [
-                "agile",
-                "scrum",
-                "team coaching"
-              ],
-              "coreInterests": [
-                "agile"
-              ],
-              "alsoIn": []
-            },
-            {
-              "position": 100,
-              "id": "01m639vs09x47sefys7t5fbfcv",
-              "title": "When AGI Can Do the Product Owner's Job, What's Left?",
-              "author": "productleadersdayindia.org",
-              "siteName": "Product Leaders Day India",
-              "category": "article",
-              "language": null,
-              "readingTime": "11 mins",
-              "readingMinutes": 11,
-              "wordCount": 2762,
-              "publishedDate": "2026-10-13",
-              "savedDate": "2026-11-07T18:34:56.596000+00:00",
-              "imageUrl": "https://productleadersdayindia.org/assets/img/blogs/ai-product-owner-guide/agi-product-owner-accountability.jpg",
-              "sourceUrl": "https://productleadersdayindia.org/blogs/ai-product-owner-guide/agi-product-owner-accountability.html",
-              "readwiseUrl": "https://read.readwise.io/read/01m639vs09x47sefys7t5fbfcv",
-              "summary": "AGI-level systems could soon order backlogs, write stories and read customers better than most POs. What's at risk, what's left, and what to do now.",
-              "whyRead": "Verkenning van wat productownership betekent als AGI veel uitvoerend productwerk kan overnemen.",
-              "bestMoment": "Voor productstrategie, AI en de blijvende menselijke rol in richting en oordeel.",
               "tags": [
                 "ai ethics & society",
                 "product management",
@@ -16609,6 +16610,39 @@ window.TOP_ARTICLES = {
             },
             {
               "position": 62,
+              "id": "01ma6ebtghs75mjke0xet2zphn",
+              "title": "Is This the First Corporate Psychopath?",
+              "author": "Jake Currie",
+              "siteName": "Nautilus",
+              "category": "article",
+              "language": null,
+              "readingTime": "3 mins",
+              "readingMinutes": 3,
+              "wordCount": 620,
+              "publishedDate": "2026-10-22",
+              "savedDate": "2026-12-19T06:03:27.633000+00:00",
+              "imageUrl": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/10/Page13image1804736.png",
+              "sourceUrl": "https://nautil.us/is-this-the-first-corporate-psychopath-1286033",
+              "readwiseUrl": "https://read.readwise.io/read/01ma6ebtghs75mjke0xet2zphn",
+              "summary": "A historical study makes a compelling case",
+              "whyRead": "Raakt je interesse in Nederlandse geschiedenis en teamdynamiek. De schipbreuk van de Batavia biedt een historische casus over wat leiders doen met een machtsvacuüm.",
+              "bestMoment": "analytisch",
+              "tags": [
+                "history",
+                "organizational behavior & culture",
+                "social psychology & interpersonal dynamics"
+              ],
+              "coreInterests": [
+                "geschiedenis",
+                "sociologie",
+                "agile"
+              ],
+              "alsoIn": [
+                "aaa-short-top-100"
+              ]
+            },
+            {
+              "position": 63,
               "id": "01m630n1qbyvwk2m7e32eefkbv",
               "title": "The Product Backlog Refinement Agent",
               "author": "Stefan Wolpers",
@@ -16641,7 +16675,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 63,
+              "position": 64,
               "id": "01kc3qh6f73jpx7bkeq1j800wh",
               "title": "John Rawls--Modern Political Philosophy--Lecture 1 (audio only)",
               "author": "Harvard Philosophy Department",
@@ -16676,7 +16710,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 64,
+              "position": 65,
               "id": "01kh1ypdtsb1f1nafttcy8qdmn",
               "title": "Backseat Software",
               "author": "Mike Swanson",
@@ -16709,7 +16743,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 65,
+              "position": 66,
               "id": "01ky7rxntf6dz2x70h2w6vgtqr",
               "title": "The Height Gap | The New Yorker",
               "author": "newyorker.com",
@@ -16742,7 +16776,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 66,
+              "position": 67,
               "id": "01kyexyg0m6s4a4nddcw8mm63e",
               "title": "Time for some game theory",
               "author": "lionelpage.substack.com",
@@ -16775,7 +16809,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 67,
+              "position": 68,
               "id": "01m1kscgrbsgy40tyeqfk38mb2",
               "title": "Opinion | Was This Ancient Taoist the First Philosopher of Disability? - The New York Times",
               "author": "nytimes.com",
@@ -16809,7 +16843,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 68,
+              "position": 69,
               "id": "01m2kqe102n76g6yvve5qmew7f",
               "title": "Plurality philosophy in an incredibly oversized nutshell",
               "author": "vitalik.eth.limo",
@@ -16842,7 +16876,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 69,
+              "position": 70,
               "id": "01m43wq4jh5a6amm99p0epyqf6",
               "title": "Ideologie, evidence-informed werken en de vraag wie de doelen bepaalt",
               "author": "Substack",
@@ -16875,7 +16909,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 70,
+              "position": 71,
               "id": "01m77qbk9etd6y99zenj5azz8p",
               "title": "Talking Past Each Other",
               "author": "Tommy Blanchard from Cognitive Wonderland",
@@ -16905,7 +16939,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 71,
+              "position": 72,
               "id": "01krtrc68m499tqp0qe471vq9c",
               "title": "The Speed Trap of Modern Thought",
               "author": "Sven Brodmerkel (PhD)",
@@ -16938,7 +16972,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 72,
+              "position": 73,
               "id": "01m0phz82jsqawszgfebvkggxm",
               "title": "No amount of velocity can shield your team from opportunity cost",
               "author": "Pavel Samsonov",
@@ -16970,7 +17004,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 73,
+              "position": 74,
               "id": "01m1x3htad4kaatak8j78p7e11",
               "title": "Team autonomy only works when leadership shows trust",
               "author": "Willem-Jan Ageling",
@@ -17005,7 +17039,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 74,
+              "position": 75,
               "id": "01m2a8v1prarfgvmkgwy4ercs4",
               "title": "Beyond Autonomous Teams in Software Product Development",
               "author": "Ben Linders",
@@ -17040,7 +17074,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 75,
+              "position": 76,
               "id": "01m43x3maqp34bay2egnk1wa2j",
               "title": "I don't want the details",
               "author": "Power Skills",
@@ -17074,7 +17108,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 76,
+              "position": 77,
               "id": "01m6b0768zn0gg3ewwdm1x4pgz",
               "title": "An 86-minute guide to finding PMF | Rob Snyder (Author, The Power of Pull)",
               "author": "Lenny's Podcast",
@@ -17104,7 +17138,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 77,
+              "position": 78,
               "id": "01m6krn18z5ts8vs2g5x8yatdb",
               "title": "a day in the Software Factory - how it all comes together",
               "author": "Matt Pocock (AI Hero)",
@@ -17136,7 +17170,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 78,
+              "position": 79,
               "id": "01m6s30erxntyas758dayd4y8y",
               "title": "Software Factories for Real Engineers",
               "author": "go.drovr.sh",
@@ -17168,7 +17202,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 79,
+              "position": 80,
               "id": "01m77j3m6vqxmhbxjh8bwcxywc",
               "title": "The Fine Art of Doing Nothing (Useful)",
               "author": "Erwin Verweij from Agile Viking Galaxy",
@@ -17199,7 +17233,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 80,
+              "position": 81,
               "id": "01m781fb1vp5448fp7vz91shcm",
               "title": "How to Unblock a Cross-Team Decision Quickly",
               "author": "Vibhor Chandel",
@@ -17230,7 +17264,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 81,
+              "position": 82,
               "id": "01m790ettrxmjevarrmmz393ey",
               "title": "AI Company Employees Should Unionize",
               "author": "Astral Codex Ten",
@@ -17259,7 +17293,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 82,
+              "position": 83,
               "id": "01kysnpk8azvdg0fmar8118yy0",
               "title": "The Three Griefs: Why Timing Matters",
               "author": "thereframediaries.substack.com",
@@ -17292,7 +17326,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 83,
+              "position": 84,
               "id": "01m8jgkxmtq22jpv67by8hdv6n",
               "title": "What Fades, and What Stays? On Guilt, ADHD, and Left Politics",
               "author": "Brennan Kenneth Brown",
@@ -17328,7 +17362,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 84,
+              "position": 85,
               "id": "01m17hc9s31gyv0433ecry76qg",
               "title": "On being a woman who wants power",
               "author": "erinmerylstudy",
@@ -17362,7 +17396,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 85,
+              "position": 86,
               "id": "01m2yqbzyzcaeyktxzs2d07g03",
               "title": "Night Knowledge",
               "author": "The Yale Review | Essays",
@@ -17396,7 +17430,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 86,
+              "position": 87,
               "id": "01m3cb3whaaxfkqzwdh0snehej",
               "title": "How to run a retrospective meeting in 6 steps",
               "author": "mural.co",
@@ -17428,7 +17462,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 87,
+              "position": 88,
               "id": "01m66vzks3gb61wz1fc1e3epsv",
               "title": "The Sediment Of Culture Shapes Political Order",
               "author": "Nathan Gardels",
@@ -17461,7 +17495,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 88,
+              "position": 89,
               "id": "01m6sch2svmtwggpfbqtysc41d",
               "title": "Your Book Review: Orality and Literacy",
               "author": "Astral Codex Ten",
@@ -17493,7 +17527,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 89,
+              "position": 90,
               "id": "01kysfkm9jz6j3neya2h22rqsb",
               "title": "Can Your Autistic Nervous System Survive Your Workplace?",
               "author": "thereframediaries.substack.com",
@@ -17526,7 +17560,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 90,
+              "position": 91,
               "id": "01m1rqhq0jsh1hs8h8v39a8etr",
               "title": "Case Study: When Agile Meets Neurodivergence",
               "author": "Joe Foley & Pulkit Singhal & Katarzyna Oratowska & Eren Özdemir & Agile Alliance & Daniele Davi & Thamiris Ramos",
@@ -17563,7 +17597,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 91,
+              "position": 92,
               "id": "01m4dcpyr9emw3hkp5y46gsvhy",
               "title": "On Hannah Arendt and Mary McCarthy’s Decades-Long Friendship",
               "author": "Roger Berkowitz",
@@ -17597,7 +17631,72 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 92,
+              "position": 93,
+              "id": "01m92kkh9pw86h6yvhsmk2r39m",
+              "title": "“But It Was Still a Draft!”",
+              "author": "Sven Brodmerkel | The Reception Gap",
+              "siteName": "Substack",
+              "category": "email",
+              "language": null,
+              "readingTime": "5 mins",
+              "readingMinutes": 5,
+              "wordCount": 1318,
+              "publishedDate": "2026-12-05",
+              "savedDate": "2026-12-05T08:02:23.670000+00:00",
+              "imageUrl": null,
+              "sourceUrl": "mailto:reader-forwarded-email/4fa49b6242368506a2ebd59581c36b8c",
+              "readwiseUrl": "https://read.readwise.io/read/01m92kkh9pw86h6yvhsmk2r39m",
+              "summary": "This suits you rather well. You’re working on a campaign for a local theatre, and you’ve got two directions worth exploring.",
+              "whyRead": "Raakt je interesse in agile teamdynamiek, professionele ontwikkeling en neurodivergentie. Het essay laat zien hoe onduidelijke reviewafspraken extra, onzichtbaar werk veroorzaken en hoe concretere feedback dat kan beperken.",
+              "bestMoment": "leergierig",
+              "tags": [
+                "adhd & neurodivergence",
+                "agile",
+                "professional development"
+              ],
+              "coreInterests": [
+                "adhd",
+                "agile"
+              ],
+              "alsoIn": [
+                "aaa-scrum-top-100",
+                "aaa-adhd-top-100"
+              ]
+            },
+            {
+              "position": 94,
+              "id": "01ma1fg0xz8q93f84wbxpffnxy",
+              "title": "“I Didn’t Think You’d Be Interested.”",
+              "author": "Sven Brodmerkel | The Reception Gap",
+              "siteName": "Substack",
+              "category": "email",
+              "language": null,
+              "readingTime": "5 mins",
+              "readingMinutes": 5,
+              "wordCount": 1222,
+              "publishedDate": "2026-12-17",
+              "savedDate": "2026-12-17T07:47:01.695000+00:00",
+              "imageUrl": null,
+              "sourceUrl": "mailto:reader-forwarded-email/fded89583b61a2c9361f5d5c41464e8b",
+              "readwiseUrl": "https://read.readwise.io/read/01ma1fg0xz8q93f84wbxpffnxy",
+              "summary": "Continuing the series on what we can learn from ordinary, but potentially highly consequential little office dramas.",
+              "whyRead": "Raakt je werk als Scrum Master en je interesse in neurodivergentie. De casus geeft je een concrete vraag waarmee je voorkomt dat goedbedoelde steun iemands ontwikkelkansen beperkt.",
+              "bestMoment": "reflectief",
+              "tags": [
+                "adhd & neurodivergence",
+                "professional development",
+                "team dynamics & collaboration"
+              ],
+              "coreInterests": [
+                "adhd",
+                "agile"
+              ],
+              "alsoIn": [
+                "aaa-adhd-top-100"
+              ]
+            },
+            {
+              "position": 95,
               "id": "01m0yytgcbktcptzp46cf14p2x",
               "title": "The Agile Coach Role Decoded: What Agile Coaches Deliver Versus What Team Members Experience - Koumaditis - 2026 - Journal of Software: Evolution and Process - Wiley Online Library",
               "author": "onlinelibrary.wiley.com",
@@ -17629,7 +17728,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 93,
+              "position": 96,
               "id": "01m0yzc8acebxvxektbepqg0kc",
               "title": "Strengthening Large-Scale Agile Teams: The Interplay of High-Quality Relationships, Psychological Safety, and Learning From Failures",
               "author": "doi.org",
@@ -17661,7 +17760,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 94,
+              "position": 97,
               "id": "01m2msap2g98nwk78n4yxf36tf",
               "title": "Lead Without a Ladder: How I Climbed Into Engineering Leadership",
               "author": "Pauline Jepp",
@@ -17692,7 +17791,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 95,
+              "position": 98,
               "id": "01m3d23yzdxhdbmn7g4xd0dszh",
               "title": "All You Need is INVEST? No!",
               "author": "xp123.com",
@@ -17723,7 +17822,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 96,
+              "position": 99,
               "id": "01m3gr6gfvpw8z714qvbjnrf43",
               "title": "Same People",
               "author": "Mike Fisher",
@@ -17753,7 +17852,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 97,
+              "position": 100,
               "id": "01m3xsf7y0hmmx9v9c5h5sak2f",
               "title": "Inventing and Implementing “The Scrum Master Dilemma Game”",
               "author": "agilealliance.org",
@@ -17780,103 +17879,6 @@ window.TOP_ARTICLES = {
                 "agile"
               ],
               "alsoIn": [
-                "aaa-scrum-top-100"
-              ]
-            },
-            {
-              "position": 98,
-              "id": "01m42nfy60gm6jzew68zd47tab",
-              "title": "The Ticket Is Not The Work",
-              "author": "Blogger",
-              "siteName": "agileotter.blogspot.com",
-              "category": "article",
-              "language": null,
-              "readingTime": "6 mins",
-              "readingMinutes": 6,
-              "wordCount": 1479,
-              "publishedDate": "2026-09-26",
-              "savedDate": "2026-10-04T05:16:53.824000+00:00",
-              "imageUrl": "",
-              "sourceUrl": "https://agileotter.blogspot.com/2026/09/the-ticket-is-not-work.html?utm_source=substack&utm_medium=email",
-              "readwiseUrl": "https://read.readwise.io/read/01m42nfy60gm6jzew68zd47tab",
-              "summary": "In the beginning, the processes that were to eventually become agile were focused on delivering early and often, getting frequent feedback, ...",
-              "whyRead": "Raakt direct je interesse in agile, flow en teamdynamiek. Het essay fileert hoe tickets de aandacht kunnen verplaatsen van samenwerken en leren naar individuele bezetting en backlogadministratie.",
-              "bestMoment": "analytisch",
-              "tags": [
-                "agile",
-                "flow & delivery",
-                "team dynamics & collaboration"
-              ],
-              "coreInterests": [
-                "agile"
-              ],
-              "alsoIn": [
-                "aaa-scrum-top-100"
-              ]
-            },
-            {
-              "position": 99,
-              "id": "01m60mzr2a4tdwwsbbzz1m6e8n",
-              "title": "More output, less progress?",
-              "author": "Anton from Manager.dev",
-              "siteName": "beehiiv.com",
-              "category": "email",
-              "language": null,
-              "readingTime": "6 mins",
-              "readingMinutes": 6,
-              "wordCount": 1448,
-              "publishedDate": "2026-10-28",
-              "savedDate": "2026-10-28T07:00:58.059000+00:00",
-              "imageUrl": null,
-              "sourceUrl": "mailto:reader-forwarded-email/c7dea8cc79c598c2e90f628ada0509e5",
-              "readwiseUrl": "https://read.readwise.io/read/01m60mzr2a4tdwwsbbzz1m6e8n",
-              "summary": "I see it everywhere around me - the PR volume goes up 4-5x, but the actual software barely improves (and even degrades).",
-              "whyRead": "Raakt je interesse in softwareontwikkeling, teamdynamiek en flow & delivery. De kernles is actueel en praktisch: AI kan output versnellen, maar zonder gedeeld begrip vergroot het vooral ruis en misalignment tussen disciplines.",
-              "bestMoment": "analytisch",
-              "tags": [
-                "flow & delivery",
-                "software development",
-                "team dynamics & collaboration"
-              ],
-              "coreInterests": [
-                "agile"
-              ],
-              "alsoIn": [
-                "aaa-top-100",
-                "aaa-scrum-top-100",
-                "aaa-software-development-top-10",
-                "aaa-software-development-top-100"
-              ]
-            },
-            {
-              "position": 100,
-              "id": "01m60ynpvc0gfx60p3ake0bh6x",
-              "title": "How to Run a 30-Minute Weekly Team Meeting That Replaces the Hour You Have Now",
-              "author": "Nick Martin from WorkshopBank's Substack",
-              "siteName": "Substack",
-              "category": "email",
-              "language": null,
-              "readingTime": "6 mins",
-              "readingMinutes": 6,
-              "wordCount": 1474,
-              "publishedDate": "2026-10-28",
-              "savedDate": "2026-10-28T09:50:14.893000+00:00",
-              "imageUrl": null,
-              "sourceUrl": "mailto:reader-forwarded-email/61d72bac049c0fca80cae706baa5b2a6",
-              "readwiseUrl": "https://read.readwise.io/read/01m60ynpvc0gfx60p3ake0bh6x",
-              "summary": "From next week, updates go in the doc by 4pm Monday. Three lines: what you finished, what’s next, and anything you need from the team.",
-              "whyRead": "Raakt je interesse in samenwerking, teamontwerp en flow. Het stuk biedt een concreet alternatief voor vergaderingen waarin iedereen updates afdraait maar belangrijke beslissingen pas aan het einde opduiken.",
-              "bestMoment": "leergierig",
-              "tags": [
-                "flow & delivery",
-                "professional development",
-                "team dynamics & collaboration"
-              ],
-              "coreInterests": [
-                "agile"
-              ],
-              "alsoIn": [
-                "aaa-top-100",
                 "aaa-scrum-top-100"
               ]
             }
@@ -18158,7 +18160,6 @@ window.TOP_ARTICLES = {
               "alsoIn": [
                 "aaa-top-100",
                 "aaa-scrum-top-100",
-                "aaa-social-studies-top-100",
                 "aaa-software-development-top-100"
               ]
             },
@@ -18496,7 +18497,6 @@ window.TOP_ARTICLES = {
               "alsoIn": [
                 "aaa-top-100",
                 "aaa-scrum-top-100",
-                "aaa-social-studies-top-100",
                 "aaa-software-development-top-10"
               ]
             },
@@ -19574,7 +19574,6 @@ window.TOP_ARTICLES = {
                 "agile"
               ],
               "alsoIn": [
-                "aaa-short-top-100",
                 "aaa-scrum-top-100"
               ]
             },
@@ -20609,6 +20608,35 @@ window.TOP_ARTICLES = {
             },
             {
               "position": 79,
+              "id": "01m94vn78d5m095dc9qwt05x5p",
+              "title": "Food for Agile Thought 573: User Story Mapping Agents, Building PM Influence, Organizational AI Gaps, Coding Is So…",
+              "author": "Stefan Wolpers",
+              "siteName": "Substack",
+              "category": "email",
+              "language": null,
+              "readingTime": "8 mins",
+              "readingMinutes": 8,
+              "wordCount": 2080,
+              "publishedDate": "2026-12-06",
+              "savedDate": "2026-12-06T05:01:36.398000+00:00",
+              "imageUrl": null,
+              "sourceUrl": "mailto:reader-forwarded-email/4c5e0521ba85d1904d224d5a3a15931f",
+              "readwiseUrl": "https://read.readwise.io/read/01m94vn78d5m095dc9qwt05x5p",
+              "summary": "This week, Simon Willison tells Lenny Rachitsky that agents writing 98% of his code leave only hard problems yet lack agency, whereas Ben Thompson values agents that grasp your problem over transactions.",
+              "whyRead": "Raakt je werk als Scrum Master en je interesse in AI: deze nieuwsbrief bundelt ideeën over hoe AI werk verandert in productteams, softwareontwikkeling en leiderschap.",
+              "bestMoment": "leergierig",
+              "tags": [
+                "agile",
+                "software development",
+                "technology"
+              ],
+              "coreInterests": [
+                "agile"
+              ],
+              "alsoIn": []
+            },
+            {
+              "position": 80,
               "id": "01m1pkcqybtrart8abs9dmmcqd",
               "title": "Principles of Design",
               "author": "w3.org",
@@ -20638,7 +20666,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 80,
+              "position": 81,
               "id": "01m2jr8g2y03ankmxwvt6k866v",
               "title": "The importance of full-stack openness and verifiability",
               "author": "eth.limo",
@@ -20670,7 +20698,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 81,
+              "position": 82,
               "id": "01m2wjkbt920wa5myh1hvz67v6",
               "title": "Let's talk about DHH",
               "author": "thelibre.news",
@@ -20698,12 +20726,10 @@ window.TOP_ARTICLES = {
                 "ideologie",
                 "agile"
               ],
-              "alsoIn": [
-                "aaa-philosophy-top-100"
-              ]
+              "alsoIn": []
             },
             {
-              "position": 82,
+              "position": 83,
               "id": "01m4v2ys9hh1mpe9rdn4zamf25",
               "title": "5 reasons \"this won't work in my codebase\" isn't true",
               "author": "Matt Pocock (AI Hero)",
@@ -20732,7 +20758,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 83,
+              "position": 84,
               "id": "01m6e0f5x4az6198vn48facpms",
               "title": "When is Fast…Too Fast?",
               "author": "Bob Galen from Agile Moose",
@@ -20761,7 +20787,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 84,
+              "position": 85,
               "id": "01krmzwafvfaac9xjpgfsvsvyb",
               "title": "Stevey's Google Platforms Rant · GitHub",
               "author": "gist.github.com",
@@ -20788,7 +20814,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 85,
+              "position": 86,
               "id": "01m1p73a3z76hwhn4t9qqvpdch",
               "title": "The Single-Page-App Morality Play",
               "author": "baldurbjarnason.com",
@@ -20818,7 +20844,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 86,
+              "position": 87,
               "id": "01m1pc5bft2s8qqbgsbptmv6my",
               "title": "The Cost of Javascript Frameworks",
               "author": "timkadlec.com",
@@ -20849,7 +20875,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 87,
+              "position": 88,
               "id": "01m1pc7vnnk9e86sew4myjsr7n",
               "title": "Everything You Know About Latency Is Wrong",
               "author": "bravenewgeek.com",
@@ -20876,7 +20902,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 88,
+              "position": 89,
               "id": "01m1ptdtpgacgz9tkd640axtse",
               "title": "Future-Ready Content",
               "author": "alistapart.com",
@@ -20903,7 +20929,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 89,
+              "position": 90,
               "id": "01m1ptew1kmsww5mc9bbkkg26x",
               "title": "Atomic Design",
               "author": "bradfrost.com",
@@ -20930,7 +20956,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 90,
+              "position": 91,
               "id": "01m1ptj29cwr9k2jg48w4nvz74",
               "title": "Response Times: The 3 Important Limits",
               "author": "useit.com",
@@ -20959,7 +20985,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 91,
+              "position": 92,
               "id": "01m1qrnm32e32se2m8gp9bvx2m",
               "title": "Content Strategy: The Philosophy of Data",
               "author": "boxesandarrows.com",
@@ -20986,7 +21012,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 92,
+              "position": 93,
               "id": "01m2dzwjcxjqdxgxt665c5b2ya",
               "title": "Write Things Down",
               "author": "Ben Thompson",
@@ -21013,7 +21039,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 93,
+              "position": 94,
               "id": "01m3gyq5ywy4dk43ebvasvy1jw",
               "title": "Kindness as First-class Citizen in Programming",
               "author": "Brennan Kenneth Brown",
@@ -21042,7 +21068,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 94,
+              "position": 95,
               "id": "01m6b01a21mm1nznhemztgssdb",
               "title": "How to manage the inevitable mess of running a company where everyone is a builder",
               "author": "Jeff Gothelf",
@@ -21071,7 +21097,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 95,
+              "position": 96,
               "id": "01m4naee920e4qrgqze303jwap",
               "title": "25 Years Ago, a Manifesto Was Born",
               "author": "agilealliance.org",
@@ -21103,7 +21129,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 96,
+              "position": 97,
               "id": "01kqsnmx2rdcaktjvwsjmmq2cn",
               "title": "The games we want to be playing",
               "author": "Jared Henderson from Commonplace Philosophy",
@@ -21136,7 +21162,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 97,
+              "position": 98,
               "id": "01m1p7skymwn1dbj14qd2xx2a4",
               "title": "Compilers are the New Frameworks",
               "author": "tomdale.net",
@@ -21167,7 +21193,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 98,
+              "position": 99,
               "id": "01m1pc7fdpfh7wg782tb035r64",
               "title": "JavaScript isn’t always available and it’s not the user’s fault",
               "author": "adamsilver.io",
@@ -21198,7 +21224,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 99,
+              "position": 100,
               "id": "01m4rcez7h7kp9gjqeryqwth0y",
               "title": "🤖 Muse Was My Gateway Drug to Grok Bot",
               "author": "Eleanor Konik",
@@ -21223,36 +21249,6 @@ window.TOP_ARTICLES = {
               ],
               "coreInterests": [],
               "alsoIn": []
-            },
-            {
-              "position": 100,
-              "id": "01m5f35w655mhf1t523ektfpc6",
-              "title": "Agile Moose on Ken Pugh",
-              "author": "Bob Galen from Agile Moose",
-              "siteName": "Substack",
-              "category": "email",
-              "language": null,
-              "readingTime": "2 mins",
-              "readingMinutes": 2,
-              "wordCount": 425,
-              "publishedDate": "2026-10-21",
-              "savedDate": "2026-10-21T11:22:39.174000+00:00",
-              "imageUrl": null,
-              "sourceUrl": "mailto:reader-forwarded-email/1c3fd019a1c1e1256896f5642ac84fbe",
-              "readwiseUrl": "https://read.readwise.io/read/01m5f35w655mhf1t523ektfpc6",
-              "summary": "I’ve been experimenting with AlignThree Spectables, an open-source specification format that incorporates ideas from BDD, FIT, Domain-Driven Design (DDD), and Specification by Example.",
-              "whyRead": "Raakt je interesse in technology en ai ethics & society; de bron biedt een toegankelijke inhoudelijke invalshoek en concrete context.",
-              "bestMoment": "ontspannen",
-              "tags": [
-                "ai ethics & society",
-                "software development",
-                "technology"
-              ],
-              "coreInterests": [],
-              "alsoIn": [
-                "aaa-short-top-100",
-                "aaa-luchtig-top-100"
-              ]
             }
           ]
         }
@@ -24311,6 +24307,35 @@ window.TOP_ARTICLES = {
             },
             {
               "position": 60,
+              "id": "01ma7k7mws9h6vpjy6w9z90sb7",
+              "title": "Over het verdwijnen van rituelen",
+              "author": "Byung-Chul Han",
+              "siteName": "readwise-upload-epub",
+              "category": "epub",
+              "language": null,
+              "readingTime": "1 hr 36 mins",
+              "readingMinutes": 96,
+              "wordCount": 25211,
+              "publishedDate": "2025-03-20",
+              "savedDate": "2026-12-19T16:47:48.139000+00:00",
+              "imageUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/533782573/9lY8RqbLdxd1lV-6meXzagNUnw-wUrwzvtaCWUgU8vI-cove_Z3nuNNz.jpg",
+              "sourceUrl": "private://read/01ma7k7mws9h6vpjy6w9z90sb7",
+              "readwiseUrl": "https://read.readwise.io/read/01ma7k7mws9h6vpjy6w9z90sb7",
+              "summary": "Dit e-book is zichtbaar en onzichtbaar beveiligd tegen illegale verspreiding. Dit bestand is op 19-12-2026 gedeeld door Libris.",
+              "whyRead": "Raakt je interesse in sociale filosofie en Arendts denken over duurzaamheid. Han laat zien wat rituelen met aandacht, tijd en gemeenschap doen, van rouw en hoffelijkheid tot de sabbat.",
+              "bestMoment": "analytisch",
+              "tags": [
+                "philosophy",
+                "sociology & social structures"
+              ],
+              "coreInterests": [
+                "filosofie",
+                "sociologie"
+              ],
+              "alsoIn": []
+            },
+            {
+              "position": 61,
               "id": "01k5r4ct2znt611x3k9c2v3bqd",
               "title": "The Road to Character",
               "author": "David Brooks",
@@ -24339,7 +24364,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 61,
+              "position": 62,
               "id": "01kcfce24153fpqayz3qftq7ch",
               "title": "Chop Wood, Carry Water: The Yoga of Work",
               "author": "Andrew Taggart",
@@ -24367,7 +24392,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 62,
+              "position": 63,
               "id": "01j29d3v4emc1z1ap0jt2jvqfh",
               "title": "Your Brain's Not Broken",
               "author": "Tamara Phd Rosier",
@@ -24396,7 +24421,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 63,
+              "position": 64,
               "id": "01j29d3vyb3g8h2zwk7t0gcyrs",
               "title": "Your Life Can Be Better Second Edition: Using Strategies for Adult ADHD",
               "author": "Douglas A Puryear",
@@ -24425,7 +24450,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 64,
+              "position": 65,
               "id": "01j3175ma4rfsfx5ryhqvdcpy4",
               "title": "A System for Writing",
               "author": "Bob Doto",
@@ -24451,7 +24476,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 65,
+              "position": 66,
               "id": "01kxh3cyaq8vgrybrcg1c5kz91",
               "title": "Tiny Experiments",
               "author": "read.readwise.io",
@@ -24477,7 +24502,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 66,
+              "position": 67,
               "id": "01kxh3de9mx3etpeb0vtg4cz7d",
               "title": "How to Know a Person_ The Art of Seeing Others Deeply and Being Deeply Seen",
               "author": "read.readwise.io",
@@ -24503,7 +24528,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 67,
+              "position": 68,
               "id": "01m9js599bkqk051kz6exgvcah",
               "title": "PSM II Studiegids",
               "author": "",
@@ -24532,7 +24557,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 68,
+              "position": 69,
               "id": "01j29b7tpmzr9ms5g74w2v2s5s",
               "title": "The 12 Week Year",
               "author": "Brian P. Moran",
@@ -24561,7 +24586,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 69,
+              "position": 70,
               "id": "01j2pppkbaxn15tdt0yj02g52k",
               "title": "Het boek waarvan je baas niet wil dat je het leest",
               "author": "Roland Grootenboer",
@@ -24590,7 +24615,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 70,
+              "position": 71,
               "id": "01j39ztxxknjf83wz26vwx4mz4",
               "title": "Mindset",
               "author": "Dr Carol S. Dweck",
@@ -24617,7 +24642,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 71,
+              "position": 72,
               "id": "01j29arv27jhq09z72ajwp9kjy",
               "title": "The Pathless Path: Imagining a New Story for Work and Life",
               "author": "Paul Millerd",
@@ -24646,7 +24671,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 72,
+              "position": 73,
               "id": "01j29b7rm4eskpwwc52cxc3029",
               "title": "Mind Mapping: Improve Memory, Concentration, Communication, Organization, Creativity, and Time Management",
               "author": "Kam Knight",
@@ -24676,7 +24701,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 73,
+              "position": 74,
               "id": "01k5450gkevfxv0ag824t5vmk1",
               "title": "Rapt",
               "author": "Winifred Gallagher",
@@ -24703,7 +24728,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 74,
+              "position": 75,
               "id": "01j29d38xxr3gp6z4x14nzw6es",
               "title": "How to Win Friends and Influence People",
               "author": "Dale Carnegie",
@@ -24730,7 +24755,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 75,
+              "position": 76,
               "id": "01j29d3cds6c9f3v6jjbwjd0m8",
               "title": "Never Binge Again(tm): Reprogram Yourself to Think Like a Permanently Thin Person. Stop Overeating and Binge Eating and Stick to the Food Plan of Your Choice!",
               "author": "Glenn Livingston, Ph.d.",
@@ -24759,7 +24784,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 76,
+              "position": 77,
               "id": "01kxh3cs7g026yxg2v0sfmvjby",
               "title": "The Road to Character",
               "author": "read.readwise.io",
@@ -24789,7 +24814,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 77,
+              "position": 78,
               "id": "01m7f66hx7672k4f9v444ccjhc",
               "title": "Op een andere planeet kunnen ze me redden",
               "author": "Lieke Marsman",
@@ -24817,7 +24842,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 78,
+              "position": 79,
               "id": "01m7hpgsa5fh0sbwh2sedezrvq",
               "title": "Essays",
               "author": "Ralph Waldo Emerson",
@@ -24846,7 +24871,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 79,
+              "position": 80,
               "id": "01m7k2q1g9hqd88cmjtftk6760",
               "title": "Demon in White",
               "author": "Christopher Ruocchio",
@@ -24874,7 +24899,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 80,
+              "position": 81,
               "id": "01m7k2q2639kjaep8aw4pbxcwb",
               "title": "Kingdoms of Death",
               "author": "Christopher Ruocchio",
@@ -24904,7 +24929,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 81,
+              "position": 82,
               "id": "01m7k2q6ytn81ac1mr3avqzvxk",
               "title": "Shadows Upon Time",
               "author": "Christopher Ruocchio",
@@ -24934,7 +24959,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 82,
+              "position": 83,
               "id": "01m7k2q7x8k00m40e2g2418s18",
               "title": "Tales of the Sun Eater, Vol. 2",
               "author": "Christopher Ruocchio",
@@ -24964,7 +24989,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 83,
+              "position": 84,
               "id": "01m7k2q4cf823e7cg1tpsnf3rs",
               "title": "Empire of Silence",
               "author": "Christopher Ruocchio",
@@ -24994,7 +25019,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 84,
+              "position": 85,
               "id": "01m7k2qba3mnqw92yxq6nnexhd",
               "title": "Ancillary Mercy",
               "author": "Ann Leckie",
@@ -25024,7 +25049,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 85,
+              "position": 86,
               "id": "01kxh3ct67mq72nz251bvhx6dq",
               "title": "The Second Mountain",
               "author": "David Brooks",
@@ -25052,7 +25077,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 86,
+              "position": 87,
               "id": "01kxh3cwavw31x7t8azkzf0fcn",
               "title": "The Social Animal_ The Hidden Sources of Love, Character, and Achievement",
               "author": "read.readwise.io",
@@ -25080,7 +25105,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 87,
+              "position": 88,
               "id": "01m6p8vtja4m4rc3ena3scq4gp",
               "title": "Dad Brain",
               "author": "Darby Saxbe, Darby Saxbe, PhD",
@@ -25109,7 +25134,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 88,
+              "position": 89,
               "id": "01m7k2qak93cnm3rmjxy9813fk",
               "title": "Tales of the Sun Eater, Vol. 1",
               "author": "Christopher Ruocchio",
@@ -25138,7 +25163,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 89,
+              "position": 90,
               "id": "01j29d3hp212xny83jkj13kan8",
               "title": "Think and Grow Rich",
               "author": "Napoleon Hill",
@@ -25165,7 +25190,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 90,
+              "position": 91,
               "id": "01m6dahydg800t0wj21evmkja5",
               "title": "The Commanding Heights",
               "author": "Will Manidis",
@@ -25193,7 +25218,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 91,
+              "position": 92,
               "id": "01k04hd67cscrapj1n35btr6tg",
               "title": "The Inner Compass: Cultivating the Courage to Trust Yourself",
               "author": "Lawrence Yeo",
@@ -25221,7 +25246,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 92,
+              "position": 93,
               "id": "01j29d3tbesb7m09zyn0z78vjr",
               "title": "Wait But Why Year One: We finally figured out how to put a blog onto an e-reader",
               "author": "Tim Urban",
@@ -25247,7 +25272,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 93,
+              "position": 94,
               "id": "01j422ay10wfm6whm7md7qny8s",
               "title": "Vertel me het einde",
               "author": "Valeria Luiselli",
@@ -25275,7 +25300,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 94,
+              "position": 95,
               "id": "01j29d3bqtx49g937cc5fnz2dc",
               "title": "Mind Management, Not Time Management",
               "author": "David Kadavy",
@@ -25305,7 +25330,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 95,
+              "position": 96,
               "id": "01j28vk6sshcs4s85dctd96np2",
               "title": "Hoe we een klimaatramp kunnen vermijden",
               "author": "Bill Gates",
@@ -25332,7 +25357,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 96,
+              "position": 97,
               "id": "01kc0e4wxqhr18yfp4mf49hg2n",
               "title": "Short Science Fiction",
               "author": "Isaac Asimov",
@@ -25359,7 +25384,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 97,
+              "position": 98,
               "id": "01m4p9vrm6q6hzcbh8mgm9m7qs",
               "title": "Anatomy of a Breakthrough: How to Get Unstuck When It Matters Most",
               "author": "Adam Alter",
@@ -25386,7 +25411,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 98,
+              "position": 99,
               "id": "01keqeq7nyxjpnsd031e66kmej",
               "title": "As I Lay Dying",
               "author": "William Faulkner",
@@ -25415,7 +25440,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 99,
+              "position": 100,
               "id": "01j29b7q4wm936424r1keh3kz8",
               "title": "How to Read a Book",
               "author": "Mortimer J. Adler",
@@ -25437,31 +25462,6 @@ window.TOP_ARTICLES = {
                 "arts & culture",
                 "learning & meta-learning",
                 "professional development"
-              ],
-              "coreInterests": [],
-              "alsoIn": []
-            },
-            {
-              "position": 100,
-              "id": "01jjc89qwjr4ry5xp4wneehw5x",
-              "title": "Ondernemingsraad voor Dummies",
-              "author": "Ruben Houweling",
-              "siteName": "readwise.io",
-              "category": "epub",
-              "language": null,
-              "readingTime": "18 hrs 1 mins",
-              "readingMinutes": 1081,
-              "wordCount": 286316,
-              "publishedDate": null,
-              "savedDate": "2025-01-24T13:33:52.416000+00:00",
-              "imageUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/263716626/SnjwyFstQ7oC7O_yjY6eyc8qKv06v8ttYXbJ-4NBEFc-cove_Hng6lt0.jpg",
-              "sourceUrl": "private://read/01jjc89qwjr4ry5xp4wneehw5x",
-              "readwiseUrl": "https://read.readwise.io/read/01jjc89qwjr4ry5xp4wneehw5x",
-              "summary": "Een ondernemingsraad (OR) is opgericht om invloed uit te oefenen op beslissingen van de ondernemer, met de belangen van werknemers in gedachten. De OR en de bestuurder moeten regelmatig vergaderen om ideeën en voorstellen uit te wisselen, wat het besluitvormingsproces versnelt. Het is ook belangrijk dat de OR betrokken is bij het opstellen van jaarplannen en instemmingsverzoeken, zodat er geen verrassingen zijn en alles soepel verloopt.",
-              "whyRead": "Praktische introductie in de Wet op de Ondernemingsraden (WOR) voor OR-leden en betrokkenen.",
-              "bestMoment": "leergierig",
-              "tags": [
-                "business & startups"
               ],
               "coreInterests": [],
               "alsoIn": []
@@ -25620,6 +25620,40 @@ window.TOP_ARTICLES = {
             },
             {
               "position": 5,
+              "id": "01machj0t7xqmnfy1xyhq9zza6",
+              "title": "Individualization: Plant a Tree, Buy a Bike, Save the World?",
+              "author": "Michael F. Maniates",
+              "siteName": null,
+              "category": "pdf",
+              "language": null,
+              "readingTime": "40 mins",
+              "readingMinutes": 40,
+              "wordCount": 10383,
+              "publishedDate": "2010-11-17",
+              "savedDate": "2026-12-21T14:54:43.013000+00:00",
+              "imageUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/534404110/o29jTAWro7eH225tvaF5a029K0NhqI6rgkK_7lnE-Jo-cove_zKRU5wa.png",
+              "sourceUrl": "https://michaelmaniates.com/wp-content/uploads/2021/01/individualization_2001_maniates.pdf",
+              "readwiseUrl": "https://read.readwise.io/read/01machj0t7xqmnfy1xyhq9zza6",
+              "summary": null,
+              "whyRead": "Raakt je interesse in macht, structuren en individu versus gemeenschap: Maniates laat zien hoe milieuverantwoordelijkheid bij de consument is komen te liggen.",
+              "bestMoment": "analytisch",
+              "tags": [
+                "environment & sustainability",
+                "political philosophy",
+                "sociology & social structures"
+              ],
+              "coreInterests": [
+                "filosofie",
+                "ideologie",
+                "sociologie"
+              ],
+              "alsoIn": [
+                "pdf-top-100",
+                "aaa-philosophy-top-100"
+              ]
+            },
+            {
+              "position": 6,
               "id": "01m2kdst8ak0jx01eg6p6jg97n",
               "title": "Operating Multi-Client Influence Networks Across Platforms",
               "author": "Anthropic",
@@ -25645,12 +25679,11 @@ window.TOP_ARTICLES = {
               "coreInterests": [],
               "alsoIn": [
                 "aaa-short-top-100",
-                "pdf-top-100",
-                "aaa-philosophy-top-100"
+                "pdf-top-100"
               ]
             },
             {
-              "position": 6,
+              "position": 7,
               "id": "01kd1canjswg2k0ey5cgtz3fa4",
               "title": "Why I Am Not Going To Buy A Computer",
               "author": "Wendell Berry",
@@ -25684,7 +25717,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 7,
+              "position": 8,
               "id": "01m37agy1w7er7trr8w91gpwwb",
               "title": "Abuse by Authority: The Hidden Harm of Illegal Orders",
               "author": "Saina Mohand",
@@ -25717,7 +25750,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 8,
+              "position": 9,
               "id": "01m5vafph5qpkpeb8xgs237qsa",
               "title": "Building a Practically Useful Theory of Goal Setting and Task Motivation: A 35-Year Odyssey",
               "author": "Edwin A. Locke, Gary P. Latham",
@@ -25746,7 +25779,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 9,
+              "position": 10,
               "id": "01m6dah9d2n78v8y9ykcrhd7zr",
               "title": "Why is AI-generated language so hard to understand?",
               "author": "Thomas Hikaru Clark; Matias B. Martin; Kyle Mahowald",
@@ -25770,37 +25803,6 @@ window.TOP_ARTICLES = {
                 "research papers & academia"
               ],
               "coreInterests": [],
-              "alsoIn": [
-                "pdf-top-100"
-              ]
-            },
-            {
-              "position": 10,
-              "id": "01m0pngvw1pq8s12ss8bgyz5hj",
-              "title": "2026 Survey Of The Product Management Profession",
-              "author": "Product Focus",
-              "siteName": "Product Focus",
-              "category": "pdf",
-              "language": null,
-              "readingTime": "13 mins",
-              "readingMinutes": 13,
-              "wordCount": 3339,
-              "publishedDate": "2026-02-23",
-              "savedDate": "2026-08-23T06:39:25.569000+00:00",
-              "imageUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/489524307/Ba1hGT-VF5eXFntBwHqRVOHfsT-TMx7hP3KvRy51pMg-cove_bH3gQj5.png",
-              "sourceUrl": "https://www.productfocus.com/wp/wp-content/uploads/2026/03/Product-Focus-Industry-Survey-Report-2026.pdf",
-              "readwiseUrl": "https://read.readwise.io/read/01m0pngvw1pq8s12ss8bgyz5hj",
-              "summary": null,
-              "whyRead": "Raakt je professionele belangstelling voor productmanagement, agile en AI in organisaties. Een Europese benchmark met bruikbare cijfers over rolhelderheid, klantcontact en de kloof tussen AI-productiviteit en productwaarde.",
-              "bestMoment": "geconcentreerd",
-              "tags": [
-                "agile",
-                "professional development",
-                "technology"
-              ],
-              "coreInterests": [
-                "agile"
-              ],
               "alsoIn": [
                 "pdf-top-100"
               ]
@@ -25950,6 +25952,40 @@ window.TOP_ARTICLES = {
             },
             {
               "position": 5,
+              "id": "01machj0t7xqmnfy1xyhq9zza6",
+              "title": "Individualization: Plant a Tree, Buy a Bike, Save the World?",
+              "author": "Michael F. Maniates",
+              "siteName": null,
+              "category": "pdf",
+              "language": null,
+              "readingTime": "40 mins",
+              "readingMinutes": 40,
+              "wordCount": 10383,
+              "publishedDate": "2010-11-17",
+              "savedDate": "2026-12-21T14:54:43.013000+00:00",
+              "imageUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/534404110/o29jTAWro7eH225tvaF5a029K0NhqI6rgkK_7lnE-Jo-cove_zKRU5wa.png",
+              "sourceUrl": "https://michaelmaniates.com/wp-content/uploads/2021/01/individualization_2001_maniates.pdf",
+              "readwiseUrl": "https://read.readwise.io/read/01machj0t7xqmnfy1xyhq9zza6",
+              "summary": null,
+              "whyRead": "Raakt je interesse in macht, structuren en individu versus gemeenschap: Maniates laat zien hoe milieuverantwoordelijkheid bij de consument is komen te liggen.",
+              "bestMoment": "analytisch",
+              "tags": [
+                "environment & sustainability",
+                "political philosophy",
+                "sociology & social structures"
+              ],
+              "coreInterests": [
+                "filosofie",
+                "ideologie",
+                "sociologie"
+              ],
+              "alsoIn": [
+                "pdf-top-10",
+                "aaa-philosophy-top-100"
+              ]
+            },
+            {
+              "position": 6,
               "id": "01m2kdst8ak0jx01eg6p6jg97n",
               "title": "Operating Multi-Client Influence Networks Across Platforms",
               "author": "Anthropic",
@@ -25975,12 +26011,11 @@ window.TOP_ARTICLES = {
               "coreInterests": [],
               "alsoIn": [
                 "aaa-short-top-100",
-                "pdf-top-10",
-                "aaa-philosophy-top-100"
+                "pdf-top-10"
               ]
             },
             {
-              "position": 6,
+              "position": 7,
               "id": "01kd1canjswg2k0ey5cgtz3fa4",
               "title": "Why I Am Not Going To Buy A Computer",
               "author": "Wendell Berry",
@@ -26014,7 +26049,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 7,
+              "position": 8,
               "id": "01m37agy1w7er7trr8w91gpwwb",
               "title": "Abuse by Authority: The Hidden Harm of Illegal Orders",
               "author": "Saina Mohand",
@@ -26047,7 +26082,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 8,
+              "position": 9,
               "id": "01m5vafph5qpkpeb8xgs237qsa",
               "title": "Building a Practically Useful Theory of Goal Setting and Task Motivation: A 35-Year Odyssey",
               "author": "Edwin A. Locke, Gary P. Latham",
@@ -26076,7 +26111,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 9,
+              "position": 10,
               "id": "01m6dah9d2n78v8y9ykcrhd7zr",
               "title": "Why is AI-generated language so hard to understand?",
               "author": "Thomas Hikaru Clark; Matias B. Martin; Kyle Mahowald",
@@ -26105,7 +26140,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 10,
+              "position": 11,
               "id": "01m0pngvw1pq8s12ss8bgyz5hj",
               "title": "2026 Survey Of The Product Management Profession",
               "author": "Product Focus",
@@ -26131,12 +26166,10 @@ window.TOP_ARTICLES = {
               "coreInterests": [
                 "agile"
               ],
-              "alsoIn": [
-                "pdf-top-10"
-              ]
+              "alsoIn": []
             },
             {
-              "position": 11,
+              "position": 12,
               "id": "01m3kq1j9rwm5dcer9vhmvbncx",
               "title": "State of Agile Report",
               "author": "",
@@ -26165,7 +26198,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 12,
+              "position": 13,
               "id": "01m8vkq09s477ge2txks2hw0sw",
               "title": "Taking AI Welfare Seriously",
               "author": "Robert Long, Jeff Sebo, Patrick Butlin, Kathleen Finlinson, Kyle Fish, Jacqueline Harding, Jacob Pfau, Toni Sims, Jonathan Birch, David Chalmers",
@@ -26194,7 +26227,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 13,
+              "position": 14,
               "id": "01m7p0p462gjppqwpw8mptgjfq",
               "title": "Designing Organizations for an Information-Rich World",
               "author": "Herbert A. Simon, Karl W. Deutsch, Martin Shubik, Emilio Q. Daddario",
@@ -26223,7 +26256,67 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 14,
+              "position": 15,
+              "id": "01m94tdq7jn94fsh1959zp77e5",
+              "title": "Man-Computer Symbiosis",
+              "author": "J. C. R. Licklider",
+              "siteName": "readwise-upload-pdf",
+              "category": "pdf",
+              "language": null,
+              "readingTime": "17 mins",
+              "readingMinutes": 17,
+              "wordCount": 4259,
+              "publishedDate": "2009-09-07",
+              "savedDate": "2026-12-06T04:40:02.034000+00:00",
+              "imageUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/12463784/GweCI0FxABjDSI6awLUyT3MQEfc920NosWC4Cc0tVb8-cover_gV50wH9.png",
+              "sourceUrl": "https://worrydream.com/refs/Licklider_1960_-_Man-Computer_Symbiosis.pdf",
+              "readwiseUrl": "https://read.readwise.io/read/01m94tdq7jn94fsh1959zp77e5",
+              "summary": null,
+              "whyRead": "Raakt je interesse in AI en ideeëngeschiedenis: Lickliders tekst uit 1960 schetst mens en computer als denkpartners, lang voordat dat kon.",
+              "bestMoment": "geconcentreerd",
+              "tags": [
+                "history",
+                "research papers & academia",
+                "science",
+                "technology"
+              ],
+              "coreInterests": [
+                "geschiedenis"
+              ],
+              "alsoIn": []
+            },
+            {
+              "position": 16,
+              "id": "01m94te045zf65fgztgqk0m0rw",
+              "title": "Libraries of the Future",
+              "author": "",
+              "siteName": "every.to",
+              "category": "pdf",
+              "language": null,
+              "readingTime": "3 hrs 44 mins",
+              "readingMinutes": 224,
+              "wordCount": 59262,
+              "publishedDate": "2009-03-26",
+              "savedDate": "2026-12-06T04:40:11.141000+00:00",
+              "imageUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/58545137/OFPXHRTCfy7e4dfmfbf00go_ftXCP8JQFjhhLlQT_Vw-cover_xJ7aFal.png",
+              "sourceUrl": "https://worrydream.com/refs/Licklider_1965_-_Libraries_of_the_Future.pdf",
+              "readwiseUrl": "https://read.readwise.io/read/01m94te045zf65fgztgqk0m0rw",
+              "summary": null,
+              "whyRead": "Een studie uit 1965 die denken over kennisbeheer, bibliotheken en mens-computerinteractie (PKM, technologiegeschiedenis) vooruitblikt naar het jaar 2000; veel van wat nu met AI speelt, staat hier al als onderzoeksagenda.",
+              "bestMoment": "geconcentreerd",
+              "tags": [
+                "history",
+                "learning & meta-learning",
+                "research papers & academia",
+                "technology"
+              ],
+              "coreInterests": [
+                "geschiedenis"
+              ],
+              "alsoIn": []
+            },
+            {
+              "position": 17,
               "id": "01k6c63we3f9ftg7xqkj272e01",
               "title": "Nine Things I Learned In Ninety Years",
               "author": "Edward Packard",
@@ -26252,7 +26345,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 15,
+              "position": 18,
               "id": "01m800grbexb79g3t7hwrj5f2a",
               "title": "Help A Friend",
               "author": "Love Is Respect",
@@ -26281,7 +26374,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 16,
+              "position": 19,
               "id": "01m3d23vwm7j1b5pgvhjmqaedm",
               "title": "Core Affect, Prototypical Emotional Episodes, and Other Things Called Emotion: Dissecting the Elephant",
               "author": "James A. Russell, Lisa Feldman Barrett",
@@ -26308,7 +26401,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 17,
+              "position": 20,
               "id": "01m69v78whcavht4heemvs4e0a",
               "title": "The Nearest",
               "author": "Greg Egan",
@@ -26333,7 +26426,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 18,
+              "position": 21,
               "id": "01m69v7gc4ay13h02w9906wdrf",
               "title": "The Fifth Head of Cerberus",
               "author": "Gene Wolfe",
@@ -26358,7 +26451,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 19,
+              "position": 22,
               "id": "01m69v7v82e8d7zvcnfe1dyfb1",
               "title": "The Word for World Is Forest",
               "author": "Ursula K. Le Guin",
@@ -26383,7 +26476,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 20,
+              "position": 23,
               "id": "01m8bnp2j7rjyt357dkpar0zy0",
               "title": "Remark",
               "author": "",
@@ -26410,7 +26503,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 21,
+              "position": 24,
               "id": "01m2jf1162hpbakpp87vn49yym",
               "title": "Disrupting The First Reported Ai-Orchestrated Cyber Espionage Campaign",
               "author": "Anthropic",
@@ -26436,7 +26529,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 22,
+              "position": 25,
               "id": "01m6yeprbfannsa0pwppw5am9k",
               "title": "Critical Thinking: Why Is It So Hard to Teach?",
               "author": "Daniel T. Willingham",
@@ -26462,7 +26555,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 23,
+              "position": 26,
               "id": "01m3dtcqa58z1qk7eks8ejrvxt",
               "title": "United States Counterterrorism Strategy",
               "author": "The White House",
@@ -26492,7 +26585,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 24,
+              "position": 27,
               "id": "01m69v77zfde4m3kghbqz2623n",
               "title": "Zeitgeber",
               "author": "Greg Egan",
@@ -26517,7 +26610,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 25,
+              "position": 28,
               "id": "01m69v79wrtbcjwkrm1h473w02",
               "title": "Binti",
               "author": "Nnedi Okorafor",
@@ -26542,7 +26635,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 26,
+              "position": 29,
               "id": "01m69v7bts10jhbw9xv56t4k76",
               "title": "A Memory Called Empire",
               "author": "Arkady Martine",
@@ -26567,7 +26660,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 27,
+              "position": 30,
               "id": "01m69v7fa3bnb4as9m9akvkfhd",
               "title": "The Traitor Baru Cormorant",
               "author": "Seth Dickinson",
@@ -26592,7 +26685,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 28,
+              "position": 31,
               "id": "01m69v8afp0hg2z66scbvkhsh7",
               "title": "The Great Hunt: Book Two of The Wheel of Time",
               "author": "Robert Jordan",
@@ -26618,7 +26711,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 29,
+              "position": 32,
               "id": "01m69v8ens25w912z90bzwam7n",
               "title": "The Kaiju Preservation Society",
               "author": "John Scalzi",
@@ -26643,7 +26736,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 30,
+              "position": 33,
               "id": "01m2k7b9je6j7mz7cy45cfpkcc",
               "title": "Finite-Time Blowup With Smooth Forcing For Incompressible Porous Media",
               "author": "Levent Alpöge, Diego Córdoba, Luis Martínez-Zorrilla",
@@ -26670,7 +26763,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 31,
+              "position": 34,
               "id": "01m2jdambdhe703e1ecfvdkb9q",
               "title": "Oversight Of A.I.: Principles For Regulation",
               "author": "Dario Amodei",
@@ -26697,7 +26790,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 32,
+              "position": 35,
               "id": "01m2kabg6g2j7sa06n52eyn7v7",
               "title": "Anthropic Response To Ostp Rfi (March 2025) - Final Submission (V3)",
               "author": "Faisal D’Souza, NCO",
@@ -27662,9 +27755,7 @@ window.TOP_ARTICLES = {
                 "technology"
               ],
               "coreInterests": [],
-              "alsoIn": [
-                "aaa-luchtig-top-100"
-              ]
+              "alsoIn": []
             },
             {
               "position": 21,
@@ -28884,6 +28975,71 @@ window.TOP_ARTICLES = {
             },
             {
               "position": 12,
+              "id": "01m92kkh9pw86h6yvhsmk2r39m",
+              "title": "“But It Was Still a Draft!”",
+              "author": "Sven Brodmerkel | The Reception Gap",
+              "siteName": "Substack",
+              "category": "email",
+              "language": null,
+              "readingTime": "5 mins",
+              "readingMinutes": 5,
+              "wordCount": 1318,
+              "publishedDate": "2026-12-05",
+              "savedDate": "2026-12-05T08:02:23.670000+00:00",
+              "imageUrl": null,
+              "sourceUrl": "mailto:reader-forwarded-email/4fa49b6242368506a2ebd59581c36b8c",
+              "readwiseUrl": "https://read.readwise.io/read/01m92kkh9pw86h6yvhsmk2r39m",
+              "summary": "This suits you rather well. You’re working on a campaign for a local theatre, and you’ve got two directions worth exploring.",
+              "whyRead": "Raakt je interesse in agile teamdynamiek, professionele ontwikkeling en neurodivergentie. Het essay laat zien hoe onduidelijke reviewafspraken extra, onzichtbaar werk veroorzaken en hoe concretere feedback dat kan beperken.",
+              "bestMoment": "leergierig",
+              "tags": [
+                "adhd & neurodivergence",
+                "agile",
+                "professional development"
+              ],
+              "coreInterests": [
+                "adhd",
+                "agile"
+              ],
+              "alsoIn": [
+                "aaa-scrum-top-100",
+                "aaa-social-studies-top-100"
+              ]
+            },
+            {
+              "position": 13,
+              "id": "01ma1fg0xz8q93f84wbxpffnxy",
+              "title": "“I Didn’t Think You’d Be Interested.”",
+              "author": "Sven Brodmerkel | The Reception Gap",
+              "siteName": "Substack",
+              "category": "email",
+              "language": null,
+              "readingTime": "5 mins",
+              "readingMinutes": 5,
+              "wordCount": 1222,
+              "publishedDate": "2026-12-17",
+              "savedDate": "2026-12-17T07:47:01.695000+00:00",
+              "imageUrl": null,
+              "sourceUrl": "mailto:reader-forwarded-email/fded89583b61a2c9361f5d5c41464e8b",
+              "readwiseUrl": "https://read.readwise.io/read/01ma1fg0xz8q93f84wbxpffnxy",
+              "summary": "Continuing the series on what we can learn from ordinary, but potentially highly consequential little office dramas.",
+              "whyRead": "Raakt je werk als Scrum Master en je interesse in neurodivergentie. De casus geeft je een concrete vraag waarmee je voorkomt dat goedbedoelde steun iemands ontwikkelkansen beperkt.",
+              "bestMoment": "reflectief",
+              "tags": [
+                "adhd & neurodivergence",
+                "professional development",
+                "team dynamics & collaboration"
+              ],
+              "coreInterests": [
+                "adhd",
+                "agile"
+              ],
+              "alsoIn": [
+                "aaa-social-studies-top-100"
+              ]
+            },
+            {
+              "position": 14,
               "id": "01k53c86shnrvw46eb6mbrn6dt",
               "title": "Why Anti-Goals Work Best for Neurodivergent People",
               "author": "Sam Galloway (she/her) 💕",
@@ -28913,7 +29069,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 13,
+              "position": 15,
               "id": "01krtrc68m499tqp0qe471vq9c",
               "title": "The Speed Trap of Modern Thought",
               "author": "Sven Brodmerkel (PhD)",
@@ -28946,7 +29102,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 14,
+              "position": 16,
               "id": "01kysnpjbzmxbkrjfbxzssm9ke",
               "title": "Before the Mask, Part 1: The Origins of Masking",
               "author": "thereframediaries.substack.com",
@@ -28975,7 +29131,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 15,
+              "position": 17,
               "id": "01ks0epa8kspp83kh75k75rxss",
               "title": "Stop planning the same day every day for your ADHD brain",
               "author": "Sapna from BrainGrease Lab",
@@ -29004,7 +29160,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 16,
+              "position": 18,
               "id": "01kye6cwzsz29j9v1g53fzfy45",
               "title": "“We Know. It’s Fine.”",
               "author": "Sven Brodmerkel | Off-Script At Work",
@@ -29034,7 +29190,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 17,
+              "position": 19,
               "id": "01m2hqbzy3gmwsq8nhwmmadjb1",
               "title": "Neuroqueering on the lawn",
               "author": "Kathryne Ford",
@@ -29064,7 +29220,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 18,
+              "position": 20,
               "id": "01m2ymxwfncx98gmphge27wnje",
               "title": "why we never finish \"the artists' way\"",
               "author": "Mel Mitchell-Jackson",
@@ -29095,7 +29251,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 19,
+              "position": 21,
               "id": "01m83ny55n87ev7r30by0s3jgs",
               "title": "“Genuine inclusion is built into ordinary work.”",
               "author": "Sven Brodmerkel | The Reception Gap",
@@ -29124,7 +29280,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 20,
+              "position": 22,
               "id": "01m8mj0hg28dk0g8fzgsmz7ctw",
               "title": "“Organizations place far too much labor on the people experiencing exclusion.”",
               "author": "Sven Brodmerkel | The Reception Gap",
@@ -29154,7 +29310,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 21,
+              "position": 23,
               "id": "01kwgtzbakxnx83f8txktj9t89",
               "title": "Dismantling Authenticity (Part 1): There Is No \"Real You\"",
               "author": "Sven Brodmerkel | Off-Script At Work",
@@ -29186,7 +29342,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 22,
+              "position": 24,
               "id": "01m2d7sherfyb949cqy4k003xt",
               "title": "5 Things Every Adult With ADHD Has Been Told To Do That Are Scientifically Backwards (And What To Do Instead)",
               "author": "Dr. Andy, MD",
@@ -29214,7 +29370,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 23,
+              "position": 25,
               "id": "01ks0eq0r3x8h0fgzzn289mazj",
               "title": "Why neurodivergent people often feel like they started life 10 years late",
               "author": "Neurodivergent Geek Girl",
@@ -29246,7 +29402,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 24,
+              "position": 26,
               "id": "01m2gbthqrjaxjh99tqkckbc8f",
               "title": "Dear ADHDer: Please stop solving capacity problems with character upgrades",
               "author": "Kelly Banks",
@@ -29279,7 +29435,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 25,
+              "position": 27,
               "id": "01ktnkd8gctpytce8pvke8za97",
               "title": "The Trouble With Grit",
               "author": "Sven Brodmerkel | Off-Script At Work",
@@ -29308,7 +29464,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 26,
+              "position": 28,
               "id": "01m8r8vnkgaev6enpxnq0zgrva",
               "title": "Why You Avoid the Things You Actually Love Doing",
               "author": "UnordinaryMind",
@@ -29339,7 +29495,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 27,
+              "position": 29,
               "id": "01m2hzz736ff6f5t97d1ctk4kk",
               "title": "NEUROQUEER HERESIES",
               "author": "neuroqueer.com",
@@ -29371,7 +29527,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 28,
+              "position": 30,
               "id": "01m7yh1r9skqe06a3mkshc97gs",
               "title": "You’re The Person Who Spotted the Problem – And Suddenly, You’re A Problem",
               "author": "Sven Brodmerkel | The Reception Gap",
@@ -29400,7 +29556,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 29,
+              "position": 31,
               "id": "01m8gjya9r5najs8t6evq9vhz5",
               "title": "“I Thought You Wanted Me To Show Initiative?!”",
               "author": "Sven Brodmerkel | The Reception Gap",
@@ -29429,7 +29585,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 30,
+              "position": 32,
               "id": "01krtrbe7xpgnmyq707xyfa6dw",
               "title": "Intellectual Loneliness: A Field Guide",
               "author": "Sven Brodmerkel (PhD)",
@@ -29461,7 +29617,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 31,
+              "position": 33,
               "id": "01m3bpsh6614fsx82s8zcb014y",
               "title": "Van stigma naar talent | Herwaarderen van neurodivergente eigenschappen",
               "author": "AllMindsThrive",
@@ -29494,7 +29650,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 32,
+              "position": 34,
               "id": "01ktc8xc2yj17jm5hf96e12crc",
               "title": "Focus is motivation",
               "author": "Scott Young",
@@ -29522,7 +29678,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 33,
+              "position": 35,
               "id": "01m0cw5jj79htrsnbqxj1qmn9x",
               "title": "The Link Between Autism and Trans Identity",
               "author": "theatlantic.com",
@@ -29552,7 +29708,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 34,
+              "position": 36,
               "id": "01m1x3j7mcz6nr1h97j6pmj0y6",
               "title": "Your inability to focus isn’t a failing. It’s a design problem, and the answer isn’t getting rid of our screen time",
               "author": "Aeon",
@@ -29581,7 +29737,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 35,
+              "position": 37,
               "id": "01k7shq7r399ekxt6pavj3t3aa",
               "title": "Could autism explain Virginia Woolf’s unique voice? Her extraordinary eye for detail and connections suggests it might",
               "author": "Aeon Magazine",
@@ -29613,7 +29769,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 36,
+              "position": 38,
               "id": "01ks4x3trnj452tc0tmezwjcej",
               "title": "The Four Ways ADHD Time Blindness Shows Up",
               "author": "braingreaselab.substack.com",
@@ -29642,7 +29798,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 37,
+              "position": 39,
               "id": "01kw3yjp92dh7r7qzk3bja513n",
               "title": "Dismantling Authenticity",
               "author": "Sven Brodmerkel | Off-Script At Work",
@@ -29672,7 +29828,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 38,
+              "position": 40,
               "id": "01m31krew5wqhvvfn07r816aq7",
               "title": "The Archive Talks Back: Eight Books That Wrest Humanity From the Record",
               "author": "Emerson Whitney",
@@ -29705,7 +29861,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 39,
+              "position": 41,
               "id": "01kvcrmaw54bese7ww1vf68che",
               "title": "Change Your Mindset, Ignore the System",
               "author": "Sven Brodmerkel | Off-Script At Work",
@@ -29734,7 +29890,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 40,
+              "position": 42,
               "id": "01m1f3z0dj5te4w2sp8wkb7x1p",
               "title": "What Happens When a Kid’s Robot Best Friend Dies?",
               "author": "Cheri Lucas Rowlands",
@@ -29765,7 +29921,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 41,
+              "position": 43,
               "id": "01m2j004hvhgzyfq7fx9y57rec",
               "title": "How to make things easier with ADHD",
               "author": "divergentkellywrites.substack.com",
@@ -29797,7 +29953,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 42,
+              "position": 44,
               "id": "01m2j0075w5khvczd7ryxe70z6",
               "title": "How to ACTUALLY rest when you have ADHD",
               "author": "divergentkellywrites.substack.com",
@@ -29829,7 +29985,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 43,
+              "position": 45,
               "id": "01kvhdf8kqbvctbnxfrt4r3nr5",
               "title": "Six Months on Substack: A Reflection, a Thank You, and What Comes Next",
               "author": "Sven Brodmerkel | Off-Script At Work",
@@ -29859,7 +30015,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 44,
+              "position": 46,
               "id": "01m4xteryt0azdkjsvhjbtf7y9",
               "title": "A neurodivergent career: why traditional work doesn’t work for me and what I do instead",
               "author": "Substack",
@@ -29888,7 +30044,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 45,
+              "position": 47,
               "id": "01m0b3f56gwerhja7mext6qpv8",
               "title": "It’s Bayes All The Way Up",
               "author": "slatestarcodex.com",
@@ -29916,7 +30072,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 46,
+              "position": 48,
               "id": "01m0zs70wqrf8nvkmrwzg9843y",
               "title": "Matt Haig: How to Write a Book Millions of People Read",
               "author": "David Perell",
@@ -29946,7 +30102,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 47,
+              "position": 49,
               "id": "01m2f1qrd2q395gz2wkwc8x1n7",
               "title": "The psychology behind tab hoarding and how to overcome it",
               "author": "maxfoc.us",
@@ -29975,7 +30131,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 48,
+              "position": 50,
               "id": "01m61habhtbe0k6zmxsbcs2qms",
               "title": "Resolve it or dissolve it!",
               "author": "David Allen",
@@ -30004,7 +30160,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 49,
+              "position": 51,
               "id": "01m0b3f62sb716wyqk6tqva87v",
               "title": "Why Are Transgender People Immune To Optical Illusions?",
               "author": "slatestarcodex.com",
@@ -32202,6 +32358,40 @@ window.TOP_ARTICLES = {
             },
             {
               "position": 54,
+              "id": "01machj0t7xqmnfy1xyhq9zza6",
+              "title": "Individualization: Plant a Tree, Buy a Bike, Save the World?",
+              "author": "Michael F. Maniates",
+              "siteName": null,
+              "category": "pdf",
+              "language": null,
+              "readingTime": "40 mins",
+              "readingMinutes": 40,
+              "wordCount": 10383,
+              "publishedDate": "2010-11-17",
+              "savedDate": "2026-12-21T14:54:43.013000+00:00",
+              "imageUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/534404110/o29jTAWro7eH225tvaF5a029K0NhqI6rgkK_7lnE-Jo-cove_zKRU5wa.png",
+              "sourceUrl": "https://michaelmaniates.com/wp-content/uploads/2021/01/individualization_2001_maniates.pdf",
+              "readwiseUrl": "https://read.readwise.io/read/01machj0t7xqmnfy1xyhq9zza6",
+              "summary": null,
+              "whyRead": "Raakt je interesse in macht, structuren en individu versus gemeenschap: Maniates laat zien hoe milieuverantwoordelijkheid bij de consument is komen te liggen.",
+              "bestMoment": "analytisch",
+              "tags": [
+                "environment & sustainability",
+                "political philosophy",
+                "sociology & social structures"
+              ],
+              "coreInterests": [
+                "filosofie",
+                "ideologie",
+                "sociologie"
+              ],
+              "alsoIn": [
+                "pdf-top-10",
+                "pdf-top-100"
+              ]
+            },
+            {
+              "position": 55,
               "id": "01m5rrrs6xz132z08z1se2h3yk",
               "title": "It’s okay to be evil if you're talented",
               "author": "georgie",
@@ -32235,7 +32425,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 55,
+              "position": 56,
               "id": "01m8bnw5pbjasntase7ywatkwp",
               "title": "Machiavelli’s Art of War: A Reconsideration",
               "author": "deremilitari.org",
@@ -32266,7 +32456,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 56,
+              "position": 57,
               "id": "01m2jr89jfxrk18w99tsfc48xg",
               "title": "On idea-driven ideas",
               "author": "eth.limo",
@@ -32297,7 +32487,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 57,
+              "position": 58,
               "id": "01m5yz1wfhvpdmg7b4tzkdn8va",
               "title": "Final Thoughts on Technopoly",
               "author": "Jared Henderson from Commonplace Philosophy",
@@ -32325,7 +32515,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 58,
+              "position": 59,
               "id": "01m7zqn1cggppp0tdkjyzwq0mx",
               "title": "“Leftists”, a Distinct and Meaningful Group?",
               "author": "jspp.psychopen.eu",
@@ -32358,7 +32548,38 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 59,
+              "position": 60,
+              "id": "01m95ghnz1jxm7dv1w3pkxyar2",
+              "title": "Bliss—a-second-by-second joy and gratitude at the gift of being alive, conscious—lies on the other side of crushin…",
+              "author": "Henrik Karlsson",
+              "siteName": "Substack",
+              "category": "email",
+              "language": null,
+              "readingTime": "16 mins",
+              "readingMinutes": 16,
+              "wordCount": 4111,
+              "publishedDate": "2026-12-06",
+              "savedDate": "2026-12-06T11:06:40.482000+00:00",
+              "imageUrl": null,
+              "sourceUrl": "mailto:reader-forwarded-email/3a34081c6fd2b12ae5ee0bc7a95f5eaa",
+              "readwiseUrl": "https://read.readwise.io/read/01m95ghnz1jxm7dv1w3pkxyar2",
+              "summary": "I’ve had many mind-bending literary experiences in my life, but none comes close to the event on the night of November 13, 2010, when I was tasked to read seven binders in a windowless cubicle, four stories underground, at a medical factory.",
+              "whyRead": "Raakt je interesse in essays, zingeving en hoe schrijvers persoonlijke ervaringen laten meedenken. Karlsson legt een nachtdienst in een fabriek naast de verveling uit David Foster Wallace’ The Pale King.",
+              "bestMoment": "reflectief",
+              "tags": [
+                "arts & culture",
+                "personal growth & life philosophy",
+                "philosophy"
+              ],
+              "coreInterests": [
+                "filosofie"
+              ],
+              "alsoIn": [
+                "aaa-luchtig-top-100"
+              ]
+            },
+            {
+              "position": 61,
               "id": "01m50n6aq5pn58z6m5mjzfkrf8",
               "title": "The Varieties of Postliberalism",
               "author": "theideasletter.org",
@@ -32388,7 +32609,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 60,
+              "position": 62,
               "id": "01m50n6gx619wydjfjq1wbc4ke",
               "title": "A Social Theory of Law in Capitalism",
               "author": "lpeproject.org",
@@ -32419,7 +32640,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 61,
+              "position": 63,
               "id": "01m6m9gqd12whecmf6esgnbnd9",
               "title": "Why We Need Iris Murdoch Now",
               "author": "New York Journal of Philosophy",
@@ -32450,7 +32671,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 62,
+              "position": 64,
               "id": "01m2sj3crywpy57w2k9nd8x35d",
               "title": "A 17th-century classic of Ethiopian philosophy might be a fake. Does it matter, or is that just how philosophy works?",
               "author": "Jonathan Egid",
@@ -32482,7 +32703,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 63,
+              "position": 65,
               "id": "01m4zw0j227bfces7kz3yfy3dt",
               "title": "What We Can Save In A Time Of Endings",
               "author": "Kat Hill",
@@ -32512,7 +32733,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 64,
+              "position": 66,
               "id": "01m2jd6aqkd7b84hw7sbwcdfvr",
               "title": "Finite-Time Blowup With Smooth Forcing For Incompressible Porous Media",
               "author": "Levent Alpöge, Diego Córdoba, Luis Martínez-Zorrilla",
@@ -32542,7 +32763,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 65,
+              "position": 67,
               "id": "01kxn6sfvvpwapf12145w6x7sv",
               "title": "Essays In Support of the Null Hypothesis",
               "author": "Tommy Blanchard from Cognitive Wonderland",
@@ -32573,7 +32794,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 66,
+              "position": 68,
               "id": "01m1kpjvpkpjy10c0zp09d0hty",
               "title": "How to be useless",
               "author": "psyche.co",
@@ -32604,7 +32825,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 67,
+              "position": 69,
               "id": "01m2jr8g2y03ankmxwvt6k866v",
               "title": "The importance of full-stack openness and verifiability",
               "author": "eth.limo",
@@ -32636,7 +32857,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 68,
+              "position": 70,
               "id": "01m66vzks3gb61wz1fc1e3epsv",
               "title": "The Sediment Of Culture Shapes Political Order",
               "author": "Nathan Gardels",
@@ -32669,7 +32890,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 69,
+              "position": 71,
               "id": "01m4dcpyr9emw3hkp5y46gsvhy",
               "title": "On Hannah Arendt and Mary McCarthy’s Decades-Long Friendship",
               "author": "Roger Berkowitz",
@@ -32703,7 +32924,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 70,
+              "position": 72,
               "id": "01m8pck4q75ra2cvywefxm4pfd",
               "title": "The BBC censored this sentence. Bloomsbury refused to print it. Now it’s on the cover of my new book.",
               "author": "Rutger Bregman",
@@ -32734,7 +32955,102 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 71,
+              "position": 73,
+              "id": "01m91x0xapbqy8rct9amxyc9jt",
+              "title": "Social Theory for the Mid-21st Century: Part III. How Can the Experiences of Past Societies of Domination Be Relevant for Us?\nSocial Theory for the Mid-21st Century: Part III. How Can the Experiences of Past Societies of Domination Be Relevant for Us?",
+              "author": "braddelong.substack.com",
+              "siteName": "substack.com",
+              "category": "article",
+              "language": null,
+              "readingTime": "11 mins",
+              "readingMinutes": 11,
+              "wordCount": 2835,
+              "publishedDate": "2024-11-17",
+              "savedDate": "2026-12-05T01:27:44.726000+00:00",
+              "imageUrl": "https://substackcdn.com/image/fetch/w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb4359d44-0eee-4341-94f3-9670055d2ae4_1159x639.png",
+              "sourceUrl": "https://braddelong.substack.com/p/social-theory-for-the-mid-21st-century-868",
+              "readwiseUrl": "https://read.readwise.io/read/01m91x0xapbqy8rct9amxyc9jt",
+              "summary": "2024 Philosophy, Politics, & Economics Society Keynote Lecture :: Westin New Orleans Hotel, New Orleans, LA :: J. Bradford DeLong :: U.C. Berkeley :: brad.delong@gmail.com :: as prepared for...",
+              "whyRead": "Raakt je interesses in politieke filosofie, geschiedenis en economische machtsverhoudingen. Bradford DeLong vraagt wat samenlevingen met dwang en extractie ons kunnen leren over macht in een tijd van snelle technologische verandering.",
+              "bestMoment": "analytisch",
+              "tags": [
+                "economics",
+                "history",
+                "political philosophy"
+              ],
+              "coreInterests": [
+                "filosofie",
+                "ideologie",
+                "geschiedenis"
+              ],
+              "alsoIn": []
+            },
+            {
+              "position": 74,
+              "id": "01m94tdy6rv2rybgdkmk1wy1xb",
+              "title": "Humanity’s Endgame",
+              "author": "noemamag.com",
+              "siteName": "NOEMA",
+              "category": "article",
+              "language": null,
+              "readingTime": "25 mins",
+              "readingMinutes": 25,
+              "wordCount": 6452,
+              "publishedDate": "2025-11-06",
+              "savedDate": "2026-12-06T04:40:09.176000+00:00",
+              "imageUrl": "https://noemamag.imgix.net/2025/10/FF_01-1-scaled.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&rect=1%2C831%2C2042%2C1069&w=1200&wpsize=noema-social-facebook&s=b32f614825bd7195912959720d55ee8d",
+              "sourceUrl": "https://www.noemamag.com/humanitys-endgame/",
+              "readwiseUrl": "https://read.readwise.io/read/01m94tdy6rv2rybgdkmk1wy1xb",
+              "summary": "A new history of societal collapse by an expert in existential risk argues that our globalized society is edging toward the precipice.",
+              "whyRead": "Raakt je interesse in sociologie, politieke filosofie en geschiedenis: Luke Kemp verbindt staatsvorming, hiërarchie en ongelijkheid aan terugkerende maatschappelijke kwetsbaarheid. De meerwaarde is de stelling dat machtsconcentratie zowel geweld als instorting kan voortbrengen, en dat die instorting niet voor gewone mensen altijd dezelfde gevolgen heeft als voor elites.",
+              "bestMoment": "kritisch",
+              "tags": [
+                "history",
+                "political philosophy",
+                "sociology & social structures"
+              ],
+              "coreInterests": [
+                "filosofie",
+                "ideologie",
+                "geschiedenis",
+                "sociologie"
+              ],
+              "alsoIn": []
+            },
+            {
+              "position": 75,
+              "id": "01m95gkkcmkdmn2xgjwtwzhwa7",
+              "title": "The rewards of ruin",
+              "author": "aeon.co",
+              "siteName": "Aeon",
+              "category": "article",
+              "language": null,
+              "readingTime": "16 mins",
+              "readingMinutes": 16,
+              "wordCount": 4125,
+              "publishedDate": "2025-08-05",
+              "savedDate": "2026-12-06T11:07:43.378000+00:00",
+              "imageUrl": "https://images.aeonmedia.co/images/c9ab4a21-b2cc-4fe6-a74c-546e9fbc5fbc/essay-claude_lorrain_-_capriccio_with_ruins_of_the_roman_forum_-_google_art_project.jpg?width=1200&quality=75&format=auto",
+              "sourceUrl": "https://aeon.co/essays/the-great-myth-of-empire-collapse",
+              "readwiseUrl": "https://read.readwise.io/read/01m95gkkcmkdmn2xgjwtwzhwa7",
+              "summary": "Societal downfalls loom large in history and popular culture but, for the 99 per cent, collapse often had its upsides",
+              "whyRead": "Verbindt je interesse in geschiedenis met politieke filosofie en de vraag wie voordeel heeft bij centraal gezag. Het essay kijkt naar het leven van gewone mensen na het uiteenvallen van een rijk.",
+              "bestMoment": "analytisch",
+              "tags": [
+                "history",
+                "political philosophy",
+                "sociology & social structures"
+              ],
+              "coreInterests": [
+                "filosofie",
+                "ideologie",
+                "geschiedenis",
+                "sociologie"
+              ],
+              "alsoIn": []
+            },
+            {
+              "position": 76,
               "id": "01m5kyjm19f1gcpp9b5yxt47pb",
               "title": "Libraries Are The Ultimate Luxury",
               "author": "laurensands.substack.com",
@@ -32763,7 +33079,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 72,
+              "position": 77,
               "id": "01ks96dy2nfby7cyd152ev2a9k",
               "title": "Bureaucracy Isn't Broken. That's the Problem.",
               "author": "Sven Brodmerkel | Off-Script At Work",
@@ -32793,7 +33109,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 73,
+              "position": 78,
               "id": "01m4x6088bqcrhfh2jyjg4amt0",
               "title": "AI and democracy: friend or foe?",
               "author": "Lionel Page from Optimally Irrational",
@@ -32823,7 +33139,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 74,
+              "position": 79,
               "id": "01m0nepq34v9hbtcm1z1rcjn1e",
               "title": "The Madness of Yankee Doodle",
               "author": "papyrusrampant.substack.com",
@@ -32853,7 +33169,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 75,
+              "position": 80,
               "id": "01m3d23rpk52c2w0wbveaf1ywq",
               "title": "Why you should read Howard Zinn’s Artists in Times of War now.",
               "author": "lithub.com",
@@ -32887,7 +33203,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 76,
+              "position": 81,
               "id": "01m4yvw2405j0m7sdqs200ng1s",
               "title": "To Switch, or Not to Switch the AI Model",
               "author": "Stefan Wolpers",
@@ -32919,7 +33235,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 77,
+              "position": 82,
               "id": "01m630n1qbyvwk2m7e32eefkbv",
               "title": "The Product Backlog Refinement Agent",
               "author": "Stefan Wolpers",
@@ -32952,7 +33268,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 78,
+              "position": 83,
               "id": "01kyexyg0m6s4a4nddcw8mm63e",
               "title": "Time for some game theory",
               "author": "lionelpage.substack.com",
@@ -32985,7 +33301,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 79,
+              "position": 84,
               "id": "01m45j75m87y74yd60vb2hww00",
               "title": "Against popular culture",
               "author": "aeon.co",
@@ -33017,7 +33333,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 80,
+              "position": 85,
               "id": "01m5hnfbyk6rm2rz9h5y3fvmea",
               "title": "Hell Is Other People: What Sartre Actually Meant",
               "author": "Philosophy Stuff from Philosophy Stuff",
@@ -33049,7 +33365,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 81,
+              "position": 86,
               "id": "01m6b0153cmr7tccy5vqtdm1g8",
               "title": "Cognitive Mercantilism",
               "author": "Venkatesh Rao",
@@ -33078,7 +33394,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 82,
+              "position": 87,
               "id": "01m6fxfea28zvchzpce15v3kxg",
               "title": "Wie durft er nog te verlangen?",
               "author": "Lena Bril",
@@ -33110,7 +33426,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 83,
+              "position": 88,
               "id": "01k8v9cz0ah2x4qddn265e4cnt",
               "title": "Everything Is Television",
               "author": "Derek Thompson",
@@ -33142,7 +33458,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 84,
+              "position": 89,
               "id": "01m76k13sz4ksx07m596ejxd5z",
               "title": "What is culture?",
               "author": "Lionel Page from Optimally Irrational",
@@ -33175,7 +33491,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 85,
+              "position": 90,
               "id": "01m7n3rd3wyq83004zq9ag5q31",
               "title": "‘My Job in the Revolution Is as a Storyteller.’ Akwaeke Emezi Is Writing New Possibilities Into Being",
               "author": "time.com",
@@ -33208,7 +33524,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 86,
+              "position": 91,
               "id": "01m7pas37dx1ptw1kkzebtdcpj",
               "title": "How to save democracy",
               "author": "news.harvard.edu",
@@ -33239,7 +33555,100 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 87,
+              "position": 92,
+              "id": "01m917dscxndqs2jfwrzkeqk74",
+              "title": "The Trump Administration's Humpty Dumpty Foreign Policy",
+              "author": "danieldrezner.substack.com",
+              "siteName": "substack.com",
+              "category": "article",
+              "language": null,
+              "readingTime": "8 mins",
+              "readingMinutes": 8,
+              "wordCount": 2011,
+              "publishedDate": "2025-02-07",
+              "savedDate": "2026-12-04T19:10:18.014000+00:00",
+              "imageUrl": "https://images.unsplash.com/photo-1607690424395-6660d838d818?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzMDAzMzh8MHwxfHNlYXJjaHwxfHxicm9rZW4lMjBlZ2dzfGVufDB8fHx8MTczODg3NzEzOHww&ixlib=rb-4.0.3&q=80&w=1080",
+              "sourceUrl": "https://danieldrezner.substack.com/p/the-trump-administrations-humpty",
+              "readwiseUrl": "https://read.readwise.io/read/01m917dscxndqs2jfwrzkeqk74",
+              "summary": "On begging for forgiveness versus asking for permission.",
+              "whyRead": "Raakt je interesse in macht en sociale structuren: Drezner gebruikt de ontmanteling van USAID om te laten zien hoe populistisch bestuur publieke instellingen kan verzwakken en waarom zulke schade moeilijk terug te draaien is. De Amerikaanse casus maakt zijn bredere punt over bestuurlijke capaciteit concreet.",
+              "bestMoment": "kritisch",
+              "tags": [
+                "current affairs & politics",
+                "political philosophy",
+                "sociology & social structures"
+              ],
+              "coreInterests": [
+                "filosofie",
+                "ideologie",
+                "sociologie"
+              ],
+              "alsoIn": []
+            },
+            {
+              "position": 93,
+              "id": "01m9wsp55a908w29t55w1h86zv",
+              "title": "What Moral Contracts Are We Signing? On Slave Labour and Breakfast",
+              "author": "Brennan Kenneth Brown",
+              "siteName": "brennan.day",
+              "category": "rss",
+              "language": null,
+              "readingTime": "11 mins",
+              "readingMinutes": 11,
+              "wordCount": 2731,
+              "publishedDate": "2026-12-16",
+              "savedDate": "2026-12-15T12:08:53.234000+00:00",
+              "imageUrl": "https://brennan.day/assets/images/blog/repentance.jpg",
+              "sourceUrl": "https://brennan.day/what-moral-contracts-are-we-signing-on-slave-labour-and-breakfast/",
+              "readwiseUrl": "https://read.readwise.io/read/01m9wsp55a908w29t55w1h86zv",
+              "summary": "Part three of my IndieWeb Carnival response on whether a work can be separated from its makers, this time about the things we can't opt out of. Looking at Iris Marion Young's social connection model, Michael Maniates and the individualization of responsibility, BP's carbon footprint, and Jennifer Jacquet on shame. On the forced and child labour behind coffee, chocolate, shrimp, tomatoes, beef, and cotton, from Rana Plaza to Cargill High River. On food deserts and Amazon in Nunavut. What have BDS, the grape boycott, and the Nestlé boycott gotten right?",
+              "whyRead": "Raakt je interesse in politieke filosofie en sociale structuren. Voorbeelden uit de voedselketen maken Iris Marion Youngs idee van gedeelde verantwoordelijkheid concreet.",
+              "bestMoment": "analytisch",
+              "tags": [
+                "ethics",
+                "political philosophy",
+                "sociology & social structures"
+              ],
+              "coreInterests": [
+                "filosofie",
+                "ideologie",
+                "sociologie"
+              ],
+              "alsoIn": []
+            },
+            {
+              "position": 94,
+              "id": "01ma6eanfre3t0dqmcehycaq3s",
+              "title": "Why a Universal Society Is Unattainable",
+              "author": "Mark W. Moffett",
+              "siteName": "Nautilus",
+              "category": "article",
+              "language": null,
+              "readingTime": "12 mins",
+              "readingMinutes": 12,
+              "wordCount": 3024,
+              "publishedDate": "2021-01-13",
+              "savedDate": "2026-12-19T06:02:49.720000+00:00",
+              "imageUrl": "https://assets.nautil.us/18090_367c78ec0bb6fe9b859d3475bafaf891.png",
+              "sourceUrl": "https://nautil.us/why-a-universal-society-is-unattainable-238099",
+              "readwiseUrl": "https://read.readwise.io/read/01ma6eanfre3t0dqmcehycaq3s",
+              "summary": "Our minds evolved in an Us-vs-Them universe of our own making.",
+              "whyRead": "Raakt je interesse in politieke filosofie en sociale structuren. Mark Moffett gebruikt Brexit en antropologische voorbeelden om te onderzoeken waarom mensen hun eerste loyaliteit bij een kleinere gemeenschap leggen.",
+              "bestMoment": "analytisch",
+              "tags": [
+                "political philosophy",
+                "social psychology & interpersonal dynamics",
+                "sociology & social structures"
+              ],
+              "coreInterests": [
+                "filosofie",
+                "ideologie",
+                "sociologie"
+              ],
+              "alsoIn": []
+            },
+            {
+              "position": 95,
               "id": "01kvjbgrqsftb77gs496c0p12t",
               "title": "If the First Apocalypse Doesn’t Get You, the Second One Will",
               "author": "Miller’s Book Review 📚",
@@ -33272,7 +33681,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 88,
+              "position": 96,
               "id": "01m50n6dyfbfy91gvy25mp411t",
               "title": "Book Review: Nationalism as a Way of Life",
               "author": "thesiseleven.com",
@@ -33304,7 +33713,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 89,
+              "position": 97,
               "id": "01m8bnveczbna0s8bvva6vbtt0",
               "title": "The Sack of Cities: Laws of War and Evolving Attitudes in Historical Perspective",
               "author": "lieber.westpoint.edu",
@@ -33334,7 +33743,38 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 90,
+              "position": 98,
+              "id": "01ma2tvpjcbm919bs4tv9h1rqf",
+              "title": "The Nation-State and Its Discontents",
+              "author": "The Ideas Letter",
+              "siteName": "opensocietyfoundations.org",
+              "category": "email",
+              "language": null,
+              "readingTime": "9 mins",
+              "readingMinutes": 9,
+              "wordCount": 2233,
+              "publishedDate": "2026-12-17",
+              "savedDate": "2026-12-17T20:24:53.068000+00:00",
+              "imageUrl": null,
+              "sourceUrl": "mailto:reader-forwarded-email/729bc63e411f0375f8d5929424aebc5d",
+              "readwiseUrl": "https://read.readwise.io/read/01ma2tvpjcbm919bs4tv9h1rqf",
+              "summary": "Wertheim reflects on the paradox of the restraint movement, which has made considerable intellectual gains without fundamentally changing US foreign policy.",
+              "whyRead": "Raakt je interesse in sociale en politieke filosofie. Deze Ideas Letter geeft verschillende ingangen tot de vraag hoeveel handelingsruimte de natiestaat werkelijk heeft.",
+              "bestMoment": "kritisch",
+              "tags": [
+                "current affairs & politics",
+                "history",
+                "political philosophy"
+              ],
+              "coreInterests": [
+                "filosofie",
+                "ideologie",
+                "geschiedenis"
+              ],
+              "alsoIn": []
+            },
+            {
+              "position": 99,
               "id": "01m0phz82jsqawszgfebvkggxm",
               "title": "No amount of velocity can shield your team from opportunity cost",
               "author": "Pavel Samsonov",
@@ -33366,7 +33806,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 91,
+              "position": 100,
               "id": "01m37agy1w7er7trr8w91gpwwb",
               "title": "Abuse by Authority: The Hidden Harm of Illegal Orders",
               "author": "Saina Mohand",
@@ -33397,284 +33837,6 @@ window.TOP_ARTICLES = {
                 "pdf-top-10",
                 "pdf-top-100"
               ]
-            },
-            {
-              "position": 92,
-              "id": "01m50n66d6sqs636zzz5fg2sqs",
-              "title": "The Right Words in the Right Order",
-              "author": "theideasletter.org",
-              "siteName": "theideasletter.org",
-              "category": "article",
-              "language": null,
-              "readingTime": "12 mins",
-              "readingMinutes": 12,
-              "wordCount": 3104,
-              "publishedDate": "2026-10-20",
-              "savedDate": "2026-10-15T20:48:47.524000+00:00",
-              "imageUrl": "https://www.theideasletter.org/wp-content/uploads/2026/10/20261015-marcoussis-le-lecteur-3000-300x208.jpg",
-              "sourceUrl": "https://www.theideasletter.org/essay/the-right-words-in-the-right-order/",
-              "readwiseUrl": "https://read.readwise.io/read/01m50n66d6sqs636zzz5fg2sqs",
-              "summary": "The crisis of literacy and the humanities predates smartphones and AI, argues Davies, who traces its origins to a transformation in how society understands language and learning. From the 1980s…",
-              "whyRead": "Raakt je interesse in lezen, essaycraft en taalfilosofie: vraagt wat verloren gaat wanneer taal alleen als meetbare taakuitvoering wordt gezien.",
-              "bestMoment": "analytisch",
-              "tags": [
-                "arts & culture",
-                "learning & meta-learning",
-                "philosophy"
-              ],
-              "coreInterests": [
-                "filosofie"
-              ],
-              "alsoIn": [
-                "aaa-luchtig-top-100"
-              ]
-            },
-            {
-              "position": 93,
-              "id": "01m5442hc5r7v134m64hpary4s",
-              "title": "The ladder of knowledge",
-              "author": "Aeon",
-              "siteName": "Aeon",
-              "category": "article",
-              "language": null,
-              "readingTime": "12 mins",
-              "readingMinutes": 12,
-              "wordCount": 3123,
-              "publishedDate": "2026-10-15",
-              "savedDate": "2026-10-17T05:06:39.384000+00:00",
-              "imageUrl": "https://images.aeonmedia.co/images/2185ca1b-0c32-4af5-bcf9-3c2def289504/herbert-list-essay-par184662.jpg?width=1200&quality=75&format=jpeg",
-              "sourceUrl": "https://aeon.co/essays/the-century-long-search-for-the-limits-to-knowledge?utm_source=Aeon+Newsletter&utm_campaign=ec77df1527-EMAIL_CAMPAIGN_2026_10_09_05_00&utm_medium=email&utm_term=0_-ec77df1527-838236001",
-              "readwiseUrl": "https://read.readwise.io/read/01m5442hc5r7v134m64hpary4s",
-              "summary": "What we claim as ‘true’ is not a ceiling we are forever failing to reach but something that changes as we climb toward it",
-              "whyRead": "Raakt je interesse in kennis, filosofie en wetenschap; het essay verbindt Hilberts geloof in kenbaarheid aan Gödel en de grenzen van formele systemen.",
-              "bestMoment": "analytisch",
-              "tags": [
-                "philosophy",
-                "science"
-              ],
-              "coreInterests": [
-                "filosofie"
-              ],
-              "alsoIn": []
-            },
-            {
-              "position": 94,
-              "id": "01m5442y87yf9rvcrw3q8qdkxw",
-              "title": "Is everything conscious?",
-              "author": "Sam Kimpton-Nye",
-              "siteName": "Aeon",
-              "category": "article",
-              "language": null,
-              "readingTime": "18 mins",
-              "readingMinutes": 18,
-              "wordCount": 4668,
-              "publishedDate": "2026-10-12",
-              "savedDate": "2026-10-17T05:06:52.617000+00:00",
-              "imageUrl": "https://images.aeonmedia.co/images/bec1dfcc-28fe-4a77-8345-e232c4bcd475/essay-panos_00227070.jpg?width=1200&quality=75&format=jpeg",
-              "sourceUrl": "https://aeon.co/essays/does-the-principle-of-sufficient-reason-make-panpsychism-true?utm_source=Aeon+Newsletter&utm_campaign=ec77df1527-EMAIL_CAMPAIGN_2026_10_09_05_00&utm_medium=email&utm_term=0_-ec77df1527-838236001",
-              "readwiseUrl": "https://read.readwise.io/read/01m5442y87yf9rvcrw3q8qdkxw",
-              "summary": "If the question makes no sense to you, try spending some time with the principle of sufficient reason",
-              "whyRead": "Raakt je interesse in filosofie van de geest en metafysica; het essay gebruikt Leibniz en Spinoza om de vraag naar bewustzijn begrijpelijk te maken.",
-              "bestMoment": "analytisch",
-              "tags": [
-                "philosophy",
-                "science"
-              ],
-              "coreInterests": [
-                "filosofie"
-              ],
-              "alsoIn": []
-            },
-            {
-              "position": 95,
-              "id": "01m253pktm74qr6be7rem8scbb",
-              "title": "Four Kinds of Power, and How They Work in Organisations",
-              "author": "Sven Brodmerkel | Off-Script At Work",
-              "siteName": "Substack",
-              "category": "email",
-              "language": null,
-              "readingTime": "5 mins",
-              "readingMinutes": 5,
-              "wordCount": 1238,
-              "publishedDate": "2026-09-10",
-              "savedDate": "2026-09-10T07:32:17.877000+00:00",
-              "imageUrl": null,
-              "sourceUrl": "mailto:reader-forwarded-email/b314f73103386e86ec285ceb42801e4f",
-              "readwiseUrl": "https://read.readwise.io/read/01m253pktm74qr6be7rem8scbb",
-              "summary": "Picture a meeting. Someone floats an idea – reasonable, well-argued, maybe even good.",
-              "whyRead": "Raakt je interesse in macht, organisatiegedrag en sociale systemen. Vanuit een alledaagse vergadering maakt dit essay vier minder zichtbare manieren van machtsuitoefening concreet — van agenda’s tot de vorming van wat als “normaal” en professioneel geldt.",
-              "bestMoment": "analytisch",
-              "tags": [
-                "organizational behavior & culture",
-                "political philosophy",
-                "social psychology & interpersonal dynamics"
-              ],
-              "coreInterests": [
-                "filosofie",
-                "ideologie",
-                "sociologie",
-                "agile"
-              ],
-              "alsoIn": []
-            },
-            {
-              "position": 96,
-              "id": "01m2kdst8ak0jx01eg6p6jg97n",
-              "title": "Operating Multi-Client Influence Networks Across Platforms",
-              "author": "Anthropic",
-              "siteName": "readwise-upload-pdf",
-              "category": "pdf",
-              "language": null,
-              "readingTime": "4 mins",
-              "readingMinutes": 4,
-              "wordCount": 822,
-              "publishedDate": null,
-              "savedDate": "2026-09-15T20:58:10.570000+00:00",
-              "imageUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/297104390/yDLzLweuRHjAMTG5rQjw7ZhjZg_u44BwqCBsq5MADr0-cove_aPjE1Sh.png",
-              "sourceUrl": "https://cdn.sanity.io/files/4zrzovbb/website/45bc6adf039848841ed9e47051fb1209d6bb2b26.pdf",
-              "readwiseUrl": "https://read.readwise.io/read/01m2kdst8ak0jx01eg6p6jg97n",
-              "summary": null,
-              "whyRead": "Raakt je interesse in AI, maatschappij en macht: Anthropic laat zien hoe taalmodellen politieke beïnvloeding schaalbaar en relationeel maken. Interessant is vooral de verschuiving van virale propaganda naar langdurige, schijnbaar menselijke interactie.",
-              "bestMoment": "kritisch",
-              "tags": [
-                "ai ethics & society",
-                "current affairs & politics",
-                "technology"
-              ],
-              "coreInterests": [],
-              "alsoIn": [
-                "aaa-short-top-100",
-                "pdf-top-10",
-                "pdf-top-100"
-              ]
-            },
-            {
-              "position": 97,
-              "id": "01m059vn29v5bjn4nbhe0efecg",
-              "title": "The Proletarian Writer",
-              "author": "orwellfoundation.com",
-              "siteName": "The Orwell Foundation",
-              "category": "article",
-              "language": null,
-              "readingTime": "11 mins",
-              "readingMinutes": 11,
-              "wordCount": 2883,
-              "publishedDate": "2010-12-09",
-              "savedDate": "2026-08-16T12:48:30.793000+00:00",
-              "imageUrl": null,
-              "sourceUrl": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/the-proletarian-writer/",
-              "readwiseUrl": "https://read.readwise.io/read/01m059vn29v5bjn4nbhe0efecg",
-              "summary": "\"...for there to be what could really be called a proletarian literature the proletariat would have to be the dominant class.\"",
-              "whyRead": "Raakt je interesse in politieke filosofie, sociologie en het essay als vorm — een radiodialoog waarin Orwell scherp ontleedt of er zoiets als \"proletarische literatuur\" kan bestaan. Raakt daarnaast je interesse in sociale psychologie en interpersoonlijke dynamiek.",
-              "bestMoment": "analytisch",
-              "tags": [
-                "arts & culture",
-                "political philosophy",
-                "sociology & social structures"
-              ],
-              "coreInterests": [
-                "filosofie",
-                "ideologie",
-                "sociologie"
-              ],
-              "alsoIn": [
-                "aaa-luchtig-top-100"
-              ]
-            },
-            {
-              "position": 98,
-              "id": "01m2wjkbt920wa5myh1hvz67v6",
-              "title": "Let's talk about DHH",
-              "author": "thelibre.news",
-              "siteName": "LibreNews",
-              "category": "article",
-              "language": null,
-              "readingTime": "24 mins",
-              "readingMinutes": 24,
-              "wordCount": 6343,
-              "publishedDate": "2025-11-17",
-              "savedDate": "2026-09-19T10:15:11.945000+00:00",
-              "imageUrl": "https://thelibre.news/content/images/2025/11/Screenshot_20251117_115641.png",
-              "sourceUrl": "https://thelibre.news/lets-talk-about-dhh/",
-              "readwiseUrl": "https://read.readwise.io/read/01m2wjkbt920wa5myh1hvz67v6",
-              "summary": "We should distinguish between fascism and conservatism. DHH feels like the former.",
-              "whyRead": "Raakt je interesse in organisatiegedrag, politieke ideologieën en techcultuur: dit lange essay verbindt DHH’s politieke uitspraken aan de no-politics-regel bij Basecamp, Ruby-governance en de macht van sponsors. Het biedt de breedste context van de DHH-stukken.",
-              "bestMoment": "kritisch",
-              "tags": [
-                "organizational behavior & culture",
-                "political philosophy",
-                "software development"
-              ],
-              "coreInterests": [
-                "filosofie",
-                "ideologie",
-                "agile"
-              ],
-              "alsoIn": [
-                "aaa-software-development-top-100"
-              ]
-            },
-            {
-              "position": 99,
-              "id": "01kxrhtjs9wgt5ta83dd02hya3",
-              "title": "The looting of science fiction",
-              "author": "Aeon",
-              "siteName": "Aeon",
-              "category": "article",
-              "language": null,
-              "readingTime": "16 mins",
-              "readingMinutes": 16,
-              "wordCount": 4110,
-              "publishedDate": "2026-07-14",
-              "savedDate": "2026-10-06T05:07:17.680000+00:00",
-              "imageUrl": "https://images.aeonmedia.co/images/e407d3ab-bc75-4346-b2fc-dbbd9b7a4a68/sz-cylinder_interior_ac75-1086_5732.jpg?width=1200&quality=75&format=jpg",
-              "sourceUrl": "https://aeon.co/essays/silicon-valley-has-a-science-fiction-problem?utm_source=Aeon+Newsletter&utm_campaign=e29c3f7d59-EMAIL_CAMPAIGN_2026_07_10_COPY_01&utm_medium=email&utm_term=0_-49ad69cbc2-838236001",
-              "readwiseUrl": "https://read.readwise.io/read/01kxrhtjs9wgt5ta83dd02hya3",
-              "summary": "Tech titans claim the genre inspired them. But all they’ve done is graft their politics onto stories of a better future",
-              "whyRead": "Raakt je kerninteresse in sciencefiction als cultuurvorm, politieke filosofie en AI-samenleving; het essay laat zien hoe techleiders de esthetiek van SF gebruiken terwijl zij de maatschappelijke waarschuwingen eruit lichten.",
-              "bestMoment": "kritisch",
-              "tags": [
-                "ai ethics & society",
-                "arts & culture",
-                "political philosophy"
-              ],
-              "coreInterests": [
-                "filosofie",
-                "ideologie"
-              ],
-              "alsoIn": [
-                "aaa-luchtig-top-100"
-              ]
-            },
-            {
-              "position": 100,
-              "id": "01m65vhvthpc8fbrwdrvexyeqm",
-              "title": "Iedereen is hypocriet, maar in welke mate kun je dat voor jezelf verantwoorden?",
-              "author": "Saskia en Alinda van her/ai",
-              "siteName": "Substack",
-              "category": "email",
-              "language": null,
-              "readingTime": "9 mins",
-              "readingMinutes": 9,
-              "wordCount": 2307,
-              "publishedDate": "2026-10-30",
-              "savedDate": "2026-10-30T07:31:55.345000+00:00",
-              "imageUrl": null,
-              "sourceUrl": "mailto:reader-forwarded-email/c53acb383ef859736222a7fc50c1f5a8",
-              "readwiseUrl": "https://read.readwise.io/read/01m65vhvthpc8fbrwdrvexyeqm",
-              "summary": "Wij zijn Saskia en Alinda, en we schrijven over AI voor vrouwen die ermee willen (leren) werken. Door niet alleen erover te lezen, maar vooral te doen.",
-              "whyRead": "Een gesprek over de morele dubbelzinnigheid van generatieve AI: individuele hypocrisie, relationele autonomie, inclusie, arbeids- en klimaatkosten, toezicht en de vraag wie de regels moet maken. Dit sluit direct aan op AI-ethiek, politieke macht en de spanning tussen individuele keuze en collectieve regulering.",
-              "bestMoment": "analytisch",
-              "tags": [
-                "ai ethics & society",
-                "ethics",
-                "social psychology & interpersonal dynamics"
-              ],
-              "coreInterests": [
-                "filosofie",
-                "sociologie"
-              ],
-              "alsoIn": []
             }
           ]
         }
@@ -33683,6 +33845,421 @@ window.TOP_ARTICLES = {
   ],
   "catalog": {
     "items": [
+      {
+        "position": null,
+        "id": "01machj0t7xqmnfy1xyhq9zza6",
+        "title": "Individualization: Plant a Tree, Buy a Bike, Save the World?",
+        "author": "Michael F. Maniates",
+        "siteName": null,
+        "category": "pdf",
+        "language": null,
+        "readingTime": "40 mins",
+        "readingMinutes": 40,
+        "wordCount": 10383,
+        "publishedDate": "2010-11-17",
+        "savedDate": "2026-12-21T14:54:43.013000+00:00",
+        "imageUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/534404110/o29jTAWro7eH225tvaF5a029K0NhqI6rgkK_7lnE-Jo-cove_zKRU5wa.png",
+        "sourceUrl": "https://michaelmaniates.com/wp-content/uploads/2021/01/individualization_2001_maniates.pdf",
+        "readwiseUrl": "https://read.readwise.io/read/01machj0t7xqmnfy1xyhq9zza6",
+        "summary": null,
+        "whyRead": "Raakt je interesse in macht, structuren en individu versus gemeenschap: Maniates laat zien hoe milieuverantwoordelijkheid bij de consument is komen te liggen.",
+        "bestMoment": "analytisch",
+        "tags": [
+          "environment & sustainability",
+          "political philosophy",
+          "sociology & social structures"
+        ],
+        "coreInterests": [
+          "filosofie",
+          "ideologie",
+          "sociologie"
+        ],
+        "alsoIn": [
+          "pdf-top-10",
+          "pdf-top-100",
+          "aaa-philosophy-top-100"
+        ],
+        "memberships": [
+          {
+            "familyId": "pdfs",
+            "size": "top-10",
+            "position": 5
+          },
+          {
+            "familyId": "pdfs",
+            "size": "top-100",
+            "position": 5
+          },
+          {
+            "familyId": "philosophy",
+            "size": "top-100",
+            "position": 54
+          }
+        ]
+      },
+      {
+        "position": null,
+        "id": "01ma7k7mws9h6vpjy6w9z90sb7",
+        "title": "Over het verdwijnen van rituelen",
+        "author": "Byung-Chul Han",
+        "siteName": "readwise-upload-epub",
+        "category": "epub",
+        "language": null,
+        "readingTime": "1 hr 36 mins",
+        "readingMinutes": 96,
+        "wordCount": 25211,
+        "publishedDate": "2025-03-20",
+        "savedDate": "2026-12-19T16:47:48.139000+00:00",
+        "imageUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/533782573/9lY8RqbLdxd1lV-6meXzagNUnw-wUrwzvtaCWUgU8vI-cove_Z3nuNNz.jpg",
+        "sourceUrl": "private://read/01ma7k7mws9h6vpjy6w9z90sb7",
+        "readwiseUrl": "https://read.readwise.io/read/01ma7k7mws9h6vpjy6w9z90sb7",
+        "summary": "Dit e-book is zichtbaar en onzichtbaar beveiligd tegen illegale verspreiding. Dit bestand is op 19-12-2026 gedeeld door Libris.",
+        "whyRead": "Raakt je interesse in sociale filosofie en Arendts denken over duurzaamheid. Han laat zien wat rituelen met aandacht, tijd en gemeenschap doen, van rouw en hoffelijkheid tot de sabbat.",
+        "bestMoment": "analytisch",
+        "tags": [
+          "philosophy",
+          "sociology & social structures"
+        ],
+        "coreInterests": [
+          "filosofie",
+          "sociologie"
+        ],
+        "alsoIn": [
+          "boek-top-100"
+        ],
+        "memberships": [
+          {
+            "familyId": "boeken",
+            "size": "top-100",
+            "position": 60
+          }
+        ]
+      },
+      {
+        "position": null,
+        "id": "01ma6ebtghs75mjke0xet2zphn",
+        "title": "Is This the First Corporate Psychopath?",
+        "author": "Jake Currie",
+        "siteName": "Nautilus",
+        "category": "article",
+        "language": null,
+        "readingTime": "3 mins",
+        "readingMinutes": 3,
+        "wordCount": 620,
+        "publishedDate": "2026-10-22",
+        "savedDate": "2026-12-19T06:03:27.633000+00:00",
+        "imageUrl": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/10/Page13image1804736.png",
+        "sourceUrl": "https://nautil.us/is-this-the-first-corporate-psychopath-1286033",
+        "readwiseUrl": "https://read.readwise.io/read/01ma6ebtghs75mjke0xet2zphn",
+        "summary": "A historical study makes a compelling case",
+        "whyRead": "Raakt je interesse in Nederlandse geschiedenis en teamdynamiek. De schipbreuk van de Batavia biedt een historische casus over wat leiders doen met een machtsvacuüm.",
+        "bestMoment": "analytisch",
+        "tags": [
+          "history",
+          "organizational behavior & culture",
+          "social psychology & interpersonal dynamics"
+        ],
+        "coreInterests": [
+          "geschiedenis",
+          "sociologie",
+          "agile"
+        ],
+        "alsoIn": [
+          "aaa-short-top-100",
+          "aaa-social-studies-top-100"
+        ],
+        "memberships": [
+          {
+            "familyId": "kort",
+            "size": "top-100",
+            "position": 16
+          },
+          {
+            "familyId": "social-studies",
+            "size": "top-100",
+            "position": 62
+          }
+        ]
+      },
+      {
+        "position": null,
+        "id": "01ma6eanfre3t0dqmcehycaq3s",
+        "title": "Why a Universal Society Is Unattainable",
+        "author": "Mark W. Moffett",
+        "siteName": "Nautilus",
+        "category": "article",
+        "language": null,
+        "readingTime": "12 mins",
+        "readingMinutes": 12,
+        "wordCount": 3024,
+        "publishedDate": "2021-01-13",
+        "savedDate": "2026-12-19T06:02:49.720000+00:00",
+        "imageUrl": "https://assets.nautil.us/18090_367c78ec0bb6fe9b859d3475bafaf891.png",
+        "sourceUrl": "https://nautil.us/why-a-universal-society-is-unattainable-238099",
+        "readwiseUrl": "https://read.readwise.io/read/01ma6eanfre3t0dqmcehycaq3s",
+        "summary": "Our minds evolved in an Us-vs-Them universe of our own making.",
+        "whyRead": "Raakt je interesse in politieke filosofie en sociale structuren. Mark Moffett gebruikt Brexit en antropologische voorbeelden om te onderzoeken waarom mensen hun eerste loyaliteit bij een kleinere gemeenschap leggen.",
+        "bestMoment": "analytisch",
+        "tags": [
+          "political philosophy",
+          "social psychology & interpersonal dynamics",
+          "sociology & social structures"
+        ],
+        "coreInterests": [
+          "filosofie",
+          "ideologie",
+          "sociologie"
+        ],
+        "alsoIn": [
+          "aaa-philosophy-top-100"
+        ],
+        "memberships": [
+          {
+            "familyId": "philosophy",
+            "size": "top-100",
+            "position": 94
+          }
+        ]
+      },
+      {
+        "position": null,
+        "id": "01ma6eaa840r5zbc1m5k2qxxqy",
+        "title": "The Sprint Validates Goals and Outcomes, Also with Agentic AI",
+        "author": "Scrum.org",
+        "siteName": "Scrum.org",
+        "category": "article",
+        "language": null,
+        "readingTime": "4 mins",
+        "readingMinutes": 4,
+        "wordCount": 1020,
+        "publishedDate": "2026-12-16",
+        "savedDate": "2026-12-19T06:02:38.208000+00:00",
+        "imageUrl": "https://www.scrum.org/themes/custom/scrumorg_v2/assets/images/Scrumorg-Logo_tagline-200-ratio191.png",
+        "sourceUrl": "https://www.scrum.org/node/113129",
+        "readwiseUrl": "https://read.readwise.io/read/01ma6eaa840r5zbc1m5k2qxxqy",
+        "summary": "In this article, PST Alex Ballarin explains that with AI agents, a team builds in an afternoon what used to take days, and it is tempting to shorten the Sprint. This article separates the two validations the Sprint tends to mix: that each feature was delivered well, and whether we got closer to the Sprint Goal and what outcome the deliveries had. Agents fit more features into a Sprint and shift people's time to analysis and validation, but learning still happens at human pace, and that pace is what sets the Sprint length.",
+        "whyRead": "Direct bruikbaar voor je Scrum Master-werk. Alex Ballarin geeft je vragen om met een team te bepalen of AI de doorlooptijd, de reviewcapaciteit of de snelheid van leren verandert.",
+        "bestMoment": "leergierig",
+        "tags": [
+          "agile",
+          "flow & delivery",
+          "scrum"
+        ],
+        "coreInterests": [
+          "agile"
+        ],
+        "alsoIn": [
+          "aaa-scrum-top-100"
+        ],
+        "memberships": [
+          {
+            "familyId": "scrum",
+            "size": "top-100",
+            "position": 93
+          }
+        ]
+      },
+      {
+        "position": null,
+        "id": "01ma2tvpjcbm919bs4tv9h1rqf",
+        "title": "The Nation-State and Its Discontents",
+        "author": "The Ideas Letter",
+        "siteName": "opensocietyfoundations.org",
+        "category": "email",
+        "language": null,
+        "readingTime": "9 mins",
+        "readingMinutes": 9,
+        "wordCount": 2233,
+        "publishedDate": "2026-12-17",
+        "savedDate": "2026-12-17T20:24:53.068000+00:00",
+        "imageUrl": null,
+        "sourceUrl": "mailto:reader-forwarded-email/729bc63e411f0375f8d5929424aebc5d",
+        "readwiseUrl": "https://read.readwise.io/read/01ma2tvpjcbm919bs4tv9h1rqf",
+        "summary": "Wertheim reflects on the paradox of the restraint movement, which has made considerable intellectual gains without fundamentally changing US foreign policy.",
+        "whyRead": "Raakt je interesse in sociale en politieke filosofie. Deze Ideas Letter geeft verschillende ingangen tot de vraag hoeveel handelingsruimte de natiestaat werkelijk heeft.",
+        "bestMoment": "kritisch",
+        "tags": [
+          "current affairs & politics",
+          "history",
+          "political philosophy"
+        ],
+        "coreInterests": [
+          "filosofie",
+          "ideologie",
+          "geschiedenis"
+        ],
+        "alsoIn": [
+          "aaa-philosophy-top-100"
+        ],
+        "memberships": [
+          {
+            "familyId": "philosophy",
+            "size": "top-100",
+            "position": 98
+          }
+        ]
+      },
+      {
+        "position": null,
+        "id": "01ma26e7r6br44w8vx725dmzrt",
+        "title": "📗 Some Real History Behind Herbert’s Dune",
+        "author": "Eleanor Konik",
+        "siteName": "Substack",
+        "category": "email",
+        "language": null,
+        "readingTime": "10 mins",
+        "readingMinutes": 10,
+        "wordCount": 2417,
+        "publishedDate": "2026-12-17",
+        "savedDate": "2026-12-17T14:28:00.390000+00:00",
+        "imageUrl": null,
+        "sourceUrl": "mailto:reader-forwarded-email/bd318224d5fd56c3bff6505fe733f1e4",
+        "readwiseUrl": "https://read.readwise.io/read/01ma26e7r6br44w8vx725dmzrt",
+        "summary": "A lot of folks I’ve talked to lately seem unaware that the resurgently-popular Dune is heavily based on the WWI era Middle East.",
+        "whyRead": "Raakt je interesse in sciencefictionlore en geschiedenis. Eleanor Konik gebruikt Dune als ingang tot Ottomaanse opvolging, de Arabische Opstand en het leven van een agronoom die een spionagenetwerk opzette.",
+        "bestMoment": "ontspannen",
+        "tags": [
+          "arts & culture",
+          "fiction",
+          "history"
+        ],
+        "coreInterests": [
+          "geschiedenis"
+        ],
+        "alsoIn": [
+          "aaa-luchtig-top-100"
+        ],
+        "memberships": [
+          {
+            "familyId": "luchtig",
+            "size": "top-100",
+            "position": 31
+          }
+        ]
+      },
+      {
+        "position": null,
+        "id": "01ma1fg0xz8q93f84wbxpffnxy",
+        "title": "“I Didn’t Think You’d Be Interested.”",
+        "author": "Sven Brodmerkel | The Reception Gap",
+        "siteName": "Substack",
+        "category": "email",
+        "language": null,
+        "readingTime": "5 mins",
+        "readingMinutes": 5,
+        "wordCount": 1222,
+        "publishedDate": "2026-12-17",
+        "savedDate": "2026-12-17T07:47:01.695000+00:00",
+        "imageUrl": null,
+        "sourceUrl": "mailto:reader-forwarded-email/fded89583b61a2c9361f5d5c41464e8b",
+        "readwiseUrl": "https://read.readwise.io/read/01ma1fg0xz8q93f84wbxpffnxy",
+        "summary": "Continuing the series on what we can learn from ordinary, but potentially highly consequential little office dramas.",
+        "whyRead": "Raakt je werk als Scrum Master en je interesse in neurodivergentie. De casus geeft je een concrete vraag waarmee je voorkomt dat goedbedoelde steun iemands ontwikkelkansen beperkt.",
+        "bestMoment": "reflectief",
+        "tags": [
+          "adhd & neurodivergence",
+          "professional development",
+          "team dynamics & collaboration"
+        ],
+        "coreInterests": [
+          "adhd",
+          "agile"
+        ],
+        "alsoIn": [
+          "aaa-social-studies-top-100",
+          "aaa-adhd-top-100"
+        ],
+        "memberships": [
+          {
+            "familyId": "social-studies",
+            "size": "top-100",
+            "position": 94
+          },
+          {
+            "familyId": "adhd",
+            "size": "top-100",
+            "position": 13
+          }
+        ]
+      },
+      {
+        "position": null,
+        "id": "01m9wsp55a908w29t55w1h86zv",
+        "title": "What Moral Contracts Are We Signing? On Slave Labour and Breakfast",
+        "author": "Brennan Kenneth Brown",
+        "siteName": "brennan.day",
+        "category": "rss",
+        "language": null,
+        "readingTime": "11 mins",
+        "readingMinutes": 11,
+        "wordCount": 2731,
+        "publishedDate": "2026-12-16",
+        "savedDate": "2026-12-15T12:08:53.234000+00:00",
+        "imageUrl": "https://brennan.day/assets/images/blog/repentance.jpg",
+        "sourceUrl": "https://brennan.day/what-moral-contracts-are-we-signing-on-slave-labour-and-breakfast/",
+        "readwiseUrl": "https://read.readwise.io/read/01m9wsp55a908w29t55w1h86zv",
+        "summary": "Part three of my IndieWeb Carnival response on whether a work can be separated from its makers, this time about the things we can't opt out of. Looking at Iris Marion Young's social connection model, Michael Maniates and the individualization of responsibility, BP's carbon footprint, and Jennifer Jacquet on shame. On the forced and child labour behind coffee, chocolate, shrimp, tomatoes, beef, and cotton, from Rana Plaza to Cargill High River. On food deserts and Amazon in Nunavut. What have BDS, the grape boycott, and the Nestlé boycott gotten right?",
+        "whyRead": "Raakt je interesse in politieke filosofie en sociale structuren. Voorbeelden uit de voedselketen maken Iris Marion Youngs idee van gedeelde verantwoordelijkheid concreet.",
+        "bestMoment": "analytisch",
+        "tags": [
+          "ethics",
+          "political philosophy",
+          "sociology & social structures"
+        ],
+        "coreInterests": [
+          "filosofie",
+          "ideologie",
+          "sociologie"
+        ],
+        "alsoIn": [
+          "aaa-philosophy-top-100"
+        ],
+        "memberships": [
+          {
+            "familyId": "philosophy",
+            "size": "top-100",
+            "position": 93
+          }
+        ]
+      },
+      {
+        "position": null,
+        "id": "01m9t5437hv7pe485kqd7br3e7",
+        "title": "Unlearning",
+        "author": "Bob Galen from Agile Moose",
+        "siteName": "Substack",
+        "category": "email",
+        "language": null,
+        "readingTime": "3 mins",
+        "readingMinutes": 3,
+        "wordCount": 759,
+        "publishedDate": "2026-12-14",
+        "savedDate": "2026-12-14T11:31:04.049000+00:00",
+        "imageUrl": null,
+        "sourceUrl": "mailto:reader-forwarded-email/e00892e6fc9b66824a2bdc3c6817fd6f",
+        "readwiseUrl": "https://read.readwise.io/read/01m9t5437hv7pe485kqd7br3e7",
+        "summary": "In my EBAC Masterclass, one of the ideas shared early on is that attendees need to unlearn to learn. To unlearn to challenge their status quo ideas.",
+        "whyRead": "Raakt je werk als Scrum Master en je interesse in leren. Galen geeft je een reflectievraag voor coaching of een retro: welke gewoonte moet ruimte maken voordat een nieuwe aanpak kan landen?",
+        "bestMoment": "reflectief",
+        "tags": [
+          "agile",
+          "learning & meta-learning",
+          "team coaching"
+        ],
+        "coreInterests": [
+          "agile"
+        ],
+        "alsoIn": [
+          "aaa-scrum-top-100"
+        ],
+        "memberships": [
+          {
+            "familyId": "scrum",
+            "size": "top-100",
+            "position": 92
+          }
+        ]
+      },
       {
         "position": null,
         "id": "01m9p35hnjbz17s0v28g3dm0db",
@@ -33709,6 +34286,44 @@ window.TOP_ARTICLES = {
         "coreInterests": [],
         "alsoIn": [],
         "memberships": []
+      },
+      {
+        "position": null,
+        "id": "01m9kk5a7fgy86gkx84czfk6e7",
+        "title": "“Oh, I Thought We’d Agreed.”",
+        "author": "Sven Brodmerkel | The Reception Gap",
+        "siteName": "Substack",
+        "category": "email",
+        "language": null,
+        "readingTime": "4 mins",
+        "readingMinutes": 4,
+        "wordCount": 1058,
+        "publishedDate": "2026-12-11",
+        "savedDate": "2026-12-11T22:21:43.023000+00:00",
+        "imageUrl": null,
+        "sourceUrl": "mailto:reader-forwarded-email/121526071d29dbd0f10f86b634a50528",
+        "readwiseUrl": "https://read.readwise.io/read/01m9kk5a7fgy86gkx84czfk6e7",
+        "summary": "Continuing the series on what we can learn from ordinary, but potentially highly consequential little office dramas.",
+        "whyRead": "Raakt je Scrum Master-werk rond teamcommunicatie. De casus geeft je formuleringen waarmee je in een overleg het verschil tussen een verzoek, een actie en een besluit hoorbaar maakt.",
+        "bestMoment": "leergierig",
+        "tags": [
+          "social psychology & interpersonal dynamics",
+          "team dynamics & collaboration"
+        ],
+        "coreInterests": [
+          "sociologie",
+          "agile"
+        ],
+        "alsoIn": [
+          "aaa-short-top-100"
+        ],
+        "memberships": [
+          {
+            "familyId": "kort",
+            "size": "top-100",
+            "position": 95
+          }
+        ]
       },
       {
         "position": null,
@@ -33744,7 +34359,471 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
+            "position": 68
+          }
+        ]
+      },
+      {
+        "position": null,
+        "id": "01m95gkkcmkdmn2xgjwtwzhwa7",
+        "title": "The rewards of ruin",
+        "author": "aeon.co",
+        "siteName": "Aeon",
+        "category": "article",
+        "language": null,
+        "readingTime": "16 mins",
+        "readingMinutes": 16,
+        "wordCount": 4125,
+        "publishedDate": "2025-08-05",
+        "savedDate": "2026-12-06T11:07:43.378000+00:00",
+        "imageUrl": "https://images.aeonmedia.co/images/c9ab4a21-b2cc-4fe6-a74c-546e9fbc5fbc/essay-claude_lorrain_-_capriccio_with_ruins_of_the_roman_forum_-_google_art_project.jpg?width=1200&quality=75&format=auto",
+        "sourceUrl": "https://aeon.co/essays/the-great-myth-of-empire-collapse",
+        "readwiseUrl": "https://read.readwise.io/read/01m95gkkcmkdmn2xgjwtwzhwa7",
+        "summary": "Societal downfalls loom large in history and popular culture but, for the 99 per cent, collapse often had its upsides",
+        "whyRead": "Verbindt je interesse in geschiedenis met politieke filosofie en de vraag wie voordeel heeft bij centraal gezag. Het essay kijkt naar het leven van gewone mensen na het uiteenvallen van een rijk.",
+        "bestMoment": "analytisch",
+        "tags": [
+          "history",
+          "political philosophy",
+          "sociology & social structures"
+        ],
+        "coreInterests": [
+          "filosofie",
+          "ideologie",
+          "geschiedenis",
+          "sociologie"
+        ],
+        "alsoIn": [
+          "aaa-philosophy-top-100"
+        ],
+        "memberships": [
+          {
+            "familyId": "philosophy",
+            "size": "top-100",
+            "position": 75
+          }
+        ]
+      },
+      {
+        "position": null,
+        "id": "01m95ghnz1jxm7dv1w3pkxyar2",
+        "title": "Bliss—a-second-by-second joy and gratitude at the gift of being alive, conscious—lies on the other side of crushin…",
+        "author": "Henrik Karlsson",
+        "siteName": "Substack",
+        "category": "email",
+        "language": null,
+        "readingTime": "16 mins",
+        "readingMinutes": 16,
+        "wordCount": 4111,
+        "publishedDate": "2026-12-06",
+        "savedDate": "2026-12-06T11:06:40.482000+00:00",
+        "imageUrl": null,
+        "sourceUrl": "mailto:reader-forwarded-email/3a34081c6fd2b12ae5ee0bc7a95f5eaa",
+        "readwiseUrl": "https://read.readwise.io/read/01m95ghnz1jxm7dv1w3pkxyar2",
+        "summary": "I’ve had many mind-bending literary experiences in my life, but none comes close to the event on the night of November 13, 2010, when I was tasked to read seven binders in a windowless cubicle, four stories underground, at a medical factory.",
+        "whyRead": "Raakt je interesse in essays, zingeving en hoe schrijvers persoonlijke ervaringen laten meedenken. Karlsson legt een nachtdienst in een fabriek naast de verveling uit David Foster Wallace’ The Pale King.",
+        "bestMoment": "reflectief",
+        "tags": [
+          "arts & culture",
+          "personal growth & life philosophy",
+          "philosophy"
+        ],
+        "coreInterests": [
+          "filosofie"
+        ],
+        "alsoIn": [
+          "aaa-luchtig-top-100",
+          "aaa-philosophy-top-100"
+        ],
+        "memberships": [
+          {
+            "familyId": "luchtig",
+            "size": "top-100",
+            "position": 34
+          },
+          {
+            "familyId": "philosophy",
+            "size": "top-100",
+            "position": 60
+          }
+        ]
+      },
+      {
+        "position": null,
+        "id": "01m94vn78d5m095dc9qwt05x5p",
+        "title": "Food for Agile Thought 573: User Story Mapping Agents, Building PM Influence, Organizational AI Gaps, Coding Is So…",
+        "author": "Stefan Wolpers",
+        "siteName": "Substack",
+        "category": "email",
+        "language": null,
+        "readingTime": "8 mins",
+        "readingMinutes": 8,
+        "wordCount": 2080,
+        "publishedDate": "2026-12-06",
+        "savedDate": "2026-12-06T05:01:36.398000+00:00",
+        "imageUrl": null,
+        "sourceUrl": "mailto:reader-forwarded-email/4c5e0521ba85d1904d224d5a3a15931f",
+        "readwiseUrl": "https://read.readwise.io/read/01m94vn78d5m095dc9qwt05x5p",
+        "summary": "This week, Simon Willison tells Lenny Rachitsky that agents writing 98% of his code leave only hard problems yet lack agency, whereas Ben Thompson values agents that grasp your problem over transactions.",
+        "whyRead": "Raakt je werk als Scrum Master en je interesse in AI: deze nieuwsbrief bundelt ideeën over hoe AI werk verandert in productteams, softwareontwikkeling en leiderschap.",
+        "bestMoment": "leergierig",
+        "tags": [
+          "agile",
+          "software development",
+          "technology"
+        ],
+        "coreInterests": [
+          "agile"
+        ],
+        "alsoIn": [
+          "aaa-software-development-top-100"
+        ],
+        "memberships": [
+          {
+            "familyId": "software-development",
+            "size": "top-100",
+            "position": 79
+          }
+        ]
+      },
+      {
+        "position": null,
+        "id": "01m94te045zf65fgztgqk0m0rw",
+        "title": "Libraries of the Future",
+        "author": "",
+        "siteName": "every.to",
+        "category": "pdf",
+        "language": null,
+        "readingTime": "3 hrs 44 mins",
+        "readingMinutes": 224,
+        "wordCount": 59262,
+        "publishedDate": "2009-03-26",
+        "savedDate": "2026-12-06T04:40:11.141000+00:00",
+        "imageUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/58545137/OFPXHRTCfy7e4dfmfbf00go_ftXCP8JQFjhhLlQT_Vw-cover_xJ7aFal.png",
+        "sourceUrl": "https://worrydream.com/refs/Licklider_1965_-_Libraries_of_the_Future.pdf",
+        "readwiseUrl": "https://read.readwise.io/read/01m94te045zf65fgztgqk0m0rw",
+        "summary": null,
+        "whyRead": "Een studie uit 1965 die denken over kennisbeheer, bibliotheken en mens-computerinteractie (PKM, technologiegeschiedenis) vooruitblikt naar het jaar 2000; veel van wat nu met AI speelt, staat hier al als onderzoeksagenda.",
+        "bestMoment": "geconcentreerd",
+        "tags": [
+          "history",
+          "learning & meta-learning",
+          "research papers & academia",
+          "technology"
+        ],
+        "coreInterests": [
+          "geschiedenis"
+        ],
+        "alsoIn": [
+          "pdf-top-100"
+        ],
+        "memberships": [
+          {
+            "familyId": "pdfs",
+            "size": "top-100",
+            "position": 16
+          }
+        ]
+      },
+      {
+        "position": null,
+        "id": "01m94tdy6rv2rybgdkmk1wy1xb",
+        "title": "Humanity’s Endgame",
+        "author": "noemamag.com",
+        "siteName": "NOEMA",
+        "category": "article",
+        "language": null,
+        "readingTime": "25 mins",
+        "readingMinutes": 25,
+        "wordCount": 6452,
+        "publishedDate": "2025-11-06",
+        "savedDate": "2026-12-06T04:40:09.176000+00:00",
+        "imageUrl": "https://noemamag.imgix.net/2025/10/FF_01-1-scaled.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&rect=1%2C831%2C2042%2C1069&w=1200&wpsize=noema-social-facebook&s=b32f614825bd7195912959720d55ee8d",
+        "sourceUrl": "https://www.noemamag.com/humanitys-endgame/",
+        "readwiseUrl": "https://read.readwise.io/read/01m94tdy6rv2rybgdkmk1wy1xb",
+        "summary": "A new history of societal collapse by an expert in existential risk argues that our globalized society is edging toward the precipice.",
+        "whyRead": "Raakt je interesse in sociologie, politieke filosofie en geschiedenis: Luke Kemp verbindt staatsvorming, hiërarchie en ongelijkheid aan terugkerende maatschappelijke kwetsbaarheid. De meerwaarde is de stelling dat machtsconcentratie zowel geweld als instorting kan voortbrengen, en dat die instorting niet voor gewone mensen altijd dezelfde gevolgen heeft als voor elites.",
+        "bestMoment": "kritisch",
+        "tags": [
+          "history",
+          "political philosophy",
+          "sociology & social structures"
+        ],
+        "coreInterests": [
+          "filosofie",
+          "ideologie",
+          "geschiedenis",
+          "sociologie"
+        ],
+        "alsoIn": [
+          "aaa-philosophy-top-100"
+        ],
+        "memberships": [
+          {
+            "familyId": "philosophy",
+            "size": "top-100",
+            "position": 74
+          }
+        ]
+      },
+      {
+        "position": null,
+        "id": "01m94tdq7jn94fsh1959zp77e5",
+        "title": "Man-Computer Symbiosis",
+        "author": "J. C. R. Licklider",
+        "siteName": "readwise-upload-pdf",
+        "category": "pdf",
+        "language": null,
+        "readingTime": "17 mins",
+        "readingMinutes": 17,
+        "wordCount": 4259,
+        "publishedDate": "2009-09-07",
+        "savedDate": "2026-12-06T04:40:02.034000+00:00",
+        "imageUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/12463784/GweCI0FxABjDSI6awLUyT3MQEfc920NosWC4Cc0tVb8-cover_gV50wH9.png",
+        "sourceUrl": "https://worrydream.com/refs/Licklider_1960_-_Man-Computer_Symbiosis.pdf",
+        "readwiseUrl": "https://read.readwise.io/read/01m94tdq7jn94fsh1959zp77e5",
+        "summary": null,
+        "whyRead": "Raakt je interesse in AI en ideeëngeschiedenis: Lickliders tekst uit 1960 schetst mens en computer als denkpartners, lang voordat dat kon.",
+        "bestMoment": "geconcentreerd",
+        "tags": [
+          "history",
+          "research papers & academia",
+          "science",
+          "technology"
+        ],
+        "coreInterests": [
+          "geschiedenis"
+        ],
+        "alsoIn": [
+          "pdf-top-100"
+        ],
+        "memberships": [
+          {
+            "familyId": "pdfs",
+            "size": "top-100",
+            "position": 15
+          }
+        ]
+      },
+      {
+        "position": null,
+        "id": "01m94tdg8s0saz8ztacsha1rys",
+        "title": "A Declaration of the Independence of Cyberspace",
+        "author": "eff.org",
+        "siteName": "Electronic Frontier Foundation",
+        "category": "article",
+        "language": null,
+        "readingTime": "4 mins",
+        "readingMinutes": 4,
+        "wordCount": 849,
+        "publishedDate": "2016-01-20",
+        "savedDate": "2026-12-06T04:39:54.905000+00:00",
+        "imageUrl": "https://www.eff.org/files/banner_library/barlow-og-cyberspace_0.jpg",
+        "sourceUrl": "https://www.eff.org/cyberspace-independence",
+        "readwiseUrl": "https://read.readwise.io/read/01m94tdg8s0saz8ztacsha1rys",
+        "summary": "by John Perry Barlow Governments of the Industrial World, you weary giants of flesh and steel, I come from Cyberspace, the new home of Mind. On behalf of the future, I ask you of the past to leave us alone. You are not welcome among us. You have no sovereignty where we gather.We have no elected...",
+        "whyRead": "Raakt je interesse in politieke filosofie en sociologie: John Perry Barlow presenteert cyberspace als een eigen sociale ruimte en betwist dat staten daar vanzelfsprekend zeggenschap over hebben. De meerwaarde is een invloedrijk voorbeeld van cyberlibertaire ideeën over toestemming, vrijheid en zelfbestuur.",
+        "bestMoment": "kritisch",
+        "tags": [
+          "political philosophy",
+          "sociology & social structures",
+          "technology"
+        ],
+        "coreInterests": [
+          "filosofie",
+          "ideologie",
+          "sociologie"
+        ],
+        "alsoIn": [
+          "aaa-short-top-100"
+        ],
+        "memberships": [
+          {
+            "familyId": "kort",
+            "size": "top-100",
+            "position": 85
+          }
+        ]
+      },
+      {
+        "position": null,
+        "id": "01m9344bg71z97fjesga6hn14g",
+        "title": "De beste series van 2026 en hun veranderlessen - deel 3",
+        "author": "Annelies van Ek | Hoop, pop & paradoxen",
+        "siteName": "Substack",
+        "category": "email",
+        "language": null,
+        "readingTime": "4 mins",
+        "readingMinutes": 4,
+        "wordCount": 896,
+        "publishedDate": "2026-12-05",
+        "savedDate": "2026-12-05T12:51:12.007000+00:00",
+        "imageUrl": null,
+        "sourceUrl": "mailto:reader-forwarded-email/03382d054f3952d006073b1bbae69cad",
+        "readwiseUrl": "https://read.readwise.io/read/01m9344bg71z97fjesga6hn14g",
+        "summary": "Ja, ik kijk teveel series en heb teveel streamingabonnementen. Maar daardoor wel een leuk drieluik over de beste series van het jaar en hun veranderlessen.",
+        "whyRead": "Raakt direct aan je Scrum Master-werk en interesse in Agile-verandering, teamdynamiek en series als cultuurvorm. De meerwaarde is dat vijf tv-series concrete vragen opleveren over de mensen die een verandering moeten begrijpen, ondergaan en volhouden; het stuk is Nederlandstalig en essayistisch.",
+        "bestMoment": "ontspannen",
+        "tags": [
+          "agile",
+          "behavioral psychology & coaching",
+          "entertainment & pop culture"
+        ],
+        "coreInterests": [
+          "cultuur_games_film",
+          "agile"
+        ],
+        "alsoIn": [
+          "aaa-short-top-100",
+          "aaa-luchtig-top-100",
+          "aaa-scrum-top-100"
+        ],
+        "memberships": [
+          {
+            "familyId": "kort",
+            "size": "top-100",
+            "position": 65
+          },
+          {
+            "familyId": "luchtig",
+            "size": "top-100",
+            "position": 74
+          },
+          {
+            "familyId": "scrum",
+            "size": "top-100",
             "position": 67
+          }
+        ]
+      },
+      {
+        "position": null,
+        "id": "01m92kkh9pw86h6yvhsmk2r39m",
+        "title": "“But It Was Still a Draft!”",
+        "author": "Sven Brodmerkel | The Reception Gap",
+        "siteName": "Substack",
+        "category": "email",
+        "language": null,
+        "readingTime": "5 mins",
+        "readingMinutes": 5,
+        "wordCount": 1318,
+        "publishedDate": "2026-12-05",
+        "savedDate": "2026-12-05T08:02:23.670000+00:00",
+        "imageUrl": null,
+        "sourceUrl": "mailto:reader-forwarded-email/4fa49b6242368506a2ebd59581c36b8c",
+        "readwiseUrl": "https://read.readwise.io/read/01m92kkh9pw86h6yvhsmk2r39m",
+        "summary": "This suits you rather well. You’re working on a campaign for a local theatre, and you’ve got two directions worth exploring.",
+        "whyRead": "Raakt je interesse in agile teamdynamiek, professionele ontwikkeling en neurodivergentie. Het essay laat zien hoe onduidelijke reviewafspraken extra, onzichtbaar werk veroorzaken en hoe concretere feedback dat kan beperken.",
+        "bestMoment": "leergierig",
+        "tags": [
+          "adhd & neurodivergence",
+          "agile",
+          "professional development"
+        ],
+        "coreInterests": [
+          "adhd",
+          "agile"
+        ],
+        "alsoIn": [
+          "aaa-scrum-top-100",
+          "aaa-social-studies-top-100",
+          "aaa-adhd-top-100"
+        ],
+        "memberships": [
+          {
+            "familyId": "scrum",
+            "size": "top-100",
+            "position": 49
+          },
+          {
+            "familyId": "social-studies",
+            "size": "top-100",
+            "position": 93
+          },
+          {
+            "familyId": "adhd",
+            "size": "top-100",
+            "position": 12
+          }
+        ]
+      },
+      {
+        "position": null,
+        "id": "01m91x0xapbqy8rct9amxyc9jt",
+        "title": "Social Theory for the Mid-21st Century: Part III. How Can the Experiences of Past Societies of Domination Be Relevant for Us?\nSocial Theory for the Mid-21st Century: Part III. How Can the Experiences of Past Societies of Domination Be Relevant for Us?",
+        "author": "braddelong.substack.com",
+        "siteName": "substack.com",
+        "category": "article",
+        "language": null,
+        "readingTime": "11 mins",
+        "readingMinutes": 11,
+        "wordCount": 2835,
+        "publishedDate": "2024-11-17",
+        "savedDate": "2026-12-05T01:27:44.726000+00:00",
+        "imageUrl": "https://substackcdn.com/image/fetch/w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb4359d44-0eee-4341-94f3-9670055d2ae4_1159x639.png",
+        "sourceUrl": "https://braddelong.substack.com/p/social-theory-for-the-mid-21st-century-868",
+        "readwiseUrl": "https://read.readwise.io/read/01m91x0xapbqy8rct9amxyc9jt",
+        "summary": "2024 Philosophy, Politics, & Economics Society Keynote Lecture :: Westin New Orleans Hotel, New Orleans, LA :: J. Bradford DeLong :: U.C. Berkeley :: brad.delong@gmail.com :: as prepared for...",
+        "whyRead": "Raakt je interesses in politieke filosofie, geschiedenis en economische machtsverhoudingen. Bradford DeLong vraagt wat samenlevingen met dwang en extractie ons kunnen leren over macht in een tijd van snelle technologische verandering.",
+        "bestMoment": "analytisch",
+        "tags": [
+          "economics",
+          "history",
+          "political philosophy"
+        ],
+        "coreInterests": [
+          "filosofie",
+          "ideologie",
+          "geschiedenis"
+        ],
+        "alsoIn": [
+          "aaa-philosophy-top-100"
+        ],
+        "memberships": [
+          {
+            "familyId": "philosophy",
+            "size": "top-100",
+            "position": 73
+          }
+        ]
+      },
+      {
+        "position": null,
+        "id": "01m917dscxndqs2jfwrzkeqk74",
+        "title": "The Trump Administration's Humpty Dumpty Foreign Policy",
+        "author": "danieldrezner.substack.com",
+        "siteName": "substack.com",
+        "category": "article",
+        "language": null,
+        "readingTime": "8 mins",
+        "readingMinutes": 8,
+        "wordCount": 2011,
+        "publishedDate": "2025-02-07",
+        "savedDate": "2026-12-04T19:10:18.014000+00:00",
+        "imageUrl": "https://images.unsplash.com/photo-1607690424395-6660d838d818?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzMDAzMzh8MHwxfHNlYXJjaHwxfHxicm9rZW4lMjBlZ2dzfGVufDB8fHx8MTczODg3NzEzOHww&ixlib=rb-4.0.3&q=80&w=1080",
+        "sourceUrl": "https://danieldrezner.substack.com/p/the-trump-administrations-humpty",
+        "readwiseUrl": "https://read.readwise.io/read/01m917dscxndqs2jfwrzkeqk74",
+        "summary": "On begging for forgiveness versus asking for permission.",
+        "whyRead": "Raakt je interesse in macht en sociale structuren: Drezner gebruikt de ontmanteling van USAID om te laten zien hoe populistisch bestuur publieke instellingen kan verzwakken en waarom zulke schade moeilijk terug te draaien is. De Amerikaanse casus maakt zijn bredere punt over bestuurlijke capaciteit concreet.",
+        "bestMoment": "kritisch",
+        "tags": [
+          "current affairs & politics",
+          "political philosophy",
+          "sociology & social structures"
+        ],
+        "coreInterests": [
+          "filosofie",
+          "ideologie",
+          "sociologie"
+        ],
+        "alsoIn": [
+          "aaa-philosophy-top-100"
+        ],
+        "memberships": [
+          {
+            "familyId": "philosophy",
+            "size": "top-100",
+            "position": 92
           }
         ]
       },
@@ -33819,7 +34898,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 89
+            "position": 91
           }
         ]
       },
@@ -33857,7 +34936,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 12
+            "position": 13
           }
         ]
       },
@@ -33934,7 +35013,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 88
+            "position": 90
           },
           {
             "familyId": "software-development",
@@ -33977,7 +35056,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 87
+            "position": 89
           }
         ]
       },
@@ -34089,7 +35168,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 26
+            "position": 28
           }
         ]
       },
@@ -34167,7 +35246,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 70
+            "position": 72
           }
         ]
       },
@@ -34205,7 +35284,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 86
+            "position": 88
           }
         ]
       },
@@ -34243,7 +35322,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 85
+            "position": 87
           }
         ]
       },
@@ -34282,7 +35361,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 20
+            "position": 22
           }
         ]
       },
@@ -34326,7 +35405,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 83
+            "position": 84
           },
           {
             "familyId": "adhd",
@@ -34417,7 +35496,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 29
+            "position": 31
           }
         ]
       },
@@ -34455,7 +35534,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 84
+            "position": 86
           }
         ]
       },
@@ -34569,7 +35648,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 83
+            "position": 85
           }
         ]
       },
@@ -34645,7 +35724,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 82
+            "position": 84
           }
         ]
       },
@@ -34685,7 +35764,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 55
+            "position": 56
           }
         ]
       },
@@ -34724,7 +35803,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 89
+            "position": 97
           }
         ]
       },
@@ -34760,7 +35839,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 20
+            "position": 23
           }
         ]
       },
@@ -34849,7 +35928,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 86
+            "position": 89
           },
           {
             "familyId": "software-development",
@@ -34892,7 +35971,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 19
+            "position": 21
           }
         ]
       },
@@ -34931,7 +36010,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 52
+            "position": 53
           }
         ]
       },
@@ -34969,7 +36048,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 81
+            "position": 83
           }
         ]
       },
@@ -35045,7 +36124,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 15
+            "position": 18
           }
         ]
       },
@@ -35084,7 +36163,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 80
+            "position": 82
           },
           {
             "familyId": "software-development",
@@ -35168,12 +36247,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 40
+            "position": 41
           },
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 58
+            "position": 59
           }
         ]
       },
@@ -35212,7 +36291,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 97
+            "position": 100
           }
         ]
       },
@@ -35250,7 +36329,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 28
+            "position": 30
           }
         ]
       },
@@ -35329,7 +36408,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 85
+            "position": 88
           }
         ]
       },
@@ -35369,7 +36448,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 86
+            "position": 91
           }
         ]
       },
@@ -35407,7 +36486,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 13
+            "position": 14
           }
         ]
       },
@@ -35486,12 +36565,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 66
+            "position": 68
           },
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 85
+            "position": 90
           }
         ]
       },
@@ -35880,7 +36959,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 84
+            "position": 85
           }
         ]
       },
@@ -35918,7 +36997,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 88
+            "position": 89
           }
         ]
       },
@@ -36026,7 +37105,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 82
+            "position": 83
           }
         ]
       },
@@ -36065,7 +37144,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 81
+            "position": 82
           }
         ]
       },
@@ -36162,7 +37241,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 83
+            "position": 84
           }
         ]
       },
@@ -36268,7 +37347,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 80
+            "position": 81
           }
         ]
       },
@@ -36305,7 +37384,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 79
+            "position": 80
           }
         ]
       },
@@ -36597,7 +37676,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 78
+            "position": 79
           }
         ]
       },
@@ -36635,7 +37714,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 79
+            "position": 81
           }
         ]
       },
@@ -36710,7 +37789,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 77
+            "position": 78
           }
         ]
       },
@@ -36793,7 +37872,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 69
+            "position": 71
           }
         ]
       },
@@ -36833,7 +37912,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 95
+            "position": 98
           }
         ]
       },
@@ -36871,7 +37950,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 81
+            "position": 82
           }
         ]
       },
@@ -36915,7 +37994,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 80
+            "position": 81
           }
         ]
       },
@@ -36954,7 +38033,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 70
+            "position": 71
           }
         ]
       },
@@ -36998,7 +38077,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 79
+            "position": 80
           }
         ]
       },
@@ -37037,7 +38116,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 51
+            "position": 52
           }
         ]
       },
@@ -37134,12 +38213,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 65
+            "position": 67
           },
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 84
+            "position": 89
           }
         ]
       },
@@ -37242,7 +38321,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 22
+            "position": 25
           }
         ]
       },
@@ -37396,12 +38475,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 63
+            "position": 64
           },
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 71
+            "position": 73
           }
         ]
       },
@@ -37467,7 +38546,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 78
+            "position": 80
           },
           {
             "familyId": "software-development",
@@ -37511,7 +38590,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 84
+            "position": 87
           },
           {
             "familyId": "software-development",
@@ -37555,7 +38634,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 83
+            "position": 86
           },
           {
             "familyId": "software-development",
@@ -37599,7 +38678,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 65
+            "position": 66
           }
         ]
       },
@@ -37638,7 +38717,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 64
+            "position": 65
           }
         ]
       },
@@ -37674,7 +38753,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 64
+            "position": 66
           }
         ]
       },
@@ -37719,7 +38798,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 88
+            "position": 89
           }
         ]
       },
@@ -37756,7 +38835,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 71
+            "position": 73
           }
         ]
       },
@@ -37794,7 +38873,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 82
+            "position": 84
           }
         ]
       },
@@ -37839,7 +38918,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 78
+            "position": 79
           },
           {
             "familyId": "software-development",
@@ -37882,7 +38961,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 61
+            "position": 62
           }
         ]
       },
@@ -37922,7 +39001,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 69
+            "position": 71
           }
         ]
       },
@@ -37959,7 +39038,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 38
+            "position": 40
           }
         ]
       },
@@ -37997,7 +39076,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 87
+            "position": 88
           }
         ]
       },
@@ -38036,12 +39115,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 34
+            "position": 36
           },
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 61
+            "position": 63
           }
         ]
       },
@@ -38086,7 +39165,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 77
+            "position": 78
           },
           {
             "familyId": "software-development",
@@ -38163,7 +39242,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 81
+            "position": 84
           }
         ]
       },
@@ -38201,7 +39280,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 94
+            "position": 97
           }
         ]
       },
@@ -38239,7 +39318,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 93
+            "position": 97
           }
         ]
       },
@@ -38277,7 +39356,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 54
+            "position": 55
           }
         ]
       },
@@ -38314,7 +39393,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 80
+            "position": 82
           }
         ]
       },
@@ -38381,12 +39460,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 19
+            "position": 20
           },
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 82
+            "position": 87
           }
         ]
       },
@@ -38422,12 +39501,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 24
+            "position": 25
           },
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 37
+            "position": 39
           }
         ]
       },
@@ -38465,7 +39544,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 60
+            "position": 61
           }
         ]
       },
@@ -38503,7 +39582,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 83
+            "position": 84
           }
         ]
       },
@@ -38540,7 +39619,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 90
+            "position": 91
           }
         ]
       },
@@ -38577,12 +39656,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-10",
-            "position": 9
+            "position": 10
           },
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 9
+            "position": 10
           }
         ]
       },
@@ -38623,7 +39702,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 18
+            "position": 19
           },
           {
             "familyId": "social-studies",
@@ -38709,7 +39788,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 79
+            "position": 81
           }
         ]
       },
@@ -38747,7 +39826,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 76
+            "position": 77
           },
           {
             "familyId": "videos",
@@ -38791,7 +39870,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 45
+            "position": 46
           }
         ]
       },
@@ -38829,7 +39908,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 50
+            "position": 51
           },
           {
             "familyId": "social-studies",
@@ -38871,7 +39950,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 91
+            "position": 94
           }
         ]
       },
@@ -38909,7 +39988,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 94
+            "position": 95
           }
         ]
       },
@@ -38947,7 +40026,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 81
+            "position": 86
           }
         ]
       },
@@ -39034,7 +40113,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 29
+            "position": 32
           }
         ]
       },
@@ -39122,7 +40201,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 28
+            "position": 31
           }
         ]
       },
@@ -39339,7 +40418,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 19
+            "position": 22
           }
         ]
       },
@@ -39633,7 +40712,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 18
+            "position": 21
           }
         ]
       },
@@ -39667,7 +40746,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 27
+            "position": 30
           }
         ]
       },
@@ -39779,7 +40858,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 26
+            "position": 29
           }
         ]
       },
@@ -39839,7 +40918,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 25
+            "position": 28
           }
         ]
       },
@@ -39873,7 +40952,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 17
+            "position": 20
           }
         ]
       },
@@ -39907,7 +40986,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 24
+            "position": 27
           }
         ]
       },
@@ -40413,12 +41492,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 87
+            "position": 88
           },
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 68
+            "position": 70
           }
         ]
       },
@@ -40456,46 +41535,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 93
-          }
-        ]
-      },
-      {
-        "position": null,
-        "id": "01m65vhvthpc8fbrwdrvexyeqm",
-        "title": "Iedereen is hypocriet, maar in welke mate kun je dat voor jezelf verantwoorden?",
-        "author": "Saskia en Alinda van her/ai",
-        "siteName": "Substack",
-        "category": "email",
-        "language": null,
-        "readingTime": "9 mins",
-        "readingMinutes": 9,
-        "wordCount": 2307,
-        "publishedDate": "2026-10-30",
-        "savedDate": "2026-10-30T07:31:55.345000+00:00",
-        "imageUrl": null,
-        "sourceUrl": "mailto:reader-forwarded-email/c53acb383ef859736222a7fc50c1f5a8",
-        "readwiseUrl": "https://read.readwise.io/read/01m65vhvthpc8fbrwdrvexyeqm",
-        "summary": "Wij zijn Saskia en Alinda, en we schrijven over AI voor vrouwen die ermee willen (leren) werken. Door niet alleen erover te lezen, maar vooral te doen.",
-        "whyRead": "Een gesprek over de morele dubbelzinnigheid van generatieve AI: individuele hypocrisie, relationele autonomie, inclusie, arbeids- en klimaatkosten, toezicht en de vraag wie de regels moet maken. Dit sluit direct aan op AI-ethiek, politieke macht en de spanning tussen individuele keuze en collectieve regulering.",
-        "bestMoment": "analytisch",
-        "tags": [
-          "ai ethics & society",
-          "ethics",
-          "social psychology & interpersonal dynamics"
-        ],
-        "coreInterests": [
-          "filosofie",
-          "sociologie"
-        ],
-        "alsoIn": [
-          "aaa-philosophy-top-100"
-        ],
-        "memberships": [
-          {
-            "familyId": "philosophy",
-            "size": "top-100",
-            "position": 100
+            "position": 96
           }
         ]
       },
@@ -40530,7 +41570,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 59
+            "position": 60
           }
         ]
       },
@@ -40589,45 +41629,6 @@ window.TOP_ARTICLES = {
       },
       {
         "position": null,
-        "id": "01m63dkcvhkhm8h5vhn0mxmkbe",
-        "title": "Why Are Women’s Biographies Often Told From a Man’s Point of View?",
-        "author": "Sarah Fritz",
-        "siteName": "Literary  Hub",
-        "category": "rss",
-        "language": null,
-        "readingTime": "5 mins",
-        "readingMinutes": 5,
-        "wordCount": 1103,
-        "publishedDate": "2026-10-29",
-        "savedDate": "2026-10-29T08:49:33.626000+00:00",
-        "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2026/10/clara-schumann-768x432.png",
-        "sourceUrl": "https://lithub.com/why-are-womens-biographies-often-told-from-a-mans-point-of-view/",
-        "readwiseUrl": "https://read.readwise.io/read/01m63dkcvhkhm8h5vhn0mxmkbe",
-        "summary": "Women’s historical fiction and historical romance are currently more popular than ever, but women’s historical nonfiction? Not so much. Despite being a biographer, when choosing books for pleasure, I’m still drawn again and again to fictional retellings of women’s history",
-        "whyRead": "Dit raakt je interesse in geschiedenis, cultuur en sociale ongelijkheid: Sarah Fritz onderzoekt waarom biografieën van vrouwen zo vaak door mannelijke perspectieven worden bepaald.",
-        "bestMoment": "analytisch",
-        "tags": [
-          "arts & culture",
-          "history",
-          "sociology & social structures"
-        ],
-        "coreInterests": [
-          "geschiedenis",
-          "sociologie"
-        ],
-        "alsoIn": [
-          "aaa-luchtig-top-100"
-        ],
-        "memberships": [
-          {
-            "familyId": "luchtig",
-            "size": "top-100",
-            "position": 98
-          }
-        ]
-      },
-      {
-        "position": null,
         "id": "01m639w33trd4f76bf834pm1w1",
         "title": "Stop normalizing unprofessional behaviour in the name of agility",
         "author": "engineering-leadership.hinshelwood.com",
@@ -40659,7 +41660,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 68
+            "position": 70
           }
         ]
       },
@@ -40697,45 +41698,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 47
-          }
-        ]
-      },
-      {
-        "position": null,
-        "id": "01m639vs09x47sefys7t5fbfcv",
-        "title": "When AGI Can Do the Product Owner's Job, What's Left?",
-        "author": "productleadersdayindia.org",
-        "siteName": "Product Leaders Day India",
-        "category": "article",
-        "language": null,
-        "readingTime": "11 mins",
-        "readingMinutes": 11,
-        "wordCount": 2762,
-        "publishedDate": "2026-10-13",
-        "savedDate": "2026-11-07T18:34:56.596000+00:00",
-        "imageUrl": "https://productleadersdayindia.org/assets/img/blogs/ai-product-owner-guide/agi-product-owner-accountability.jpg",
-        "sourceUrl": "https://productleadersdayindia.org/blogs/ai-product-owner-guide/agi-product-owner-accountability.html",
-        "readwiseUrl": "https://read.readwise.io/read/01m639vs09x47sefys7t5fbfcv",
-        "summary": "AGI-level systems could soon order backlogs, write stories and read customers better than most POs. What's at risk, what's left, and what to do now.",
-        "whyRead": "Verkenning van wat productownership betekent als AGI veel uitvoerend productwerk kan overnemen.",
-        "bestMoment": "Voor productstrategie, AI en de blijvende menselijke rol in richting en oordeel.",
-        "tags": [
-          "ai ethics & society",
-          "product management",
-          "scrum"
-        ],
-        "coreInterests": [
-          "agile"
-        ],
-        "alsoIn": [
-          "aaa-scrum-top-100"
-        ],
-        "memberships": [
-          {
-            "familyId": "scrum",
-            "size": "top-100",
-            "position": 100
+            "position": 48
           }
         ]
       },
@@ -40818,45 +41781,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 46
-          }
-        ]
-      },
-      {
-        "position": null,
-        "id": "01m639v5g3xq4edx3xvzez0xre",
-        "title": "Purpose of the Scrum Guide",
-        "author": "scrumguides.org",
-        "siteName": "scrumguides.org",
-        "category": "article",
-        "language": null,
-        "readingTime": "15 mins",
-        "readingMinutes": 15,
-        "wordCount": 3885,
-        "publishedDate": null,
-        "savedDate": "2026-11-07T18:34:37.928000+00:00",
-        "imageUrl": null,
-        "sourceUrl": "https://scrumguides.org/scrum-guide.html",
-        "readwiseUrl": "https://read.readwise.io/read/01m639v5g3xq4edx3xvzez0xre",
-        "summary": "We developed Scrum in the early 1990s. We wrote the first version of the Scrum Guide in 2010 to help people worldwide understand Scrum.",
-        "whyRead": "Raakt je interesse in Scrum en teamcoaching als kennismaking met het primaire frameworkdocument. Het is vooral een heldere referentie voor empirisme, inspectie en adaptatie, minder een essay om van begin tot eind te lezen.",
-        "bestMoment": "leergierig",
-        "tags": [
-          "agile",
-          "scrum",
-          "team coaching"
-        ],
-        "coreInterests": [
-          "agile"
-        ],
-        "alsoIn": [
-          "aaa-scrum-top-100"
-        ],
-        "memberships": [
-          {
-            "familyId": "scrum",
-            "size": "top-100",
-            "position": 99
+            "position": 47
           }
         ]
       },
@@ -40907,12 +41832,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 62
+            "position": 63
           },
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 77
+            "position": 82
           }
         ]
       },
@@ -41056,7 +41981,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 48
+            "position": 50
           }
         ]
       },
@@ -41094,7 +42019,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 16
+            "position": 17
           }
         ]
       },
@@ -41127,8 +42052,7 @@ window.TOP_ARTICLES = {
         ],
         "alsoIn": [
           "aaa-top-100",
-          "aaa-scrum-top-100",
-          "aaa-social-studies-top-100"
+          "aaa-scrum-top-100"
         ],
         "memberships": [
           {
@@ -41139,12 +42063,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 53
-          },
-          {
-            "familyId": "social-studies",
-            "size": "top-100",
-            "position": 100
+            "position": 54
           }
         ]
       },
@@ -41181,7 +42100,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 17
+            "position": 18
           }
         ]
       },
@@ -41215,7 +42134,6 @@ window.TOP_ARTICLES = {
         "alsoIn": [
           "aaa-top-100",
           "aaa-scrum-top-100",
-          "aaa-social-studies-top-100",
           "aaa-software-development-top-10",
           "aaa-software-development-top-100"
         ],
@@ -41229,11 +42147,6 @@ window.TOP_ARTICLES = {
             "familyId": "scrum",
             "size": "top-100",
             "position": 30
-          },
-          {
-            "familyId": "social-studies",
-            "size": "top-100",
-            "position": 99
           },
           {
             "familyId": "software-development",
@@ -41280,7 +42193,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 57
+            "position": 58
           }
         ]
       },
@@ -41340,63 +42253,19 @@ window.TOP_ARTICLES = {
           "agile"
         ],
         "alsoIn": [
-          "aaa-short-top-100",
           "aaa-scrum-top-100",
           "aaa-software-development-top-100"
         ],
         "memberships": [
           {
-            "familyId": "kort",
-            "size": "top-100",
-            "position": 100
-          },
-          {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 77
+            "position": 79
           },
           {
             "familyId": "software-development",
             "size": "top-100",
             "position": 43
-          }
-        ]
-      },
-      {
-        "position": null,
-        "id": "01m5x1a5f458tywbbhx29xj5v3",
-        "title": "Scrum's Protocol Is Easy to Copy. Its Agenda Is Not. | Scrum.org",
-        "author": "click.sender.scrum.org",
-        "siteName": "Scrum.org",
-        "category": "article",
-        "language": null,
-        "readingTime": "7 mins",
-        "readingMinutes": 7,
-        "wordCount": 1721,
-        "publishedDate": null,
-        "savedDate": "2026-10-26T21:19:24.644000+00:00",
-        "imageUrl": "https://www.scrum.org/themes/custom/scrumorg_v2/assets/images/Scrumorg-Logo_tagline-200-ratio191.png",
-        "sourceUrl": "https://click.sender.scrum.org/?qs=ABp7ImQiOjUwNDEsInQiOjU5MTUsInMiOjEzfQANAAAAAAF_1NbEeek1TMHwy_O-gkA8cBWPdW-v_Sx2SQJxT6ripOElZxJo9tDqC_EOZqopLwNIJ-RgGtXKK05sjNf2I0Lfs2eNq_Udrg0AYS5P6Q",
-        "readwiseUrl": "https://read.readwise.io/read/01m5x1a5f458tywbbhx29xj5v3",
-        "summary": "I have been a Professional Scrum Trainer since 2010, which means I have sat in the room when organizations decide Scrum is not working.",
-        "whyRead": "Raakt je kerninteresse in Scrum en organisatieverandering: helpt onderscheiden of een team alleen de structuur uitvoert of ook werkelijk empirisch leert.",
-        "bestMoment": "analytisch",
-        "tags": [
-          "agile",
-          "professional development",
-          "scrum"
-        ],
-        "coreInterests": [
-          "agile"
-        ],
-        "alsoIn": [
-          "aaa-scrum-top-100"
-        ],
-        "memberships": [
-          {
-            "familyId": "scrum",
-            "size": "top-100",
-            "position": 98
           }
         ]
       },
@@ -41428,57 +42297,13 @@ window.TOP_ARTICLES = {
           "agile"
         ],
         "alsoIn": [
-          "aaa-short-top-100",
-          "aaa-scrum-top-100"
-        ],
-        "memberships": [
-          {
-            "familyId": "kort",
-            "size": "top-100",
-            "position": 99
-          },
-          {
-            "familyId": "scrum",
-            "size": "top-100",
-            "position": 76
-          }
-        ]
-      },
-      {
-        "position": null,
-        "id": "01m5x19vwxa0stw61wbx7aevqj",
-        "title": "Fourteen Ways to Stop Lying to Yourself: the Wizard's Rules in One place | Scrum.org",
-        "author": "click.sender.scrum.org",
-        "siteName": "Scrum.org",
-        "category": "article",
-        "language": null,
-        "readingTime": "8 mins",
-        "readingMinutes": 8,
-        "wordCount": 1956,
-        "publishedDate": null,
-        "savedDate": "2026-10-26T21:19:14.845000+00:00",
-        "imageUrl": "https://scrumorg-website-prod.s3.amazonaws.com/drupal/s3fs-public/styles/cke_media_resize_large/public/2026-06/WR999.png?itok=M5pHYGbd",
-        "sourceUrl": "https://click.sender.scrum.org/?qs=ABp7ImQiOjUwNDEsInQiOjU5MTUsInMiOjEzfQANAAAAAAF_1NbEdYrYqt5xofTL6xPE1TXITjKyCLFooLMA1uBRMY5zyy4M7ItVJKiNF1BgE5XSz8vJi-op_j-9yDjSlwb40ymp8oS7ugupXoJz3A",
-        "readwiseUrl": "https://read.readwise.io/read/01m5x19vwxa0stw61wbx7aevqj",
-        "summary": "Fourteen Wizard’s Rules ago, this series made a claim: most agile failures aren’t failures of process, they’re failures of honesty. An organization rarely breaks because it skipped a ceremony.",
-        "whyRead": "Raakt je interesse in agile, organisatiecultuur en fantasy: Goodkinds Wizard's Rules worden concrete diagnosevragen over zelfbedrog en veranderwerk.",
-        "bestMoment": "reflectief",
-        "tags": [
-          "agile",
-          "organizational behavior & culture",
-          "scrum"
-        ],
-        "coreInterests": [
-          "agile"
-        ],
-        "alsoIn": [
           "aaa-scrum-top-100"
         ],
         "memberships": [
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 97
+            "position": 78
           }
         ]
       },
@@ -41516,7 +42341,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 96
+            "position": 100
           }
         ]
       },
@@ -41555,7 +42380,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 95
+            "position": 99
           },
           {
             "familyId": "software-development",
@@ -41598,7 +42423,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 94
+            "position": 98
           }
         ]
       },
@@ -41634,7 +42459,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 78
+            "position": 80
           }
         ]
       },
@@ -41672,7 +42497,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 92
+            "position": 96
           }
         ]
       },
@@ -41709,12 +42534,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-10",
-            "position": 8
+            "position": 9
           },
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 8
+            "position": 9
           }
         ]
       },
@@ -41877,7 +42702,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 22
+            "position": 23
           },
           {
             "familyId": "software-development",
@@ -41939,7 +42764,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 54
+            "position": 55
           }
         ]
       },
@@ -41977,7 +42802,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 36
+            "position": 38
           }
         ]
       },
@@ -42042,7 +42867,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 53
+            "position": 55
           }
         ]
       },
@@ -42182,7 +43007,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 71
+            "position": 76
           }
         ]
       },
@@ -42217,7 +43042,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 91
+            "position": 94
           }
         ]
       },
@@ -42295,12 +43120,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 43
+            "position": 44
           },
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 80
+            "position": 85
           }
         ]
       },
@@ -42339,7 +43164,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 81
+            "position": 83
           }
         ]
       },
@@ -42379,7 +43204,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 80
+            "position": 83
           }
         ]
       },
@@ -42463,7 +43288,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 62
+            "position": 64
           }
         ]
       },
@@ -42499,7 +43324,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 90
+            "position": 93
           }
         ]
       },
@@ -42530,60 +43355,18 @@ window.TOP_ARTICLES = {
         "coreInterests": [],
         "alsoIn": [
           "aaa-short-top-100",
-          "aaa-luchtig-top-100",
-          "aaa-software-development-top-100"
+          "aaa-luchtig-top-100"
         ],
         "memberships": [
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 67
+            "position": 69
           },
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 76
-          },
-          {
-            "familyId": "software-development",
-            "size": "top-100",
-            "position": 100
-          }
-        ]
-      },
-      {
-        "position": null,
-        "id": "01m5f0n37p6t9shndn140t02ye",
-        "title": "Trump is Destroying Americans’ Healthcare",
-        "author": "Paul Krugman",
-        "siteName": "Substack",
-        "category": "email",
-        "language": null,
-        "readingTime": "4 mins",
-        "readingMinutes": 4,
-        "wordCount": 806,
-        "publishedDate": "2026-10-21",
-        "savedDate": "2026-10-21T10:38:32.182000+00:00",
-        "imageUrl": null,
-        "sourceUrl": "mailto:reader-forwarded-email/a7ad0616831cf922337d25b6f70de6c7",
-        "readwiseUrl": "https://read.readwise.io/read/01m5f0n37p6t9shndn140t02ye",
-        "summary": "On the eve of the midterm election, American families are feeling financially stressed As the chart above shows, the percentage of families who say that their financial situation is good has plunged.",
-        "whyRead": "Raakt je interesse in technology en ai ethics & society; de bron geeft een concrete, inhoudelijke invalshoek.",
-        "bestMoment": "kritisch",
-        "tags": [
-          "ai ethics & society",
-          "behavioral psychology & coaching",
-          "technology"
-        ],
-        "coreInterests": [],
-        "alsoIn": [
-          "aaa-short-top-100"
-        ],
-        "memberships": [
-          {
-            "familyId": "kort",
-            "size": "top-100",
-            "position": 98
+            "position": 79
           }
         ]
       },
@@ -42621,7 +43404,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 52
+            "position": 54
           }
         ]
       },
@@ -42659,7 +43442,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 35
+            "position": 36
           }
         ]
       },
@@ -42699,12 +43482,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 58
+            "position": 59
           },
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 61
+            "position": 63
           }
         ]
       },
@@ -42786,7 +43569,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 66
+            "position": 68
           }
         ]
       },
@@ -42824,7 +43607,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 77
+            "position": 79
           }
         ]
       },
@@ -42864,7 +43647,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 75
+            "position": 77
           },
           {
             "familyId": "videos",
@@ -42912,7 +43695,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 31
+            "position": 32
           }
         ]
       },
@@ -42950,81 +43733,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 55
-          }
-        ]
-      },
-      {
-        "position": null,
-        "id": "01m5442y87yf9rvcrw3q8qdkxw",
-        "title": "Is everything conscious?",
-        "author": "Sam Kimpton-Nye",
-        "siteName": "Aeon",
-        "category": "article",
-        "language": null,
-        "readingTime": "18 mins",
-        "readingMinutes": 18,
-        "wordCount": 4668,
-        "publishedDate": "2026-10-12",
-        "savedDate": "2026-10-17T05:06:52.617000+00:00",
-        "imageUrl": "https://images.aeonmedia.co/images/bec1dfcc-28fe-4a77-8345-e232c4bcd475/essay-panos_00227070.jpg?width=1200&quality=75&format=jpeg",
-        "sourceUrl": "https://aeon.co/essays/does-the-principle-of-sufficient-reason-make-panpsychism-true?utm_source=Aeon+Newsletter&utm_campaign=ec77df1527-EMAIL_CAMPAIGN_2026_10_09_05_00&utm_medium=email&utm_term=0_-ec77df1527-838236001",
-        "readwiseUrl": "https://read.readwise.io/read/01m5442y87yf9rvcrw3q8qdkxw",
-        "summary": "If the question makes no sense to you, try spending some time with the principle of sufficient reason",
-        "whyRead": "Raakt je interesse in filosofie van de geest en metafysica; het essay gebruikt Leibniz en Spinoza om de vraag naar bewustzijn begrijpelijk te maken.",
-        "bestMoment": "analytisch",
-        "tags": [
-          "philosophy",
-          "science"
-        ],
-        "coreInterests": [
-          "filosofie"
-        ],
-        "alsoIn": [
-          "aaa-philosophy-top-100"
-        ],
-        "memberships": [
-          {
-            "familyId": "philosophy",
-            "size": "top-100",
-            "position": 94
-          }
-        ]
-      },
-      {
-        "position": null,
-        "id": "01m5442hc5r7v134m64hpary4s",
-        "title": "The ladder of knowledge",
-        "author": "Aeon",
-        "siteName": "Aeon",
-        "category": "article",
-        "language": null,
-        "readingTime": "12 mins",
-        "readingMinutes": 12,
-        "wordCount": 3123,
-        "publishedDate": "2026-10-15",
-        "savedDate": "2026-10-17T05:06:39.384000+00:00",
-        "imageUrl": "https://images.aeonmedia.co/images/2185ca1b-0c32-4af5-bcf9-3c2def289504/herbert-list-essay-par184662.jpg?width=1200&quality=75&format=jpeg",
-        "sourceUrl": "https://aeon.co/essays/the-century-long-search-for-the-limits-to-knowledge?utm_source=Aeon+Newsletter&utm_campaign=ec77df1527-EMAIL_CAMPAIGN_2026_10_09_05_00&utm_medium=email&utm_term=0_-ec77df1527-838236001",
-        "readwiseUrl": "https://read.readwise.io/read/01m5442hc5r7v134m64hpary4s",
-        "summary": "What we claim as ‘true’ is not a ceiling we are forever failing to reach but something that changes as we climb toward it",
-        "whyRead": "Raakt je interesse in kennis, filosofie en wetenschap; het essay verbindt Hilberts geloof in kenbaarheid aan Gödel en de grenzen van formele systemen.",
-        "bestMoment": "analytisch",
-        "tags": [
-          "philosophy",
-          "science"
-        ],
-        "coreInterests": [
-          "filosofie"
-        ],
-        "alsoIn": [
-          "aaa-philosophy-top-100"
-        ],
-        "memberships": [
-          {
-            "familyId": "philosophy",
-            "size": "top-100",
-            "position": 93
+            "position": 56
           }
         ]
       },
@@ -43060,7 +43769,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 76
+            "position": 78
           }
         ]
       },
@@ -43137,7 +43846,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 33
+            "position": 34
           },
           {
             "familyId": "software-development",
@@ -43182,7 +43891,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 60
+            "position": 62
           }
         ]
       },
@@ -43223,7 +43932,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 88
+            "position": 96
           }
         ]
       },
@@ -43262,7 +43971,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 59
+            "position": 61
           }
         ]
       },
@@ -43294,19 +44003,13 @@ window.TOP_ARTICLES = {
           "filosofie"
         ],
         "alsoIn": [
-          "aaa-luchtig-top-100",
-          "aaa-philosophy-top-100"
+          "aaa-luchtig-top-100"
         ],
         "memberships": [
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 56
-          },
-          {
-            "familyId": "philosophy",
-            "size": "top-100",
-            "position": 92
+            "position": 58
           }
         ]
       },
@@ -43435,7 +44138,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 63
+            "position": 65
           }
         ]
       },
@@ -43474,45 +44177,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 87
-          }
-        ]
-      },
-      {
-        "position": null,
-        "id": "01m4zg4dat2md13drdkfq72gqa",
-        "title": "Hoe word je zo gestrest mogelijk?",
-        "author": "Lars Tummers - Werknotities",
-        "siteName": "Substack",
-        "category": "email",
-        "language": null,
-        "readingTime": "3 mins",
-        "readingMinutes": 3,
-        "wordCount": 745,
-        "publishedDate": "2026-10-15",
-        "savedDate": "2026-10-15T10:01:11.770000+00:00",
-        "imageUrl": null,
-        "sourceUrl": "mailto:reader-forwarded-email/0a4b99e93d06e61f3b014caa50ec2c73",
-        "readwiseUrl": "https://read.readwise.io/read/01m4zg4dat2md13drdkfq72gqa",
-        "summary": "De tips zijn concreet.",
-        "whyRead": "Een Nederlandstalige, humoristische boekentip over tijdsdruk en stress die individuele gewoonten verbindt met bredere maatschappelijke verschillen tussen groepen. De combinatie van concrete toepasbaarheid, sociologische context en essayistische toon past beter bij je interesses dan generieke productiviteitstips.",
-        "bestMoment": "ontspannen",
-        "tags": [
-          "health & wellness",
-          "personal growth & life philosophy",
-          "sociology & social structures"
-        ],
-        "coreInterests": [
-          "sociologie"
-        ],
-        "alsoIn": [
-          "aaa-short-top-100"
-        ],
-        "memberships": [
-          {
-            "familyId": "kort",
-            "size": "top-100",
-            "position": 97
+            "position": 90
           }
         ]
       },
@@ -43552,7 +44217,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 57
+            "position": 58
           }
         ]
       },
@@ -43738,7 +44403,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 76
+            "position": 81
           }
         ]
       },
@@ -43776,7 +44441,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 44
+            "position": 46
           }
         ]
       },
@@ -43815,7 +44480,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 86
+            "position": 89
           }
         ]
       },
@@ -43854,7 +44519,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 73
+            "position": 78
           }
         ]
       },
@@ -43891,12 +44556,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 53
+            "position": 54
           },
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 82
+            "position": 83
           }
         ]
       },
@@ -44035,7 +44700,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 30
+            "position": 31
           },
           {
             "familyId": "software-development",
@@ -44076,7 +44741,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 99
+            "position": 100
           }
         ]
       },
@@ -44112,7 +44777,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 97
+            "position": 98
           }
         ]
       },
@@ -44188,7 +44853,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 74
+            "position": 76
           }
         ]
       },
@@ -44228,12 +44893,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 90
+            "position": 94
           },
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 95
+            "position": 96
           }
         ]
       },
@@ -44271,7 +44936,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 90
+            "position": 93
           }
         ]
       },
@@ -44467,7 +45132,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 74
+            "position": 76
           },
           {
             "familyId": "software-development",
@@ -44509,12 +45174,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 23
+            "position": 24
           },
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 35
+            "position": 37
           }
         ]
       },
@@ -44550,7 +45215,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 75
+            "position": 78
           }
         ]
       },
@@ -44638,7 +45303,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 89
+            "position": 92
           }
         ]
       },
@@ -44716,12 +45381,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 91
+            "position": 92
           },
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 69
+            "position": 71
           }
         ]
       },
@@ -44865,7 +45530,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 60
+            "position": 62
           }
         ]
       },
@@ -44905,12 +45570,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 49
+            "position": 51
           },
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 79
+            "position": 84
           }
         ]
       },
@@ -45024,7 +45689,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 75
+            "position": 76
           }
         ]
       },
@@ -45065,7 +45730,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 69
+            "position": 70
           },
           {
             "familyId": "philosophy",
@@ -45160,19 +45825,13 @@ window.TOP_ARTICLES = {
           "agile"
         ],
         "alsoIn": [
-          "aaa-scrum-top-100",
-          "aaa-social-studies-top-100"
+          "aaa-scrum-top-100"
         ],
         "memberships": [
           {
             "familyId": "scrum",
             "size": "top-100",
             "position": 27
-          },
-          {
-            "familyId": "social-studies",
-            "size": "top-100",
-            "position": 98
           }
         ]
       },
@@ -45285,7 +45944,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 97
+            "position": 100
           }
         ]
       },
@@ -45403,7 +46062,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 96
+            "position": 100
           }
         ]
       },
@@ -45522,7 +46181,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 59
+            "position": 60
           },
           {
             "familyId": "software-development",
@@ -45603,7 +46262,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 96
+            "position": 99
           }
         ]
       },
@@ -45642,12 +46301,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 42
+            "position": 43
           },
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 58
+            "position": 59
           }
         ]
       },
@@ -45730,7 +46389,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 55
+            "position": 57
           }
         ]
       },
@@ -45769,7 +46428,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 95
+            "position": 99
           }
         ]
       },
@@ -45807,7 +46466,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 11
+            "position": 12
           }
         ]
       },
@@ -45889,7 +46548,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 88
+            "position": 91
           }
         ]
       },
@@ -45969,7 +46628,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 52
+            "position": 53
           }
         ]
       },
@@ -46046,7 +46705,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 93
+            "position": 94
           }
         ]
       },
@@ -46086,7 +46745,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 93
+            "position": 97
           },
           {
             "familyId": "videos",
@@ -46135,7 +46794,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 96
+            "position": 99
           }
         ]
       },
@@ -46274,7 +46933,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 67
+            "position": 69
           }
         ]
       },
@@ -46357,7 +47016,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 74
+            "position": 77
           }
         ]
       },
@@ -46396,7 +47055,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 23
+            "position": 26
           }
         ]
       },
@@ -46475,12 +47134,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 29
+            "position": 30
           },
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 63
+            "position": 64
           },
           {
             "familyId": "software-development",
@@ -46524,12 +47183,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 28
+            "position": 29
           },
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 62
+            "position": 63
           },
           {
             "familyId": "software-development",
@@ -46628,7 +47287,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 95
+            "position": 98
           }
         ]
       },
@@ -46667,7 +47326,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 73
+            "position": 75
           },
           {
             "familyId": "software-development",
@@ -46711,7 +47370,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 72
+            "position": 74
           },
           {
             "familyId": "software-development",
@@ -46756,12 +47415,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 27
+            "position": 28
           },
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 61
+            "position": 62
           },
           {
             "familyId": "software-development",
@@ -46802,7 +47461,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 16
+            "position": 19
           }
         ]
       },
@@ -46844,17 +47503,17 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 21
+            "position": 22
           },
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 33
+            "position": 35
           },
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 75
+            "position": 80
           }
         ]
       },
@@ -46892,7 +47551,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 85
+            "position": 88
           }
         ]
       },
@@ -46933,7 +47592,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 20
+            "position": 21
           },
           {
             "familyId": "scrum",
@@ -46993,7 +47652,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 86
+            "position": 87
           }
         ]
       },
@@ -47673,7 +48332,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 31
+            "position": 33
           }
         ]
       },
@@ -47712,7 +48371,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 39
+            "position": 40
           },
           {
             "familyId": "software-development",
@@ -47882,7 +48541,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 73
+            "position": 75
           }
         ]
       },
@@ -47921,7 +48580,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 51
+            "position": 53
           }
         ]
       },
@@ -47962,17 +48621,17 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-10",
-            "position": 7
+            "position": 8
           },
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 7
+            "position": 8
           },
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 91
+            "position": 100
           }
         ]
       },
@@ -48011,7 +48670,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 57
+            "position": 58
           }
         ]
       },
@@ -48049,7 +48708,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 65
+            "position": 67
           }
         ]
       },
@@ -48359,7 +49018,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 78
+            "position": 81
           },
           {
             "familyId": "front-end-development",
@@ -48415,7 +49074,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 38
+            "position": 40
           }
         ]
       },
@@ -48455,7 +49114,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 84
+            "position": 87
           }
         ]
       },
@@ -48547,7 +49206,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 85
+            "position": 86
           },
           {
             "familyId": "philosophy",
@@ -48591,12 +49250,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 31
+            "position": 32
           },
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 18
+            "position": 20
           }
         ]
       },
@@ -48674,19 +49333,13 @@ window.TOP_ARTICLES = {
           "agile"
         ],
         "alsoIn": [
-          "aaa-software-development-top-100",
-          "aaa-philosophy-top-100"
+          "aaa-software-development-top-100"
         ],
         "memberships": [
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 81
-          },
-          {
-            "familyId": "philosophy",
-            "size": "top-100",
-            "position": 98
+            "position": 82
           }
         ]
       },
@@ -48725,7 +49378,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 38
+            "position": 39
           },
           {
             "familyId": "software-development",
@@ -48851,7 +49504,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 46
+            "position": 48
           }
         ]
       },
@@ -48889,7 +49542,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 59
+            "position": 61
           }
         ]
       },
@@ -48929,12 +49582,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 39
+            "position": 41
           },
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 62
+            "position": 64
           }
         ]
       },
@@ -49110,7 +49763,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 91
+            "position": 95
           },
           {
             "familyId": "social-studies",
@@ -49164,7 +49817,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 60
+            "position": 61
           },
           {
             "familyId": "software-development",
@@ -49208,7 +49861,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 94
+            "position": 97
           },
           {
             "familyId": "software-development",
@@ -49251,7 +49904,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 92
+            "position": 96
           }
         ]
       },
@@ -49289,7 +49942,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 66
+            "position": 68
           }
         ]
       },
@@ -49330,7 +49983,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 68
+            "position": 69
           },
           {
             "familyId": "philosophy",
@@ -49367,29 +50020,23 @@ window.TOP_ARTICLES = {
         "alsoIn": [
           "aaa-short-top-100",
           "pdf-top-10",
-          "pdf-top-100",
-          "aaa-philosophy-top-100"
+          "pdf-top-100"
         ],
         "memberships": [
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 49
+            "position": 50
           },
           {
             "familyId": "pdfs",
             "size": "top-10",
-            "position": 5
+            "position": 6
           },
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 5
-          },
-          {
-            "familyId": "philosophy",
-            "size": "top-100",
-            "position": 96
+            "position": 6
           }
         ]
       },
@@ -49425,7 +50072,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 32
+            "position": 35
           }
         ]
       },
@@ -49461,7 +50108,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 30
+            "position": 33
           }
         ]
       },
@@ -49537,12 +50184,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 80
+            "position": 81
           },
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 67
+            "position": 69
           }
         ]
       },
@@ -49582,7 +50229,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 56
+            "position": 57
           }
         ]
       },
@@ -49725,7 +50372,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 21
+            "position": 24
           }
         ]
       },
@@ -49761,7 +50408,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 31
+            "position": 34
           }
         ]
       },
@@ -49809,7 +50456,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 64
+            "position": 66
           }
         ]
       },
@@ -49888,7 +50535,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 94
+            "position": 98
           }
         ]
       },
@@ -49928,17 +50575,17 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 56
+            "position": 57
           },
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 58
+            "position": 60
           },
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 42
+            "position": 44
           }
         ]
       },
@@ -49978,17 +50625,17 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 55
+            "position": 56
           },
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 57
+            "position": 59
           },
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 41
+            "position": 43
           }
         ]
       },
@@ -50028,12 +50675,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 36
+            "position": 37
           },
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 27
+            "position": 29
           }
         ]
       },
@@ -50072,46 +50719,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 17
-          }
-        ]
-      },
-      {
-        "position": null,
-        "id": "01m2hndcfjrxtfc5b27zeaqcke",
-        "title": "Studio Ghibli’s Biggest Secret Is What Comes Next",
-        "author": "Bloomberg",
-        "siteName": "Bloomberg.com",
-        "category": "article",
-        "language": null,
-        "readingTime": "21 mins",
-        "readingMinutes": 21,
-        "wordCount": 5311,
-        "publishedDate": "2026-08-13",
-        "savedDate": "2026-09-15T04:32:42.994000+00:00",
-        "imageUrl": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i8_QwMk6OBqE/v3/-1x-1.webp",
-        "sourceUrl": "https://www.bloomberg.com/features/2026-studio-ghibli-future/?src=longreads",
-        "readwiseUrl": "https://read.readwise.io/read/01m2hndcfjrxtfc5b27zeaqcke",
-        "summary": "Hayao Miyazaki and his animators have had a legendary run of classics. They’re not in the biggest rush to make another.",
-        "whyRead": "Een reportage over de opvolgingscrisis bij Studio Ghibli en de spanning tussen persoonlijk kunstenaarschap, ambacht en een groeiend merk. De casus maakt zichtbaar wat er met cultuur gebeurt wanneer een uitzonderlijk individuele studio organisatorisch moet voortbestaan.",
-        "bestMoment": "reflectief",
-        "tags": [
-          "arts & culture",
-          "entertainment & pop culture",
-          "organizational behavior & culture"
-        ],
-        "coreInterests": [
-          "cultuur_games_film",
-          "agile"
-        ],
-        "alsoIn": [
-          "aaa-luchtig-top-100"
-        ],
-        "memberships": [
-          {
-            "familyId": "luchtig",
-            "size": "top-100",
-            "position": 100
+            "position": 19
           }
         ]
       },
@@ -50152,12 +50760,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 48
+            "position": 50
           },
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 24
+            "position": 26
           }
         ]
       },
@@ -50195,7 +50803,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 47
+            "position": 49
           }
         ]
       },
@@ -50234,7 +50842,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 34
+            "position": 35
           },
           {
             "familyId": "front-end-development",
@@ -50275,7 +50883,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 92
+            "position": 93
           }
         ]
       },
@@ -50400,7 +51008,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 22
+            "position": 24
           }
         ]
       },
@@ -50546,48 +51154,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 74
-          }
-        ]
-      },
-      {
-        "position": null,
-        "id": "01m253pktm74qr6be7rem8scbb",
-        "title": "Four Kinds of Power, and How They Work in Organisations",
-        "author": "Sven Brodmerkel | Off-Script At Work",
-        "siteName": "Substack",
-        "category": "email",
-        "language": null,
-        "readingTime": "5 mins",
-        "readingMinutes": 5,
-        "wordCount": 1238,
-        "publishedDate": "2026-09-10",
-        "savedDate": "2026-09-10T07:32:17.877000+00:00",
-        "imageUrl": null,
-        "sourceUrl": "mailto:reader-forwarded-email/b314f73103386e86ec285ceb42801e4f",
-        "readwiseUrl": "https://read.readwise.io/read/01m253pktm74qr6be7rem8scbb",
-        "summary": "Picture a meeting. Someone floats an idea – reasonable, well-argued, maybe even good.",
-        "whyRead": "Raakt je interesse in macht, organisatiegedrag en sociale systemen. Vanuit een alledaagse vergadering maakt dit essay vier minder zichtbare manieren van machtsuitoefening concreet — van agenda’s tot de vorming van wat als “normaal” en professioneel geldt.",
-        "bestMoment": "analytisch",
-        "tags": [
-          "organizational behavior & culture",
-          "political philosophy",
-          "social psychology & interpersonal dynamics"
-        ],
-        "coreInterests": [
-          "filosofie",
-          "ideologie",
-          "sociologie",
-          "agile"
-        ],
-        "alsoIn": [
-          "aaa-philosophy-top-100"
-        ],
-        "memberships": [
-          {
-            "familyId": "philosophy",
-            "size": "top-100",
-            "position": 95
+            "position": 75
           }
         ]
       },
@@ -50661,7 +51228,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 72
+            "position": 74
           }
         ]
       },
@@ -50701,7 +51268,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 47
+            "position": 49
           }
         ]
       },
@@ -50804,7 +51371,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 34
+            "position": 36
           }
         ]
       },
@@ -50867,7 +51434,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 73
+            "position": 74
           },
           {
             "familyId": "software-development",
@@ -50909,7 +51476,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 32
+            "position": 33
           },
           {
             "familyId": "software-development",
@@ -51030,7 +51597,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 90
+            "position": 91
           },
           {
             "familyId": "adhd",
@@ -51118,7 +51685,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 91
+            "position": 92
           }
         ]
       },
@@ -51229,7 +51796,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 26
+            "position": 27
           },
           {
             "familyId": "software-development",
@@ -51386,7 +51953,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 90
+            "position": 91
           }
         ]
       },
@@ -51464,7 +52031,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 89
+            "position": 90
           }
         ]
       },
@@ -51500,7 +52067,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 88
+            "position": 89
           }
         ]
       },
@@ -51539,7 +52106,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 79
+            "position": 80
           }
         ]
       },
@@ -51666,7 +52233,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 87
+            "position": 88
           }
         ]
       },
@@ -51705,12 +52272,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 41
+            "position": 42
           },
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 98
+            "position": 99
           },
           {
             "familyId": "front-end-development",
@@ -51759,7 +52326,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 25
+            "position": 26
           },
           {
             "familyId": "software-development",
@@ -51920,7 +52487,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 86
+            "position": 87
           },
           {
             "familyId": "front-end-development",
@@ -51969,12 +52536,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 64
+            "position": 66
           },
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 97
+            "position": 98
           }
         ]
       },
@@ -52050,7 +52617,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 85
+            "position": 86
           }
         ]
       },
@@ -52190,7 +52757,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 44
+            "position": 45
           },
           {
             "familyId": "software-development",
@@ -52242,7 +52809,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 67
+            "position": 68
           },
           {
             "familyId": "philosophy",
@@ -52285,7 +52852,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 71
+            "position": 73
           }
         ]
       },
@@ -52323,7 +52890,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 70
+            "position": 72
           }
         ]
       },
@@ -52361,7 +52928,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 69
+            "position": 71
           }
         ]
       },
@@ -52400,12 +52967,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 41
+            "position": 43
           },
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 66
+            "position": 68
           }
         ]
       },
@@ -52443,7 +53010,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 68
+            "position": 70
           }
         ]
       },
@@ -52483,7 +53050,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 51
+            "position": 52
           }
         ]
       },
@@ -52560,12 +53127,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 54
+            "position": 55
           },
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 40
+            "position": 42
           }
         ]
       },
@@ -52677,7 +53244,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 68
+            "position": 70
           }
         ]
       },
@@ -52724,7 +53291,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 56
+            "position": 57
           },
           {
             "familyId": "social-studies",
@@ -52776,7 +53343,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 84
+            "position": 85
           },
           {
             "familyId": "philosophy",
@@ -53000,12 +53567,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 77
+            "position": 80
           },
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 46
+            "position": 48
           }
         ]
       },
@@ -53050,12 +53617,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 50
+            "position": 51
           },
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 93
+            "position": 96
           }
         ]
       },
@@ -53093,7 +53660,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 48
+            "position": 49
           }
         ]
       },
@@ -53138,12 +53705,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "scrum",
             "size": "top-100",
-            "position": 49
+            "position": 50
           },
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 92
+            "position": 95
           }
         ]
       },
@@ -53181,7 +53748,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 73
+            "position": 76
           }
         ]
       },
@@ -53213,19 +53780,13 @@ window.TOP_ARTICLES = {
           "agile"
         ],
         "alsoIn": [
-          "pdf-top-10",
           "pdf-top-100"
         ],
         "memberships": [
           {
             "familyId": "pdfs",
-            "size": "top-10",
-            "position": 10
-          },
-          {
-            "familyId": "pdfs",
             "size": "top-100",
-            "position": 10
+            "position": 11
           }
         ]
       },
@@ -53270,12 +53831,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 72
+            "position": 73
           },
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 90
+            "position": 99
           }
         ]
       },
@@ -53314,7 +53875,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 74
+            "position": 79
           }
         ]
       },
@@ -53725,7 +54286,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 72
+            "position": 75
           }
         ]
       },
@@ -53764,7 +54325,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 33
+            "position": 35
           }
         ]
       },
@@ -53801,7 +54362,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 49
+            "position": 51
           }
         ]
       },
@@ -53838,7 +54399,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 45
+            "position": 47
           }
         ]
       },
@@ -53877,7 +54438,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 83
+            "position": 86
           }
         ]
       },
@@ -53916,7 +54477,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 67
+            "position": 69
           }
         ]
       },
@@ -53950,19 +54511,13 @@ window.TOP_ARTICLES = {
           "sociologie"
         ],
         "alsoIn": [
-          "aaa-luchtig-top-100",
-          "aaa-philosophy-top-100"
+          "aaa-luchtig-top-100"
         ],
         "memberships": [
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 54
-          },
-          {
-            "familyId": "philosophy",
-            "size": "top-100",
-            "position": 97
+            "position": 56
           }
         ]
       },
@@ -54262,7 +54817,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 82
+            "position": 83
           },
           {
             "familyId": "adhd",
@@ -54310,7 +54865,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 14
+            "position": 16
           }
         ]
       },
@@ -54351,7 +54906,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 89
+            "position": 90
           },
           {
             "familyId": "adhd",
@@ -54402,12 +54957,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 66
+            "position": 67
           },
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 78
+            "position": 83
           }
         ]
       },
@@ -54446,7 +55001,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 16
+            "position": 18
           }
         ]
       },
@@ -54549,7 +55104,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 65
+            "position": 66
           }
         ]
       },
@@ -54587,7 +55142,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 82
+            "position": 85
           }
         ]
       },
@@ -54706,12 +55261,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 87
+            "position": 90
           },
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 89
+            "position": 92
           }
         ]
       },
@@ -54787,19 +55342,13 @@ window.TOP_ARTICLES = {
           "ideologie"
         ],
         "alsoIn": [
-          "aaa-luchtig-top-100",
-          "aaa-philosophy-top-100"
+          "aaa-luchtig-top-100"
         ],
         "memberships": [
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 42
-          },
-          {
-            "familyId": "philosophy",
-            "size": "top-100",
-            "position": 99
+            "position": 44
           }
         ]
       },
@@ -54838,12 +55387,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 40
+            "position": 42
           },
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 65
+            "position": 67
           }
         ]
       },
@@ -54950,7 +55499,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 66
+            "position": 67
           }
         ]
       },
@@ -55225,7 +55774,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 65
+            "position": 66
           }
         ]
       },
@@ -55262,7 +55811,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 86
+            "position": 87
           }
         ]
       },
@@ -55338,7 +55887,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 85
+            "position": 86
           }
         ]
       },
@@ -55377,7 +55926,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 76
+            "position": 77
           }
         ]
       },
@@ -55573,7 +56122,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 21
+            "position": 23
           },
           {
             "familyId": "philosophy",
@@ -55662,7 +56211,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 37
+            "position": 39
           }
         ]
       },
@@ -55703,12 +56252,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 50
+            "position": 52
           },
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 87
+            "position": 95
           }
         ]
       },
@@ -55747,7 +56296,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 43
+            "position": 45
           }
         ]
       },
@@ -55785,7 +56334,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 39
+            "position": 41
           }
         ]
       },
@@ -55823,7 +56372,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 25
+            "position": 27
           }
         ]
       },
@@ -55860,7 +56409,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 32
+            "position": 34
           }
         ]
       },
@@ -56035,7 +56584,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 72
+            "position": 77
           }
         ]
       },
@@ -56073,7 +56622,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 36
+            "position": 38
           }
         ]
       },
@@ -56175,17 +56724,17 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 62
+            "position": 63
           },
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 70
+            "position": 72
           },
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 23
+            "position": 25
           }
         ]
       },
@@ -56223,7 +56772,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 15
+            "position": 17
           }
         ]
       },
@@ -56269,12 +56818,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 71
+            "position": 72
           },
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 13
+            "position": 15
           }
         ]
       },
@@ -56372,12 +56921,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 37
+            "position": 38
           },
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 30
+            "position": 32
           }
         ]
       },
@@ -56521,7 +57070,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 84
+            "position": 85
           }
         ]
       },
@@ -56623,7 +57172,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "software-development",
             "size": "top-100",
-            "position": 96
+            "position": 97
           },
           {
             "familyId": "philosophy",
@@ -56970,7 +57519,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 88
+            "position": 91
           }
         ]
       },
@@ -57190,7 +57739,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 75
+            "position": 77
           }
         ]
       },
@@ -57231,7 +57780,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 64
+            "position": 65
           },
           {
             "familyId": "software-development",
@@ -57293,15 +57842,9 @@ window.TOP_ARTICLES = {
         ],
         "coreInterests": [],
         "alsoIn": [
-          "aaa-luchtig-top-100",
           "video-top-100"
         ],
         "memberships": [
-          {
-            "familyId": "luchtig",
-            "size": "top-100",
-            "position": 99
-          },
           {
             "familyId": "videos",
             "size": "top-100",
@@ -57440,7 +57983,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 45
+            "position": 47
           }
         ]
       },
@@ -57528,7 +58071,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 98
+            "position": 99
           }
         ]
       },
@@ -57756,12 +58299,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-10",
-            "position": 6
+            "position": 7
           },
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 6
+            "position": 7
           }
         ]
       },
@@ -57798,7 +58341,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 61
+            "position": 62
           }
         ]
       },
@@ -57888,7 +58431,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 32
+            "position": 33
           }
         ]
       },
@@ -57931,7 +58474,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 63
+            "position": 64
           },
           {
             "familyId": "videos",
@@ -57982,7 +58525,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 96
+            "position": 97
           }
         ]
       },
@@ -58192,7 +58735,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 44
+            "position": 46
           },
           {
             "familyId": "philosophy",
@@ -58237,12 +58780,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 63
+            "position": 65
           },
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 83
+            "position": 88
           }
         ]
       },
@@ -58389,12 +58932,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 43
+            "position": 45
           },
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 35
+            "position": 37
           }
         ]
       },
@@ -58625,7 +59168,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "pdfs",
             "size": "top-100",
-            "position": 14
+            "position": 17
           }
         ]
       },
@@ -58739,7 +59282,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 60
+            "position": 61
           }
         ]
       },
@@ -58841,7 +59384,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 73
+            "position": 74
           }
         ]
       },
@@ -58917,7 +59460,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 12
+            "position": 14
           }
         ]
       },
@@ -59080,7 +59623,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 91
+            "position": 92
           }
         ]
       },
@@ -59284,16 +59827,8 @@ window.TOP_ARTICLES = {
           "business & startups"
         ],
         "coreInterests": [],
-        "alsoIn": [
-          "boek-top-100"
-        ],
-        "memberships": [
-          {
-            "familyId": "boeken",
-            "size": "top-100",
-            "position": 100
-          }
-        ]
+        "alsoIn": [],
+        "memberships": []
       },
       {
         "position": null,
@@ -59420,7 +59955,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 92
+            "position": 95
           }
         ]
       },
@@ -59670,7 +60205,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 93
+            "position": 94
           }
         ]
       },
@@ -59791,7 +60326,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 70
+            "position": 71
           }
         ]
       },
@@ -59904,7 +60439,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 64
+            "position": 65
           }
         ]
       },
@@ -59942,7 +60477,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 69
+            "position": 70
           }
         ]
       },
@@ -59980,7 +60515,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 63
+            "position": 64
           }
         ]
       },
@@ -60018,7 +60553,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 62
+            "position": 63
           }
         ]
       },
@@ -60053,7 +60588,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 92
+            "position": 93
           }
         ]
       },
@@ -60089,7 +60624,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 89
+            "position": 90
           }
         ]
       },
@@ -60312,7 +60847,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 75
+            "position": 76
           }
         ]
       },
@@ -60351,7 +60886,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 94
+            "position": 95
           }
         ]
       },
@@ -60461,7 +60996,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 74
+            "position": 75
           }
         ]
       },
@@ -60819,7 +61354,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 68
+            "position": 69
           }
         ]
       },
@@ -60896,7 +61431,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 72
+            "position": 73
           }
         ]
       },
@@ -60932,7 +61467,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 99
+            "position": 100
           }
         ]
       },
@@ -61055,7 +61590,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 71
+            "position": 72
           }
         ]
       },
@@ -61228,7 +61763,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 95
+            "position": 96
           }
         ]
       },
@@ -61304,12 +61839,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 70
+            "position": 72
           },
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 79
+            "position": 82
           }
         ]
       },
@@ -61579,128 +62114,128 @@ window.TOP_ARTICLES = {
       "label": "Nieuw",
       "items": [
         {
-          "id": "01m342p2njkgrn1qpn8acvxf52",
-          "title": "How to Give and Receive Criticism",
-          "position": 1
-        },
-        {
           "id": "01m3v78ns6nxcvnznp14pxqxw7",
           "title": "Skilling Up Development Teams",
-          "position": 2
+          "position": 1
         },
         {
           "id": "01m40srag0pz4f6hw0hmn7xvjr",
           "title": "Why I Write (and Care) About the Internet, and What So Many People Get Wrong",
-          "position": 3
+          "position": 2
         },
         {
           "id": "01m4arvyk84mgrbdaeptexwsa3",
           "title": "Training vs Facilitation: How to Tell Which One Your Session Needs",
-          "position": 4
+          "position": 3
         },
         {
           "id": "01m3c9f6tb1yxz3jq92wk72j0q",
           "title": "As a Scrum Master - How Do You Prove Your Impact?",
-          "position": 5
+          "position": 4
         },
         {
           "id": "01m3c9fkfk1r3wtzdszg03pecq",
           "title": "What Is Psychological Safety?",
-          "position": 6
+          "position": 5
         },
         {
           "id": "01m4mxpcrp5ecfe1jnmgw97p9f",
           "title": "If your team is happy, are you doing a good job?",
-          "position": 7
+          "position": 6
         },
         {
           "id": "01m4z5q54rtrdm9myd5phvam7t",
           "title": "Why does music move us?",
-          "position": 8
+          "position": 7
         },
         {
           "id": "01m4mxpxrevf72qey9pd30habf",
           "title": "Difficult Team Member? Change the Situation, Not the Person",
-          "position": 9
+          "position": 8
         },
         {
           "id": "01m4mxqnhzkjb13x7bdxszs4pa",
           "title": "Mapping power in a matrix organisation: Seeing who can really make things happen",
-          "position": 10
-        },
-        {
-          "id": "01m33sv6k8pxz000kd3nv0jm5j",
-          "title": "The visitor",
-          "position": 11
+          "position": 9
         },
         {
           "id": "01m43dhx8the2g12ar1anpr3na",
           "title": "Communication Is ... Translation",
-          "position": 12
+          "position": 10
         },
         {
           "id": "01m4sk7xbev0csngrkw7ezxfh0",
           "title": "Welcome to the Workplace. Good Luck Figuring It Out.",
-          "position": 13
+          "position": 11
         },
         {
           "id": "01m3c9fqw050mxx7dsfhet3t6b",
           "title": "TL; DR: Estimates Are Useful, Just Ditch the Numbers",
-          "position": 14
+          "position": 12
         },
         {
           "id": "01m3c9ghtxbpfsjny1mvs5epae",
           "title": "Four Kinds of Power, and How They Work in Organisations",
-          "position": 15
+          "position": 13
         },
         {
           "id": "01m3cb3ajq0dynkav0s12cn8p9",
           "title": "The 4 Stages of Psychological Safety by Timothy Clark",
-          "position": 16
+          "position": 14
         },
         {
           "id": "01m3cb3dw9r8bbxaervxrhm68q",
           "title": "The GROW Model and the powerful questions",
-          "position": 17
+          "position": 15
         },
         {
           "id": "01m3cb3m7rq080qjdpzyeyd7v4",
           "title": "Stages of team development: Tuckman’s 5 stages explained",
-          "position": 18
+          "position": 16
         },
         {
           "id": "01m3c9fnft0jarpf74b77mrne2",
           "title": "Self-Organization Eats Agile at Scale for Breakfast",
-          "position": 19
+          "position": 17
         },
         {
           "id": "01m3fe92ymyskn9x20za5fda1b",
           "title": "Code of Ethical Conduct for Agile Coaching",
-          "position": 20
-        },
-        {
-          "id": "01m34102prbcxcpgdx41yrr863",
-          "title": "The Power That Subtly Shapes What You Want (Before You Know What You Really, Really Want)",
-          "position": 21
+          "position": 18
         },
         {
           "id": "01m3cb3gpqmpsv8vqrtrmk8mfa",
           "title": "Building trust, active listening and constructive feedback: 3 core tools in coaching",
-          "position": 22
-        },
-        {
-          "id": "01m33svedqc2ndenjb8zzp9wqw",
-          "title": "How the biblical King David and Machiavelli’s Prince can help us understand the dominant view of leaders as individualists",
-          "position": 23
+          "position": 19
         },
         {
           "id": "01m398yc7c60mgn63hvrfreqw8",
           "title": "Poetry Is Not a Luxury",
-          "position": 24
+          "position": 20
         },
         {
           "id": "01m3994zp56c3bka9grq2k98tp",
           "title": "Why We Need to Consider Switching to a 4-Day Workweek",
+          "position": 21
+        },
+        {
+          "id": "01m3c9g48smpwj7954pkvpp2zq",
+          "title": "Agile Planning Circles – the artifacts",
+          "position": 22
+        },
+        {
+          "id": "01m3cb3whaaxfkqzwdh0snehej",
+          "title": "How to run a retrospective meeting in 6 steps",
+          "position": 23
+        },
+        {
+          "id": "01m3pjg369bw4jqvs3yyqshcxw",
+          "title": "The Power That Shapes Who You Think You Should Be (Often Without You Even Noticing)",
+          "position": 24
+        },
+        {
+          "id": "01m677zjk10nzfpaa13xqzst16",
+          "title": "Love with nowhere to go",
           "position": 25
         }
       ]
