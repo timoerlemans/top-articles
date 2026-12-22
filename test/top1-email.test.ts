@@ -20,6 +20,7 @@ function runEmailScript(environment: NodeJS.ProcessEnv): Promise<void> {
       PATH: process.env.PATH,
       RESEND_API_KEY: environment.RESEND_API_KEY,
       MAIL_FROM: environment.MAIL_FROM,
+      MAIL_TO: environment.MAIL_TO,
       RESEND_OUTPUT_FILE: environment.RESEND_OUTPUT_FILE,
     };
     const child = spawn(process.execPath, [
@@ -47,6 +48,7 @@ test("top-1 e-mail bevat alleen Readwise-links", async () => {
       ...process.env,
       RESEND_API_KEY: "test-key",
       MAIL_FROM: "test@example.com",
+      MAIL_TO: "ontvanger@example.com",
       RESEND_OUTPUT_FILE: output,
     });
 

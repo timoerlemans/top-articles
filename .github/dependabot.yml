@@ -1,0 +1,7 @@
+version: 2
+updates:
+  # Houdt de op commit-SHA vastgezette actions actueel.
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly

@@ -112,7 +112,8 @@ done
 ```
 
 Download per run het artifact `readwise-maintenance-{root|archive|cleanup|refresh}-<run-id>`
-en lees `maintenance-run.json`, het plan/journal en de run-URL. Rapporteer per stap run-ID,
+en lees `maintenance-run.json` en de run-URL. Bij een mislukte run staan plan en journal, zonder
+titels en documentinhoud, drie dagen in `readwise-debug-{root|archive|cleanup|refresh}-<run-id>`. Rapporteer per stap run-ID,
 link, status, gerelateerde parent-ID, gebruikte checkout-SHA en document-/operatieaantallen.
 Een root-success met archive-, cleanup- of refresh-failure is gedeeltelijk succes; een queued,
 in-progress of ontbrekende child blijft expliciet onvoltooid. Claim de gehele keten pas na een

@@ -21,12 +21,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout workflow scripts
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           ref: ${{ github.event.workflow_run.head_branch }}
 
       - name: Download parent context
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           run-id: ${{ github.event.workflow_run.id }}
@@ -37,28 +37,26 @@ jobs:
         id: parent_context
         run: bash .github/scripts/resolve-parent-context.sh .chain/maintenance-run.json
 
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           ref: ${{ steps.parent_context.outputs.final_sha }}
           clean: false
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 24
 
       - name: Install dependencies
         run: npm ci
 
-      - name: Install Readwise CLI
-        run: npm install -g @readwise/cli@0.5.9
+      - name: Run checks
+        run: npm run check
 
+      # Pas na de checks inloggen: devDependencies draaien dan zonder Readwise-token.
       - name: Log in to Readwise
         env:
           READWISE_TOKEN: ${{ secrets.READWISE_TOKEN }}
-        run: readwise login-with-token "$READWISE_TOKEN"
-
-      - name: Run checks
-        run: npm run check
+        run: npx --no-install readwise login-with-token "$READWISE_TOKEN"
 
       - name: Maak algemeen archiveplan
         run: npm run archive:plan -- --output .tmp/readwise/archive-plan.json
@@ -119,11 +117,24 @@ jobs:
         run: |
           FINAL_SHA="$(git rev-parse HEAD)" bash .github/scripts/write-maintenance-run.sh
 
-      - name: Bewaar archiveplan, journal en chain-context bij falen
+      - name: Bewaar chain-context-artifact
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: readwise-maintenance-archive-${{ github.run_id }}
-          path: .tmp/readwise/*.json
+          path: .tmp/readwise/maintenance-run.json
           if-no-files-found: ignore
-          retention-days: 14
+          retention-days: 7
+
+      - name: Maak debugbestanden zonder titels bij falen
+        if: failure()
+        run: bash .github/scripts/prepare-debug-artifact.sh .tmp/readwise .tmp/readwise-debug
+
+      - name: Bewaar debugbestanden bij falen
+        if: failure()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: readwise-debug-archive-${{ github.run_id }}
+          path: .tmp/readwise-debug/*.json
+          if-no-files-found: ignore
+          retention-days: 3

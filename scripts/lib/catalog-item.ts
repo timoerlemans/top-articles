@@ -27,10 +27,17 @@ export interface CatalogItem {
   alsoIn: string[];
 }
 
+/** Doorgestuurde e-mails en eigen uploads hebben geen publieke bron-URL. */
+function hasPrivateSource(doc: ReadwiseDocument): boolean {
+  return /^(?:mailto|private):/i.test(doc.source_url?.trim() ?? "");
+}
+
 /** Convert one Reader document to the public catalog shape without exposing raw workflow data. */
 export function toCatalogItem(doc: ReadwiseDocument, position: number | null): CatalogItem {
   const classification = classifyReaderDocument(doc);
-  const { whyRead, bestMoment } = publicReadingNotes(doc.notes);
+  // De site is publiek: van privébronnen verschijnt geen inhoud, alleen basismetadata.
+  const isPrivate = hasPrivateSource(doc);
+  const { whyRead, bestMoment } = publicReadingNotes(isPrivate ? null : doc.notes);
 
   return {
     position,
@@ -46,9 +53,9 @@ export function toCatalogItem(doc: ReadwiseDocument, position: number | null): C
     publishedDate: doc.published_date ?? null,
     savedDate: doc.saved_at ?? null,
     imageUrl: doc.image_url ?? null,
-    sourceUrl: doc.source_url ?? null,
+    sourceUrl: isPrivate ? null : doc.source_url ?? null,
     readwiseUrl: doc.url ?? null,
-    summary: doc.summary ?? null,
+    summary: isPrivate ? null : doc.summary ?? null,
     whyRead,
     bestMoment,
     tags: [...classification.interestTags],

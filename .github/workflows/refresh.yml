@@ -21,12 +21,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout workflow scripts
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           ref: ${{ github.event.workflow_run.head_branch }}
 
       - name: Download parent context
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           run-id: ${{ github.event.workflow_run.id }}
@@ -37,12 +37,12 @@ jobs:
         id: parent_context
         run: bash .github/scripts/resolve-parent-context.sh .chain/maintenance-run.json
 
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           ref: ${{ steps.parent_context.outputs.final_sha }}
           clean: false
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 24
 
@@ -52,13 +52,11 @@ jobs:
       - name: Check TypeScript source
         run: npm run check
 
-      - name: Install Readwise CLI
-        run: npm install -g @readwise/cli@0.5.9
-
+      # Pas na de checks inloggen: devDependencies draaien dan zonder Readwise-token.
       - name: Log in to Readwise
         env:
           READWISE_TOKEN: ${{ secrets.READWISE_TOKEN }}
-        run: readwise login-with-token "$READWISE_TOKEN"
+        run: npx --no-install readwise login-with-token "$READWISE_TOKEN"
 
       - name: Ensure operational fallback judgments
         run: npm run priority:judge -- ensure-fallback --all-later --report .tmp/readwise/priority-judge-audit.json
@@ -67,6 +65,8 @@ jobs:
         run: npm run build
 
       - name: Commit changes if any
+        env:
+          TARGET_BRANCH: ${{ steps.parent_context.outputs.branch }}
         run: |
           if git diff --quiet -- config/readwise-priority-judgments.json data/data.js data/score.js dist/src index.html; then
             echo "Geen wijzigingen in fallback-configuratie of gegenereerde browser- en Readwise-data"
@@ -76,7 +76,7 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add config/readwise-priority-judgments.json data/data.js data/score.js dist/src index.html
           git commit -m "chore: ververs Readwise-data en judgments"
-          bash .github/scripts/push-with-rebase-retries.sh "${{ steps.parent_context.outputs.branch }}" 3
+          bash .github/scripts/push-with-rebase-retries.sh "$TARGET_BRANCH" 3
 
       - name: Schrijf samenvatting
         if: always()
@@ -88,19 +88,11 @@ jobs:
             fi
           } >> "$GITHUB_STEP_SUMMARY"
 
-      - name: Bewaar fallback-audit
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: refresh-readwise-debug-${{ github.run_id }}
-          path: .tmp/readwise/*.json
-          if-no-files-found: ignore
-          retention-days: 14
-
       - name: Send top-1 email
         env:
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           MAIL_FROM: ${{ secrets.MAIL_FROM }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
         run: node dist/scripts/send-top1-email.js
 
       - name: Bewaar chain-context
@@ -116,11 +108,24 @@ jobs:
         run: |
           FINAL_SHA="$(git rev-parse HEAD)" bash .github/scripts/write-maintenance-run.sh
 
-      - name: Bewaar refresh- en chain-context-artifacts
+      - name: Bewaar chain-context-artifact
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: readwise-maintenance-refresh-${{ github.run_id }}
-          path: .tmp/readwise/*.json
+          path: .tmp/readwise/maintenance-run.json
           if-no-files-found: ignore
-          retention-days: 14
+          retention-days: 7
+
+      - name: Maak debugbestanden zonder titels bij falen
+        if: failure()
+        run: bash .github/scripts/prepare-debug-artifact.sh .tmp/readwise .tmp/readwise-debug
+
+      - name: Bewaar debugbestanden bij falen
+        if: failure()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: readwise-debug-refresh-${{ github.run_id }}
+          path: .tmp/readwise-debug/*.json
+          if-no-files-found: ignore
+          retention-days: 3

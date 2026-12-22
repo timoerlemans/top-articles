@@ -17,7 +17,6 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, "../..");
 const DATA_FILE = join(ROOT, "data", "data.js");
 const PRIORITY_FILE = join(ROOT, "data", "score.js");
-const MAIL_TO = "top1articletoday@t10s.nl";
 const TIME_ZONE = "Europe/Amsterdam";
 
 const directDomainSchema = z.enum(Object.keys(DIRECT_DOMAIN_TAGS) as [DirectDomain, ...DirectDomain[]]);
@@ -91,11 +90,15 @@ function dateLabel(date: Date): string {
 async function sendEmail({ subject, html, text }: { subject: string; html: string; text: string }): Promise<void> {
   const apiKey = process.env.RESEND_API_KEY;
   const from = process.env.MAIL_FROM;
+  const to = process.env.MAIL_TO;
   if (!apiKey) {
     throw new Error("RESEND_API_KEY ontbreekt");
   }
   if (!from) {
     throw new Error("MAIL_FROM ontbreekt");
+  }
+  if (!to) {
+    throw new Error("MAIL_TO ontbreekt");
   }
 
   const response = await fetch("https://api.resend.com/emails", {
@@ -104,7 +107,7 @@ async function sendEmail({ subject, html, text }: { subject: string; html: strin
       Authorization: `Bearer ${apiKey}`,
       "Content-Type": "application/json",
     },
-    body: JSON.stringify({ from, to: MAIL_TO, subject, html, text }),
+    body: JSON.stringify({ from, to, subject, html, text }),
   });
 
   if (!response.ok) {

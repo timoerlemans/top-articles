@@ -165,3 +165,10 @@ test("footer toont een stabiel UTC-buildnummer uit de gegenereerde data", async 
   assert.match(app, /getUTCSeconds\(\)/);
   assert.match(app, /pwaBuildEl\.textContent = `PWA-build \$\{formatBuildNumber\(data\.generatedAt\)\}`/);
 });
+
+test("de pagina staat via CSP alleen eigen scripts toe", async () => {
+  const html = await readFile(new URL("index.html", root), "utf8");
+  assert.match(html, /http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self';/);
+  assert.doesNotMatch(html, /unsafe-inline|unsafe-eval/);
+  assert.doesNotMatch(html, /<script(?![^>]*\bsrc=)[^>]*>/);
+});

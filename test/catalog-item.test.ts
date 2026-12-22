@@ -60,3 +60,15 @@ test("catalog output keeps public notes but excludes feedback and opaque metadat
   assert.ok(!("provenance" in item));
   assert.ok(item.tags.includes("custom topic"));
 });
+
+test("private sources publish only basic metadata", () => {
+  for (const source_url of ["mailto:reader-forwarded-email/abc", "private://read/abc"]) {
+    const item = toCatalogItem({ ...document([]), source_url }, null);
+    assert.equal(item.title, "Een leesbaar voorbeeld");
+    assert.equal(item.readwiseUrl, "https://read.readwise.io/read/catalog-item");
+    assert.equal(item.sourceUrl, null);
+    assert.equal(item.summary, null);
+    assert.equal(item.whyRead, null);
+    assert.equal(item.bestMoment, null);
+  }
+});

@@ -952,6 +952,7 @@ registerServiceWorker();
     img.className = "thumb";
     img.loading = "lazy";
     img.alt = "";
+    img.referrerPolicy = "no-referrer";
     img.src = imgSrc;
     img.addEventListener("error", () => { img.replaceWith(buildPlaceholder()); }, { once: true });
     return img;

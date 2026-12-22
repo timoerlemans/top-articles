@@ -4,6 +4,9 @@ node_modules/
 .superpowers/
 .claude/
 .codex/
+.env
+.env.*
+!.env.example
 dist/*
 !dist/src/
 !dist/src/**

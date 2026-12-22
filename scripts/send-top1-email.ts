@@ -12,7 +12,6 @@ import { resendEmailResponseSchema } from "./lib/external-schemas.js";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const DATA_FILE = join(resolve(__dirname, "../.."), "data", "data.js");
-const MAIL_TO = "top1articletoday@t10s.nl";
 
 const topArticleSchema = z.object({
   title: z.string(),
@@ -93,11 +92,15 @@ function buildText(sections: TopSection[], dateLabel: string): string {
 async function sendEmail({ subject, html, text }: { subject: string; html: string; text: string }): Promise<void> {
   const apiKey = process.env.RESEND_API_KEY;
   const from = process.env.MAIL_FROM;
+  const to = process.env.MAIL_TO;
   if (!apiKey) {
     throw new Error("RESEND_API_KEY ontbreekt");
   }
   if (!from) {
     throw new Error("MAIL_FROM ontbreekt");
+  }
+  if (!to) {
+    throw new Error("MAIL_TO ontbreekt");
   }
 
   const response = await fetch("https://api.resend.com/emails", {
@@ -106,7 +109,7 @@ async function sendEmail({ subject, html, text }: { subject: string; html: strin
       Authorization: `Bearer ${apiKey}`,
       "Content-Type": "application/json",
     },
-    body: JSON.stringify({ from, to: MAIL_TO, subject, html, text }),
+    body: JSON.stringify({ from, to, subject, html, text }),
   });
 
   if (!response.ok) {
@@ -136,7 +139,7 @@ async function main() {
     html: buildHtml(sections, dateLabel),
     text: buildText(sections, dateLabel),
   });
-  console.log(`Mail verstuurd naar ${MAIL_TO} met ${String(sections.length)} secties.`);
+  console.log(`Mail verstuurd met ${String(sections.length)} secties.`);
 }
 
 main().catch((error: unknown) => {
