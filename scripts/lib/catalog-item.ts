@@ -27,9 +27,13 @@ export interface CatalogItem {
   alsoIn: string[];
 }
 
-/** Doorgestuurde e-mails en eigen uploads hebben geen publieke bron-URL. */
+/** Hosts waarop Reader eigen uploads achter een login aanbiedt; blog.readwise.io is wel publiek. */
+const PRIVATE_SOURCE_HOSTS = new Set(["readwise.io", "www.readwise.io", "read.readwise.io"]);
+
+/** Alleen een externe http(s)-bron geldt als publiek; al het andere, ook een lege URL, is privé. */
 function hasPrivateSource(doc: ReadwiseDocument): boolean {
-  return /^(?:mailto|private):/i.test(doc.source_url?.trim() ?? "");
+  const url = URL.parse(doc.source_url?.trim() ?? "");
+  return !url || !/^https?:$/.test(url.protocol) || PRIVATE_SOURCE_HOSTS.has(url.hostname);
 }
 
 /** Convert one Reader document to the public catalog shape without exposing raw workflow data. */

@@ -61,8 +61,22 @@ test("catalog output keeps public notes but excludes feedback and opaque metadat
   assert.ok(item.tags.includes("custom topic"));
 });
 
+test("public web sources keep their summary", () => {
+  for (const source_url of ["https://example.test/source", "https://blog.readwise.io/post"]) {
+    assert.equal(toCatalogItem({ ...document([]), source_url }, null).summary, "Publieke samenvatting.");
+  }
+});
+
 test("private sources publish only basic metadata", () => {
-  for (const source_url of ["mailto:reader-forwarded-email/abc", "private://read/abc"]) {
+  for (const source_url of [
+    "mailto:reader-forwarded-email/abc",
+    "private://read/abc",
+    "https://read.readwise.io/read/abc",
+    "https://readwise.io/reader/document_raw_content/123",
+    "geen url",
+    "",
+    null,
+  ]) {
     const item = toCatalogItem({ ...document([]), source_url }, null);
     assert.equal(item.title, "Een leesbaar voorbeeld");
     assert.equal(item.readwiseUrl, "https://read.readwise.io/read/catalog-item");
