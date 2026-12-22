@@ -602,7 +602,7 @@ Registreer `accepted`, `rejected`, `duplicate` of `error` per URL. Rapporteer ko
 
 ## Documentatie: Obsidian lognotitie
 
-Maak aan het einde van de sessie (of tussentijds bij grote batches) een lognotitie aan in `Calendar/Logs/`.
+Maak aan het einde van de sessie (of tussentijds bij grote batches) een lognotitie aan in `/mnt/c/obsidian/Calendar/Logs/`.
 
 **Bestandsnaam:** `{YYYY-MM-DD} Readwise triage log.md`
 Als het bestand al bestaat: voeg toe aan het bestaande bestand.
@@ -656,7 +656,7 @@ Verwijder nooit Obsidian-lognotities.
 
 When `mcp__readwise__reader_create_highlight` returns an error, save the passage as a literatuurnotitie in Obsidian:
 
-1. **Bestandspad:** `Atlas/Notes/Literature/[Titel].md`
+1. **Bestandspad:** `/mnt/c/obsidian/Atlas/Notes/Literature/[Titel].md`
    - Saniteer de titel: spaties behouden, tekens `'/\:*?"<>|` verwijderen of vervangen door een spatie
 2. **Bestand bestaat niet:** maak aan met `Write` met onderstaande frontmatter + het highlight als blockquote onder `## Highlights`
 3. **Bestand bestaat al** (bijv. tweede highlight van hetzelfde document, of tweede run): voeg het highlight toe via `Edit` onderaan het `## Highlights`-blok

@@ -11,3 +11,7 @@ dist/*
 !dist/src/
 !dist/src/**
 .DS_Store
+
+# Persoonlijke notities horen in de Obsidian-vault, niet in deze openbare repo
+/Calendar/
+/Atlas/

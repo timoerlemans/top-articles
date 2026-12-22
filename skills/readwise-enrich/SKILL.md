@@ -344,7 +344,7 @@ mcp__readwise__reader_create_highlight(
 
 If a highlight returns an error, record the per-document error in the manifest and do **not** retry with modified text. If the exact source passage is still available, save it as a fallback note in Obsidian:
 
-1. **Bestandspad:** `Atlas/Notes/Literature/[Gesaniteerde Titel].md`
+1. **Bestandspad:** `/mnt/c/obsidian/Atlas/Notes/Literature/[Gesaniteerde Titel].md`
    - Saniteer de titel: spaties behouden, tekens `'/\:*?"<>|` vervangen door spatie
 2. **Bestand bestaat niet:** maak aan met `Write` met onderstaande frontmatter + het highlight als blockquote onder `## Highlights`
 3. **Bestand bestaat al** (bijv. tweede highlight van hetzelfde document, of tweede run): voeg het highlight toe via `Edit` onderaan het `## Highlights`-blok
@@ -450,7 +450,7 @@ Rapporteer in het eindoverzicht: `↳ X links toegevoegd aan inbox.`
 
 ## Step 7: Obsidian lognotitie
 
-Maak aan het einde van de sessie een lognotitie aan in `Calendar/Logs/`.
+Maak aan het einde van de sessie een lognotitie aan in `/mnt/c/obsidian/Calendar/Logs/`.
 
 **Bestandsnaam:** `{YYYY-MM-DD} Readwise enrich log.md`
 Als het bestand al bestaat: voeg toe aan het bestaande bestand.

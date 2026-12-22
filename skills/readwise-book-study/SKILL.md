@@ -85,7 +85,7 @@ Voor elke geselecteerde passage:
 2. Bij succes: registreer de highlight in het manifest en resultaat.
 3. Bij error: registreer de fout en schrijf alleen de exacte passage als fallback naar:
 
-`Atlas/Notes/Sources/[Titel] - Highlights.md`
+`/mnt/c/obsidian/Atlas/Notes/Sources/[Titel] - Highlights.md`
 
 Gebruik dit formaat bij nieuwe fallback-notities:
 
@@ -129,7 +129,7 @@ Bij bestaande fallback-notities:
 
 Maak of update een Nederlandse literatuurnotitie:
 
-`Atlas/Notes/Literature/Books/[Titel] ([Auteur]).md`
+`/mnt/c/obsidian/Atlas/Notes/Literature/Books/[Titel] ([Auteur]).md`
 
 Gebruik vaultconventies. Schrijf alleen binnen een bestaande `pipeline-managed` sectie; als de bestaande notitie geen ondubbelzinnige eigendomsmarker heeft, behoud haar ongewijzigd en rapporteer `ownership-unknown` in plaats van haar te overschrijven.
 
