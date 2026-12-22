@@ -596,7 +596,7 @@ Na elk succesvol verwerkt document: voeg interessante gelinkte URLs automatisch 
 
 Registreer `accepted`, `rejected`, `duplicate` of `error` per URL. Rapporteer kort: `↳ X links toegevoegd aan inbox.` plus afgewezen of mislukte URL's.
 
-**Geen automatische reorder:** deze skill roept `readwise-reorder` niet meer zelf aan voor nieuw naar `later` verplaatste documenten. Wil de gebruiker dat nieuwe `later`-documenten alsnog een `lees-`/`boek-`-positie krijgen, verwijs dan naar de `readwise-reorder`-skill (Modus B) als losse, expliciete vervolgstap — nooit stilzwijgend meelopen in deze skill.
+**Geen automatische reorder:** deze skill roept `readwise-priority-sync` of `readwise-reorder` niet zelf aan voor nieuw naar `later` verplaatste documenten. Wil de gebruiker dat nieuwe `later`-documenten alsnog een `lees-`/`boek-`-positie krijgen, verwijs dan naar de `readwise-priority-sync`-skill als losse, expliciete vervolgstap — nooit stilzwijgend meelopen in deze skill.
 
 ---
 
