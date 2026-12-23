@@ -6,7 +6,7 @@ window.TOP_ARTICLES = {
     "complete": true,
     "profiles": {}
   },
-  "generatedAt": "2026-12-22T21:03:40.916Z",
+  "generatedAt": "2026-12-23T11:41:17.990Z",
   "families": [
     {
       "id": "algemeen",
@@ -61211,33 +61211,33 @@ window.TOP_ARTICLES = {
           "position": 19
         },
         {
-          "id": "01m398yc7c60mgn63hvrfreqw8",
-          "title": "Poetry Is Not a Luxury",
-          "position": 20
-        },
-        {
           "id": "01m6knewadxyksngqcjeq605c9",
           "title": "🎓 Why Redistribution Alone Doesn't Move People Between Social Classes",
-          "position": 21
-        },
-        {
-          "id": "01m3994zp56c3bka9grq2k98tp",
-          "title": "Why We Need to Consider Switching to a 4-Day Workweek",
-          "position": 22
+          "position": 20
         },
         {
           "id": "01m3c9g48smpwj7954pkvpp2zq",
           "title": "Agile Planning Circles – the artifacts",
-          "position": 23
+          "position": 21
         },
         {
           "id": "01m3cb3whaaxfkqzwdh0snehej",
           "title": "How to run a retrospective meeting in 6 steps",
-          "position": 24
+          "position": 22
         },
         {
           "id": "01m95ghnz1jxm7dv1w3pkxyar2",
           "title": "Bliss—a-second-by-second joy and gratitude at the gift of being alive, conscious—lies on the other side of crushin…",
+          "position": 23
+        },
+        {
+          "id": "01m3pjg369bw4jqvs3yyqshcxw",
+          "title": "The Power That Shapes Who You Think You Should Be (Often Without You Even Noticing)",
+          "position": 24
+        },
+        {
+          "id": "01m4yvw2405j0m7sdqs200ng1s",
+          "title": "To Switch, or Not to Switch the AI Model",
           "position": 25
         }
       ]
