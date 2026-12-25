@@ -6,7 +6,7 @@ window.TOP_ARTICLES = {
     "complete": true,
     "profiles": {}
   },
-  "generatedAt": "2026-12-24T11:39:00.137Z",
+  "generatedAt": "2026-12-25T12:03:49.551Z",
   "families": [
     {
       "id": "algemeen",
@@ -61136,108 +61136,108 @@ window.TOP_ARTICLES = {
           "position": 4
         },
         {
-          "id": "01m3c9fkfk1r3wtzdszg03pecq",
-          "title": "What Is Psychological Safety?",
-          "position": 5
-        },
-        {
           "id": "01m4mxpcrp5ecfe1jnmgw97p9f",
           "title": "If your team is happy, are you doing a good job?",
-          "position": 6
+          "position": 5
         },
         {
           "id": "01m4mxpxrevf72qey9pd30habf",
           "title": "Difficult Team Member? Change the Situation, Not the Person",
-          "position": 7
+          "position": 6
         },
         {
           "id": "01m4mxqnhzkjb13x7bdxszs4pa",
           "title": "Mapping power in a matrix organisation: Seeing who can really make things happen",
-          "position": 8
+          "position": 7
         },
         {
           "id": "01m43dhx8the2g12ar1anpr3na",
           "title": "Communication Is ... Translation",
-          "position": 9
+          "position": 8
         },
         {
           "id": "01m4sk7xbev0csngrkw7ezxfh0",
           "title": "Welcome to the Workplace. Good Luck Figuring It Out.",
-          "position": 10
-        },
-        {
-          "id": "01m3c9fqw050mxx7dsfhet3t6b",
-          "title": "TL; DR: Estimates Are Useful, Just Ditch the Numbers",
-          "position": 11
-        },
-        {
-          "id": "01m3c9ghtxbpfsjny1mvs5epae",
-          "title": "Four Kinds of Power, and How They Work in Organisations",
-          "position": 12
-        },
-        {
-          "id": "01m3cb3ajq0dynkav0s12cn8p9",
-          "title": "The 4 Stages of Psychological Safety by Timothy Clark",
-          "position": 13
-        },
-        {
-          "id": "01m3cb3dw9r8bbxaervxrhm68q",
-          "title": "The GROW Model and the powerful questions",
-          "position": 14
-        },
-        {
-          "id": "01m3cb3m7rq080qjdpzyeyd7v4",
-          "title": "Stages of team development: Tuckman’s 5 stages explained",
-          "position": 15
-        },
-        {
-          "id": "01m3c9fnft0jarpf74b77mrne2",
-          "title": "Self-Organization Eats Agile at Scale for Breakfast",
-          "position": 16
+          "position": 9
         },
         {
           "id": "01m3fe92ymyskn9x20za5fda1b",
           "title": "Code of Ethical Conduct for Agile Coaching",
-          "position": 17
+          "position": 10
         },
         {
           "id": "01m6gbsmqtbdk0m3gejz91p6rx",
           "title": "Four useful questions",
-          "position": 18
-        },
-        {
-          "id": "01m3cb3gpqmpsv8vqrtrmk8mfa",
-          "title": "Building trust, active listening and constructive feedback: 3 core tools in coaching",
-          "position": 19
+          "position": 11
         },
         {
           "id": "01m6knewadxyksngqcjeq605c9",
           "title": "🎓 Why Redistribution Alone Doesn't Move People Between Social Classes",
-          "position": 20
-        },
-        {
-          "id": "01m3c9g48smpwj7954pkvpp2zq",
-          "title": "Agile Planning Circles – the artifacts",
-          "position": 21
-        },
-        {
-          "id": "01m3cb3whaaxfkqzwdh0snehej",
-          "title": "How to run a retrospective meeting in 6 steps",
-          "position": 22
+          "position": 12
         },
         {
           "id": "01m95ghnz1jxm7dv1w3pkxyar2",
           "title": "Bliss—a-second-by-second joy and gratitude at the gift of being alive, conscious—lies on the other side of crushin…",
-          "position": 23
+          "position": 13
         },
         {
           "id": "01m3pjg369bw4jqvs3yyqshcxw",
           "title": "The Power That Shapes Who You Think You Should Be (Often Without You Even Noticing)",
-          "position": 24
+          "position": 14
         },
         {
           "id": "01m4yvw2405j0m7sdqs200ng1s",
           "title": "To Switch, or Not to Switch the AI Model",
+          "position": 15
+        },
+        {
+          "id": "01m630n1qbyvwk2m7e32eefkbv",
+          "title": "The Product Backlog Refinement Agent",
+          "position": 16
+        },
+        {
+          "id": "01m4jp40rkevzjv5xyngmtthj0",
+          "title": "How to make your team read your mind",
+          "position": 17
+        },
+        {
+          "id": "01m4z5q54rtrdm9myd5phvam7t",
+          "title": "Why does music move us?",
+          "position": 18
+        },
+        {
+          "id": "01m5pjg0w7090h1rpxgn62420x",
+          "title": "Interessante dingen bestaan niet; geïnteresseerde mensen wel",
+          "position": 19
+        },
+        {
+          "id": "01m45a14vq9drbgqajeqxzh3ge",
+          "title": "First women of philosophy",
+          "position": 20
+        },
+        {
+          "id": "01m3fb9vd5qc5gaw8dzcre20m6",
+          "title": "Plan mode is dead",
+          "position": 21
+        },
+        {
+          "id": "01m2a8v1prarfgvmkgwy4ercs4",
+          "title": "Beyond Autonomous Teams in Software Product Development",
+          "position": 22
+        },
+        {
+          "id": "01m43x3maqp34bay2egnk1wa2j",
+          "title": "I don't want the details",
+          "position": 23
+        },
+        {
+          "id": "01m649bjfce5r8g5khpzxmmtb5",
+          "title": "What I learned about power from LBJ and Robert Moses",
+          "position": 24
+        },
+        {
+          "id": "01m3xsf7y0hmmx9v9c5h5sak2f",
+          "title": "Inventing and Implementing “The Scrum Master Dilemma Game”",
           "position": 25
         }
       ]
