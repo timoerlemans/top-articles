@@ -18,6 +18,7 @@ import { categoryFor, DIRECT_DOMAIN_TAGS, isBook, isPdf, matchedDomainsFromTags 
 import type { PriorityDocument, DirectDomain } from "./priority-document.js";
 import { DEFAULT_TOPIC_TAG_TAXONOMY } from "./priority-topic-taxonomy.js";
 import { PHILOSOPHY_TAGS } from "./philosophy-profile.js";
+import { isDutchTitle } from "./dutch-title.js";
 import { canonicalInterestTags, READWISE_TAG_ALIASES } from "./readwise-tags.js";
 import { SEQUENCE_ORDER, TOPIC_SEQUENCE_ORDER } from "./priority-sequences.js";
 import type { PrioritySequence, TopicSequence } from "./priority-sequences.js";
@@ -110,7 +111,7 @@ export function readerClassificationFingerprintInput(): Record<string, unknown> 
     topicRelevance: DEFAULT_TOPIC_TAG_TAXONOMY,
     philosophy: PHILOSOPHY_TAGS,
     coreInterest: { labels: CORE_INTEREST_LABELS, ...coreInterestFingerprintInput() },
-    language: { explicitPrecedence: ["nl", "en", "fr"], tagPrecedence: ["nl", "en", "fr"] },
+    language: { explicitPrecedence: ["nl", "en", "fr"], tagPrecedence: ["nl", "en", "fr"], titleFallback: "dutch-title-v1" },
     fallback: { automaticJudger: AUTOMATED_FALLBACK_JUDGER, confidence: "low" },
   };
 }
@@ -178,13 +179,19 @@ function tagLanguage(tags: readonly string[]): "nl" | "en" | "fr" | null {
   return null;
 }
 
+/** De titel beslist alleen als Reader geen taal levert; het lijst-endpoint geeft het taalveld niet terug. */
+function documentLanguage(document: PriorityDocument, tags: readonly string[]): "nl" | "en" | "fr" | null {
+  const explicit = languageCode(document.language) ?? tagLanguage(tags);
+  return explicit ?? (!normalize(document.language) && isDutchTitle(document.title) ? "nl" : null);
+}
+
 function publicLanguageFor(document: PriorityDocument, tags: readonly string[]): "Nederlands" | "Engels" | "Frans" | null {
-  const code = languageCode(document.language) ?? tagLanguage(tags);
+  const code = documentLanguage(document, tags);
   return code === "nl" ? "Nederlands" : code === "en" ? "Engels" : code === "fr" ? "Frans" : null;
 }
 
 function isDutchFor(document: PriorityDocument, tags: readonly string[]): boolean {
-  return (languageCode(document.language) ?? tagLanguage(tags)) === "nl";
+  return documentLanguage(document, tags) === "nl";
 }
 
 const LIGHT_TOPIC_TAGS = new Set([

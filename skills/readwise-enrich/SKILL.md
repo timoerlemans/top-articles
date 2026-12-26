@@ -241,7 +241,7 @@ Use `title` + `author` + `site_name` + `summary` to pick the best tags from the 
 - Prefer specificity. Max 3 tags, 1–2 is usually right.
 - Extra, buiten de 1–3-limiet: als 2c uitkomt op `Beste moment: ontspannen`, voeg dan ook `light-reading` toe (zie 2c hieronder).
 
-**Taaldetectie:** bepaal de taal van de **originele tekst** (`html_content` of `content` — nooit de `summary` of `notes`, die zijn altijd Nederlands door het enrich-proces) als ISO-code (`nl`, `en`, `de`, `fr`, ...). Is content niet beschikbaar: gebruik de titel als proxy. Geef dit mee als `language` in dezelfde `bulk_edit_document_metadata`-aanroep als Stap 3 (notes + tags) — geen aparte taaltag meer nodig.
+**Taaldetectie:** bepaal de taal van de **originele tekst** (`html_content` of `content` — nooit de `summary` of `notes`, die zijn altijd Nederlands door het enrich-proces) als ISO-code (`nl`, `en`, `de`, `fr`, ...). Is content niet beschikbaar: gebruik de titel als proxy. Geef dit mee als `language` in dezelfde `bulk_edit_document_metadata`-aanroep als Stap 3 (notes + tags). Voeg bij `nl` ook de taaltag `dutch` toe aan de volledige tagset, buiten de 1–3-limiet: de lijstopvraag van Reader levert `language` niet terug, dus Top Articles herkent Nederlandse documenten aan deze tag.
 
 ### 2b. Highlights and source coverage
 
@@ -323,7 +323,7 @@ Use `bulk_edit_document_metadata` even for a single document when the live tagse
 ```
 documents = [
   { document_id: <id>, tags: ["<all preserved and canonical tags>"], notes: "<pipeline-owned note plus preserved feedback>", language: "nl" }
-  // tags includes "light-reading" too if Beste moment: ontspannen (see 2c)
+  // tags includes "light-reading" too if Beste moment: ontspannen (see 2c), and "dutch" if language is nl (see 2a)
 ]
 ```
 

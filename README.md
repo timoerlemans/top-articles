@@ -10,7 +10,7 @@ De broncode is strict TypeScript. `tsc` schrijft de browsermodules naar
 gegenereerd bestand dat wordt gecommit. `data/data.js` bevat toplijsten, een catalogus van alle
 actieve Reader-documenten in `later` en de afgeleide lijsten Consensus, Nieuw en
 Tijdloos. Het bevat geen ruwe `notes`: alleen titel, auteur, samenvatting, leestijd,
-publicatie-/toevoegdatum, taal (afgeleid uit een kleine vaste set taal-tags), een korte
+publicatie-/toevoegdatum, taal (uit een kleine vaste set taal-tags, of anders uit een duidelijk Nederlandse titel), een korte
 "waarom lezen"/"beste moment"-notitie, afbeelding en links.
 
 `data/score.js` wordt tegelijk gegenereerd en bevat `readwise-priority-v8` voor alle actuele
@@ -71,6 +71,11 @@ lijsten, en de aparte tagsynchronisatie kan ze later naar Reader schrijven.
 De reeks `Luchtig` omvat naast `light-reading` ook inhoudelijk lichte artikelen met de tags
 `fiction`, `games`, `health & wellness`, `food & cooking`, `sports & recreation` en
 `entertainment & pop culture`. Boeken blijven ook hier uitgesloten door de boekenregel.
+
+De Reader-lijstopvraag levert het taalveld niet, dus een taal die alleen daar staat is onzichtbaar
+voor deze repo. Een taaltag (`dutch`, `english`, `french`) beslist; zonder taaltag telt een titel met
+minstens twee Nederlandse functiewoorden als Nederlands (`scripts/lib/dutch-title.ts`). Samenvattingen
+en notities tellen niet mee, omdat die ook bij anderstalige artikelen Nederlands zijn.
 
 De build wijzigt nooit Reader-tags. Nederlandse taalherkenning bepaalt de afzonderlijke
 Dutch-reeksen en geeft Nederlandstalige documenten in elke inhoudscategorie vijf scorepunten.
