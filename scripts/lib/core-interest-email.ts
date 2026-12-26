@@ -185,19 +185,6 @@ export function amsterdamDateKey(date: Date): string {
   }).format(date);
 }
 
-export function isAmsterdamEightOClock(date: Date): boolean {
-  const hour = Number(new Intl.DateTimeFormat("en-GB", {
-    timeZone: AMSTERDAM_TIME_ZONE,
-    hour: "2-digit",
-    hourCycle: "h23",
-  }).formatToParts(date).find((part) => part.type === "hour")?.value);
-  return hour === 8;
-}
-
-export function shouldSendCoreInterestEmail(date: Date, force: boolean): boolean {
-  return force || isAmsterdamEightOClock(date);
-}
-
 export function dailyRandomFor(seed: string): () => number {
   let state = 2_166_136_261;
   for (const character of seed) {
