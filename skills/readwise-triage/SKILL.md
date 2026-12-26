@@ -256,7 +256,7 @@ Beste moment: [analytisch|reflectief|leergierig|ontspannen|geconcentreerd|geïns
 
 Bepaal de taal van de **originele tekst** (`html_content` of `content` — nooit de zelfgeschreven notitie, die is altijd Nederlands) als ISO-code (`nl`, `en`, `de`, `fr`, ...). Is de bron niet beschikbaar, registreer `partial`/`missing`/`error` en gebruik de titel niet als vervanging voor bronanalyse.
 
-Gebruik mcp__readwise__reader_bulk_edit_document_metadata met documents=[{document_id: "{next_id}", notes: "...", language: "nl"}] — notitie en taal in dezelfde aanroep, geen aparte taalstap meer nodig.
+Gebruik mcp__readwise__reader_bulk_edit_document_metadata met documents=[{document_id: "{next_id}", notes: "...", language: "nl"}] — notitie en taal in dezelfde aanroep. Voeg bij `nl` in Stap 6 ook de taaltag `dutch` toe.
 
 ## Stap 5: Highlights aanmaken (parallel met Stap 4 en 6)
 Kopieer voor elke passage het exacte <p>-element (inclusief alle inline style-attributen) uit html_content.
@@ -505,7 +505,7 @@ Select **1–3 content tags** from the taxonomy below. Fetch the current complet
 
 If `Beste moment: ontspannen` was chosen in Phase C, always also include `light-reading` in `tag_names` — this is separate from the 1–3 limit, which applies only to the content taxonomy tags above.
 
-**Taaldetectie:** wordt afgehandeld via het `language`-veld op `bulk_edit_document_metadata` — geen aparte taaltag meer nodig hier.
+**Taaldetectie:** het `language`-veld wordt gezet via `bulk_edit_document_metadata`. Voeg bij `nl` ook de taaltag `dutch` toe, buiten de 1–3-limiet: de lijstopvraag van Reader levert `language` niet terug, dus Top Articles herkent Nederlandse documenten aan deze tag.
 
 **Taxonomy (use lowercase exactly as written):**
 `learning & meta-learning` · `behavioral psychology & coaching` · `adhd & neurodivergence` · `political philosophy` · `totalitarianism & fascism` · `ai ethics & society` · `philosophy` · `history` · `sociology & social structures` · `economics` · `technology` · `software development` · `front-end software development` · `science` · `arts & culture` · `fiction` · `games` · `current affairs & politics` · `business & startups` · `professional development` · `health & wellness` · `personal growth & life philosophy` · `environment & sustainability` · `food & cooking` · `sports & recreation` · `entertainment & pop culture` · `research papers & academia` · `professional documents` · `scrum` · `agile`

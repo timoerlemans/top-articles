@@ -2897,7 +2897,7 @@
     "model": "readwise-priority-tag-plan-v3",
     "priorityModel": "readwise-priority-v8",
     "scope": "later",
-    "sourceFingerprint": "2615db68c1b33de0a56f3c4305339f47b21f54d8b68d05ebe25bbe071e0f3a98",
+    "sourceFingerprint": "a4d651e9f3d019d86a80646e23c72e8971cf7bb527bfbb438b0ad7fcbdbdfcbd",
     "summary": {
       "documents": 16,
       "additions": 85,
@@ -3762,14 +3762,14 @@
         "tag": "lees-0008"
       }
     ],
-    "planHash": "a2ed81d673693db989aea4dd27c1b740a62f741fa77fa2622915485995ef9315"
+    "planHash": "8435c2488445fa241780dd1fd8f855a3c9a69c732f7bb7b374becf4c3845f981"
   },
   "archivePlan": {
     "generatedAt": "2026-10-10T12:00:00.000Z",
     "model": "readwise-archive-plan-v1",
     "priorityModel": "readwise-priority-v8",
     "scope": "later",
-    "sourceFingerprint": "6b3bdb862880718c930c6a080108caa1b107229577a641427a7dc427046544a3",
+    "sourceFingerprint": "2ee4701d39e4fe991acaa76787cac9f9e24c8a193dc66fad86bf93a0e3ec8b8a",
     "summary": {
       "documents": 16,
       "protected": 16,
@@ -3929,6 +3929,6 @@
     ],
     "candidateDocumentIds": [],
     "candidates": [],
-    "planHash": "ee7eefe4330a98b7560f70a2fb01f875a792d104da4ecdf6124f278c02fad1d7"
+    "planHash": "4ff4f419ee65453f1a7abea1d2b6a2b29687b71a331ea9bbb6d49448c800e154"
   }
 }
