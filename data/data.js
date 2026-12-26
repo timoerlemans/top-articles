@@ -6,7 +6,7 @@ window.TOP_ARTICLES = {
     "complete": true,
     "profiles": {}
   },
-  "generatedAt": "2026-12-25T12:03:49.551Z",
+  "generatedAt": "2026-12-26T11:15:47.232Z",
   "families": [
     {
       "id": "algemeen",
@@ -61161,83 +61161,83 @@ window.TOP_ARTICLES = {
           "position": 9
         },
         {
-          "id": "01m3fe92ymyskn9x20za5fda1b",
-          "title": "Code of Ethical Conduct for Agile Coaching",
-          "position": 10
-        },
-        {
           "id": "01m6gbsmqtbdk0m3gejz91p6rx",
           "title": "Four useful questions",
-          "position": 11
+          "position": 10
         },
         {
           "id": "01m6knewadxyksngqcjeq605c9",
           "title": "🎓 Why Redistribution Alone Doesn't Move People Between Social Classes",
-          "position": 12
+          "position": 11
         },
         {
           "id": "01m95ghnz1jxm7dv1w3pkxyar2",
           "title": "Bliss—a-second-by-second joy and gratitude at the gift of being alive, conscious—lies on the other side of crushin…",
-          "position": 13
+          "position": 12
         },
         {
           "id": "01m3pjg369bw4jqvs3yyqshcxw",
           "title": "The Power That Shapes Who You Think You Should Be (Often Without You Even Noticing)",
-          "position": 14
+          "position": 13
         },
         {
           "id": "01m4yvw2405j0m7sdqs200ng1s",
           "title": "To Switch, or Not to Switch the AI Model",
-          "position": 15
+          "position": 14
         },
         {
           "id": "01m630n1qbyvwk2m7e32eefkbv",
           "title": "The Product Backlog Refinement Agent",
-          "position": 16
+          "position": 15
         },
         {
           "id": "01m4jp40rkevzjv5xyngmtthj0",
           "title": "How to make your team read your mind",
-          "position": 17
+          "position": 16
         },
         {
           "id": "01m4z5q54rtrdm9myd5phvam7t",
           "title": "Why does music move us?",
-          "position": 18
+          "position": 17
         },
         {
           "id": "01m5pjg0w7090h1rpxgn62420x",
           "title": "Interessante dingen bestaan niet; geïnteresseerde mensen wel",
-          "position": 19
+          "position": 18
         },
         {
           "id": "01m45a14vq9drbgqajeqxzh3ge",
           "title": "First women of philosophy",
-          "position": 20
-        },
-        {
-          "id": "01m3fb9vd5qc5gaw8dzcre20m6",
-          "title": "Plan mode is dead",
-          "position": 21
+          "position": 19
         },
         {
           "id": "01m2a8v1prarfgvmkgwy4ercs4",
           "title": "Beyond Autonomous Teams in Software Product Development",
-          "position": 22
+          "position": 20
         },
         {
           "id": "01m43x3maqp34bay2egnk1wa2j",
           "title": "I don't want the details",
-          "position": 23
+          "position": 21
         },
         {
           "id": "01m649bjfce5r8g5khpzxmmtb5",
           "title": "What I learned about power from LBJ and Robert Moses",
-          "position": 24
+          "position": 22
         },
         {
           "id": "01m3xsf7y0hmmx9v9c5h5sak2f",
           "title": "Inventing and Implementing “The Scrum Master Dilemma Game”",
+          "position": 23
+        },
+        {
+          "id": "01m42nfy60gm6jzew68zd47tab",
+          "title": "The Ticket Is Not The Work",
+          "position": 24
+        },
+        {
+          "id": "01m4zyxsb59qr3v6e8t0tvtn61",
+          "title": "I'm not asking for a Scrum Master. I'm asking for a name on a line.",
           "position": 25
         }
       ]
