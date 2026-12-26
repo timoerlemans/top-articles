@@ -49,6 +49,13 @@ jobs:
       - name: Run public Hurl smoke test
         run: hurl --test --variable "base_url=$SITE_URL" quality/hurl/site.hurl
 
+      # Draait ook als de smoketest faalt, zodat een leeg leesmenu altijd zichtbaar is.
+      - name: Check that the reading menu is filled
+        if: always()
+        run: |
+          npm ci --ignore-scripts
+          npm run reading:menu-check
+
       - name: Run Lighthouse audit
         if: always()
         continue-on-error: true

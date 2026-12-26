@@ -5,7 +5,7 @@ import { execFile } from "node:child_process";
 import { promisify } from "node:util";
 import { resolve } from "node:path";
 
-import { mergeReviewedConfig } from "./lib/review-publication.js";
+import { keepsAcceptedProfile, mergeReviewedConfig } from "./lib/review-publication.js";
 import { validatePriorityJudgments } from "./lib/priority-judgments.js";
 import { validateReadingProfiles } from "./lib/reading-profiles.js";
 
@@ -13,10 +13,12 @@ const CONFIGS = {
   priorityJudgments: {
     file: "readwise-priority-judgments.json",
     validate: validatePriorityJudgments,
+    keepsCurrent: undefined,
   },
   readingProfiles: {
     file: "readwise-reading-profiles.json",
     validate: validateReadingProfiles,
+    keepsCurrent: keepsAcceptedProfile,
   },
 } as const;
 const exec = promisify(execFile);
@@ -70,9 +72,10 @@ async function main(): Promise<void> {
       producedIds: entry.ids,
       producedTopLevelKeys: topLevelKeys,
       validate: definition.validate,
+      ...(definition.keepsCurrent ? { keepsCurrent: definition.keepsCurrent } : {}),
     });
     outputs.push({ path: resolve(outputRoot, definition.file), value: merged.value });
-    console.log(`${name}: ${String(merged.changedIds.length)} IDs gepubliceerd; baselineconflicten 0.`);
+    console.log(`${name}: ${String(merged.changedIds.length)} IDs gepubliceerd; ${String(merged.retainedIds.length)} geaccepteerde beoordelingen behouden boven een draft; baselineconflicten 0.`);
   }
   await mkdir(outputRoot, { recursive: true });
   for (const output of outputs) {
