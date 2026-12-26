@@ -14,6 +14,10 @@ brontekst of voldoende volledige inhoudelijke evidence. Ruwe tekst/feedback hoor
 in config. Titel, tags, huidige rang of “Beste moment” alleen bewijzen geen toegankelijkheid.
 Boeken/video of onleesbare/paywall-inhoud: rejected. Ontbrekende tekst/zekerheid: draft;
 haal meer broninhoud op voordat je beslist.
+Vervang een actueel geaccepteerd profiel nooit door een draft omdat een run de tekst niet kon
+ophalen. `review:publish` behoudt het geaccepteerde profiel zolang bron, rubric en voorkeuren
+gelijk zijn. De dagelijkse sitecontrole faalt wanneer het leesmenu minder dan 25 profielen bevat
+(`npm run reading:menu-check`).
 
 - `effort`: 0 moeiteloos; 1 weinig concentratie; 2 aandacht nodig; 3 technisch/abstract;
   4 intensief bestuderen. Lengte is apart en bepaalt deze score niet automatisch.

@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { mergeReviewedConfig, type ReviewedConfigPublication } from "../scripts/lib/review-publication.js";
+import { keepsAcceptedProfile, mergeReviewedConfig, type ReviewedConfigPublication } from "../scripts/lib/review-publication.js";
 
 function config(items: Record<string, unknown>, extra: Record<string, unknown> = {}) {
   return { version: 1, items, ...extra };
@@ -67,4 +67,40 @@ test("publication requires valid proposed and merged config objects", () => {
   };
 
   assert.throws(() => mergeReviewedConfig(publication), /proposed|valid/i);
+});
+
+const profile = (status: string, overrides: Record<string, unknown> = {}) => ({
+  status, rubricVersion: "reading-profile-v2", sourceFingerprint: "source", preferencesFingerprint: "preferences", ...overrides,
+});
+const profilePublication = (before: unknown, next: unknown): ReviewedConfigPublication => ({
+  name: "profiles",
+  baseline: config({ one: before }),
+  remote: config({ one: before }),
+  proposed: config({ one: next }),
+  producedIds: ["one"],
+  validate: valid,
+  keepsCurrent: keepsAcceptedProfile,
+});
+
+test("publication keeps an accepted profile when a run only yields a draft for the same source", () => {
+  const accepted = profile("accepted", { traits: { effort: 1 } });
+  const result = mergeReviewedConfig(profilePublication(accepted, profile("draft")));
+  assert.deepEqual(result.value, config({ one: accepted }));
+  assert.deepEqual(result.changedIds, []);
+  assert.deepEqual(result.retainedIds, ["one"]);
+});
+
+test("publication still replaces an accepted profile when its basis changed or a real verdict arrives", () => {
+  const accepted = profile("accepted");
+  for (const next of [
+    profile("draft", { sourceFingerprint: "changed" }),
+    profile("draft", { preferencesFingerprint: "changed" }),
+    profile("draft", { rubricVersion: "reading-profile-v3" }),
+    profile("rejected"),
+    profile("accepted", { traits: { effort: 2 } }),
+  ]) {
+    const result = mergeReviewedConfig(profilePublication(accepted, next));
+    assert.deepEqual(result.value, config({ one: next }));
+    assert.deepEqual(result.retainedIds, []);
+  }
 });

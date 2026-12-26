@@ -6,11 +6,14 @@ export interface ReviewedConfigPublication {
   readonly producedIds: readonly string[];
   readonly producedTopLevelKeys?: readonly string[];
   readonly validate: (value: unknown) => boolean;
+  /** Laat het huidige object staan wanneer het nieuwe alleen een onvoltooide uitkomst is. */
+  readonly keepsCurrent?: (current: unknown, next: unknown) => boolean;
 }
 
 export interface ReviewedConfigPublicationResult {
   readonly value: Record<string, unknown>;
   readonly changedIds: readonly string[];
+  readonly retainedIds: readonly string[];
   readonly conflicts: readonly string[];
 }
 
@@ -27,6 +30,17 @@ function itemsOf(value: unknown, name: string): Record<string, unknown> {
     throw new Error(`${name} config mist een object met items`);
   }
   return value.items;
+}
+
+const PROFILE_BASIS = ["rubricVersion", "sourceFingerprint", "preferencesFingerprint"] as const;
+
+/**
+ * Een draft betekent alleen dat een run geen oordeel kon vellen, bijvoorbeeld omdat de
+ * volledige tekst ontbrak. Dat vervangt geen geaccepteerd leesprofiel op dezelfde basis.
+ */
+export function keepsAcceptedProfile(current: unknown, next: unknown): boolean {
+  return isRecord(current) && isRecord(next) && current.status === "accepted" && next.status === "draft"
+    && PROFILE_BASIS.every((key) => current[key] === next[key]);
 }
 
 /**
@@ -53,10 +67,15 @@ export function mergeReviewedConfig(input: ReviewedConfigPublication): ReviewedC
   const merged = structuredClone(remote);
   const mergedItems = itemsOf(merged, input.name);
   const changedIds: string[] = [];
+  const retainedIds: string[] = [];
   for (const id of producedIds) {
     const before = baselineItems[id];
     const current = remoteItems[id];
     const next = proposedItems[id];
+    if (input.keepsCurrent?.(current, next)) {
+      retainedIds.push(id);
+      continue;
+    }
     const remoteChanged = !same(current, before);
     const runChanged = !same(next, before);
     if (remoteChanged && runChanged && !same(current, next)) {
@@ -85,5 +104,5 @@ export function mergeReviewedConfig(input: ReviewedConfigPublication): ReviewedC
   if (!input.validate(merged)) {
     throw new Error(`${input.name}: samengevoegde config is ongeldig`);
   }
-  return { value: merged, changedIds, conflicts };
+  return { value: merged, changedIds, retainedIds, conflicts };
 }
