@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Verstuurt om 08:00 Nederlandse tijd een willekeurig kort artikel uit een
+// Verstuurt bij iedere run een willekeurig kort artikel uit een
 // willekeurig gekozen kerninteresse.
 
 import { readFile } from "node:fs/promises";
@@ -7,7 +7,7 @@ import { fileURLToPath } from "node:url";
 import { dirname, join, resolve } from "node:path";
 import { z } from "zod";
 
-import { buildCoreInterestEmail, CORE_INTEREST_LABELS, coreInterestRandomFor, selectCoreInterestArticle, shouldSendCoreInterestEmail } from "./lib/core-interest-email.js";
+import { buildCoreInterestEmail, CORE_INTEREST_LABELS, coreInterestRandomFor, selectCoreInterestArticle } from "./lib/core-interest-email.js";
 import type { CoreInterestCandidate, CoreInterestPriorityWeights } from "./lib/core-interest-email.js";
 import { DIRECT_DOMAIN_TAGS } from "./lib/priority-document.js";
 import type { DirectDomain } from "./lib/priority-document.js";
@@ -87,20 +87,18 @@ function dateLabel(date: Date): string {
   }).format(date);
 }
 
-async function sendEmail({ subject, html, text }: { subject: string; html: string; text: string }): Promise<void> {
-  const apiKey = process.env.RESEND_API_KEY;
-  const from = process.env.MAIL_FROM;
-  const to = process.env.MAIL_TO;
-  if (!apiKey) {
-    throw new Error("RESEND_API_KEY ontbreekt");
-  }
-  if (!from) {
-    throw new Error("MAIL_FROM ontbreekt");
-  }
-  if (!to) {
-    throw new Error("MAIL_TO ontbreekt");
-  }
+interface MailSettings { apiKey: string; from: string; to: string; }
 
+function readMailSettings(): MailSettings {
+  const required = (name: string): string => {
+    const value = process.env[name];
+    if (!value) { throw new Error(`${name} ontbreekt`); }
+    return value;
+  };
+  return { apiKey: required("RESEND_API_KEY"), from: required("MAIL_FROM"), to: required("MAIL_TO") };
+}
+
+async function sendEmail({ apiKey, from, to }: MailSettings, { subject, html, text }: { subject: string; html: string; text: string }): Promise<void> {
   const response = await fetch("https://api.resend.com/emails", {
     method: "POST",
     headers: {
@@ -119,11 +117,7 @@ async function sendEmail({ subject, html, text }: { subject: string; html: strin
 
 async function main(): Promise<void> {
   const now = new Date();
-  const forceSend = process.env.FORCE_SEND === "true";
-  if (!shouldSendCoreInterestEmail(now, forceSend)) {
-    console.log("Niet verstuurd: het is niet 08:00 in Europe/Amsterdam.");
-    return;
-  }
+  const mailSettings = readMailSettings();
 
   const [data, priority] = await Promise.all([
     loadGenerated(DATA_FILE, "window.TOP_ARTICLES", dataSchema),
@@ -162,7 +156,7 @@ async function main(): Promise<void> {
   }
 
   const email = buildCoreInterestEmail(selected, dateLabel(now));
-  await sendEmail(email);
+  await sendEmail(mailSettings, email);
   console.log(`Mail verstuurd: ${CORE_INTEREST_LABELS[selected.interest]} · ${selected.tag} — ${selected.article.title}`);
 }
 

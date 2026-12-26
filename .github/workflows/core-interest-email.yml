@@ -2,15 +2,10 @@ name: Send core interest article email
 
 on:
   schedule:
-    - cron: "0 6 * * *" # 08:00 CEST
-    - cron: "0 7 * * *" # 08:00 CET
+    # Eén run per dag; iedere run verstuurt. GitHub start geplande runs vaak uren later,
+    # dus controleer het tijdstip niet in het script: dan wordt er niets verstuurd.
+    - cron: "17 6 * * *" # vroegst 08:17 CEST / 07:17 CET
   workflow_dispatch:
-    inputs:
-      force:
-        description: "Verstuur ook buiten 08:00 Europe/Amsterdam"
-        required: false
-        default: false
-        type: boolean
 
 permissions:
   contents: read
@@ -36,5 +31,4 @@ jobs:
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           MAIL_FROM: ${{ secrets.MAIL_FROM }}
           MAIL_TO: ${{ secrets.MAIL_TO }}
-          FORCE_SEND: ${{ inputs.force }}
         run: node dist/scripts/send-core-interest-email.js
