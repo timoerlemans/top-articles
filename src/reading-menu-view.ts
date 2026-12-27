@@ -115,7 +115,7 @@ function choiceGroup<Value extends string | number | null>(
   return group;
 }
 
-export function mountReadingMenu(root: HTMLElement, data: TopArticles, priority: TopArticlePriority | null): { render: () => void } {
+export function mountReadingMenu(root: HTMLElement, data: TopArticles, priority: TopArticlePriority | null, { collapseMoment = false }: { collapseMoment?: boolean } = {}): { render: () => void } {
   const local = storage("localStorage"); const tab = storage("sessionStorage");
   const ids = data.catalog.items.map((item) => item.id);
   const consistent = priority !== null && data.generatedAt === priority.generatedAt && new Set(ids).size === ids.length
@@ -158,7 +158,8 @@ export function mountReadingMenu(root: HTMLElement, data: TopArticles, priority:
   const storageWarning = node("p", "Je browser kan leesvoortgang niet bewaren. Tijdens dit bezoek werkt het menu wel.");
   storageWarning.className = "reading-menu-storage-warning"; storageWarning.setAttribute("role", "status"); storageWarning.hidden = durable;
   const status = node("section"); status.className = "reading-menu-status"; status.setAttribute("role", "status"); status.tabIndex = -1;
-  const settingsHeading = node("h3", "Stel je leesmoment samen");
+  // Op een klein scherm staat het menu zo direct in beeld, zonder eerst langs alle keuzes te scrollen.
+  const momentPanel = node("details"); momentPanel.className = "reading-moment-panel"; momentPanel.open = !collapseMoment;
   const situationGroup = choiceGroup("situation", "Waar lees je nu?", SITUATION_CHOICES, session?.moment.situation ?? null, selectSituation);
   const settingsSummary = node("p"); settingsSummary.className = "reading-settings-summary"; settingsSummary.setAttribute("role", "status");
   const adjustments = node("details"); adjustments.className = "reading-adjustments";
@@ -170,11 +171,12 @@ export function mountReadingMenu(root: HTMLElement, data: TopArticles, priority:
   const moodGroup = choiceGroup("mood", "Hoe zit je erbij? (optioneel)", MOOD_CHOICES, session?.moment.mood ?? DEFAULT_MOMENT.mood, (value) => { setMoment("mood", value); });
   settings.append(budgetGroup.element, needGroup.element, energyGroup.element, moodGroup.element);
   adjustments.append(settings);
+  momentPanel.append(node("summary", "Stel je leesmoment samen"), situationGroup.element, adjustments);
   const menuHeading = node("h3", "Je menu"); menuHeading.className = "reading-menu-courses-heading";
   const courses = node("section"); courses.className = "reading-menu-courses";
   courses.setAttribute("role", "region"); courses.setAttribute("aria-label", "Voorgestelde gangen"); courses.setAttribute("aria-live", "polite");
   const historyPanel = node("details"); historyPanel.className = "reading-menu-history";
-  root.append(storageWarning, status, settingsHeading, situationGroup.element, settingsSummary, adjustments, menuHeading, courses, historyPanel);
+  root.append(storageWarning, status, settingsSummary, momentPanel, menuHeading, courses, historyPanel);
 
   function selectSituation(id: SituationId | null): void {
     syncHistory();
@@ -295,6 +297,7 @@ export function mountReadingMenu(root: HTMLElement, data: TopArticles, priority:
             ? "Er zijn geen passende gangen voor dit leesmoment. Bekijk hieronder de overige passende artikelen uit Later, of pas je instellingen aan."
             : "Geen passende artikelen voor dit leesmoment. Pas je tijd, leesbehoefte of leesenergie aan."));
         courses.append(button(budgetSpent ? "Pas leestijd aan" : "Pas je leesmoment aan", () => {
+          momentPanel.open = true;
           adjustments.open = true;
           const group = budgetSpent ? budgetGroup : needGroup;
           group.buttons[0]?.button.focus();

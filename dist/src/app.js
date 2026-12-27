@@ -34,6 +34,7 @@ registerServiceWorker();
     const catalogItems = data?.catalog?.items ?? [];
     const derivedLists = data?.derivedLists ?? {};
     const tabsEl = requiredElement("family-tabs", HTMLElement);
+    const viewTabsEl = requiredElement("view-tabs", HTMLElement);
     const mobileMenuToggleEl = requiredElement("mobile-menu-toggle", HTMLButtonElement);
     const mobileMenuLabelEl = requiredElement("mobile-menu-label", HTMLElement);
     const sizeToggleEl = requiredElement("size-toggle", HTMLElement);
@@ -72,19 +73,6 @@ registerServiceWorker();
         listEl.appendChild(li);
         return;
     }
-    const CATEGORY_EMOJI = {
-        article: "📄",
-        email: "✉️",
-        rss: "📰",
-        highlight: "✏️",
-        note: "🗒️",
-        pdf: "📑",
-        epub: "📚",
-        tweet: "🐦",
-        video: "🎬",
-        podcast: "🎙️",
-        audiobook: "🎧",
-    };
     const CATEGORY_LABELS = {
         article: "Artikel",
         email: "E-mail",
@@ -377,51 +365,80 @@ registerServiceWorker();
         moodFilterEl.value = "";
         readingTimeFilterEl.value = "";
     }
-    function activeMenuLabel() {
-        if (state.view === "leesmenu") {
-            return "Leesmenu";
-        }
-        if (state.view === "priority") {
-            return "Leesvolgorde";
-        }
-        if (state.view === "discover") {
-            return "Ontdek";
-        }
-        return findFamily(state.familyId)?.label ?? "Menu";
+    function activeListLabel() {
+        return state.view === "priority"
+            ? prioritySequenceLabel(state.prioritySequence)
+            : findFamily(state.familyId)?.label ?? "kiezen";
     }
     function setMobileMenuOpen(open, { restoreFocus = false } = {}) {
         mobileMenuToggleEl.setAttribute("aria-expanded", String(open));
-        mobileMenuToggleEl.setAttribute("aria-label", `Menu ${activeMenuLabel()}: ${open ? "sluiten" : "openen"}`);
+        mobileMenuToggleEl.setAttribute("aria-label", `Lijst ${activeListLabel()}: ${open ? "sluiten" : "openen"}`);
         tabsEl.classList.toggle("mobile-open", open);
+        prioritySequenceChipsEl.classList.toggle("mobile-open", open);
         if (restoreFocus) {
             mobileMenuToggleEl.focus();
         }
     }
     function closeMobileMenu() {
-        setMobileMenuOpen(false);
+        setMobileMenuOpen(false, { restoreFocus: true });
     }
-    function renderTabs() {
-        tabsEl.textContent = "";
-        mobileMenuLabelEl.textContent = activeMenuLabel();
-        const menuOpen = mobileMenuToggleEl.getAttribute("aria-expanded") === "true";
-        mobileMenuToggleEl.setAttribute("aria-label", `Menu ${activeMenuLabel()}: ${menuOpen ? "sluiten" : "openen"}`);
-        const menuBtn = document.createElement("button");
-        menuBtn.type = "button";
-        menuBtn.className = "tab";
-        menuBtn.textContent = "Leesmenu";
-        menuBtn.setAttribute("role", "tab");
-        menuBtn.setAttribute("aria-selected", String(state.view === "leesmenu"));
-        menuBtn.addEventListener("click", () => { state.view = "leesmenu"; closeMobileMenu(); stateToHash(); render(); });
-        tabsEl.appendChild(menuBtn);
-        for (const family of families) {
+    // Knoppenrijen worden bij elke keuze opnieuw opgebouwd. Zonder herstel valt de
+    // toetsenbordfocus dan terug naar het begin van de pagina.
+    function rememberFocus(container) {
+        const index = [...container.children].findIndex((child) => child === document.activeElement);
+        return () => {
+            const next = container.children[index];
+            if (next instanceof HTMLElement) {
+                next.focus({ preventScroll: true });
+            }
+        };
+    }
+    const VIEWS = [
+        { id: "leesmenu", label: "Leesmenu" },
+        { id: "toplists", label: "Toplijsten" },
+        { id: "priority", label: "Leesvolgorde" },
+        { id: "discover", label: "Ontdek" },
+    ];
+    function renderViewTabs() {
+        const restoreFocus = rememberFocus(viewTabsEl);
+        viewTabsEl.textContent = "";
+        for (const view of VIEWS) {
             const btn = document.createElement("button");
             btn.type = "button";
             btn.className = "tab";
-            btn.textContent = family.label;
-            btn.setAttribute("role", "tab");
-            btn.setAttribute("aria-selected", String(state.view === "toplists" && family.id === state.familyId));
+            btn.textContent = view.label;
+            if (view.id === state.view) {
+                btn.setAttribute("aria-current", "page");
+            }
             btn.addEventListener("click", () => {
-                state.view = "toplists";
+                state.view = view.id;
+                setMobileMenuOpen(false);
+                stateToHash();
+                render();
+            });
+            viewTabsEl.appendChild(btn);
+        }
+        restoreFocus();
+    }
+    // Op mobiel klapt één knop de lijsten van de actieve weergave uit; op desktop staan ze altijd open.
+    function renderListPicker() {
+        const hasLists = state.view === "toplists" || (state.view === "priority" && priorityAvailable);
+        mobileMenuToggleEl.hidden = !hasLists;
+        mobileMenuToggleEl.setAttribute("aria-controls", state.view === "priority" ? "priority-sequence-chips" : "family-tabs");
+        mobileMenuLabelEl.textContent = `Lijst: ${activeListLabel()}`;
+        const menuOpen = mobileMenuToggleEl.getAttribute("aria-expanded") === "true";
+        mobileMenuToggleEl.setAttribute("aria-label", `Lijst ${activeListLabel()}: ${menuOpen ? "sluiten" : "openen"}`);
+        const restoreFocus = rememberFocus(tabsEl);
+        tabsEl.hidden = state.view !== "toplists";
+        tabsEl.textContent = "";
+        for (const family of families) {
+            const btn = document.createElement("button");
+            const selected = family.id === state.familyId;
+            btn.type = "button";
+            btn.className = selected ? "sort-chip active" : "sort-chip";
+            btn.textContent = family.label;
+            btn.setAttribute("aria-pressed", String(selected));
+            btn.addEventListener("click", () => {
                 state.familyId = family.id;
                 closeMobileMenu();
                 stateToHash();
@@ -429,32 +446,7 @@ registerServiceWorker();
             });
             tabsEl.appendChild(btn);
         }
-        const priorityBtn = document.createElement("button");
-        priorityBtn.type = "button";
-        priorityBtn.className = "tab";
-        priorityBtn.textContent = "Leesvolgorde";
-        priorityBtn.setAttribute("role", "tab");
-        priorityBtn.setAttribute("aria-selected", String(state.view === "priority"));
-        priorityBtn.addEventListener("click", () => {
-            state.view = "priority";
-            closeMobileMenu();
-            stateToHash();
-            render();
-        });
-        tabsEl.appendChild(priorityBtn);
-        const discoverBtn = document.createElement("button");
-        discoverBtn.type = "button";
-        discoverBtn.className = "tab";
-        discoverBtn.textContent = "Ontdek";
-        discoverBtn.setAttribute("role", "tab");
-        discoverBtn.setAttribute("aria-selected", String(state.view === "discover"));
-        discoverBtn.addEventListener("click", () => {
-            state.view = "discover";
-            closeMobileMenu();
-            stateToHash();
-            render();
-        });
-        tabsEl.appendChild(discoverBtn);
+        restoreFocus();
     }
     function renderSizeToggle() {
         sizeToggleEl.hidden = state.view === "discover" || state.view === "priority";
@@ -501,6 +493,7 @@ registerServiceWorker();
         return Object.values(priorityItems).filter((item) => item.sequences?.includes(sequence)).length;
     }
     function renderCoreInterestPriorities() {
+        const wasOpen = coreInterestPrioritiesEl.querySelector("details")?.open ?? false;
         coreInterestPrioritiesEl.textContent = "";
         const active = state.view === "priority";
         const ranking = priorityData?.coreInterestPriority;
@@ -508,14 +501,15 @@ registerServiceWorker();
         if (!active || !ranking) {
             return;
         }
-        const heading = document.createElement("h3");
-        heading.className = "core-interest-heading";
-        heading.textContent = "Kerninteresses";
-        coreInterestPrioritiesEl.appendChild(heading);
+        const panel = document.createElement("details");
+        panel.open = wasOpen;
+        const heading = document.createElement("summary");
+        heading.textContent = "Kerninteresses en hun bonus";
+        panel.appendChild(heading);
         const intro = document.createElement("p");
         intro.className = "core-interest-intro";
         intro.textContent = "Deze rangorde bepaalt hoeveel bonus elk afzonderlijk aangetoond kerninteressegebied toevoegt. Meerdere interesses stapelen.";
-        coreInterestPrioritiesEl.appendChild(intro);
+        panel.appendChild(intro);
         const list = document.createElement("ol");
         list.className = "core-interest-list";
         for (const entry of ranking.entries) {
@@ -544,7 +538,8 @@ registerServiceWorker();
             row.appendChild(weight);
             list.appendChild(row);
         }
-        coreInterestPrioritiesEl.appendChild(list);
+        panel.appendChild(list);
+        coreInterestPrioritiesEl.appendChild(panel);
     }
     function renderPriorityControls() {
         const active = state.view === "priority";
@@ -560,6 +555,7 @@ registerServiceWorker();
         searchEl.placeholder = `Zoek binnen ${activeSequence}…`;
         searchEl.setAttribute("aria-label", `Zoek binnen de reeks ${activeSequence}`);
         priorityErrorEl.hidden = priorityAvailable;
+        const restoreFocus = rememberFocus(prioritySequenceChipsEl);
         prioritySequenceChipsEl.textContent = "";
         if (!priorityAvailable) {
             return;
@@ -573,12 +569,14 @@ registerServiceWorker();
             button.textContent = `${sequence.label} (${priorityCount(sequence.id)})`;
             button.addEventListener("click", () => {
                 state.prioritySequence = sequence.id;
+                closeMobileMenu();
                 lastScopeKey = null;
                 stateToHash();
                 render();
             });
             prioritySequenceChipsEl.appendChild(button);
         }
+        restoreFocus();
     }
     let allTags = [];
     let lastScopeKey = null;
@@ -717,6 +715,7 @@ registerServiceWorker();
         renderList();
     }
     function renderTagFilterChips() {
+        const restoreFocus = rememberFocus(tagFilterListEl);
         tagFilterListEl.textContent = "";
         for (const tag of allTags) {
             const btn = document.createElement("button");
@@ -728,11 +727,13 @@ registerServiceWorker();
             btn.addEventListener("click", () => { toggleTagFilter(tag); });
             tagFilterListEl.appendChild(btn);
         }
+        restoreFocus();
     }
     // Eén rij tikbare chips i.p.v. een native <select> + apart richting-knopje:
     // tikken op een niet-actief veld selecteert het met de default-richting,
     // tikken op het al-actieve veld draait de richting om.
     function renderSortChips() {
+        const restoreFocus = rememberFocus(sortChipListEl);
         sortChipListEl.textContent = "";
         for (const field of SORT_FIELDS) {
             const btn = document.createElement("button");
@@ -763,6 +764,7 @@ registerServiceWorker();
             });
             sortChipListEl.appendChild(btn);
         }
+        restoreFocus();
         if (sortSelectEl.options.length === 0) {
             for (const field of SORT_FIELDS) {
                 const option = document.createElement("option");
@@ -866,18 +868,6 @@ registerServiceWorker();
         filterCountBadgeEl.hidden = count === 0;
         filterCountBadgeEl.textContent = String(count);
     }
-    function hashHue(str) {
-        let hash = 0;
-        for (let i = 0; i < str.length; i++) {
-            hash = (hash << 5) - hash + str.charCodeAt(i);
-            hash |= 0;
-        }
-        return Math.abs(hash) % 360;
-    }
-    function applyPlaceholderStyle(el, title) {
-        const hue = hashHue(title || "readwise");
-        el.style.background = `linear-gradient(135deg, hsl(${hue}, 55%, 88%), hsl(${(hue + 40) % 360}, 55%, 78%))`;
-    }
     function metaLine(item) {
         const parts = [];
         if (item.author) {
@@ -912,70 +902,41 @@ registerServiceWorker();
         }
         return tag;
     }
+    // Artikelen zonder (werkende) afbeelding krijgen geen vervangend vlak: de tekst benut dan de hele kaart.
     function buildThumb(item) {
-        const emoji = item.category ? CATEGORY_EMOJI[item.category] ?? "📄" : "📄";
         const imgSrc = safeUrl(item.imageUrl);
-        function buildPlaceholder() {
-            const div = document.createElement("div");
-            div.className = "thumb thumb-placeholder";
-            applyPlaceholderStyle(div, item.title);
-            div.textContent = emoji;
-            return div;
-        }
         if (!imgSrc) {
-            return buildPlaceholder();
+            return null;
         }
         const img = document.createElement("img");
         img.className = "thumb";
         img.loading = "lazy";
         img.alt = "";
         img.referrerPolicy = "no-referrer";
+        img.addEventListener("error", () => { img.remove(); }, { once: true });
         img.src = imgSrc;
-        img.addEventListener("error", () => { img.replaceWith(buildPlaceholder()); }, { once: true });
         return img;
     }
-    // In gewone (niet-zoekende) weergave: badges voor de overige lijsten waar het
-    // item ook in staat. In zoekweergave: badges voor alle lijsten, met positie.
-    function buildBadges(item, isSearchMode, activeSequence) {
+    // Alleen bij zoeken: in welke toplijsten staat dit artikel, en op welke plek.
+    function buildListBadges(item) {
+        const positions = GLOBAL_INDEX.get(item.id)?.tagPositions;
+        if (!positions || positions.size === 0) {
+            return null;
+        }
         const wrap = document.createElement("div");
         wrap.className = "badges";
-        let hasBadges = false;
-        const priority = priorityFor(item);
-        if (priority) {
+        for (const family of families) {
+            // De top 100 bevat de top 10, dus één label per lijst volstaat.
+            const tag = LIST_SIZES.map((size) => family.lists[size].tag).find((candidate) => positions.has(candidate));
+            if (!tag) {
+                continue;
+            }
             const span = document.createElement("span");
-            span.className = "badge priority-badge";
-            span.textContent = `Prioriteitsscore: ${priority.score}`;
+            span.className = "badge";
+            span.textContent = `${familyLabelFor(tag)} · #${positions.get(tag)}`;
             wrap.appendChild(span);
-            hasBadges = true;
-            const sequenceScore = priority.sequenceScores[activeSequence ?? "lees"];
-            if (activeSequence && activeSequence !== "lees" && sequenceScore) {
-                const sequenceSpan = document.createElement("span");
-                sequenceSpan.className = "badge sequence-priority-badge";
-                sequenceSpan.textContent = `Reeks: ${prioritySequenceLabel(activeSequence)} · ${sequenceScore.score}`;
-                wrap.appendChild(sequenceSpan);
-            }
         }
-        if (isSearchMode) {
-            const entry = GLOBAL_INDEX.get(item.id);
-            const positions = entry ? entry.tagPositions : new Map();
-            for (const tag of positions.keys()) {
-                const span = document.createElement("span");
-                span.className = "badge";
-                span.textContent = `${familyLabelFor(tag)} · #${positions.get(tag)}`;
-                wrap.appendChild(span);
-                hasBadges = true;
-            }
-        }
-        else if (item.alsoIn && item.alsoIn.length > 0) {
-            for (const tag of item.alsoIn) {
-                const span = document.createElement("span");
-                span.className = "badge";
-                span.textContent = familyLabelFor(tag);
-                wrap.appendChild(span);
-                hasBadges = true;
-            }
-        }
-        return hasBadges ? wrap : null;
+        return wrap;
     }
     function prioritySequenceLabel(sequenceId) {
         return PRIORITY_SEQUENCES.find(({ id }) => id === sequenceId)?.label ?? sequenceId;
@@ -1062,7 +1023,12 @@ registerServiceWorker();
         const details = document.createElement("details");
         details.className = "priority-breakdown";
         const summary = document.createElement("summary");
-        summary.textContent = `Prioriteitsscore ${priority.score}`;
+        const activeScore = activeSequence && activeSequence !== "lees"
+            ? priority.sequenceScores[activeSequence]
+            : undefined;
+        summary.textContent = activeSequence && activeScore
+            ? `Prioriteitsscore ${priority.score} · ${prioritySequenceLabel(activeSequence)} ${activeScore.score}`
+            : `Prioriteitsscore ${priority.score}`;
         details.appendChild(summary);
         const intro = document.createElement("p");
         intro.className = "priority-order-note";
@@ -1075,9 +1041,6 @@ registerServiceWorker();
             ? `Algemene score: ${priority.score}. Basisscore vóór persoonlijke correctie: ${priority.baseScore}. Correctie: ${correction}${priority.adjustmentReason ? ` (${priority.adjustmentReason})` : ""}.`
             : `Algemene score: ${priority.score}. Basisscore: ${priority.baseScore}. Geen persoonlijke correctie.`;
         details.appendChild(total);
-        const activeScore = activeSequence && activeSequence !== "lees"
-            ? priority.sequenceScores[activeSequence]
-            : undefined;
         if (activeSequence && activeScore) {
             const sequenceTotal = document.createElement("p");
             sequenceTotal.className = "priority-sequence-total";
@@ -1203,18 +1166,19 @@ registerServiceWorker();
     function buildItem(item, { isSearchMode, isPriorityView = false }) {
         const li = document.createElement("li");
         li.className = "item";
-        const media = document.createElement("div");
-        media.className = "item-media";
-        media.appendChild(buildThumb(item));
-        const position = document.createElement("span");
-        position.className = "position-badge";
-        position.textContent = isPriorityView
-            ? String(item.priorityPosition ?? "•")
-            : isSearchMode ? "•" : String(item.position ?? "•");
-        media.appendChild(position);
-        li.appendChild(media);
+        const position = isPriorityView ? item.priorityPosition : isSearchMode ? null : item.position;
+        if (typeof position === "number") {
+            const rank = document.createElement("span");
+            rank.className = "item-rank";
+            rank.textContent = String(position);
+            li.appendChild(rank);
+        }
         const body = document.createElement("div");
         body.className = "item-body";
+        const thumb = buildThumb(item);
+        if (thumb) {
+            body.appendChild(thumb);
+        }
         const titleLink = document.createElement("a");
         titleLink.className = "item-title";
         const readwiseHref = safeUrl(item.readwiseUrl);
@@ -1229,11 +1193,6 @@ registerServiceWorker();
         meta.className = "item-meta";
         meta.textContent = metaLine(item);
         body.appendChild(meta);
-        const activeSequence = activeSequenceForView(isPriorityView);
-        const priorityDetails = buildPriorityDetails(item, activeSequence);
-        if (priorityDetails) {
-            body.appendChild(priorityDetails);
-        }
         if (item.summary) {
             const summary = document.createElement("p");
             summary.className = "item-summary";
@@ -1265,7 +1224,7 @@ registerServiceWorker();
         if (tagBadges) {
             body.appendChild(tagBadges);
         }
-        const badges = buildBadges(item, isSearchMode, activeSequence);
+        const badges = isSearchMode ? buildListBadges(item) : null;
         if (badges) {
             body.appendChild(badges);
         }
@@ -1278,6 +1237,10 @@ registerServiceWorker();
             sourceLink.rel = "noopener";
             sourceLink.textContent = "Origineel bekijken ↗";
             body.appendChild(sourceLink);
+        }
+        const priorityDetails = buildPriorityDetails(item, activeSequenceForView(isPriorityView));
+        if (priorityDetails) {
+            body.appendChild(priorityDetails);
         }
         li.appendChild(body);
         return li;
@@ -1409,9 +1372,10 @@ registerServiceWorker();
         renderActiveFilters();
     }
     const menuEl = requiredElement("reading-menu", HTMLElement);
-    const menuView = mountReadingMenu(menuEl, data, priorityData);
+    const menuView = mountReadingMenu(menuEl, data, priorityData, { collapseMoment: window.matchMedia("(max-width: 640px)").matches });
     function render() {
-        renderTabs();
+        renderViewTabs();
+        renderListPicker();
         const isMenu = state.view === "leesmenu";
         menuEl.hidden = !isMenu;
         for (const element of [listEl, listCountEl, requiredElement("list-controls", HTMLElement)]) {
@@ -1426,7 +1390,9 @@ registerServiceWorker();
             return;
         }
         renderSizeToggle();
+        const restoreDiscoverFocus = rememberFocus(discoverListChipsEl);
         renderDiscoverControls();
+        restoreDiscoverFocus();
         renderPriorityControls();
         renderList();
     }
