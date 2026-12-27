@@ -83,3 +83,12 @@ test("tekstkleuren halen in licht en donker thema minstens 4,5:1", async () => {
     }
   }
 });
+
+test("de hoofdnavigatie heeft vier weergaven en mobiel klapt de lijstkeuze in", async () => {
+  const css = await cssPromise;
+  const source = await readFile(new URL("../src/app.js", import.meta.url), "utf8");
+  const views = source.slice(source.indexOf("const VIEWS = ["), source.indexOf("function renderViewTabs("));
+  assert.deepEqual([...views.matchAll(/label: "([^"]+)"/g)].map((match) => match[1]), ["Leesmenu", "Toplijsten", "Leesvolgorde", "Ontdek"]);
+  const mobileCss = css.slice(css.indexOf("@media (max-width: 640px)"));
+  assert.match(mobileCss, /\.priority-sequence-chips:not\(\.mobile-open\)\s*\{[^}]*display:\s*none/s);
+});

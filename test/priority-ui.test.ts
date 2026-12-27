@@ -173,7 +173,7 @@ test("de algemene reeks toont geen dubbele reeks-score", async () => {
   const source = await readFile(new URL("../src/app.js", import.meta.url), "utf8");
 
   assert.match(source, /lees: "Algemeen"/);
-  assert.match(source, /activeSequence && activeSequence !== "lees" && sequenceScore/);
+  assert.doesNotMatch(source, /sequence-priority-badge/);
   assert.match(source, /const activeScore = activeSequence && activeSequence !== "lees"/);
 });
 

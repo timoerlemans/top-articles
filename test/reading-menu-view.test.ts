@@ -701,3 +701,17 @@ test("interruptible switches preserve exclusions, confirmed time and course acro
     assert.deepEqual(historyIds(local), ["c", "b"]);
   });
 });
+
+test("a small screen starts with the menu and keeps the moment choices one tap away", () => {
+  withDom((root) => {
+    const { data, priority } = fixture();
+    mountReadingMenu(root as unknown as HTMLElement, data, priority, { collapseMoment: true });
+    const panel = byClass(root, "reading-moment-panel")[0]; assert.ok(panel);
+    assert.equal(panel.open, false);
+    assert.equal(byClass(root, "reading-course-card").length, 3);
+    choose(root, "In bed voor het slapen");
+    assert.equal(panel.open, false);
+    panel.open = true; choose(root, "Net wakker");
+    assert.equal(panel.open, true);
+  });
+});
