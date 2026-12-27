@@ -23,7 +23,7 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      # Checks en login zijn alleen nodig voor "Verder lezen"; mislukt er een, dan gaat de mail zonder.
+      # Checks en login zijn alleen nodig voor "Verder lezen" en de opruimlijst; mislukt er een, dan gaat de mail zonder.
       - name: Run checks
         id: check
         continue-on-error: true

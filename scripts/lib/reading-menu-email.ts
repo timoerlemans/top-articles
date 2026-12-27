@@ -3,6 +3,7 @@ import type { Course, MenuInputs, ReadingMoment } from "../../src/reading-menu.j
 import type { ArticleItem } from "../../src/types/browser-data.js";
 import { amsterdamDateKey, escapeHtml } from "./core-interest-email.js";
 import type { ReadingEmail } from "./core-interest-email.js";
+import type { CleanUpArticle, CleanUpReason } from "./clean-up.js";
 import type { StartedArticle } from "./continue-reading.js";
 
 export interface DailyMenuEntry { course: Course; item: ArticleItem; minutes: number; }
@@ -36,7 +37,7 @@ const COURSE_LABELS: Readonly<Record<Course, string>> = {
   voorgerecht: OPENER.label, hoofdgerecht: WORKDAY_MAIN.label, nagerecht: CLOSER.label,
 };
 
-function stableHash(text: string): number {
+export function stableHash(text: string): number {
   let hash = 2_166_136_261;
   for (const character of text) {
     hash = Math.imul(hash ^ (character.codePointAt(0) ?? 0), 16_777_619) >>> 0;
@@ -87,7 +88,35 @@ function minutesLabel(minutes: number): string {
   return minutes === 1 ? "1 minuut" : `${String(minutes)} minuten`;
 }
 
-export function buildReadingMenuEmail(menu: readonly DailyMenuEntry[], dateLabel: string, started: readonly StartedArticle[] = []): ReadingEmail {
+interface ListSection { title: string; url: string; status: string; }
+
+/** Een compacte lijst onder het menu; zonder stukken blijft ook het kopje weg. */
+function buildList(heading: string, intro: string | null, sections: readonly ListSection[]): { html: string; text: string } {
+  if (sections.length === 0) { return { html: "", text: "" }; }
+  return {
+    html: `
+  <div style="padding: 16px 0; border-top: 1px solid #e5e5e5;">
+    <h2 style="font-size: 16px; margin: 0;">${escapeHtml(heading)}</h2>${intro ? `
+    <p style="font-size: 13px; color: #666; margin: 4px 0 0;">${escapeHtml(intro)}</p>` : ""}${sections.map((section) => `
+    <p style="font-size: 15px; margin: 12px 0 0;"><a href="${escapeHtml(section.url)}" style="color: #111;">${escapeHtml(section.title)}</a></p>
+    <p style="font-size: 13px; color: #666; margin: 2px 0 0;">${escapeHtml(section.status)}</p>`).join("")}
+  </div>`,
+    text: `${[heading, intro].filter(Boolean).join("\n")}\n\n${sections.map(({ title, status, url }) => `${title}\n${status}\n${url}`).join("\n\n")}\n\n`,
+  };
+}
+
+const CLEAN_UP_REASONS: Readonly<Record<CleanUpReason, string>> = {
+  uitgelezen: "Al uitgelezen", langst: "Ligt er al lang", prioriteit: "Lage leesprioriteit",
+};
+const SAVED_MONTH = new Intl.DateTimeFormat("nl-NL", { timeZone: "Europe/Amsterdam", month: "long", year: "numeric" });
+
+function cleanUpStatus({ reason, savedAt, minutes, source }: CleanUpArticle): string {
+  return [CLEAN_UP_REASONS[reason], `bewaard in ${SAVED_MONTH.format(savedAt)}`, minutesLabel(Math.max(1, Math.round(minutes))), source].filter(Boolean).join(" · ");
+}
+
+export interface MenuExtras { started?: readonly StartedArticle[]; cleanUp?: readonly CleanUpArticle[]; }
+
+export function buildReadingMenuEmail(menu: readonly DailyMenuEntry[], dateLabel: string, { started = [], cleanUp = [] }: MenuExtras = {}): ReadingEmail {
   const total = minutesLabel(menu.reduce((sum, { minutes }) => sum + minutes, 0));
   const sections = menu.map(({ course, item, minutes }) => ({
     label: COURSE_LABELS[course], title: item.title, url: item.readwiseUrl ?? "", minutes: minutesLabel(minutes),
@@ -103,25 +132,22 @@ export function buildReadingMenuEmail(menu: readonly DailyMenuEntry[], dateLabel
   const textSections = sections.map((section) => [
     `${section.label} · ${section.minutes}`, section.title, section.source, section.url, section.description,
   ].filter(Boolean).join("\n"));
-  const startedSections = started.map((article) => ({
+  const startedList = buildList("Verder lezen", null, started.map((article) => ({
     title: article.title, url: article.url,
     status: [`${String(article.percent)}% gelezen`, `nog ${minutesLabel(article.minutesLeft)}`, article.source].filter(Boolean).join(" · "),
-  }));
-  const startedHtml = startedSections.length === 0 ? "" : `
-  <div style="padding: 16px 0; border-top: 1px solid #e5e5e5;">
-    <h2 style="font-size: 16px; margin: 0;">Verder lezen</h2>${startedSections.map((section) => `
-    <p style="font-size: 15px; margin: 12px 0 0;"><a href="${escapeHtml(section.url)}" style="color: #111;">${escapeHtml(section.title)}</a></p>
-    <p style="font-size: 13px; color: #666; margin: 2px 0 0;">${escapeHtml(section.status)}</p>`).join("")}
-  </div>`;
-  const startedText = startedSections.length === 0 ? "" : `Verder lezen\n\n${startedSections.map(({ title, status, url }) => `${title}\n${status}\n${url}`).join("\n\n")}\n\n`;
+  })));
+  const cleanUpList = buildList(
+    "Opruimen: lezen of archiveren?", "Je wekelijkse selectie uit Later. Archiveren doe je zelf in Reader.",
+    cleanUp.map((article) => ({ title: article.title, url: article.url, status: cleanUpStatus(article) })),
+  );
   return {
     subject: `Je leesmenu — ${dateLabel} — ${total}`,
     html: `<!doctype html>
 <html lang="nl"><body style="font-family: sans-serif; max-width: 600px; margin: 0 auto;">
   <h1 style="font-size: 20px;">Je leesmenu</h1>
-  <p style="color: #666; font-size: 13px;">${escapeHtml(dateLabel)} · samen ${escapeHtml(total)}</p>${rows}${startedHtml}
+  <p style="color: #666; font-size: 13px;">${escapeHtml(dateLabel)} · samen ${escapeHtml(total)}</p>${rows}${startedList.html}${cleanUpList.html}
   <p style="font-size: 13px; border-top: 1px solid #e5e5e5; padding-top: 16px;"><a href="${SITE_MENU_URL}" style="color: #444;">Liever iets anders? Stel zelf een menu samen</a></p>
 </body></html>`,
-    text: `Je leesmenu (${dateLabel}, samen ${total})\n\n${textSections.join("\n\n")}\n\n${startedText}Liever iets anders? ${SITE_MENU_URL}\n`,
+    text: `Je leesmenu (${dateLabel}, samen ${total})\n\n${textSections.join("\n\n")}\n\n${startedList.text}${cleanUpList.text}Liever iets anders? ${SITE_MENU_URL}\n`,
   };
 }

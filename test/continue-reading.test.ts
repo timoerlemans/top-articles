@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { loadStartedArticles, pickStartedArticles } from "../scripts/lib/continue-reading.js";
+import { loadLaterDocuments, pickStartedArticles } from "../scripts/lib/continue-reading.js";
 import type { ReadwiseDocument } from "../scripts/lib/external-schemas.js";
 
 const TODAY = new Date("2026-12-28T10:00:00Z");
@@ -59,17 +59,17 @@ test("een kleine voorraad geeft geen dubbele artikelen", () => {
 
 test("haalt alleen de benodigde velden uit Later op", async () => {
   const calls: (readonly string[])[] = [];
-  const result = await loadStartedArticles((args) => {
+  const result = await loadLaterDocuments((args) => {
     calls.push(args);
     return Promise.resolve({ stdout: JSON.stringify({ results: [doc("a")] }) });
-  }, TODAY);
+  });
   assert.deepEqual(result?.map(({ id }) => id), ["a"]);
   const call = calls[0] ?? [];
   assert.equal(call[call.indexOf("--location") + 1], "later");
-  assert.equal(call[call.indexOf("--response-fields") + 1], "title,author,site_name,url,category,reading_time,reading_progress,last_opened_at,tags");
+  assert.equal(call[call.indexOf("--response-fields") + 1], "title,author,site_name,url,category,reading_time,reading_progress,last_opened_at,saved_at,tags");
 });
 
 test("een storing bij Readwise geeft null in plaats van een fout, want de mail moet door", async () => {
-  assert.equal(await loadStartedArticles(() => Promise.reject(new Error("Privétitel")), TODAY), null);
-  assert.equal(await loadStartedArticles(() => Promise.resolve({ stdout: "Privétitel, geen JSON" }), TODAY), null);
+  assert.equal(await loadLaterDocuments(() => Promise.reject(new Error("Privétitel"))), null);
+  assert.equal(await loadLaterDocuments(() => Promise.resolve({ stdout: "Privétitel, geen JSON" })), null);
 });
