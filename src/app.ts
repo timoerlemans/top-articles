@@ -1,4 +1,5 @@
 import { createArticleSearch } from "./article-search.js";
+import { createRelatedArticles } from "./related-articles.js";
 import { mountReadingMenu } from "./reading-menu-view.js";
 import { readingTimeInBucket } from "./reading-policy.js";
 import { parseTopArticlePriority, parseTopArticles } from "./types/browser-data.js";
@@ -219,6 +220,8 @@ registerServiceWorker();
       ? catalogItems
       : [...GLOBAL_INDEX.values()].map((entry) => entry.item);
   }
+
+  const relatedArticles = createRelatedArticles(catalogOrTopItems());
 
   function bestPosition(entry: IndexedItem): number {
     return Math.min(...entry.tagPositions.values());
@@ -1207,6 +1210,37 @@ registerServiceWorker();
     return wrap;
   }
 
+  function buildRelatedArticles(item: ArticleItem): HTMLDetailsElement | null {
+    const related = relatedArticles(item.id);
+    if (related.length === 0) {return null;}
+    const details = document.createElement("details");
+    details.className = "related-articles";
+    const summary = document.createElement("summary");
+    summary.textContent = "Verwante artikelen";
+    details.appendChild(summary);
+
+    const list = document.createElement("ul");
+    for (const { item: other, sharedTags } of related) {
+      const li = document.createElement("li");
+      const link = document.createElement("a");
+      const href = safeUrl(other.readwiseUrl);
+      if (href) {
+        link.href = href;
+        link.target = "_blank";
+        link.rel = "noopener";
+      }
+      link.textContent = other.title;
+      const meta = document.createElement("span");
+      meta.className = "related-meta";
+      const category = other.category === "video" || other.category === "pdf" ? CATEGORY_LABELS[other.category] : null;
+      meta.textContent = [category, other.readingTime, sharedTags.join(", ")].filter(Boolean).join(" · ");
+      li.append(link, meta);
+      list.appendChild(li);
+    }
+    details.appendChild(list);
+    return details;
+  }
+
   function buildItem(item: ArticleItem, { isSearchMode, isPriorityView = false }: { isSearchMode: boolean; isPriorityView?: boolean }): HTMLLIElement {
     const li = document.createElement("li");
     li.className = "item";
@@ -1285,6 +1319,9 @@ registerServiceWorker();
       sourceLink.textContent = "Origineel bekijken ↗";
       body.appendChild(sourceLink);
     }
+
+    const related = buildRelatedArticles(item);
+    if (related) {body.appendChild(related);}
 
     const priorityDetails = buildPriorityDetails(item, activeSequenceForView(isPriorityView));
     if (priorityDetails) {body.appendChild(priorityDetails);}

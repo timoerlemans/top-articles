@@ -16,6 +16,8 @@ scripts/build-data.ts — niet handmatig bewerken." — nooit handmatig aanpasse
 Belangrijkste bronbestanden:
 - `src/app.ts` — frontend-entry (nog steeds één grote top-level IIFE qua runtime-structuur), leest
   de twee globals hierboven en rendert de site.
+- `src/related-articles.ts` — kiest in de browser per artikel hooguit drie verwante artikelen op
+  gedeelde tags en woorden in titel en samenvatting; er komt niets extra's in `data/`.
 - `src/types/browser-data.ts` — gedeelde types plus runtime parsers/type-guards voor die
   ongetypeerde (`unknown`) globals.
 - `src/types/window.d.ts` — ambient uitbreiding van `Window` met `TOP_ARTICLES`/
