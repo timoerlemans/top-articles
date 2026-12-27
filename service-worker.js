@@ -1,4 +1,4 @@
-const APP_SHELL_CACHE = "top-articles-shell-v4";
+const APP_SHELL_CACHE = "top-articles-shell-v5";
 const IMAGE_CACHE = "top-articles-images-v1";
 const APP_SHELL_URLS = [
   "./",
@@ -10,6 +10,7 @@ const APP_SHELL_URLS = [
   "data/data.js",
   "data/score.js",
   "dist/src/app.js",
+  "dist/src/article-search.js",
   "dist/src/reading-policy.js",
   "dist/src/reading-profiles.js",
   "dist/src/reading-situations.js",

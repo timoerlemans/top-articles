@@ -1,3 +1,4 @@
+import { createArticleSearch } from "./article-search.js";
 import { mountReadingMenu } from "./reading-menu-view.js";
 import { readingTimeInBucket } from "./reading-policy.js";
 import { parseTopArticlePriority, parseTopArticles } from "./types/browser-data.js";
@@ -200,6 +201,10 @@ registerServiceWorker();
     }
   }
 
+  const searchArticle = createArticleSearch([
+    ...catalogItems,
+    ...[...GLOBAL_INDEX.values()].map((entry) => entry.item),
+  ]);
   const CATALOG_INDEX = new Map<string, ArticleItem>(catalogItems.map((item) => [item.id, item]));
 
   function priorityFor(item: ArticleItem): PriorityItem | null {
@@ -1336,15 +1341,6 @@ registerServiceWorker();
     return li;
   }
 
-  function itemMatchesQuery(item: ArticleItem, query: string): boolean {
-    if (!query) {return true;}
-    const haystack = [item.title, item.author, item.siteName, ...(item.tags ?? [])]
-      .filter(Boolean)
-      .join(" ")
-      .toLowerCase();
-    return haystack.includes(query);
-  }
-
   function compareEntries(sortKey: SortField): (left: NormalizedItem, right: NormalizedItem) => number {
     const activeSequence = activeSequenceForView();
     switch (sortKey) {
@@ -1374,6 +1370,23 @@ registerServiceWorker();
     return sorted;
   }
 
+  const MAX_FULL_LIST = 100;
+  const LIST_BATCH_SIZE = 30;
+  // Zet treffers in de titel, auteur, site of tags vóór treffers in alleen de samenvatting of leesreden.
+  const TEXT_MATCH_OFFSET = 10_000;
+  let renderNextBatch: () => void = () => undefined;
+
+  const showMoreEl = requiredElement("show-more", HTMLButtonElement);
+  showMoreEl.addEventListener("click", () => {
+    const next = listEl.childElementCount;
+    renderNextBatch();
+    // De knop kan nu verborgen zijn; zet de focus op het eerste nieuwe artikel.
+    listEl.children[next]?.querySelector("a")?.focus();
+  });
+  new IntersectionObserver((entries) => {
+    if (entries.some((entry) => entry.isIntersecting)) {renderNextBatch();}
+  }, { rootMargin: "800px" }).observe(showMoreEl);
+
   function renderList() {
     const query = state.query.trim().toLowerCase();
     const isPriorityView = state.view === "priority";
@@ -1397,14 +1410,16 @@ registerServiceWorker();
     let normalized: NormalizedItem[];
     if (isPriorityView) {
       normalized = getPriorityItems()
-        .filter((item) => itemMatchesQuery(item, query))
+        .filter((item) => searchArticle(item.id, query) !== null)
         .map((item) => ({ item, sortPosition: item.priorityPosition }));
     } else if (isSearchMode) {
       normalized = catalogOrTopItems()
-        .filter((item) => itemMatchesQuery(item, query))
-        .map((item) => {
+        .flatMap((item) => {
+          const rank = searchArticle(item.id, query);
+          if (rank === null) {return [];}
           const entry = GLOBAL_INDEX.get(item.id);
-          return { item, sortPosition: entry ? bestPosition(entry) : Number.MAX_SAFE_INTEGER };
+          const position = entry ? Math.min(bestPosition(entry), TEXT_MATCH_OFFSET - 1) : TEXT_MATCH_OFFSET - 1;
+          return [{ item, sortPosition: rank * TEXT_MATCH_OFFSET + position }];
         });
     } else if (state.view === "discover") {
       normalized = getDiscoverItems().map((item, index) => ({
@@ -1433,11 +1448,19 @@ registerServiceWorker();
     listEl.textContent = "";
     emptyEl.hidden = sorted.length > 0;
 
-    const fragment = document.createDocumentFragment();
-    for (const { item } of sorted) {
-      fragment.appendChild(buildItem(item, { isSearchMode, isPriorityView }));
-    }
-    listEl.appendChild(fragment);
+    // Toplijsten staan altijd volledig in de pagina; zoekresultaten en lange lijsten groeien mee bij het scrollen.
+    const batchSize = query.length > 0 || sorted.length > MAX_FULL_LIST ? LIST_BATCH_SIZE : sorted.length;
+    let rendered = 0;
+    renderNextBatch = () => {
+      const fragment = document.createDocumentFragment();
+      for (const { item } of sorted.slice(rendered, rendered + batchSize)) {
+        fragment.appendChild(buildItem(item, { isSearchMode, isPriorityView }));
+      }
+      listEl.appendChild(fragment);
+      rendered += batchSize;
+      showMoreEl.hidden = rendered >= sorted.length;
+    };
+    renderNextBatch();
 
     renderActiveFilters();
   }
@@ -1450,7 +1473,7 @@ registerServiceWorker();
     menuEl.hidden = !isMenu;
     for (const element of [listEl, listCountEl, requiredElement("list-controls", HTMLElement)]) { element.hidden = isMenu; }
     if (isMenu) {
-      for (const element of [emptyEl, discoverControlsEl, priorityControlsEl, activeFiltersEl, searchFiltersPanelEl, searchScopeNoteEl]) { element.hidden = true; }
+      for (const element of [emptyEl, showMoreEl, discoverControlsEl, priorityControlsEl, activeFiltersEl, searchFiltersPanelEl, searchScopeNoteEl]) { element.hidden = true; }
       toggleSearchFiltersEl.setAttribute("aria-expanded", "false");
       menuView.render(); return;
     }
@@ -1492,10 +1515,15 @@ registerServiceWorker();
     if (!expanded) {searchEl.focus();}
   });
 
+  const SEARCH_DELAY_MS = 120;
+  let searchTimer = 0;
   searchEl.addEventListener("input", () => {
     state.query = searchEl.value;
-    stateToHash();
-    render();
+    window.clearTimeout(searchTimer);
+    searchTimer = window.setTimeout(() => {
+      stateToHash();
+      render();
+    }, SEARCH_DELAY_MS);
   });
 
   clearFiltersBtnEl.addEventListener("click", () => {
