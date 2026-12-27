@@ -200,7 +200,7 @@ const LIGHT_TOPIC_TAGS = new Set([
 const SCRUM_TAGS = new Set(["scrum", "agile", "agile & scrum", "scrum & agile"]);
 const SCRUM_MASTER_TAGS = new Set(["team coaching", "facilitation", "flow & delivery", "psm-ii"]);
 const SOFTWARE_DEVELOPMENT_TAGS = new Set(["software development", "software-development", "programming & software"]);
-const FRONT_END_DEVELOPMENT_TAGS = new Set(["front-end development", "frontend development", "front end development", "front-end-development", "accessibility"]);
+const FRONT_END_DEVELOPMENT_TAGS = new Set(["front-end development", "frontend development", "front end development", "front-end-development", "front-end software development", "accessibility"]);
 const SOCIAL_STUDIES_TAGS = new Set([
   "social psychology & interpersonal dynamics", "team dynamics & collaboration", "organizational behavior & culture", "behavioral psychology & coaching",
   "sociology & social structures", "team coaching", "facilitation", "organizational culture", "scrum", "agile", "product management", "flow & delivery",

@@ -62,6 +62,7 @@ export const DEFAULT_TOPIC_TAG_TAXONOMY: TopicTagTaxonomy = {
         "frontend development",
         "front end development",
         "front-end-development",
+        "front-end software development",
         "accessibility",
       ],
       medium: [],
