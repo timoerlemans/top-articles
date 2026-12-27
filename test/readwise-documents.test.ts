@@ -107,6 +107,7 @@ const fieldProfiles: readonly [ReadwiseDocumentProfile, string][] = [
   ["report", "title,author,summary,word_count,reading_time,published_date,saved_at,category,tags,notes,location"],
   ["feedback", "title,author,summary,notes,location,category,word_count,reading_time,published_date,saved_at,tags"],
   ["archive-cleanup", "title,saved_at,category,location,tags"],
+  ["progress", "title,author,site_name,url,category,reading_time,reading_progress,last_opened_at,tags"],
 ];
 
 for (const [profile, expectedFields] of fieldProfiles) {

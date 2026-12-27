@@ -438,3 +438,9 @@ de beurt, zodat de mail zonder verzendgeschiedenis afwisselt. Is er op een dag n
 dan kiest de mail iets dat ongeveer een week van zijn eigen beurt af ligt. Gearchiveerde artikelen
 verdwijnen na de volgende databuild. Zonder hoofdgerecht valt de mail terug op één artikel uit je
 kerninteresses. De keuzes staan in `scripts/lib/reading-menu-email.ts`.
+
+Onder het menu staat "Verder lezen": hooguit drie artikelen, e-mails of PDF's uit Later die voor 10 tot
+95% gelezen zijn. Het laatst geopende stuk staat veertien dagen vooraan, de overige wisselen per dag.
+Boeken en video's doen niet mee. De mail haalt de leesvoortgang live op met `READWISE_TOKEN`; die
+gegevens zijn privé en komen niet in `data/`, op de site of in de workflowlogs. Lukt het ophalen niet,
+dan gaat de mail zonder dit onderdeel. De keuzes staan in `scripts/lib/continue-reading.ts`.

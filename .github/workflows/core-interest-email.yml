@@ -23,12 +23,23 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Compile TypeScript
-        run: npm run compile
+      # Checks en login zijn alleen nodig voor "Verder lezen"; mislukt er een, dan gaat de mail zonder.
+      - name: Run checks
+        id: check
+        continue-on-error: true
+        run: npm run check
+
+      # Pas na de checks inloggen: devDependencies draaien dan zonder Readwise-token.
+      - name: Log in to Readwise
+        if: steps.check.outcome == 'success'
+        continue-on-error: true
+        env:
+          READWISE_TOKEN: ${{ secrets.READWISE_TOKEN }}
+        run: npx --no-install readwise login-with-token "$READWISE_TOKEN"
 
       - name: Send reading menu email
         env:
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           MAIL_FROM: ${{ secrets.MAIL_FROM }}
           MAIL_TO: ${{ secrets.MAIL_TO }}
-        run: node dist/scripts/send-core-interest-email.js
+        run: npm run email:core-interest
