@@ -2,7 +2,9 @@
 // Verstuurt bij iedere run het leesmenu van de dag. Zonder bruikbaar hoofdgerecht valt de mail
 // terug op één willekeurig kort artikel uit een willekeurig gekozen kerninteresse.
 
+import { execFile } from "node:child_process";
 import { readFile } from "node:fs/promises";
+import { promisify } from "node:util";
 import { fileURLToPath } from "node:url";
 import { dirname, join, resolve } from "node:path";
 import { z } from "zod";
@@ -10,6 +12,8 @@ import { z } from "zod";
 import { buildCoreInterestEmail, CORE_INTEREST_LABELS, coreInterestRandomFor, selectCoreInterestArticle } from "./lib/core-interest-email.js";
 import type { CoreInterestCandidate, CoreInterestPriorityWeights } from "./lib/core-interest-email.js";
 import { buildReadingMenuEmail, planDailyMenu } from "./lib/reading-menu-email.js";
+import { loadStartedArticles } from "./lib/continue-reading.js";
+import { createReadwiseRequester } from "./lib/readwise-request.js";
 import { parseTopArticlePriority, parseTopArticles } from "../src/types/browser-data.js";
 import { DIRECT_DOMAIN_TAGS } from "./lib/priority-document.js";
 import type { DirectDomain } from "./lib/priority-document.js";
@@ -20,6 +24,10 @@ const ROOT = resolve(__dirname, "../..");
 const DATA_FILE = join(ROOT, "data", "data.js");
 const PRIORITY_FILE = join(ROOT, "data", "score.js");
 const TIME_ZONE = "Europe/Amsterdam";
+const execFileAsync = promisify(execFile);
+const runReadwise = createReadwiseRequester({
+  exec: (commandArgs) => execFileAsync("readwise", commandArgs, { maxBuffer: 16 * 1024 * 1024, timeout: 60_000 }),
+});
 
 const directDomainSchema = z.enum(Object.keys(DIRECT_DOMAIN_TAGS) as [DirectDomain, ...DirectDomain[]]);
 const articleSchema = z.object({
@@ -139,7 +147,9 @@ async function main(): Promise<void> {
     }, now)
     : [];
   if (menu.some(({ course }) => course === "hoofdgerecht")) {
-    await sendEmail(mailSettings, buildReadingMenuEmail(menu, menuDateLabel(now)));
+    const started = await loadStartedArticles(runReadwise, now, menu.map(({ item }) => item.id));
+    if (started === null) { console.warn("Leesvoortgang niet beschikbaar; de mail gaat zonder \"Verder lezen\"."); }
+    await sendEmail(mailSettings, buildReadingMenuEmail(menu, menuDateLabel(now), started ?? []));
     console.log(`Leesmenu verstuurd met ${String(menu.length)} gangen.`);
     return;
   }

@@ -19,6 +19,7 @@ export const readwiseDocumentSchema = z.looseObject({
   category: z.string().nullable().optional(),
   location: z.string().nullable().optional(),
   reading_progress: z.number().nullable().optional(),
+  last_opened_at: z.string().nullable().optional(),
   tags: z.unknown().optional(),
 });
 

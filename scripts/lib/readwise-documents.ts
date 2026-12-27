@@ -3,7 +3,7 @@ import type { ReadwiseDocument } from "./external-schemas.js";
 import type { ReadwiseExecutor } from "./readwise-request.js";
 
 export type ReadwiseDocumentLocation = "later" | "new" | "shortlist" | "archive" | "feed";
-export type ReadwiseDocumentProfile = "catalog" | "maintenance" | "judge" | "review" | "report" | "feedback" | "archive-cleanup";
+export type ReadwiseDocumentProfile = "catalog" | "maintenance" | "judge" | "review" | "report" | "feedback" | "archive-cleanup" | "progress";
 export type ReadwiseDocumentSelection = { profile: ReadwiseDocumentProfile } & (
   | { location: ReadwiseDocumentLocation; documentId?: never }
   | { documentId: string; location?: never }
@@ -17,6 +17,7 @@ const RESPONSE_FIELDS: Readonly<Record<ReadwiseDocumentProfile, string>> = {
   report: "title,author,summary,word_count,reading_time,published_date,saved_at,category,tags,notes,location",
   feedback: "title,author,summary,notes,location,category,word_count,reading_time,published_date,saved_at,tags",
   "archive-cleanup": "title,saved_at,category,location,tags",
+  progress: "title,author,site_name,url,category,reading_time,reading_progress,last_opened_at,tags",
 };
 
 /** Fetch the complete selection, or fail without returning partial documents. */

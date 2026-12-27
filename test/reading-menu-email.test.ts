@@ -72,3 +72,15 @@ test("de mail toont gangen, leestijd, links en toelichting, met veilige HTML", (
   assert.match(email.text, /woord…/);
   assert.match(email.text, /Daarom\./);
 });
+
+test("de mail toont begonnen artikelen onder het menu en laat het kopje anders weg", () => {
+  const menu = [{ course: "hoofdgerecht" as const, item: article("b", 12), minutes: 12 }];
+  const email = buildReadingMenuEmail(menu, "maandag 28 december", [
+    { id: "c", title: "Half & <i>af</i>", url: "https://read.readwise.io/read/c", source: "Bron", percent: 72, minutesLeft: 1 },
+  ]);
+  assert.equal(email.subject, "Je leesmenu — maandag 28 december — 12 minuten");
+  assert.match(email.html, /Hoofdgerecht[\s\S]*Verder lezen[\s\S]*Half &amp; &lt;i&gt;af&lt;\/i&gt;[\s\S]*Liever iets anders/);
+  assert.match(email.html, /72% gelezen · nog 1 minuut · Bron/);
+  assert.match(email.text, /Verder lezen\n\nHalf & <i>af<\/i>\n72% gelezen · nog 1 minuut · Bron\nhttps:\/\/read\.readwise\.io\/read\/c\n/);
+  assert.doesNotMatch(buildReadingMenuEmail(menu, "maandag 28 december").html, /Verder lezen/);
+});
