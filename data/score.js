@@ -1,11 +1,11 @@
 // Automatisch gegenereerd door scripts/build-data.ts — niet handmatig bewerken.
 window.TOP_ARTICLE_PRIORITY = {
-  "generatedAt": "2026-12-26T11:15:47.232Z",
+  "generatedAt": "2026-12-27T11:41:55.497Z",
   "model": "readwise-priority-v8",
   "scope": "later",
   "coreInterestPriority": {
     "version": 1,
-    "generatedAt": "2026-12-26T11:15:47.232Z",
+    "generatedAt": "2026-12-27T11:41:55.497Z",
     "order": [
       "agile",
       "adhd",
@@ -59,7 +59,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "rank": 3,
         "weight": 12,
         "source": "manual",
-        "evidenceDocumentCount": 182,
+        "evidenceDocumentCount": 181,
         "evidenceScore": 0
       },
       {
@@ -77,7 +77,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "rank": 5,
         "weight": 9,
         "source": "derived",
-        "evidenceDocumentCount": 53,
+        "evidenceDocumentCount": 52,
         "evidenceScore": 1061
       },
       {
@@ -350,20 +350,20 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "pdf": 4,
-        "social-studies": 138,
+        "social-studies": 139,
         "philosophy": 86
       },
       "actualPositions": {
         "pdf": 4,
-        "social-studies": 138,
+        "social-studies": 139,
         "philosophy": 86
       }
     },
     "01ma7k7mws9h6vpjy6w9z90sb7": {
-      "baseScore": 104,
+      "baseScore": 109,
       "adjustment": 0,
       "adjustmentReason": null,
-      "score": 104,
+      "score": 109,
       "tier": "hoog",
       "components": {
         "kerninteresse": 22,
@@ -372,7 +372,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "duurzaamheid": 20,
         "bruikbaarheid": 10,
         "leeskans": 0,
-        "nederlandse_taal": 0,
+        "nederlandse_taal": 5,
         "aftrek": 0
       },
       "rationale": {
@@ -390,7 +390,9 @@ window.TOP_ARTICLE_PRIORITY = {
           "bruikbaarheid uit de low-confidence inhoudsbeoordeling."
         ],
         "leeskans": [],
-        "nederlandse_taal": [],
+        "nederlandse_taal": [
+          "Nederlandse taal uit de low-confidence inhoudsbeoordeling."
+        ],
         "aftrek": [],
         "kerninteresse": [
           "Filosofie: +12 (filosofie).",
@@ -430,16 +432,16 @@ window.TOP_ARTICLE_PRIORITY = {
       ],
       "sequenceScores": {
         "boek": {
-          "score": 110,
+          "score": 115,
           "tier": "hoog",
           "mode": "global"
         }
       },
       "positions": {
-        "boek": 60
+        "boek": 49
       },
       "actualPositions": {
-        "boek": 60
+        "boek": 49
       }
     },
     "01ma6ebtghs75mjke0xet2zphn": {
@@ -561,13 +563,13 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "lees": 359,
-        "short": 77,
-        "social-studies": 176
+        "short": 78,
+        "social-studies": 177
       },
       "actualPositions": {
-        "lees": 359,
-        "short": 77,
-        "social-studies": 176
+        "lees": 360,
+        "short": 78,
+        "social-studies": 177
       }
     },
     "01ma6eaa840r5zbc1m5k2qxxqy": {
@@ -691,16 +693,16 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 240,
-        "short": 41,
+        "lees": 241,
+        "short": 42,
         "scrum": 76,
-        "social-studies": 280
+        "social-studies": 281
       },
       "actualPositions": {
-        "lees": 240,
-        "short": 41,
+        "lees": 241,
+        "short": 42,
         "scrum": 76,
-        "social-studies": 280
+        "social-studies": 281
       }
     },
     "01ma2tvpjcbm919bs4tv9h1rqf": {
@@ -799,11 +801,11 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 335,
+        "lees": 336,
         "philosophy": 75
       },
       "actualPositions": {
-        "lees": 335,
+        "lees": 336,
         "philosophy": 75
       }
     },
@@ -878,11 +880,11 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 245,
+        "lees": 246,
         "luchtig": 46
       },
       "actualPositions": {
-        "lees": 245,
+        "lees": 246,
         "luchtig": 46
       }
     },
@@ -1002,13 +1004,13 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 122,
-        "social-studies": 98,
+        "lees": 123,
+        "social-studies": 99,
         "adhd": 26
       },
       "actualPositions": {
-        "lees": 122,
-        "social-studies": 98,
+        "lees": 123,
+        "social-studies": 99,
         "adhd": 26
       }
     },
@@ -1128,14 +1130,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 328,
-        "short": 69,
+        "lees": 329,
+        "short": 70,
         "scrum": 124,
         "social-studies": 286
       },
       "actualPositions": {
-        "lees": 328,
-        "short": 69,
+        "lees": 329,
+        "short": 70,
         "scrum": 124,
         "social-studies": 286
       }
@@ -1300,14 +1302,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 211,
-        "short": 36,
-        "social-studies": 173
+        "lees": 212,
+        "short": 37,
+        "social-studies": 174
       },
       "actualPositions": {
-        "lees": 211,
-        "short": 36,
-        "social-studies": 173
+        "lees": 212,
+        "short": 37,
+        "social-studies": 174
       }
     },
     "01m9js599bkqk051kz6exgvcah": {
@@ -1384,10 +1386,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 68
+        "boek": 69
       },
       "actualPositions": {
-        "boek": 68
+        "boek": 69
       }
     },
     "01m99656f4ms08btwzrrz4y54n": {
@@ -1575,12 +1577,12 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "lees": 195,
-        "social-studies": 109,
+        "social-studies": 110,
         "philosophy": 79
       },
       "actualPositions": {
         "lees": 195,
-        "social-studies": 109,
+        "social-studies": 110,
         "philosophy": 79
       }
     },
@@ -1675,12 +1677,12 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "lees": 52,
-        "luchtig": 10,
+        "luchtig": 11,
         "philosophy": 15
       },
       "actualPositions": {
         "lees": 52,
-        "luchtig": 10,
+        "luchtig": 11,
         "philosophy": 15
       }
     },
@@ -1805,7 +1807,7 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 401,
+        "lees": 400,
         "scrum": 88,
         "software-development": 54,
         "social-studies": 164
@@ -2221,24 +2223,24 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 387,
-        "short": 94,
+        "lees": 386,
+        "short": 95,
         "social-studies": 293,
         "philosophy": 114
       },
       "actualPositions": {
         "lees": 387,
-        "short": 94,
+        "short": 95,
         "social-studies": 293,
-        "philosophy": 114
+        "philosophy": 115
       }
     },
     "01m9344bg71z97fjesga6hn14g": {
       "judgmentSourceStatus": "complete",
-      "baseScore": 101,
+      "baseScore": 106,
       "adjustment": 0,
       "adjustmentReason": null,
-      "score": 101,
+      "score": 106,
       "tier": "hoog",
       "components": {
         "kerninteresse": 25,
@@ -2247,7 +2249,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "duurzaamheid": 10,
         "bruikbaarheid": 15,
         "leeskans": 5,
-        "nederlandse_taal": 0,
+        "nederlandse_taal": 5,
         "aftrek": 0
       },
       "rationale": {
@@ -2267,7 +2269,9 @@ window.TOP_ARTICLE_PRIORITY = {
         "leeskans": [
           "leeskans uit de high-confidence inhoudsbeoordeling."
         ],
-        "nederlandse_taal": [],
+        "nederlandse_taal": [
+          "Nederlandse taal uit de high-confidence inhoudsbeoordeling."
+        ],
         "aftrek": [],
         "kerninteresse": [
           "Cultuur, games & film: +5 (Entertainment & Pop Culture).",
@@ -2304,29 +2308,47 @@ window.TOP_ARTICLE_PRIORITY = {
       ],
       "sequences": [
         "lees",
+        "dutch",
         "short",
+        "short-dutch",
         "luchtig",
+        "luchtig-nederlands",
         "scrum",
         "social-studies"
       ],
       "sequenceScores": {
         "lees": {
-          "score": 101,
+          "score": 106,
+          "tier": "hoog",
+          "mode": "global"
+        },
+        "dutch": {
+          "score": 106,
           "tier": "hoog",
           "mode": "global"
         },
         "short": {
-          "score": 101,
+          "score": 106,
+          "tier": "hoog",
+          "mode": "global"
+        },
+        "short-dutch": {
+          "score": 106,
           "tier": "hoog",
           "mode": "global"
         },
         "luchtig": {
-          "score": 101,
+          "score": 106,
+          "tier": "hoog",
+          "mode": "global"
+        },
+        "luchtig-nederlands": {
+          "score": 106,
           "tier": "hoog",
           "mode": "global"
         },
         "scrum": {
-          "score": 71,
+          "score": 76,
           "tier": "hoog",
           "mode": "topic",
           "topicRelevance": 0,
@@ -2339,12 +2361,12 @@ window.TOP_ARTICLE_PRIORITY = {
             "duurzaamheid": 10,
             "bruikbaarheid": 15,
             "leeskans": 5,
-            "nederlandse_taal": 0,
+            "nederlandse_taal": 5,
             "aftrek": 0
           }
         },
         "social-studies": {
-          "score": 91,
+          "score": 96,
           "tier": "hoog",
           "mode": "topic",
           "topicRelevance": 2,
@@ -2357,24 +2379,30 @@ window.TOP_ARTICLE_PRIORITY = {
             "duurzaamheid": 10,
             "bruikbaarheid": 15,
             "leeskans": 5,
-            "nederlandse_taal": 0,
+            "nederlandse_taal": 5,
             "aftrek": 0
           }
         }
       },
       "positions": {
-        "lees": 379,
-        "short": 93,
-        "luchtig": 92,
+        "lees": 357,
+        "dutch": 8,
+        "short": 77,
+        "short-dutch": 4,
+        "luchtig": 83,
+        "luchtig-nederlands": 3,
         "scrum": 135,
-        "social-studies": 285
+        "social-studies": 275
       },
       "actualPositions": {
-        "lees": 379,
-        "short": 93,
-        "luchtig": 92,
+        "lees": 357,
+        "dutch": 8,
+        "short": 77,
+        "short-dutch": 4,
+        "luchtig": 83,
+        "luchtig-nederlands": 3,
         "scrum": 135,
-        "social-studies": 285
+        "social-studies": 275
       }
     },
     "01m92kkh9pw86h6yvhsmk2r39m": {
@@ -2514,14 +2542,14 @@ window.TOP_ARTICLE_PRIORITY = {
       "positions": {
         "lees": 153,
         "scrum": 111,
-        "social-studies": 124,
-        "adhd": 28
+        "social-studies": 125,
+        "adhd": 29
       },
       "actualPositions": {
         "lees": 153,
         "scrum": 111,
-        "social-studies": 124,
-        "adhd": 28
+        "social-studies": 125,
+        "adhd": 29
       }
     },
     "01m8vq4wzzrrr4ac9ryhn120ka": {
@@ -2651,13 +2679,13 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 239,
+        "lees": 240,
         "scrum": 75,
         "software-development": 95,
         "social-studies": 235
       },
       "actualPositions": {
-        "lees": 239,
+        "lees": 240,
         "scrum": 75,
         "software-development": 95,
         "social-studies": 235
@@ -2782,13 +2810,13 @@ window.TOP_ARTICLE_PRIORITY = {
         "lees": 312,
         "short": 61,
         "scrum": 99,
-        "social-studies": 184
+        "social-studies": 185
       },
       "actualPositions": {
         "lees": 312,
         "short": 61,
         "scrum": 99,
-        "social-studies": 184
+        "social-studies": 185
       }
     },
     "01m8vkq09s477ge2txks2hw0sw": {
@@ -2875,7 +2903,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "pdf": 12,
-        "philosophy": 127
+        "philosophy": 126
       },
       "actualPositions": {
         "pdf": 12,
@@ -3004,13 +3032,13 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 286,
+        "lees": 287,
         "scrum": 115,
         "software-development": 88,
         "social-studies": 290
       },
       "actualPositions": {
-        "lees": 286,
+        "lees": 287,
         "scrum": 115,
         "software-development": 88,
         "social-studies": 290
@@ -3138,13 +3166,13 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 238,
+        "lees": 239,
         "scrum": 98,
         "software-development": 74,
         "social-studies": 234
       },
       "actualPositions": {
-        "lees": 238,
+        "lees": 239,
         "scrum": 98,
         "software-development": 74,
         "social-studies": 234
@@ -3219,10 +3247,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 111
+        "boek": 112
       },
       "actualPositions": {
-        "boek": 111
+        "boek": 112
       }
     },
     "01m8r8vnkgaev6enpxnq0zgrva": {
@@ -3459,13 +3487,13 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 340,
+        "lees": 341,
         "scrum": 132,
         "software-development": 87,
         "social-studies": 289
       },
       "actualPositions": {
-        "lees": 340,
+        "lees": 341,
         "scrum": 132,
         "software-development": 87,
         "social-studies": 289
@@ -3587,16 +3615,16 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 327,
-        "short": 68,
+        "lees": 328,
+        "short": 69,
         "scrum": 105,
-        "social-studies": 251
+        "social-studies": 253
       },
       "actualPositions": {
-        "lees": 327,
-        "short": 68,
+        "lees": 328,
+        "short": 69,
         "scrum": 105,
-        "social-studies": 251
+        "social-studies": 253
       }
     },
     "01m8nqhqdwjfj6574e8axqpjn0": {
@@ -3728,17 +3756,17 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 395,
+        "lees": 394,
         "short": 102,
         "scrum": 74,
-        "social-studies": 137,
-        "philosophy": 126
+        "social-studies": 138,
+        "philosophy": 125
       },
       "actualPositions": {
         "lees": 395,
         "short": 102,
         "scrum": 74,
-        "social-studies": 137,
+        "social-studies": 138,
         "philosophy": 126
       }
     },
@@ -3858,12 +3886,12 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "lees": 358,
-        "social-studies": 123,
+        "social-studies": 124,
         "adhd": 19
       },
       "actualPositions": {
-        "lees": 358,
-        "social-studies": 123,
+        "lees": 359,
+        "social-studies": 124,
         "adhd": 19
       }
     },
@@ -4024,7 +4052,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "lees": 200,
         "social-studies": 166,
         "adhd": 16,
-        "philosophy": 116
+        "philosophy": 117
       }
     },
     "01m8gjya9r5najs8t6evq9vhz5": {
@@ -4256,16 +4284,16 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 285,
+        "lees": 286,
         "short": 49,
         "scrum": 107,
-        "social-studies": 212
+        "social-studies": 213
       },
       "actualPositions": {
-        "lees": 285,
+        "lees": 286,
         "short": 49,
         "scrum": 107,
-        "social-studies": 212
+        "social-studies": 213
       }
     },
     "01m8c4a13927w8pxxm85m5hbh2": {
@@ -4395,13 +4423,13 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 284,
+        "lees": 285,
         "scrum": 87,
         "software-development": 86,
         "social-studies": 288
       },
       "actualPositions": {
-        "lees": 284,
+        "lees": 285,
         "scrum": 87,
         "software-development": 86,
         "social-studies": 288
@@ -4534,16 +4562,16 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 283,
+        "lees": 284,
         "scrum": 86,
         "software-development": 85,
-        "social-studies": 261
+        "social-studies": 263
       },
       "actualPositions": {
-        "lees": 283,
+        "lees": 284,
         "scrum": 86,
         "software-development": 85,
-        "social-studies": 261
+        "social-studies": 263
       }
     },
     "01m8c3pdhnf4kyxge9vejd4yvh": {
@@ -4662,16 +4690,16 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 326,
+        "lees": 327,
         "short": 60,
         "scrum": 104,
-        "social-studies": 250
+        "social-studies": 252
       },
       "actualPositions": {
-        "lees": 326,
+        "lees": 327,
         "short": 60,
         "scrum": 104,
-        "social-studies": 250
+        "social-studies": 252
       }
     },
     "01m8c3pbqwnk2s7njh9nfy0ekw": {
@@ -4801,16 +4829,16 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 282,
+        "lees": 283,
         "scrum": 85,
         "software-development": 53,
-        "social-studies": 260
+        "social-studies": 262
       },
       "actualPositions": {
-        "lees": 282,
+        "lees": 283,
         "scrum": 85,
         "software-development": 53,
-        "social-studies": 260
+        "social-studies": 262
       }
     },
     "01m8c3p6s24s5xtn03mnde8503": {
@@ -4928,16 +4956,16 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 394,
+        "lees": 393,
         "short": 101,
         "scrum": 73,
-        "social-studies": 136
+        "social-studies": 137
       },
       "actualPositions": {
         "lees": 394,
         "short": 101,
         "scrum": 73,
-        "social-studies": 136
+        "social-studies": 137
       }
     },
     "01m8bnp2j7rjyt357dkpar0zy0": {
@@ -5101,12 +5129,12 @@ window.TOP_ARTICLE_PRIORITY = {
       "positions": {
         "lees": 165,
         "luchtig": 30,
-        "social-studies": 139
+        "social-studies": 140
       },
       "actualPositions": {
         "lees": 165,
         "luchtig": 30,
-        "social-studies": 139
+        "social-studies": 140
       }
     },
     "01m8736jecgkay0k8vbqx59d2d": {
@@ -5220,16 +5248,16 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 339,
-        "short": 70,
+        "lees": 340,
+        "short": 71,
         "software-development": 52,
-        "social-studies": 211
+        "social-studies": 212
       },
       "actualPositions": {
-        "lees": 339,
-        "short": 70,
+        "lees": 340,
+        "short": 71,
         "software-development": 52,
-        "social-studies": 211
+        "social-studies": 212
       }
     },
     "01m83ny55n87ev7r30by0s3jgs": {
@@ -5348,22 +5376,22 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 220,
-        "social-studies": 122,
+        "lees": 221,
+        "social-studies": 123,
         "adhd": 46
       },
       "actualPositions": {
-        "lees": 220,
-        "social-studies": 122,
+        "lees": 221,
+        "social-studies": 123,
         "adhd": 46
       }
     },
     "01m81wzp91vwf4wjy4yprztgyv": {
       "judgmentSourceStatus": "complete",
-      "baseScore": 121,
+      "baseScore": 126,
       "adjustment": 0,
       "adjustmentReason": null,
-      "score": 121,
+      "score": 126,
       "tier": "hoog",
       "components": {
         "kerninteresse": 30,
@@ -5372,7 +5400,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "duurzaamheid": 15,
         "bruikbaarheid": 15,
         "leeskans": 5,
-        "nederlandse_taal": 0,
+        "nederlandse_taal": 5,
         "aftrek": 0
       },
       "rationale": {
@@ -5392,7 +5420,9 @@ window.TOP_ARTICLE_PRIORITY = {
         "leeskans": [
           "leeskans uit de high-confidence inhoudsbeoordeling."
         ],
-        "nederlandse_taal": [],
+        "nederlandse_taal": [
+          "Nederlandse taal uit de high-confidence inhoudsbeoordeling."
+        ],
         "aftrek": [],
         "kerninteresse": [
           "Sociologie: +10 (Sociology & Social Structures).",
@@ -5434,23 +5464,35 @@ window.TOP_ARTICLE_PRIORITY = {
       ],
       "sequences": [
         "lees",
+        "dutch",
         "short",
+        "short-dutch",
         "social-studies",
         "philosophy"
       ],
       "sequenceScores": {
         "lees": {
-          "score": 121,
+          "score": 126,
+          "tier": "hoog",
+          "mode": "global"
+        },
+        "dutch": {
+          "score": 126,
           "tier": "hoog",
           "mode": "global"
         },
         "short": {
-          "score": 121,
+          "score": 126,
+          "tier": "hoog",
+          "mode": "global"
+        },
+        "short-dutch": {
+          "score": 126,
           "tier": "hoog",
           "mode": "global"
         },
         "social-studies": {
-          "score": 111,
+          "score": 116,
           "tier": "hoog",
           "mode": "topic",
           "topicRelevance": 3,
@@ -5463,12 +5505,12 @@ window.TOP_ARTICLE_PRIORITY = {
             "duurzaamheid": 15,
             "bruikbaarheid": 15,
             "leeskans": 5,
-            "nederlandse_taal": 0,
+            "nederlandse_taal": 5,
             "aftrek": 0
           }
         },
         "philosophy": {
-          "score": 101,
+          "score": 106,
           "tier": "hoog",
           "mode": "topic",
           "topicRelevance": 2,
@@ -5481,22 +5523,26 @@ window.TOP_ARTICLE_PRIORITY = {
             "duurzaamheid": 15,
             "bruikbaarheid": 15,
             "leeskans": 5,
-            "nederlandse_taal": 0,
+            "nederlandse_taal": 5,
             "aftrek": 0
           }
         }
       },
       "positions": {
-        "lees": 261,
-        "short": 46,
-        "social-studies": 195,
-        "philosophy": 112
+        "lees": 211,
+        "dutch": 4,
+        "short": 36,
+        "short-dutch": 2,
+        "social-studies": 173,
+        "philosophy": 100
       },
       "actualPositions": {
-        "lees": 261,
-        "short": 46,
-        "social-studies": 195,
-        "philosophy": 112
+        "lees": 211,
+        "dutch": 4,
+        "short": 36,
+        "short-dutch": 2,
+        "social-studies": 173,
+        "philosophy": 100
       }
     },
     "01m81ezes551b7kk541bbaywbf": {
@@ -5629,17 +5675,17 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 378,
-        "short": 92,
+        "lees": 379,
+        "short": 94,
         "scrum": 131,
-        "social-studies": 284,
-        "philosophy": 149
+        "social-studies": 285,
+        "philosophy": 148
       },
       "actualPositions": {
-        "lees": 378,
-        "short": 92,
+        "lees": 380,
+        "short": 94,
         "scrum": 131,
-        "social-studies": 284,
+        "social-studies": 285,
         "philosophy": 149
       }
     },
@@ -5783,11 +5829,11 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 400,
+        "lees": 399,
         "scrum": 84,
         "software-development": 51,
         "social-studies": 163,
-        "philosophy": 132
+        "philosophy": 131
       },
       "actualPositions": {
         "lees": 400,
@@ -6041,14 +6087,14 @@ window.TOP_ARTICLE_PRIORITY = {
         "short": 59,
         "scrum": 129,
         "software-development": 73,
-        "social-studies": 279
+        "social-studies": 280
       },
       "actualPositions": {
         "lees": 311,
         "short": 59,
         "scrum": 129,
         "software-development": 73,
-        "social-studies": 279
+        "social-studies": 280
       }
     },
     "01m7zr7mmtqggxrvmxn8s9cgcz": {
@@ -6176,13 +6222,13 @@ window.TOP_ARTICLE_PRIORITY = {
         "lees": 199,
         "scrum": 118,
         "software-development": 31,
-        "social-studies": 268
+        "social-studies": 269
       },
       "actualPositions": {
         "lees": 199,
         "scrum": 118,
         "software-development": 31,
-        "social-studies": 268
+        "social-studies": 269
       }
     },
     "01m7zqn1cggppp0tdkjyzwq0mx": {
@@ -6535,7 +6581,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "video": 25,
-        "philosophy": 105
+        "philosophy": 106
       }
     },
     "01m7p0p462gjppqwpw8mptgjfq": {
@@ -6623,11 +6669,11 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "pdf": 6,
-        "social-studies": 213
+        "social-studies": 214
       },
       "actualPositions": {
         "pdf": 6,
-        "social-studies": 213
+        "social-studies": 214
       }
     },
     "01m7n3qgby38gxe06x7742wqmt": {
@@ -6752,16 +6798,16 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 338,
+        "lees": 339,
         "scrum": 125,
         "software-development": 50,
-        "social-studies": 259
+        "social-studies": 261
       },
       "actualPositions": {
-        "lees": 338,
+        "lees": 339,
         "scrum": 125,
         "software-development": 50,
-        "social-studies": 259
+        "social-studies": 261
       }
     },
     "01m7n3q4kct0yht74gvzdhyp37": {
@@ -6886,7 +6932,7 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 398,
+        "lees": 397,
         "scrum": 136,
         "software-development": 98,
         "social-studies": 313
@@ -7003,12 +7049,12 @@ window.TOP_ARTICLE_PRIORITY = {
       "positions": {
         "lees": 310,
         "software-development": 72,
-        "social-studies": 278
+        "social-studies": 279
       },
       "actualPositions": {
         "lees": 310,
         "software-development": 72,
-        "social-studies": 278
+        "social-studies": 279
       }
     },
     "01m7m9fe7ghv3x4xhww2paj259": {
@@ -7197,14 +7243,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 281,
+        "lees": 282,
         "software-development": 84,
-        "social-studies": 258
+        "social-studies": 260
       },
       "actualPositions": {
-        "lees": 281,
+        "lees": 282,
         "software-development": 84,
-        "social-studies": 258
+        "social-studies": 260
       }
     },
     "01m7k2qg0b9q66p5fb1a88026d": {
@@ -7817,10 +7863,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 59
+        "boek": 61
       },
       "actualPositions": {
-        "boek": 59
+        "boek": 61
       }
     },
     "01m7k2q7x8k00m40e2g2418s18": {
@@ -8037,10 +8083,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 110
+        "boek": 111
       },
       "actualPositions": {
-        "boek": 110
+        "boek": 111
       }
     },
     "01m7k2q5b1hpr0djdgwgr10x8z": {
@@ -8107,10 +8153,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 109
+        "boek": 110
       },
       "actualPositions": {
-        "boek": 109
+        "boek": 110
       }
     },
     "01m7k2q4cf823e7cg1tpsnf3rs": {
@@ -8252,10 +8298,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 58
+        "boek": 60
       },
       "actualPositions": {
-        "boek": 58
+        "boek": 60
       }
     },
     "01m7k2q2yqpeyrz6s7bbcpgg2d": {
@@ -8322,10 +8368,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 108
+        "boek": 109
       },
       "actualPositions": {
-        "boek": 108
+        "boek": 109
       }
     },
     "01m7k2q2639kjaep8aw4pbxcwb": {
@@ -8537,10 +8583,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 107
+        "boek": 108
       },
       "actualPositions": {
-        "boek": 107
+        "boek": 108
       }
     },
     "01m7jwdaddt4bpa70xsfdr91sz": {
@@ -8607,10 +8653,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 106
+        "boek": 107
       },
       "actualPositions": {
-        "boek": 106
+        "boek": 107
       }
     },
     "01m7jw2czwxztgg3jhr6y46bb7": {
@@ -8732,10 +8778,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 105
+        "boek": 106
       },
       "actualPositions": {
-        "boek": 105
+        "boek": 106
       }
     },
     "01m7jw25c6an1n3dyr47hn8r6f": {
@@ -9209,23 +9255,23 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 393,
+        "lees": 392,
         "short": 100,
         "scrum": 72,
-        "social-studies": 135
+        "social-studies": 136
       },
       "actualPositions": {
         "lees": 393,
         "short": 100,
         "scrum": 72,
-        "social-studies": 135
+        "social-studies": 136
       }
     },
     "01m7f66hx7672k4f9v444ccjhc": {
-      "baseScore": 94,
+      "baseScore": 99,
       "adjustment": 0,
       "adjustmentReason": null,
-      "score": 94,
+      "score": 99,
       "tier": "hoog",
       "components": {
         "kerninteresse": 12,
@@ -9234,7 +9280,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "duurzaamheid": 20,
         "bruikbaarheid": 20,
         "leeskans": 0,
-        "nederlandse_taal": 0,
+        "nederlandse_taal": 5,
         "aftrek": 0
       },
       "rationale": {
@@ -9252,7 +9298,9 @@ window.TOP_ARTICLE_PRIORITY = {
           "bruikbaarheid uit de low-confidence inhoudsbeoordeling."
         ],
         "leeskans": [],
-        "nederlandse_taal": [],
+        "nederlandse_taal": [
+          "Nederlandse taal uit de low-confidence inhoudsbeoordeling."
+        ],
         "aftrek": [],
         "kerninteresse": [
           "Filosofie: +12 (filosofie)."
@@ -9279,16 +9327,16 @@ window.TOP_ARTICLE_PRIORITY = {
       ],
       "sequenceScores": {
         "boek": {
-          "score": 100,
+          "score": 105,
           "tier": "hoog",
           "mode": "global"
         }
       },
       "positions": {
-        "boek": 78
+        "boek": 72
       },
       "actualPositions": {
-        "boek": 78
+        "boek": 72
       }
     },
     "01m7f3gf77568bhwtgj0wcy0v0": {
@@ -9399,7 +9447,7 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 390,
+        "lees": 389,
         "front-end-development": 18,
         "social-studies": 274
       },
@@ -9530,15 +9578,15 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 377,
-        "luchtig": 89,
-        "social-studies": 194,
+        "lees": 378,
+        "luchtig": 90,
+        "social-studies": 195,
         "philosophy": 92
       },
       "actualPositions": {
-        "lees": 377,
-        "luchtig": 89,
-        "social-studies": 194,
+        "lees": 379,
+        "luchtig": 90,
+        "social-studies": 195,
         "philosophy": 92
       }
     },
@@ -9781,14 +9829,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 116,
-        "social-studies": 95,
-        "philosophy": 50
+        "lees": 117,
+        "social-studies": 96,
+        "philosophy": 51
       },
       "actualPositions": {
-        "lees": 116,
-        "social-studies": 95,
-        "philosophy": 50
+        "lees": 117,
+        "social-studies": 96,
+        "philosophy": 51
       }
     },
     "01m77j3m6vqxmhbxjh8bwcxywc": {
@@ -10174,15 +10222,15 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 237,
+        "lees": 238,
         "luchtig": 44,
-        "social-studies": 134,
+        "social-studies": 135,
         "philosophy": 85
       },
       "actualPositions": {
-        "lees": 237,
+        "lees": 238,
         "luchtig": 44,
-        "social-studies": 134,
+        "social-studies": 135,
         "philosophy": 85
       }
     },
@@ -10294,14 +10342,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 280,
+        "lees": 281,
         "software-development": 100,
-        "social-studies": 210
+        "social-studies": 211
       },
       "actualPositions": {
-        "lees": 280,
+        "lees": 281,
         "software-development": 100,
-        "social-studies": 210
+        "social-studies": 211
       }
     },
     "01m6yepwj6r0fee689k77enmqf": {
@@ -10373,10 +10421,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 104
+        "boek": 105
       },
       "actualPositions": {
-        "boek": 104
+        "boek": 105
       }
     },
     "01m6yeprbfannsa0pwppw5am9k": {
@@ -10628,12 +10676,12 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 121,
+        "lees": 122,
         "social-studies": 87,
         "philosophy": 46
       },
       "actualPositions": {
-        "lees": 121,
+        "lees": 122,
         "social-studies": 87,
         "philosophy": 46
       }
@@ -10828,18 +10876,18 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 279,
+        "lees": 280,
         "short": 48,
         "scrum": 83,
         "software-development": 83,
-        "social-studies": 257
+        "social-studies": 259
       },
       "actualPositions": {
-        "lees": 279,
+        "lees": 280,
         "short": 48,
         "scrum": 83,
         "software-development": 83,
-        "social-studies": 257
+        "social-studies": 259
       }
     },
     "01m6w8hmejnbhpfrvj8wfddvve": {
@@ -10954,13 +11002,13 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "lees": 366,
-        "short": 84,
+        "short": 85,
         "software-development": 70,
         "social-studies": 301
       },
       "actualPositions": {
-        "lees": 366,
-        "short": 84,
+        "lees": 367,
+        "short": 85,
         "software-development": 70,
         "social-studies": 301
       }
@@ -11076,16 +11124,16 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 292,
+        "lees": 293,
         "short": 52,
         "software-development": 30,
-        "social-studies": 267
+        "social-studies": 268
       },
       "actualPositions": {
-        "lees": 292,
+        "lees": 293,
         "short": 52,
         "software-development": 30,
-        "social-studies": 267
+        "social-studies": 268
       }
     },
     "01m6vmppk19vq0m5sfhfwndknp": {
@@ -11352,10 +11400,10 @@ window.TOP_ARTICLE_PRIORITY = {
     },
     "01m6tqfc309dsa303dxwv37m0y": {
       "judgmentSourceStatus": "complete",
-      "baseScore": 94,
+      "baseScore": 99,
       "adjustment": 20,
       "adjustmentReason": "Tag shortlist: +20 bonuspunten.",
-      "score": 114,
+      "score": 119,
       "tier": "hoog",
       "components": {
         "kerninteresse": 0,
@@ -11364,7 +11412,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "duurzaamheid": 15,
         "bruikbaarheid": 15,
         "leeskans": 0,
-        "nederlandse_taal": 0,
+        "nederlandse_taal": 5,
         "aftrek": 0
       },
       "rationale": {
@@ -11382,7 +11430,9 @@ window.TOP_ARTICLE_PRIORITY = {
           "bruikbaarheid uit de medium-confidence inhoudsbeoordeling."
         ],
         "leeskans": [],
-        "nederlandse_taal": [],
+        "nederlandse_taal": [
+          "Nederlandse taal uit de medium-confidence inhoudsbeoordeling."
+        ],
         "aftrek": [],
         "kerninteresse": []
       },
@@ -11391,22 +11441,34 @@ window.TOP_ARTICLE_PRIORITY = {
       "coreInterestMatches": [],
       "sequences": [
         "lees",
+        "dutch",
         "luchtig",
+        "luchtig-nederlands",
         "philosophy"
       ],
       "sequenceScores": {
         "lees": {
-          "score": 114,
+          "score": 119,
+          "tier": "hoog",
+          "mode": "global"
+        },
+        "dutch": {
+          "score": 119,
           "tier": "hoog",
           "mode": "global"
         },
         "luchtig": {
-          "score": 114,
+          "score": 119,
+          "tier": "hoog",
+          "mode": "global"
+        },
+        "luchtig-nederlands": {
+          "score": 119,
           "tier": "hoog",
           "mode": "global"
         },
         "philosophy": {
-          "score": 94,
+          "score": 99,
           "tier": "hoog",
           "mode": "topic",
           "topicRelevance": 2,
@@ -11419,20 +11481,24 @@ window.TOP_ARTICLE_PRIORITY = {
             "duurzaamheid": 15,
             "bruikbaarheid": 15,
             "leeskans": 0,
-            "nederlandse_taal": 0,
+            "nederlandse_taal": 5,
             "aftrek": 0
           }
         }
       },
       "positions": {
-        "lees": 307,
-        "luchtig": 64,
-        "philosophy": 125
+        "lees": 279,
+        "dutch": 6,
+        "luchtig": 54,
+        "luchtig-nederlands": 2,
+        "philosophy": 113
       },
       "actualPositions": {
-        "lees": 307,
-        "luchtig": 64,
-        "philosophy": 125
+        "lees": 279,
+        "dutch": 6,
+        "luchtig": 54,
+        "luchtig-nederlands": 2,
+        "philosophy": 114
       }
     },
     "01m6s30wm16vpbywvyjfczb6av": {
@@ -11541,12 +11607,12 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "lees": 381,
-        "short": 95,
+        "short": 96,
         "social-studies": 197
       },
       "actualPositions": {
-        "lees": 381,
-        "short": 95,
+        "lees": 382,
+        "short": 96,
         "social-studies": 197
       }
     },
@@ -11655,14 +11721,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 115,
+        "lees": 116,
         "short": 13,
-        "social-studies": 94
+        "social-studies": 95
       },
       "actualPositions": {
-        "lees": 115,
+        "lees": 116,
         "short": 13,
-        "social-studies": 94
+        "social-studies": 95
       }
     },
     "01m6phcnk63qwn0xp5e71hgxfj": {
@@ -11770,12 +11836,12 @@ window.TOP_ARTICLE_PRIORITY = {
       "positions": {
         "lees": 315,
         "luchtig": 67,
-        "philosophy": 107
+        "philosophy": 108
       },
       "actualPositions": {
         "lees": 315,
         "luchtig": 67,
-        "philosophy": 107
+        "philosophy": 109
       }
     },
     "01m6phcnfq5nxz7z2h342ma8cf": {
@@ -11866,14 +11932,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 388,
+        "lees": 387,
         "luchtig": 97,
-        "social-studies": 266
+        "social-studies": 267
       },
       "actualPositions": {
         "lees": 388,
         "luchtig": 97,
-        "social-studies": 266
+        "social-studies": 267
       }
     },
     "01m6p8vtja4m4rc3ena3scq4gp": {
@@ -12269,11 +12335,11 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 43,
+        "lees": 44,
         "social-studies": 22
       },
       "actualPositions": {
-        "lees": 43,
+        "lees": 44,
         "social-studies": 22
       }
     },
@@ -12367,9 +12433,9 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 386,
+        "lees": 385,
         "luchtig": 95,
-        "philosophy": 133
+        "philosophy": 132
       },
       "actualPositions": {
         "lees": 386,
@@ -12587,14 +12653,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 376,
-        "short": 83,
-        "philosophy": 111
+        "lees": 377,
+        "short": 84,
+        "philosophy": 112
       },
       "actualPositions": {
-        "lees": 376,
-        "short": 83,
-        "philosophy": 111
+        "lees": 378,
+        "short": 84,
+        "philosophy": 113
       }
     },
     "01m6gbsmqtbdk0m3gejz91p6rx": {
@@ -12853,7 +12919,7 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 392,
+        "lees": 391,
         "short": 103,
         "luchtig": 98
       },
@@ -12955,14 +13021,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 375,
-        "short": 91,
-        "social-studies": 248
+        "lees": 376,
+        "short": 93,
+        "social-studies": 250
       },
       "actualPositions": {
-        "lees": 375,
-        "short": 91,
-        "social-studies": 248
+        "lees": 377,
+        "short": 93,
+        "social-studies": 250
       }
     },
     "01m6e0f5x4az6198vn48facpms": {
@@ -13092,16 +13158,16 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 259,
+        "lees": 260,
         "scrum": 114,
         "software-development": 81,
-        "social-studies": 283
+        "social-studies": 284
       },
       "actualPositions": {
-        "lees": 259,
+        "lees": 260,
         "scrum": 114,
         "software-development": 81,
-        "social-studies": 283
+        "social-studies": 284
       }
     },
     "01m6dahydg800t0wj21evmkja5": {
@@ -13168,10 +13234,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 91
+        "boek": 92
       },
       "actualPositions": {
-        "boek": 91
+        "boek": 92
       }
     },
     "01m6dah9d2n78v8y9ykcrhd7zr": {
@@ -13244,7 +13310,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "pdf": 13,
-        "philosophy": 134
+        "philosophy": 133
       },
       "actualPositions": {
         "pdf": 13,
@@ -13500,14 +13566,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 129,
+        "lees": 130,
         "scrum": 43,
-        "social-studies": 107
+        "social-studies": 108
       },
       "actualPositions": {
-        "lees": 129,
+        "lees": 130,
         "scrum": 43,
-        "social-studies": 107
+        "social-studies": 108
       }
     },
     "01m6bkym7s4p07cdae95yt1xax": {
@@ -13602,14 +13668,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 374,
-        "short": 82,
-        "social-studies": 282
+        "lees": 375,
+        "short": 83,
+        "social-studies": 283
       },
       "actualPositions": {
-        "lees": 374,
-        "short": 82,
-        "social-studies": 282
+        "lees": 376,
+        "short": 83,
+        "social-studies": 283
       }
     },
     "01m6b0768zn0gg3ewwdm1x4pgz": {
@@ -13811,12 +13877,12 @@ window.TOP_ARTICLE_PRIORITY = {
       "positions": {
         "lees": 209,
         "short": 30,
-        "social-studies": 120
+        "social-studies": 121
       },
       "actualPositions": {
         "lees": 209,
         "short": 30,
-        "social-studies": 120
+        "social-studies": 121
       }
     },
     "01m6b01z1h24ztwc841c49a588": {
@@ -13911,12 +13977,12 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 306,
+        "lees": 307,
         "short": 51,
         "social-studies": 52
       },
       "actualPositions": {
-        "lees": 306,
+        "lees": 307,
         "short": 51,
         "social-studies": 52
       }
@@ -14032,15 +14098,15 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 258,
-        "short": 45,
-        "social-studies": 247,
-        "philosophy": 130
+        "lees": 259,
+        "short": 46,
+        "social-studies": 249,
+        "philosophy": 129
       },
       "actualPositions": {
-        "lees": 258,
-        "short": 45,
-        "social-studies": 247,
+        "lees": 259,
+        "short": 46,
+        "social-studies": 249,
         "philosophy": 130
       }
     },
@@ -14152,12 +14218,12 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 128,
+        "lees": 129,
         "software-development": 26,
         "social-studies": 161
       },
       "actualPositions": {
-        "lees": 128,
+        "lees": 129,
         "software-development": 26,
         "social-studies": 161
       }
@@ -16722,22 +16788,22 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 346,
+        "lees": 347,
         "software-development": 55,
-        "philosophy": 144
+        "philosophy": 143
       },
       "actualPositions": {
-        "lees": 346,
+        "lees": 347,
         "software-development": 55,
         "philosophy": 144
       }
     },
     "01m68bad6b7r2vc5ms3a3hxbgv": {
       "judgmentSourceStatus": "complete",
-      "baseScore": 116,
+      "baseScore": 121,
       "adjustment": 20,
       "adjustmentReason": "Tag shortlist: +20 bonuspunten.",
-      "score": 136,
+      "score": 141,
       "tier": "hoog",
       "components": {
         "kerninteresse": 22,
@@ -16746,7 +16812,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "duurzaamheid": 15,
         "bruikbaarheid": 15,
         "leeskans": 0,
-        "nederlandse_taal": 0,
+        "nederlandse_taal": 5,
         "aftrek": 0
       },
       "rationale": {
@@ -16764,7 +16830,9 @@ window.TOP_ARTICLE_PRIORITY = {
           "bruikbaarheid uit de high-confidence inhoudsbeoordeling."
         ],
         "leeskans": [],
-        "nederlandse_taal": [],
+        "nederlandse_taal": [
+          "Nederlandse taal uit de high-confidence inhoudsbeoordeling."
+        ],
         "aftrek": [],
         "kerninteresse": [
           "Filosofie: +12 (filosofie).",
@@ -16801,17 +16869,23 @@ window.TOP_ARTICLE_PRIORITY = {
       ],
       "sequences": [
         "lees",
+        "dutch",
         "social-studies",
         "philosophy"
       ],
       "sequenceScores": {
         "lees": {
-          "score": 136,
+          "score": 141,
+          "tier": "hoog",
+          "mode": "global"
+        },
+        "dutch": {
+          "score": 141,
           "tier": "hoog",
           "mode": "global"
         },
         "social-studies": {
-          "score": 126,
+          "score": 131,
           "tier": "hoog",
           "mode": "topic",
           "topicRelevance": 3,
@@ -16824,12 +16898,12 @@ window.TOP_ARTICLE_PRIORITY = {
             "duurzaamheid": 15,
             "bruikbaarheid": 15,
             "leeskans": 0,
-            "nederlandse_taal": 0,
+            "nederlandse_taal": 5,
             "aftrek": 0
           }
         },
         "philosophy": {
-          "score": 126,
+          "score": 131,
           "tier": "hoog",
           "mode": "topic",
           "topicRelevance": 3,
@@ -16842,20 +16916,22 @@ window.TOP_ARTICLE_PRIORITY = {
             "duurzaamheid": 15,
             "bruikbaarheid": 15,
             "leeskans": 0,
-            "nederlandse_taal": 0,
+            "nederlandse_taal": 5,
             "aftrek": 0
           }
         }
       },
       "positions": {
-        "lees": 147,
-        "social-studies": 119,
-        "philosophy": 58
+        "lees": 115,
+        "dutch": 3,
+        "social-studies": 94,
+        "philosophy": 50
       },
       "actualPositions": {
-        "lees": 147,
-        "social-studies": 119,
-        "philosophy": 58
+        "lees": 115,
+        "dutch": 3,
+        "social-studies": 94,
+        "philosophy": 50
       }
     },
     "01m677zjk10nzfpaa13xqzst16": {
@@ -16975,13 +17051,13 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "lees": 158,
-        "social-studies": 133,
-        "philosophy": 27
+        "social-studies": 134,
+        "philosophy": 28
       },
       "actualPositions": {
         "lees": 158,
-        "social-studies": 133,
-        "philosophy": 27
+        "social-studies": 134,
+        "philosophy": 28
       }
     },
     "01m66xp7tm3cy6h89g8pky6gwg": {
@@ -17087,14 +17163,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 219,
+        "lees": 220,
         "luchtig": 42,
         "philosophy": 101
       },
       "actualPositions": {
-        "lees": 219,
+        "lees": 220,
         "luchtig": 42,
-        "philosophy": 101
+        "philosophy": 102
       }
     },
     "01m66vzks3gb61wz1fc1e3epsv": {
@@ -17214,12 +17290,12 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "lees": 314,
-        "social-studies": 187,
+        "social-studies": 188,
         "philosophy": 87
       },
       "actualPositions": {
         "lees": 314,
-        "social-studies": 187,
+        "social-studies": 188,
         "philosophy": 87
       }
     },
@@ -17313,14 +17389,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 402,
+        "lees": 401,
         "luchtig": 100,
         "philosophy": 121
       },
       "actualPositions": {
         "lees": 402,
         "luchtig": 100,
-        "philosophy": 121
+        "philosophy": 122
       }
     },
     "01m65kspf0vytgckj1r6d5v0gq": {
@@ -17400,12 +17476,12 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 305,
+        "lees": 306,
         "short": 58,
         "software-development": 40
       },
       "actualPositions": {
-        "lees": 305,
+        "lees": 306,
         "short": 58,
         "software-development": 40
       }
@@ -17665,14 +17741,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 389,
-        "short": 96,
+        "lees": 388,
+        "short": 97,
         "scrum": 110,
         "social-studies": 299
       },
       "actualPositions": {
         "lees": 389,
-        "short": 96,
+        "short": 97,
         "scrum": 110,
         "social-studies": 299
       }
@@ -17798,16 +17874,16 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 325,
-        "short": 67,
+        "lees": 326,
+        "short": 68,
         "scrum": 103,
-        "social-studies": 249
+        "social-studies": 251
       },
       "actualPositions": {
-        "lees": 325,
-        "short": 67,
+        "lees": 326,
+        "short": 68,
         "scrum": 103,
-        "social-studies": 249
+        "social-studies": 251
       }
     },
     "01m639vkv58dmakfm7pnyedren": {
@@ -17930,7 +18006,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "lees": 148,
         "short": 16,
         "software-development": 15,
-        "philosophy": 122
+        "philosophy": 123
       }
     },
     "01m630n1qbyvwk2m7e32eefkbv": {
@@ -18060,13 +18136,13 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 46,
+        "lees": 47,
         "scrum": 16,
         "social-studies": 56,
         "philosophy": 68
       },
       "actualPositions": {
-        "lees": 46,
+        "lees": 47,
         "scrum": 16,
         "social-studies": 56,
         "philosophy": 68
@@ -18150,10 +18226,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 50
+        "boek": 52
       },
       "actualPositions": {
-        "boek": 50
+        "boek": 52
       }
     },
     "01m61vy1haj02qj5r8mhkvxzhb": {
@@ -18277,10 +18353,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 257
+        "lees": 258
       },
       "actualPositions": {
-        "lees": 257
+        "lees": 258
       }
     },
     "01m61habhtbe0k6zmxsbcs2qms": {
@@ -18375,7 +18451,7 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 406,
+        "lees": 405,
         "short": 107,
         "adhd": 51
       },
@@ -18387,10 +18463,10 @@ window.TOP_ARTICLE_PRIORITY = {
     },
     "01m612xs15enyrdczas1szjjxs": {
       "judgmentSourceStatus": "complete",
-      "baseScore": 106,
+      "baseScore": 111,
       "adjustment": 0,
       "adjustmentReason": null,
-      "score": 106,
+      "score": 111,
       "tier": "hoog",
       "components": {
         "kerninteresse": 20,
@@ -18399,7 +18475,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "duurzaamheid": 15,
         "bruikbaarheid": 20,
         "leeskans": 5,
-        "nederlandse_taal": 0,
+        "nederlandse_taal": 5,
         "aftrek": 0
       },
       "rationale": {
@@ -18419,7 +18495,9 @@ window.TOP_ARTICLE_PRIORITY = {
         "leeskans": [
           "leeskans uit de high-confidence inhoudsbeoordeling."
         ],
-        "nederlandse_taal": [],
+        "nederlandse_taal": [
+          "Nederlandse taal uit de high-confidence inhoudsbeoordeling."
+        ],
         "aftrek": [],
         "kerninteresse": [
           "Agile: +20 (Organizational Behavior & Culture, Team Dynamics & Collaboration)."
@@ -18448,22 +18526,34 @@ window.TOP_ARTICLE_PRIORITY = {
       ],
       "sequences": [
         "lees",
+        "dutch",
         "short",
+        "short-dutch",
         "social-studies"
       ],
       "sequenceScores": {
         "lees": {
-          "score": 106,
+          "score": 111,
+          "tier": "hoog",
+          "mode": "global"
+        },
+        "dutch": {
+          "score": 111,
           "tier": "hoog",
           "mode": "global"
         },
         "short": {
-          "score": 106,
+          "score": 111,
+          "tier": "hoog",
+          "mode": "global"
+        },
+        "short-dutch": {
+          "score": 111,
           "tier": "hoog",
           "mode": "global"
         },
         "social-studies": {
-          "score": 96,
+          "score": 101,
           "tier": "hoog",
           "mode": "topic",
           "topicRelevance": 2,
@@ -18476,20 +18566,24 @@ window.TOP_ARTICLE_PRIORITY = {
             "duurzaamheid": 15,
             "bruikbaarheid": 20,
             "leeskans": 5,
-            "nederlandse_taal": 0,
+            "nederlandse_taal": 5,
             "aftrek": 0
           }
         }
       },
       "positions": {
-        "lees": 354,
-        "short": 75,
-        "social-studies": 273
+        "lees": 325,
+        "dutch": 7,
+        "short": 67,
+        "short-dutch": 3,
+        "social-studies": 248
       },
       "actualPositions": {
-        "lees": 354,
-        "short": 75,
-        "social-studies": 273
+        "lees": 325,
+        "dutch": 7,
+        "short": 67,
+        "short-dutch": 3,
+        "social-studies": 248
       }
     },
     "01m60ynpvc0gfx60p3ake0bh6x": {
@@ -18600,14 +18694,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 146,
+        "lees": 147,
         "scrum": 91,
-        "social-studies": 118
+        "social-studies": 120
       },
       "actualPositions": {
-        "lees": 146,
+        "lees": 147,
         "scrum": 91,
-        "social-studies": 118
+        "social-studies": 120
       }
     },
     "01m60pwpz7sc0fps3rvxe9ws31": {
@@ -18721,16 +18815,16 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 136,
+        "lees": 137,
         "short": 17,
         "social-studies": 149,
-        "philosophy": 110
+        "philosophy": 111
       },
       "actualPositions": {
-        "lees": 136,
+        "lees": 137,
         "short": 17,
         "social-studies": 149,
-        "philosophy": 110
+        "philosophy": 112
       }
     },
     "01m60mzr2a4tdwwsbbzz1m6e8n": {
@@ -18860,13 +18954,13 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 73,
+        "lees": 74,
         "scrum": 30,
         "software-development": 7,
         "social-studies": 83
       },
       "actualPositions": {
-        "lees": 73,
+        "lees": 74,
         "scrum": 30,
         "software-development": 7,
         "social-studies": 83
@@ -18956,11 +19050,11 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 135,
+        "lees": 136,
         "philosophy": 49
       },
       "actualPositions": {
-        "lees": 135,
+        "lees": 136,
         "philosophy": 49
       }
     },
@@ -19154,14 +19248,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 298,
+        "lees": 299,
         "short": 54,
         "scrum": 90,
         "software-development": 89,
         "social-studies": 298
       },
       "actualPositions": {
-        "lees": 298,
+        "lees": 299,
         "short": 54,
         "scrum": 90,
         "software-development": 89,
@@ -19289,16 +19383,16 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 373,
-        "short": 90,
+        "lees": 374,
+        "short": 92,
         "scrum": 102,
-        "social-studies": 246
+        "social-studies": 247
       },
       "actualPositions": {
-        "lees": 373,
-        "short": 90,
+        "lees": 375,
+        "short": 92,
         "scrum": 102,
-        "social-studies": 246
+        "social-studies": 247
       }
     },
     "01m5x19cy657m5z6qws0vfnzg7": {
@@ -19431,7 +19525,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "lees": 278,
         "scrum": 82,
         "social-studies": 287,
-        "philosophy": 143
+        "philosophy": 142
       },
       "actualPositions": {
         "lees": 278,
@@ -19581,17 +19675,17 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 304,
+        "lees": 305,
         "scrum": 96,
         "software-development": 93,
-        "social-studies": 277,
-        "philosophy": 145
+        "social-studies": 278,
+        "philosophy": 144
       },
       "actualPositions": {
-        "lees": 304,
+        "lees": 305,
         "scrum": 96,
         "software-development": 93,
-        "social-studies": 277,
+        "social-studies": 278,
         "philosophy": 145
       }
     },
@@ -19724,13 +19818,13 @@ window.TOP_ARTICLE_PRIORITY = {
       "positions": {
         "lees": 277,
         "scrum": 81,
-        "social-studies": 256,
-        "philosophy": 142
+        "social-studies": 258,
+        "philosophy": 141
       },
       "actualPositions": {
         "lees": 277,
         "scrum": 81,
-        "social-studies": 256,
+        "social-studies": 258,
         "philosophy": 142
       }
     },
@@ -19811,13 +19905,13 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 345,
-        "short": 81,
+        "lees": 346,
+        "short": 82,
         "software-development": 94
       },
       "actualPositions": {
-        "lees": 345,
-        "short": 81,
+        "lees": 346,
+        "short": 82,
         "software-development": 94
       }
     },
@@ -19891,11 +19985,11 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "pdf": 8,
-        "social-studies": 265
+        "social-studies": 266
       },
       "actualPositions": {
         "pdf": 8,
-        "social-studies": 265
+        "social-studies": 266
       }
     },
     "01m5vaf82j22pw6m0y7kbadyxb": {
@@ -20077,12 +20171,12 @@ window.TOP_ARTICLE_PRIORITY = {
       "positions": {
         "lees": 88,
         "scrum": 42,
-        "social-studies": 106
+        "social-studies": 107
       },
       "actualPositions": {
         "lees": 88,
         "scrum": 42,
-        "social-studies": 106
+        "social-studies": 107
       }
     },
     "01m5rrrs6xz132z08z1se2h3yk": {
@@ -20209,14 +20303,14 @@ window.TOP_ARTICLE_PRIORITY = {
       "positions": {
         "lees": 194,
         "luchtig": 34,
-        "social-studies": 108,
-        "philosophy": 54
+        "social-studies": 109,
+        "philosophy": 55
       },
       "actualPositions": {
         "lees": 194,
         "luchtig": 34,
-        "social-studies": 108,
-        "philosophy": 54
+        "social-studies": 109,
+        "philosophy": 55
       }
     },
     "01m5qct518h61qwc5sfpnzerb8": {
@@ -20309,14 +20403,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 297,
-        "luchtig": 57,
-        "social-studies": 219
+        "lees": 298,
+        "luchtig": 58,
+        "social-studies": 220
       },
       "actualPositions": {
-        "lees": 297,
-        "luchtig": 57,
-        "social-studies": 219
+        "lees": 298,
+        "luchtig": 58,
+        "social-studies": 220
       }
     },
     "01m5q6hk0qgzwd84d3waztczp4": {
@@ -20389,11 +20483,11 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "lees": 324,
-        "social-studies": 245
+        "social-studies": 246
       },
       "actualPositions": {
         "lees": 324,
-        "social-studies": 245
+        "social-studies": 246
       }
     },
     "01m5pvkcdex7j8ycvxnyg3zsrd": {
@@ -20486,9 +20580,9 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 396,
+        "lees": 395,
         "luchtig": 99,
-        "philosophy": 146
+        "philosophy": 145
       },
       "actualPositions": {
         "lees": 396,
@@ -20498,10 +20592,10 @@ window.TOP_ARTICLE_PRIORITY = {
     },
     "01m5pjg0w7090h1rpxgn62420x": {
       "judgmentSourceStatus": "complete",
-      "baseScore": 101,
+      "baseScore": 106,
       "adjustment": 50,
       "adjustmentReason": "Tag want-to-read: +50 bonuspunten.",
-      "score": 151,
+      "score": 156,
       "tier": "hoog",
       "components": {
         "kerninteresse": 12,
@@ -20510,7 +20604,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "duurzaamheid": 15,
         "bruikbaarheid": 10,
         "leeskans": 0,
-        "nederlandse_taal": 0,
+        "nederlandse_taal": 5,
         "aftrek": 0
       },
       "rationale": {
@@ -20528,7 +20622,9 @@ window.TOP_ARTICLE_PRIORITY = {
           "bruikbaarheid uit de high-confidence inhoudsbeoordeling."
         ],
         "leeskans": [],
-        "nederlandse_taal": [],
+        "nederlandse_taal": [
+          "Nederlandse taal uit de high-confidence inhoudsbeoordeling."
+        ],
         "aftrek": [],
         "kerninteresse": [
           "Filosofie: +12 (filosofie)."
@@ -20552,22 +20648,34 @@ window.TOP_ARTICLE_PRIORITY = {
       ],
       "sequences": [
         "lees",
+        "dutch",
         "luchtig",
+        "luchtig-nederlands",
         "philosophy"
       ],
       "sequenceScores": {
         "lees": {
-          "score": 157,
+          "score": 162,
+          "tier": "hoog",
+          "mode": "global"
+        },
+        "dutch": {
+          "score": 156,
           "tier": "hoog",
           "mode": "global"
         },
         "luchtig": {
-          "score": 154,
+          "score": 159,
+          "tier": "hoog",
+          "mode": "global"
+        },
+        "luchtig-nederlands": {
+          "score": 156,
           "tier": "hoog",
           "mode": "global"
         },
         "philosophy": {
-          "score": 141,
+          "score": 146,
           "tier": "hoog",
           "mode": "topic",
           "topicRelevance": 3,
@@ -20580,28 +20688,32 @@ window.TOP_ARTICLE_PRIORITY = {
             "duurzaamheid": 15,
             "bruikbaarheid": 10,
             "leeskans": 0,
-            "nederlandse_taal": 0,
+            "nederlandse_taal": 5,
             "aftrek": 0
           }
         }
       },
       "positions": {
-        "lees": 47,
-        "luchtig": 11,
-        "philosophy": 35
+        "lees": 39,
+        "dutch": 1,
+        "luchtig": 9,
+        "luchtig-nederlands": 1,
+        "philosophy": 25
       },
       "actualPositions": {
-        "lees": 47,
-        "luchtig": 11,
-        "philosophy": 35
+        "lees": 39,
+        "dutch": 1,
+        "luchtig": 9,
+        "luchtig-nederlands": 1,
+        "philosophy": 25
       }
     },
     "01m5m4makfc0pnx0qq5sdbff6g": {
       "judgmentSourceStatus": "complete",
-      "baseScore": 91,
+      "baseScore": 96,
       "adjustment": 50,
       "adjustmentReason": "Tag want-to-read: +50 bonuspunten.",
-      "score": 141,
+      "score": 146,
       "tier": "hoog",
       "components": {
         "kerninteresse": 0,
@@ -20610,7 +20722,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "duurzaamheid": 15,
         "bruikbaarheid": 15,
         "leeskans": 5,
-        "nederlandse_taal": 0,
+        "nederlandse_taal": 5,
         "aftrek": 0
       },
       "rationale": {
@@ -20630,7 +20742,9 @@ window.TOP_ARTICLE_PRIORITY = {
         "leeskans": [
           "leeskans uit de high-confidence inhoudsbeoordeling."
         ],
-        "nederlandse_taal": [],
+        "nederlandse_taal": [
+          "Nederlandse taal uit de high-confidence inhoudsbeoordeling."
+        ],
         "aftrek": [],
         "kerninteresse": []
       },
@@ -20639,22 +20753,34 @@ window.TOP_ARTICLE_PRIORITY = {
       "coreInterestMatches": [],
       "sequences": [
         "lees",
+        "dutch",
         "short",
+        "short-dutch",
         "social-studies"
       ],
       "sequenceScores": {
         "lees": {
-          "score": 147,
+          "score": 152,
+          "tier": "hoog",
+          "mode": "global"
+        },
+        "dutch": {
+          "score": 146,
           "tier": "hoog",
           "mode": "global"
         },
         "short": {
-          "score": 147,
+          "score": 152,
+          "tier": "hoog",
+          "mode": "global"
+        },
+        "short-dutch": {
+          "score": 146,
           "tier": "hoog",
           "mode": "global"
         },
         "social-studies": {
-          "score": 121,
+          "score": 126,
           "tier": "hoog",
           "mode": "topic",
           "topicRelevance": 2,
@@ -20667,20 +20793,24 @@ window.TOP_ARTICLE_PRIORITY = {
             "duurzaamheid": 15,
             "bruikbaarheid": 15,
             "leeskans": 5,
-            "nederlandse_taal": 0,
+            "nederlandse_taal": 5,
             "aftrek": 0
           }
         }
       },
       "positions": {
-        "lees": 83,
-        "short": 9,
-        "social-studies": 148
+        "lees": 63,
+        "dutch": 2,
+        "short": 4,
+        "short-dutch": 1,
+        "social-studies": 119
       },
       "actualPositions": {
-        "lees": 83,
-        "short": 9,
-        "social-studies": 148
+        "lees": 63,
+        "dutch": 2,
+        "short": 4,
+        "short-dutch": 1,
+        "social-studies": 119
       }
     },
     "01m5kyjm19f1gcpp9b5yxt47pb": {
@@ -20758,12 +20888,12 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 120,
+        "lees": 121,
         "luchtig": 25,
         "philosophy": 62
       },
       "actualPositions": {
-        "lees": 120,
+        "lees": 121,
         "luchtig": 25,
         "philosophy": 62
       }
@@ -20844,13 +20974,13 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "lees": 365,
-        "luchtig": 87,
+        "luchtig": 88,
         "philosophy": 103
       },
       "actualPositions": {
-        "lees": 365,
-        "luchtig": 87,
-        "philosophy": 103
+        "lees": 366,
+        "luchtig": 88,
+        "philosophy": 104
       }
     },
     "01m5j1d33arxpqw1qd9rshjbav": {
@@ -20958,12 +21088,12 @@ window.TOP_ARTICLE_PRIORITY = {
       "positions": {
         "lees": 105,
         "scrum": 41,
-        "social-studies": 105
+        "social-studies": 106
       },
       "actualPositions": {
         "lees": 105,
         "scrum": 41,
-        "social-studies": 105
+        "social-studies": 106
       }
     },
     "01m5hnfbyk6rm2rz9h5y3fvmea": {
@@ -21095,14 +21225,14 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "lees": 198,
-        "short": 44,
-        "social-studies": 193,
+        "short": 45,
+        "social-studies": 194,
         "philosophy": 71
       },
       "actualPositions": {
         "lees": 198,
-        "short": 44,
-        "social-studies": 193,
+        "short": 45,
+        "social-studies": 194,
         "philosophy": 71
       }
     },
@@ -21198,14 +21328,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 367,
-        "short": 85,
-        "philosophy": 106
+        "lees": 368,
+        "short": 87,
+        "philosophy": 107
       },
       "actualPositions": {
-        "lees": 367,
-        "short": 85,
-        "philosophy": 106
+        "lees": 369,
+        "short": 87,
+        "philosophy": 108
       }
     },
     "01m5hgqy7bjb7vb33mebh1xejg": {
@@ -21311,12 +21441,12 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 334,
+        "lees": 335,
         "luchtig": 77,
         "philosophy": 97
       },
       "actualPositions": {
-        "lees": 334,
+        "lees": 335,
         "luchtig": 77,
         "philosophy": 97
       }
@@ -21396,12 +21526,12 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 256,
+        "lees": 257,
         "luchtig": 49,
         "philosophy": 90
       },
       "actualPositions": {
-        "lees": 256,
+        "lees": 257,
         "luchtig": 49,
         "philosophy": 90
       }
@@ -21501,13 +21631,13 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "lees": 266,
-        "luchtig": 63,
+        "luchtig": 64,
         "software-development": 92,
-        "philosophy": 137
+        "philosophy": 136
       },
       "actualPositions": {
         "lees": 266,
-        "luchtig": 63,
+        "luchtig": 64,
         "software-development": 92,
         "philosophy": 137
       }
@@ -21606,16 +21736,16 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 333,
-        "luchtig": 86,
+        "lees": 334,
+        "luchtig": 87,
         "social-studies": 233,
         "philosophy": 124
       },
       "actualPositions": {
-        "lees": 333,
-        "luchtig": 86,
+        "lees": 334,
+        "luchtig": 87,
         "social-studies": 233,
-        "philosophy": 124
+        "philosophy": 125
       }
     },
     "01m5f35w655mhf1t523ektfpc6": {
@@ -21720,14 +21850,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 291,
+        "lees": 292,
         "short": 66,
         "luchtig": 73,
         "software-development": 80,
-        "philosophy": 148
+        "philosophy": 147
       },
       "actualPositions": {
-        "lees": 291,
+        "lees": 292,
         "short": 66,
         "luchtig": 73,
         "software-development": 80,
@@ -21843,13 +21973,13 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 218,
+        "lees": 219,
         "luchtig": 53,
         "social-studies": 160,
         "philosophy": 96
       },
       "actualPositions": {
-        "lees": 218,
+        "lees": 219,
         "luchtig": 53,
         "social-studies": 160,
         "philosophy": 96
@@ -21988,15 +22118,15 @@ window.TOP_ARTICLE_PRIORITY = {
         "lees": 190,
         "short": 35,
         "scrum": 127,
-        "social-studies": 272,
+        "social-studies": 273,
         "philosophy": 120
       },
       "actualPositions": {
         "lees": 190,
         "short": 35,
         "scrum": 127,
-        "social-studies": 272,
-        "philosophy": 120
+        "social-studies": 273,
+        "philosophy": 121
       }
     },
     "01m5a9ptck05yjm72kwx5j1e7t": {
@@ -22109,15 +22239,15 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 303,
+        "lees": 304,
         "short": 57,
-        "luchtig": 62,
+        "luchtig": 63,
         "social-studies": 232
       },
       "actualPositions": {
-        "lees": 303,
+        "lees": 304,
         "short": 57,
-        "luchtig": 62,
+        "luchtig": 63,
         "social-studies": 232
       }
     },
@@ -22234,14 +22364,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 72,
+        "lees": 73,
         "scrum": 29,
-        "social-studies": 132
+        "social-studies": 133
       },
       "actualPositions": {
-        "lees": 72,
+        "lees": 73,
         "scrum": 29,
-        "social-studies": 132
+        "social-studies": 133
       }
     },
     "01m57d8e3a9ne8da1thz27c8nz": {
@@ -22340,14 +22470,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 290,
+        "lees": 291,
         "short": 65,
-        "philosophy": 109
+        "philosophy": 110
       },
       "actualPositions": {
-        "lees": 290,
+        "lees": 291,
         "short": 65,
-        "philosophy": 109
+        "philosophy": 111
       }
     },
     "01m579emchn8k54ag4kb0v3yh2": {
@@ -22460,15 +22590,15 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 332,
-        "short": 80,
-        "social-studies": 276,
-        "philosophy": 154
+        "lees": 333,
+        "short": 81,
+        "social-studies": 277,
+        "philosophy": 153
       },
       "actualPositions": {
-        "lees": 332,
-        "short": 80,
-        "social-studies": 276,
+        "lees": 333,
+        "short": 81,
+        "social-studies": 277,
         "philosophy": 154
       }
     },
@@ -22603,7 +22733,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "video": 5,
         "scrum": 69,
         "social-studies": 231,
-        "philosophy": 123
+        "philosophy": 124
       }
     },
     "01m56pa85xwwv9nzyqz2kf4pkv": {
@@ -22816,12 +22946,12 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 130,
+        "lees": 131,
         "scrum": 51,
         "social-studies": 91
       },
       "actualPositions": {
-        "lees": 130,
+        "lees": 131,
         "scrum": 51,
         "social-studies": 91
       }
@@ -22904,12 +23034,12 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "lees": 364,
-        "short": 79,
+        "short": 80,
         "software-development": 91
       },
       "actualPositions": {
-        "lees": 364,
-        "short": 79,
+        "lees": 365,
+        "short": 80,
         "software-development": 91
       }
     },
@@ -23016,14 +23146,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 217,
+        "lees": 218,
         "software-development": 49,
-        "social-studies": 209
+        "social-studies": 210
       },
       "actualPositions": {
-        "lees": 217,
+        "lees": 218,
         "software-development": 49,
-        "social-studies": 209
+        "social-studies": 210
       }
     },
     "01m51ejm0qgx622x0rx7jbbbjf": {
@@ -23292,13 +23422,13 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "lees": 151,
-        "social-studies": 104,
-        "philosophy": 52
+        "social-studies": 105,
+        "philosophy": 53
       },
       "actualPositions": {
         "lees": 151,
-        "social-studies": 104,
-        "philosophy": 52
+        "social-studies": 105,
+        "philosophy": 53
       }
     },
     "01m50n6dyfbfy91gvy25mp411t": {
@@ -23430,13 +23560,13 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 145,
-        "social-studies": 97,
+        "lees": 146,
+        "social-studies": 98,
         "philosophy": 74
       },
       "actualPositions": {
-        "lees": 145,
-        "social-studies": 97,
+        "lees": 146,
+        "social-studies": 98,
         "philosophy": 74
       }
     },
@@ -23557,13 +23687,13 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "lees": 150,
-        "social-studies": 103,
-        "philosophy": 51
+        "social-studies": 104,
+        "philosophy": 52
       },
       "actualPositions": {
         "lees": 150,
-        "social-studies": 103,
-        "philosophy": 51
+        "social-studies": 104,
+        "philosophy": 52
       }
     },
     "01m50n66d6sqs636zzz5fg2sqs": {
@@ -23656,13 +23786,13 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 216,
-        "luchtig": 56,
+        "lees": 217,
+        "luchtig": 57,
         "philosophy": 78
       },
       "actualPositions": {
-        "lees": 216,
-        "luchtig": 56,
+        "lees": 217,
+        "luchtig": 57,
         "philosophy": 78
       }
     },
@@ -23779,117 +23909,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 71,
+        "lees": 72,
         "scrum": 28,
-        "social-studies": 131
+        "social-studies": 132
       },
       "actualPositions": {
-        "lees": 71,
+        "lees": 72,
         "scrum": 28,
-        "social-studies": 131
-      }
-    },
-    "01m4zx1a1pn6z4da6vt7atg4ce": {
-      "judgmentSourceStatus": "complete",
-      "baseScore": 85,
-      "adjustment": 20,
-      "adjustmentReason": "Tag shortlist: +20 bonuspunten.",
-      "score": 105,
-      "tier": "hoog",
-      "components": {
-        "kerninteresse": 21,
-        "relevantie": 20,
-        "substantie": 24,
-        "duurzaamheid": 20,
-        "bruikbaarheid": 0,
-        "leeskans": 0,
-        "nederlandse_taal": 0,
-        "aftrek": 0
-      },
-      "rationale": {
-        "relevantie": [
-          "inhoudelijke relevantie uit de high-confidence inhoudsbeoordeling.",
-          "Bewijs: codex-full-source-review."
-        ],
-        "substantie": [
-          "substantie uit de high-confidence inhoudsbeoordeling."
-        ],
-        "duurzaamheid": [
-          "duurzaamheid uit de high-confidence inhoudsbeoordeling."
-        ],
-        "bruikbaarheid": [],
-        "leeskans": [],
-        "nederlandse_taal": [],
-        "aftrek": [],
-        "kerninteresse": [
-          "Filosofie: +12 (politieke filosofie).",
-          "Geschiedenis: +9 (geschiedenis)."
-        ]
-      },
-      "judgmentSource": "label",
-      "judgmentConfidence": "high",
-      "coreInterestMatches": [
-        {
-          "interest": "filosofie",
-          "evidence": [
-            {
-              "kind": "readwise-tag",
-              "source": "political philosophy",
-              "label": "politieke filosofie"
-            }
-          ],
-          "qualityScore": 64,
-          "weight": 12
-        },
-        {
-          "interest": "geschiedenis",
-          "evidence": [
-            {
-              "kind": "readwise-tag",
-              "source": "history",
-              "label": "geschiedenis"
-            }
-          ],
-          "qualityScore": 64,
-          "weight": 9
-        }
-      ],
-      "sequences": [
-        "lees",
-        "philosophy"
-      ],
-      "sequenceScores": {
-        "lees": {
-          "score": 105,
-          "tier": "hoog",
-          "mode": "global"
-        },
-        "philosophy": {
-          "score": 105,
-          "tier": "hoog",
-          "mode": "topic",
-          "topicRelevance": 2,
-          "relevanceSource": "label",
-          "relevanceConfidence": "high",
-          "components": {
-            "kerninteresse": 21,
-            "topic_relevantie": 2,
-            "substantie": 24,
-            "duurzaamheid": 20,
-            "bruikbaarheid": 0,
-            "leeskans": 0,
-            "nederlandse_taal": 0,
-            "aftrek": 0
-          }
-        }
-      },
-      "positions": {
-        "lees": 357,
-        "philosophy": 100
-      },
-      "actualPositions": {
-        "lees": 357,
-        "philosophy": 100
+        "social-studies": 132
       }
     },
     "01m4zgcewzqk1gt0q8qwsveyr2": {
@@ -23995,14 +24022,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 289,
-        "luchtig": 83,
-        "social-studies": 147
+        "lees": 290,
+        "luchtig": 84,
+        "social-studies": 148
       },
       "actualPositions": {
-        "lees": 289,
-        "luchtig": 83,
-        "social-studies": 147
+        "lees": 290,
+        "luchtig": 84,
+        "social-studies": 148
       }
     },
     "01m4z5q54rtrdm9myd5phvam7t": {
@@ -24095,12 +24122,12 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 65,
+        "lees": 66,
         "luchtig": 14,
         "philosophy": 17
       },
       "actualPositions": {
-        "lees": 65,
+        "lees": 66,
         "luchtig": 14,
         "philosophy": 17
       }
@@ -24419,13 +24446,13 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 45,
+        "lees": 46,
         "scrum": 15,
         "social-studies": 90,
         "philosophy": 67
       },
       "actualPositions": {
-        "lees": 45,
+        "lees": 46,
         "scrum": 15,
         "social-studies": 90,
         "philosophy": 67
@@ -24534,13 +24561,13 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 369,
-        "social-studies": 281,
+        "lees": 370,
+        "social-studies": 282,
         "adhd": 42
       },
       "actualPositions": {
-        "lees": 369,
-        "social-studies": 281,
+        "lees": 371,
+        "social-studies": 282,
         "adhd": 42
       }
     },
@@ -24666,16 +24693,16 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 353,
+        "lees": 354,
         "luchtig": 82,
-        "social-studies": 218,
+        "social-studies": 219,
         "philosophy": 119
       },
       "actualPositions": {
-        "lees": 353,
+        "lees": 354,
         "luchtig": 82,
-        "social-studies": 218,
-        "philosophy": 119
+        "social-studies": 219,
+        "philosophy": 120
       }
     },
     "01m4x6088bqcrhfh2jyjg4amt0": {
@@ -24775,11 +24802,11 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 244,
+        "lees": 245,
         "philosophy": 64
       },
       "actualPositions": {
-        "lees": 244,
+        "lees": 245,
         "philosophy": 64
       }
     },
@@ -24860,12 +24887,12 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 296,
+        "lees": 297,
         "short": 53,
         "software-development": 59
       },
       "actualPositions": {
-        "lees": 296,
+        "lees": 297,
         "short": 53,
         "software-development": 59
       }
@@ -24997,13 +25024,13 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 144,
+        "lees": 145,
         "scrum": 46,
         "software-development": 14,
         "social-studies": 171
       },
       "actualPositions": {
-        "lees": 144,
+        "lees": 145,
         "scrum": 46,
         "software-development": 14,
         "social-studies": 171
@@ -25323,12 +25350,12 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 255,
+        "lees": 256,
         "software-development": 79,
-        "philosophy": 129
+        "philosophy": 128
       },
       "actualPositions": {
-        "lees": 255,
+        "lees": 256,
         "software-development": 79,
         "philosophy": 129
       }
@@ -25382,10 +25409,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 98
+        "boek": 99
       },
       "actualPositions": {
-        "boek": 98
+        "boek": 99
       }
     },
     "01m4p9sncf170nejtfgaj08vyh": {
@@ -25614,15 +25641,15 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "lees": 318,
-        "short": 74,
+        "short": 75,
         "scrum": 120,
-        "social-studies": 217
+        "social-studies": 218
       },
       "actualPositions": {
         "lees": 318,
-        "short": 74,
+        "short": 75,
         "scrum": 120,
-        "social-studies": 217
+        "social-studies": 218
       }
     },
     "01m4naee920e4qrgqze303jwap": {
@@ -25763,13 +25790,13 @@ window.TOP_ARTICLE_PRIORITY = {
         "lees": 313,
         "scrum": 77,
         "software-development": 75,
-        "social-studies": 236
+        "social-studies": 237
       },
       "actualPositions": {
         "lees": 313,
         "scrum": 77,
         "software-development": 75,
-        "social-studies": 236
+        "social-studies": 237
       }
     },
     "01m4nabx3t8bxk1n54pqnv3daz": {
@@ -25888,15 +25915,15 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 372,
-        "short": 89,
-        "social-studies": 244,
-        "philosophy": 140
+        "lees": 373,
+        "short": 91,
+        "social-studies": 245,
+        "philosophy": 139
       },
       "actualPositions": {
-        "lees": 372,
-        "short": 89,
-        "social-studies": 244,
+        "lees": 374,
+        "short": 91,
+        "social-studies": 245,
         "philosophy": 140
       }
     },
@@ -26383,13 +26410,13 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 236,
+        "lees": 237,
         "scrum": 68,
         "software-development": 38,
         "social-studies": 229
       },
       "actualPositions": {
-        "lees": 236,
+        "lees": 237,
         "scrum": 68,
         "software-development": 38,
         "social-studies": 229
@@ -26481,13 +26508,13 @@ window.TOP_ARTICLE_PRIORITY = {
         "lees": 178,
         "short": 22,
         "luchtig": 32,
-        "social-studies": 192
+        "social-studies": 193
       },
       "actualPositions": {
         "lees": 178,
         "short": 22,
         "luchtig": 32,
-        "social-studies": 192
+        "social-studies": 193
       }
     },
     "01m4krhezn8xrsbp9evcf5y6k3": {
@@ -26667,12 +26694,12 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 64,
+        "lees": 65,
         "scrum": 18,
         "social-studies": 35
       },
       "actualPositions": {
-        "lees": 64,
+        "lees": 65,
         "scrum": 18,
         "social-studies": 35
       }
@@ -26788,14 +26815,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 371,
-        "short": 88,
+        "lees": 372,
+        "short": 90,
         "software-development": 97,
         "social-studies": 307
       },
       "actualPositions": {
-        "lees": 371,
-        "short": 88,
+        "lees": 373,
+        "short": 90,
         "software-development": 97,
         "social-studies": 307
       }
@@ -27006,12 +27033,12 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 215,
+        "lees": 216,
         "social-studies": 75,
         "philosophy": 60
       },
       "actualPositions": {
-        "lees": 215,
+        "lees": 216,
         "social-studies": 75,
         "philosophy": 60
       }
@@ -27138,15 +27165,15 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 127,
+        "lees": 128,
         "software-development": 13,
-        "social-studies": 102,
+        "social-studies": 103,
         "philosophy": 95
       },
       "actualPositions": {
-        "lees": 127,
+        "lees": 128,
         "software-development": 13,
-        "social-studies": 102,
+        "social-studies": 103,
         "philosophy": 95
       }
     },
@@ -27363,14 +27390,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 243,
-        "luchtig": 61,
-        "social-studies": 112
+        "lees": 244,
+        "luchtig": 62,
+        "social-studies": 113
       },
       "actualPositions": {
-        "lees": 243,
-        "luchtig": 61,
-        "social-studies": 112
+        "lees": 244,
+        "luchtig": 62,
+        "social-studies": 113
       }
     },
     "01m45j75m87y74yd60vb2hww00": {
@@ -27495,15 +27522,15 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 254,
+        "lees": 255,
         "luchtig": 48,
-        "social-studies": 146,
+        "social-studies": 147,
         "philosophy": 70
       },
       "actualPositions": {
-        "lees": 254,
+        "lees": 255,
         "luchtig": 48,
-        "social-studies": 146,
+        "social-studies": 147,
         "philosophy": 70
       }
     },
@@ -27636,12 +27663,12 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 70,
+        "lees": 71,
         "social-studies": 40,
         "philosophy": 20
       },
       "actualPositions": {
-        "lees": 70,
+        "lees": 71,
         "social-studies": 40,
         "philosophy": 20
       }
@@ -27767,14 +27794,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 78,
-        "short": 7,
+        "lees": 79,
+        "short": 8,
         "scrum": 40,
         "social-studies": 67
       },
       "actualPositions": {
-        "lees": 78,
-        "short": 7,
+        "lees": 79,
+        "short": 8,
         "scrum": 40,
         "social-studies": 67
       }
@@ -27897,12 +27924,12 @@ window.TOP_ARTICLE_PRIORITY = {
       "positions": {
         "lees": 177,
         "social-studies": 62,
-        "philosophy": 34
+        "philosophy": 35
       },
       "actualPositions": {
         "lees": 177,
         "social-studies": 62,
-        "philosophy": 34
+        "philosophy": 35
       }
     },
     "01m43dhx8the2g12ar1anpr3na": {
@@ -28540,13 +28567,13 @@ window.TOP_ARTICLE_PRIORITY = {
         "lees": 114,
         "short": 12,
         "scrum": 36,
-        "social-studies": 145
+        "social-studies": 146
       },
       "actualPositions": {
         "lees": 114,
         "short": 12,
         "scrum": 36,
-        "social-studies": 145
+        "social-studies": 146
       }
     },
     "01m3wj8aarpq22s5503bt4q4vk": {
@@ -28724,16 +28751,16 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 385,
+        "lees": 384,
         "short": 99,
         "scrum": 117,
-        "social-studies": 263
+        "social-studies": 264
       },
       "actualPositions": {
         "lees": 385,
         "short": 99,
         "scrum": 117,
-        "social-studies": 263
+        "social-studies": 264
       }
     },
     "01m3v78ns6nxcvnznp14pxqxw7": {
@@ -29000,13 +29027,13 @@ window.TOP_ARTICLE_PRIORITY = {
         "lees": 176,
         "scrum": 55,
         "software-development": 41,
-        "social-studies": 191
+        "social-studies": 192
       },
       "actualPositions": {
         "lees": 176,
         "scrum": 55,
         "software-development": 41,
-        "social-studies": 191
+        "social-studies": 192
       }
     },
     "01m3tst948q776hmwh8rct7gp3": {
@@ -29207,16 +29234,16 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 253,
-        "short": 43,
+        "lees": 254,
+        "short": 44,
         "scrum": 54,
-        "social-studies": 144
+        "social-studies": 145
       },
       "actualPositions": {
-        "lees": 253,
-        "short": 43,
+        "lees": 254,
+        "short": 44,
         "scrum": 54,
-        "social-studies": 144
+        "social-studies": 145
       }
     },
     "01m3pjg369bw4jqvs3yyqshcxw": {
@@ -29419,13 +29446,13 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 295,
-        "luchtig": 55,
+        "lees": 296,
+        "luchtig": 56,
         "social-studies": 170
       },
       "actualPositions": {
-        "lees": 295,
-        "luchtig": 55,
+        "lees": 296,
+        "luchtig": 56,
         "social-studies": 170
       }
     },
@@ -29559,7 +29586,7 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 384,
+        "lees": 383,
         "short": 98,
         "luchtig": 94,
         "scrum": 116,
@@ -29878,16 +29905,16 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 370,
-        "short": 87,
+        "lees": 371,
+        "short": 89,
         "software-development": 96,
-        "social-studies": 243
+        "social-studies": 244
       },
       "actualPositions": {
-        "lees": 370,
-        "short": 87,
+        "lees": 372,
+        "short": 89,
         "software-development": 96,
-        "social-studies": 243
+        "social-studies": 244
       }
     },
     "01m3hr7cf5azvex6ja40dky9n4": {
@@ -29959,11 +29986,11 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 352,
+        "lees": 353,
         "front-end-development": 5
       },
       "actualPositions": {
-        "lees": 352,
+        "lees": 353,
         "front-end-development": 5
       }
     },
@@ -30080,14 +30107,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 134,
+        "lees": 135,
         "scrum": 50,
-        "social-studies": 130
+        "social-studies": 131
       },
       "actualPositions": {
-        "lees": 134,
+        "lees": 135,
         "scrum": 50,
-        "social-studies": 130
+        "social-studies": 131
       }
     },
     "01m3h1gxyejcz42pg85wgrpwpe": {
@@ -30225,16 +30252,16 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 252,
+        "lees": 253,
         "software-development": 19,
-        "social-studies": 190,
-        "philosophy": 108
+        "social-studies": 191,
+        "philosophy": 109
       },
       "actualPositions": {
-        "lees": 252,
+        "lees": 253,
         "software-development": 19,
-        "social-studies": 190,
-        "philosophy": 108
+        "social-studies": 191,
+        "philosophy": 110
       }
     },
     "01m3gyq5ywy4dk43ebvasvy1jw": {
@@ -30340,14 +30367,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 302,
+        "lees": 303,
         "software-development": 69,
-        "social-studies": 129
+        "social-studies": 130
       },
       "actualPositions": {
-        "lees": 302,
+        "lees": 303,
         "software-development": 69,
-        "social-studies": 129
+        "social-studies": 130
       }
     },
     "01m3gr90hcvqgmr68cddm54222": {
@@ -30463,14 +30490,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "video": 9,
+        "video": 10,
         "scrum": 80,
-        "social-studies": 208
+        "social-studies": 209
       },
       "actualPositions": {
-        "video": 9,
+        "video": 10,
         "scrum": 80,
-        "social-studies": 208
+        "social-studies": 209
       }
     },
     "01m3gr6gfvpw8z714qvbjnrf43": {
@@ -30686,12 +30713,12 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 235,
+        "lees": 236,
         "software-development": 37,
         "social-studies": 228
       },
       "actualPositions": {
-        "lees": 235,
+        "lees": 236,
         "software-development": 37,
         "social-studies": 228
       }
@@ -30839,13 +30866,13 @@ window.TOP_ARTICLE_PRIORITY = {
         "lees": 36,
         "scrum": 10,
         "social-studies": 17,
-        "philosophy": 26
+        "philosophy": 27
       },
       "actualPositions": {
         "lees": 36,
         "scrum": 10,
         "social-studies": 17,
-        "philosophy": 26
+        "philosophy": 27
       }
     },
     "01m3fe84fwzc84f7jtgs70hpj5": {
@@ -31035,11 +31062,11 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 76,
+        "lees": 77,
         "software-development": 5
       },
       "actualPositions": {
-        "lees": 76,
+        "lees": 77,
         "software-development": 5
       }
     },
@@ -31120,12 +31147,12 @@ window.TOP_ARTICLE_PRIORITY = {
       "positions": {
         "lees": 322,
         "luchtig": 71,
-        "social-studies": 242
+        "social-studies": 243
       },
       "actualPositions": {
         "lees": 322,
         "luchtig": 71,
-        "social-studies": 242
+        "social-studies": 243
       }
     },
     "01m3dtcqa58z1qk7eks8ejrvxt": {
@@ -31213,7 +31240,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "pdf": 22,
-        "philosophy": 151
+        "philosophy": 150
       },
       "actualPositions": {
         "pdf": 22,
@@ -31318,7 +31345,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "video": 22,
-        "philosophy": 139
+        "philosophy": 138
       },
       "actualPositions": {
         "video": 22,
@@ -31464,14 +31491,14 @@ window.TOP_ARTICLE_PRIORITY = {
         "short": 27,
         "scrum": 59,
         "software-development": 24,
-        "social-studies": 255
+        "social-studies": 257
       },
       "actualPositions": {
         "lees": 188,
         "short": 27,
         "scrum": 59,
         "software-development": 24,
-        "social-studies": 255
+        "social-studies": 257
       }
     },
     "01m3dtap1scx5019b5hgytbygy": {
@@ -31608,14 +31635,14 @@ window.TOP_ARTICLE_PRIORITY = {
         "short": 26,
         "scrum": 58,
         "software-development": 23,
-        "social-studies": 207
+        "social-studies": 208
       },
       "actualPositions": {
         "lees": 187,
         "short": 26,
         "scrum": 58,
         "software-development": 23,
-        "social-studies": 207
+        "social-studies": 208
       }
     },
     "01m3dtajmfqyrzqccbxx6gb63p": {
@@ -31748,13 +31775,13 @@ window.TOP_ARTICLE_PRIORITY = {
         "lees": 95,
         "scrum": 25,
         "software-development": 6,
-        "social-studies": 128
+        "social-studies": 129
       },
       "actualPositions": {
         "lees": 95,
         "scrum": 25,
         "software-development": 6,
-        "social-studies": 128
+        "social-studies": 129
       }
     },
     "01m3d23yzdxhdbmn7g4xd0dszh": {
@@ -32007,13 +32034,13 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 234,
+        "lees": 235,
         "scrum": 67,
         "software-development": 36,
         "social-studies": 227
       },
       "actualPositions": {
-        "lees": 234,
+        "lees": 235,
         "scrum": 67,
         "software-development": 36,
         "social-studies": 227
@@ -32146,16 +32173,16 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 233,
+        "lees": 234,
         "scrum": 66,
         "software-development": 35,
-        "social-studies": 275
+        "social-studies": 276
       },
       "actualPositions": {
-        "lees": 233,
+        "lees": 234,
         "scrum": 66,
         "software-development": 35,
-        "social-studies": 275
+        "social-studies": 276
       }
     },
     "01m3d23wkezka5t8rkdmaes1kd": {
@@ -32297,14 +32324,14 @@ window.TOP_ARTICLE_PRIORITY = {
         "short": 25,
         "scrum": 57,
         "software-development": 22,
-        "social-studies": 254
+        "social-studies": 256
       },
       "actualPositions": {
         "lees": 186,
         "short": 25,
         "scrum": 57,
         "software-development": 22,
-        "social-studies": 254
+        "social-studies": 256
       }
     },
     "01m3d23vwm7j1b5pgvhjmqaedm": {
@@ -32377,11 +32404,11 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "pdf": 17,
-        "social-studies": 238
+        "social-studies": 239
       },
       "actualPositions": {
         "pdf": 17,
-        "social-studies": 238
+        "social-studies": 239
       }
     },
     "01m3d23rpk52c2w0wbveaf1ywq": {
@@ -32597,14 +32624,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 351,
+        "lees": 352,
         "luchtig": 81,
-        "social-studies": 216
+        "social-studies": 217
       },
       "actualPositions": {
-        "lees": 351,
+        "lees": 352,
         "luchtig": 81,
-        "social-studies": 216
+        "social-studies": 217
       }
     },
     "01m3cb40jc9x524gherhdhpg3w": {
@@ -33100,13 +33127,13 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 40,
+        "lees": 41,
         "short": 3,
         "scrum": 17,
         "social-studies": 34
       },
       "actualPositions": {
-        "lees": 40,
+        "lees": 41,
         "short": 3,
         "scrum": 17,
         "social-studies": 34
@@ -33441,11 +33468,11 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "lees": 113,
-        "social-studies": 143
+        "social-studies": 144
       },
       "actualPositions": {
         "lees": 113,
-        "social-studies": 143
+        "social-studies": 144
       }
     },
     "01m3c9ghtxbpfsjny1mvs5epae": {
@@ -33673,12 +33700,12 @@ window.TOP_ARTICLE_PRIORITY = {
       "positions": {
         "lees": 50,
         "scrum": 22,
-        "social-studies": 116
+        "social-studies": 117
       },
       "actualPositions": {
         "lees": 50,
         "scrum": 22,
-        "social-studies": 116
+        "social-studies": 117
       }
     },
     "01m3c9g263zzz5d0sxt9am4g66": {
@@ -34311,10 +34338,10 @@ window.TOP_ARTICLE_PRIORITY = {
     },
     "01m3bpsh6614fsx82s8zcb014y": {
       "judgmentSourceStatus": "complete",
-      "baseScore": 114,
+      "baseScore": 119,
       "adjustment": 0,
       "adjustmentReason": null,
-      "score": 114,
+      "score": 119,
       "tier": "hoog",
       "components": {
         "kerninteresse": 46,
@@ -34323,7 +34350,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "duurzaamheid": 10,
         "bruikbaarheid": 10,
         "leeskans": 0,
-        "nederlandse_taal": 0,
+        "nederlandse_taal": 5,
         "aftrek": 0
       },
       "rationale": {
@@ -34341,7 +34368,9 @@ window.TOP_ARTICLE_PRIORITY = {
           "bruikbaarheid uit de high-confidence inhoudsbeoordeling."
         ],
         "leeskans": [],
-        "nederlandse_taal": [],
+        "nederlandse_taal": [
+          "Nederlandse taal uit de high-confidence inhoudsbeoordeling."
+        ],
         "aftrek": [],
         "kerninteresse": [
           "Sociologie: +10 (Social Psychology & Interpersonal Dynamics).",
@@ -34391,17 +34420,23 @@ window.TOP_ARTICLE_PRIORITY = {
       ],
       "sequences": [
         "video",
+        "dutch",
         "social-studies",
         "adhd"
       ],
       "sequenceScores": {
         "video": {
-          "score": 120,
+          "score": 125,
+          "tier": "hoog",
+          "mode": "global"
+        },
+        "dutch": {
+          "score": 125,
           "tier": "hoog",
           "mode": "global"
         },
         "social-studies": {
-          "score": 104,
+          "score": 109,
           "tier": "hoog",
           "mode": "topic",
           "topicRelevance": 3,
@@ -34414,12 +34449,12 @@ window.TOP_ARTICLE_PRIORITY = {
             "duurzaamheid": 10,
             "bruikbaarheid": 10,
             "leeskans": 0,
-            "nederlandse_taal": 0,
+            "nederlandse_taal": 5,
             "aftrek": 0
           }
         },
         "adhd": {
-          "score": 114,
+          "score": 119,
           "tier": "hoog",
           "mode": "topic",
           "topicRelevance": 4,
@@ -34432,20 +34467,22 @@ window.TOP_ARTICLE_PRIORITY = {
             "duurzaamheid": 10,
             "bruikbaarheid": 10,
             "leeskans": 0,
-            "nederlandse_taal": 0,
+            "nederlandse_taal": 5,
             "aftrek": 0
           }
         }
       },
       "positions": {
-        "video": 12,
-        "social-studies": 226,
-        "adhd": 30
+        "video": 9,
+        "dutch": 5,
+        "social-studies": 207,
+        "adhd": 27
       },
       "actualPositions": {
-        "video": 12,
-        "social-studies": 226,
-        "adhd": 30
+        "video": 9,
+        "dutch": 5,
+        "social-studies": 207,
+        "adhd": 27
       }
     },
     "01m3bcvez8mhjr798chtpekmj1": {
@@ -34564,16 +34601,16 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 232,
-        "short": 40,
+        "lees": 233,
+        "short": 41,
         "software-development": 34,
-        "social-studies": 183
+        "social-studies": 184
       },
       "actualPositions": {
-        "lees": 232,
-        "short": 40,
+        "lees": 233,
+        "short": 41,
         "software-development": 34,
-        "social-studies": 183
+        "social-studies": 184
       }
     },
     "01m3994zp56c3bka9grq2k98tp": {
@@ -34680,12 +34717,12 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "lees": 49,
-        "luchtig": 9,
+        "luchtig": 10,
         "social-studies": 26
       },
       "actualPositions": {
         "lees": 49,
-        "luchtig": 9,
+        "luchtig": 10,
         "social-studies": 26
       }
     },
@@ -34972,16 +35009,16 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 350,
-        "short": 73,
+        "lees": 351,
+        "short": 74,
         "scrum": 126,
         "software-development": 102,
         "social-studies": 295,
-        "philosophy": 152
+        "philosophy": 151
       },
       "actualPositions": {
-        "lees": 350,
-        "short": 73,
+        "lees": 351,
+        "short": 74,
         "scrum": 126,
         "software-development": 102,
         "social-studies": 295,
@@ -35321,12 +35358,12 @@ window.TOP_ARTICLE_PRIORITY = {
       "positions": {
         "lees": 112,
         "scrum": 53,
-        "social-studies": 142
+        "social-studies": 143
       },
       "actualPositions": {
         "lees": 112,
         "scrum": 53,
-        "social-studies": 142
+        "social-studies": 143
       }
     },
     "01m36e0e1mne2my12ancjax0fj": {
@@ -35453,13 +35490,13 @@ window.TOP_ARTICLE_PRIORITY = {
         "lees": 321,
         "short": 64,
         "scrum": 101,
-        "social-studies": 241
+        "social-studies": 242
       },
       "actualPositions": {
         "lees": 321,
         "short": 64,
         "scrum": 101,
-        "social-studies": 241
+        "social-studies": 242
       }
     },
     "01m34k3sy8z3axkjz3rsy0t06a": {
@@ -35553,12 +35590,12 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "video": 21,
-        "luchtig": 91,
+        "luchtig": 93,
         "social-studies": 206
       },
       "actualPositions": {
         "video": 21,
-        "luchtig": 91,
+        "luchtig": 93,
         "social-studies": 206
       }
     },
@@ -35817,12 +35854,12 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 39,
+        "lees": 40,
         "social-studies": 19,
         "philosophy": 11
       },
       "actualPositions": {
-        "lees": 39,
+        "lees": 40,
         "social-studies": 19,
         "philosophy": 11
       }
@@ -35956,12 +35993,12 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 42,
+        "lees": 43,
         "social-studies": 20,
         "philosophy": 12
       },
       "actualPositions": {
-        "lees": 42,
+        "lees": 43,
         "social-studies": 20,
         "philosophy": 12
       }
@@ -36201,13 +36238,13 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 337,
+        "lees": 338,
         "luchtig": 75,
         "front-end-development": 19,
         "social-studies": 205
       },
       "actualPositions": {
-        "lees": 337,
+        "lees": 338,
         "luchtig": 75,
         "front-end-development": 19,
         "social-studies": 205
@@ -36324,13 +36361,13 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 142,
+        "lees": 143,
         "short": 14,
         "luchtig": 27,
         "adhd": 37
       },
       "actualPositions": {
-        "lees": 142,
+        "lees": 143,
         "short": 14,
         "luchtig": 27,
         "adhd": 37
@@ -36455,16 +36492,16 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 349,
+        "lees": 350,
         "luchtig": 80,
         "scrum": 133,
-        "social-studies": 271
+        "social-studies": 272
       },
       "actualPositions": {
-        "lees": 349,
+        "lees": 350,
         "luchtig": 80,
         "scrum": 133,
-        "social-studies": 271
+        "social-studies": 272
       }
     },
     "01m2yyxf6wvce5ek4b7rgq0knv": {
@@ -36588,14 +36625,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 75,
+        "lees": 76,
         "scrum": 20,
-        "social-studies": 101
+        "social-studies": 102
       },
       "actualPositions": {
-        "lees": 75,
+        "lees": 76,
         "scrum": 20,
-        "social-studies": 101
+        "social-studies": 102
       }
     },
     "01m2yqbzyzcaeyktxzs2d07g03": {
@@ -36720,13 +36757,13 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 140,
+        "lees": 141,
         "luchtig": 26,
         "social-studies": 71,
         "philosophy": 41
       },
       "actualPositions": {
-        "lees": 140,
+        "lees": 141,
         "luchtig": 26,
         "social-studies": 71,
         "philosophy": 41
@@ -37092,13 +37129,13 @@ window.TOP_ARTICLE_PRIORITY = {
       "positions": {
         "lees": 207,
         "software-development": 58,
-        "social-studies": 115,
+        "social-studies": 116,
         "philosophy": 81
       },
       "actualPositions": {
         "lees": 207,
         "software-development": 58,
-        "social-studies": 115,
+        "social-studies": 116,
         "philosophy": 81
       }
     },
@@ -37232,15 +37269,15 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 231,
-        "short": 39,
+        "lees": 232,
+        "short": 40,
         "scrum": 128,
         "software-development": 33,
         "social-studies": 300
       },
       "actualPositions": {
-        "lees": 231,
-        "short": 39,
+        "lees": 232,
+        "short": 40,
         "scrum": 128,
         "software-development": 33,
         "social-studies": 300
@@ -37359,14 +37396,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 126,
+        "lees": 127,
         "scrum": 39,
-        "social-studies": 100
+        "social-studies": 101
       },
       "actualPositions": {
-        "lees": 126,
+        "lees": 127,
         "scrum": 39,
-        "social-studies": 100
+        "social-studies": 101
       }
     },
     "01m2w4q0nawzn679w0k1s4v64h": {
@@ -37595,14 +37632,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 230,
+        "lees": 231,
         "luchtig": 43,
-        "social-studies": 127
+        "social-studies": 128
       },
       "actualPositions": {
-        "lees": 230,
+        "lees": 231,
         "luchtig": 43,
-        "social-studies": 127
+        "social-studies": 128
       }
     },
     "01m2trsgdcxhsc4gf0trmbfvzq": {
@@ -37700,14 +37737,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 301,
-        "luchtig": 60,
-        "social-studies": 182
+        "lees": 302,
+        "luchtig": 61,
+        "social-studies": 183
       },
       "actualPositions": {
-        "lees": 301,
-        "luchtig": 60,
-        "social-studies": 182
+        "lees": 302,
+        "luchtig": 61,
+        "social-studies": 183
       }
     },
     "01m2sj3crywpy57w2k9nd8x35d": {
@@ -37815,12 +37852,12 @@ window.TOP_ARTICLE_PRIORITY = {
       "positions": {
         "lees": 193,
         "luchtig": 33,
-        "philosophy": 53
+        "philosophy": 54
       },
       "actualPositions": {
         "lees": 193,
         "luchtig": 33,
-        "philosophy": 53
+        "philosophy": 54
       }
     },
     "01m2sj2qe8ek1zbz9kxev71gxv": {
@@ -37944,16 +37981,16 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 143,
+        "lees": 144,
         "short": 15,
         "scrum": 45,
-        "social-studies": 117
+        "social-studies": 118
       },
       "actualPositions": {
-        "lees": 143,
+        "lees": 144,
         "short": 15,
         "scrum": 45,
-        "social-studies": 117
+        "social-studies": 118
       }
     },
     "01m2q3jyb0n30vs5541sfrh5wk": {
@@ -38212,7 +38249,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "lees": 275,
         "software-development": 48,
         "social-studies": 204,
-        "philosophy": 141
+        "philosophy": 140
       },
       "actualPositions": {
         "lees": 275,
@@ -38369,13 +38406,13 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 41,
+        "lees": 42,
         "scrum": 78,
         "social-studies": 39,
         "adhd": 3
       },
       "actualPositions": {
-        "lees": 41,
+        "lees": 42,
         "scrum": 78,
         "social-studies": 39,
         "adhd": 3
@@ -38508,13 +38545,13 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 125,
+        "lees": 126,
         "scrum": 56,
         "software-development": 12,
         "social-studies": 157
       },
       "actualPositions": {
-        "lees": 125,
+        "lees": 126,
         "scrum": 56,
         "software-development": 12,
         "social-studies": 157
@@ -38767,14 +38804,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 124,
+        "lees": 125,
         "scrum": 79,
-        "social-studies": 99
+        "social-studies": 100
       },
       "actualPositions": {
-        "lees": 124,
+        "lees": 125,
         "scrum": 79,
-        "social-studies": 99
+        "social-studies": 100
       }
     },
     "01m2mdj11mkw42apwdqw2v6ev6": {
@@ -38892,12 +38929,12 @@ window.TOP_ARTICLE_PRIORITY = {
       "positions": {
         "lees": 206,
         "scrum": 60,
-        "social-studies": 114
+        "social-studies": 115
       },
       "actualPositions": {
         "lees": 206,
         "scrum": 60,
-        "social-studies": 114
+        "social-studies": 115
       }
     },
     "01m2kqe102n76g6yvve5qmew7f": {
@@ -39018,12 +39055,12 @@ window.TOP_ARTICLE_PRIORITY = {
       "positions": {
         "lees": 110,
         "social-studies": 61,
-        "philosophy": 33
+        "philosophy": 34
       },
       "actualPositions": {
         "lees": 110,
         "social-studies": 61,
-        "philosophy": 33
+        "philosophy": 34
       }
     },
     "01m2kdst8ak0jx01eg6p6jg97n": {
@@ -39105,7 +39142,7 @@ window.TOP_ARTICLE_PRIORITY = {
       "positions": {
         "pdf": 21,
         "short": 105,
-        "philosophy": 147
+        "philosophy": 146
       },
       "actualPositions": {
         "pdf": 21,
@@ -39183,7 +39220,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "pdf": 33,
-        "philosophy": 158
+        "philosophy": 157
       },
       "actualPositions": {
         "pdf": 33,
@@ -39321,7 +39358,7 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 410,
+        "lees": 409,
         "luchtig": 113,
         "front-end-development": 22
       },
@@ -39436,12 +39473,12 @@ window.TOP_ARTICLE_PRIORITY = {
       "positions": {
         "lees": 205,
         "software-development": 57,
-        "philosophy": 57
+        "philosophy": 58
       },
       "actualPositions": {
         "lees": 205,
         "software-development": 57,
-        "philosophy": 57
+        "philosophy": 58
       }
     },
     "01m2jr89jfxrk18w99tsfc48xg": {
@@ -39729,7 +39766,7 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 409,
+        "lees": 408,
         "short": 110,
         "front-end-development": 23
       },
@@ -39816,7 +39853,7 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 408,
+        "lees": 407,
         "short": 109,
         "front-end-development": 21
       },
@@ -39896,7 +39933,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "pdf": 20,
-        "philosophy": 153
+        "philosophy": 152
       },
       "actualPositions": {
         "pdf": 20,
@@ -39973,7 +40010,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "pdf": 32,
-        "philosophy": 157
+        "philosophy": 156
       },
       "actualPositions": {
         "pdf": 32,
@@ -40050,7 +40087,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "pdf": 23,
-        "philosophy": 156
+        "philosophy": 155
       },
       "actualPositions": {
         "pdf": 23,
@@ -40142,7 +40179,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "video": 34,
-        "philosophy": 155
+        "philosophy": 154
       },
       "actualPositions": {
         "video": 34,
@@ -40151,10 +40188,10 @@ window.TOP_ARTICLE_PRIORITY = {
     },
     "01m2jbf3n6p58de83t7hsz1t95": {
       "judgmentSourceStatus": "complete",
-      "baseScore": 98,
+      "baseScore": 103,
       "adjustment": 0,
       "adjustmentReason": null,
-      "score": 98,
+      "score": 103,
       "tier": "hoog",
       "components": {
         "kerninteresse": 22,
@@ -40163,7 +40200,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "duurzaamheid": 15,
         "bruikbaarheid": 10,
         "leeskans": 5,
-        "nederlandse_taal": 0,
+        "nederlandse_taal": 5,
         "aftrek": 0
       },
       "rationale": {
@@ -40183,7 +40220,9 @@ window.TOP_ARTICLE_PRIORITY = {
         "leeskans": [
           "leeskans uit de high-confidence inhoudsbeoordeling."
         ],
-        "nederlandse_taal": [],
+        "nederlandse_taal": [
+          "Nederlandse taal uit de high-confidence inhoudsbeoordeling."
+        ],
         "aftrek": [],
         "kerninteresse": [
           "Filosofie: +12 (politieke filosofie).",
@@ -40220,29 +40259,47 @@ window.TOP_ARTICLE_PRIORITY = {
       ],
       "sequences": [
         "lees",
+        "dutch",
         "short",
+        "short-dutch",
         "luchtig",
+        "luchtig-nederlands",
         "social-studies",
         "philosophy"
       ],
       "sequenceScores": {
         "lees": {
-          "score": 98,
+          "score": 103,
+          "tier": "hoog",
+          "mode": "global"
+        },
+        "dutch": {
+          "score": 103,
           "tier": "hoog",
           "mode": "global"
         },
         "short": {
-          "score": 98,
+          "score": 103,
+          "tier": "hoog",
+          "mode": "global"
+        },
+        "short-dutch": {
+          "score": 103,
           "tier": "hoog",
           "mode": "global"
         },
         "luchtig": {
-          "score": 98,
+          "score": 103,
+          "tier": "hoog",
+          "mode": "global"
+        },
+        "luchtig-nederlands": {
+          "score": 103,
           "tier": "hoog",
           "mode": "global"
         },
         "social-studies": {
-          "score": 98,
+          "score": 103,
           "tier": "hoog",
           "mode": "topic",
           "topicRelevance": 3,
@@ -40255,12 +40312,12 @@ window.TOP_ARTICLE_PRIORITY = {
             "duurzaamheid": 15,
             "bruikbaarheid": 10,
             "leeskans": 5,
-            "nederlandse_taal": 0,
+            "nederlandse_taal": 5,
             "aftrek": 0
           }
         },
         "philosophy": {
-          "score": 98,
+          "score": 103,
           "tier": "hoog",
           "mode": "topic",
           "topicRelevance": 3,
@@ -40273,24 +40330,30 @@ window.TOP_ARTICLE_PRIORITY = {
             "duurzaamheid": 15,
             "bruikbaarheid": 10,
             "leeskans": 5,
-            "nederlandse_taal": 0,
+            "nederlandse_taal": 5,
             "aftrek": 0
           }
         }
       },
       "positions": {
-        "lees": 383,
-        "short": 97,
-        "luchtig": 93,
-        "social-studies": 262,
-        "philosophy": 113
+        "lees": 367,
+        "dutch": 9,
+        "short": 86,
+        "short-dutch": 5,
+        "luchtig": 91,
+        "luchtig-nederlands": 4,
+        "social-studies": 236,
+        "philosophy": 106
       },
       "actualPositions": {
-        "lees": 383,
-        "short": 97,
-        "luchtig": 93,
-        "social-studies": 262,
-        "philosophy": 113
+        "lees": 368,
+        "dutch": 9,
+        "short": 86,
+        "short-dutch": 5,
+        "luchtig": 91,
+        "luchtig-nederlands": 4,
+        "social-studies": 236,
+        "philosophy": 107
       }
     },
     "01m2j0075w5khvczd7ryxe70z6": {
@@ -40390,15 +40453,15 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 251,
+        "lees": 252,
         "short": 56,
-        "luchtig": 59,
+        "luchtig": 60,
         "adhd": 40
       },
       "actualPositions": {
-        "lees": 251,
+        "lees": 252,
         "short": 56,
-        "luchtig": 59,
+        "luchtig": 60,
         "adhd": 40
       }
     },
@@ -40499,15 +40562,15 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 250,
+        "lees": 251,
         "short": 55,
-        "luchtig": 58,
+        "luchtig": 59,
         "adhd": 39
       },
       "actualPositions": {
-        "lees": 250,
+        "lees": 251,
         "short": 55,
-        "luchtig": 58,
+        "luchtig": 59,
         "adhd": 39
       }
     },
@@ -40635,15 +40698,15 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "lees": 174,
-        "short": 37,
-        "social-studies": 175,
-        "adhd": 27
+        "short": 38,
+        "social-studies": 176,
+        "adhd": 28
       },
       "actualPositions": {
         "lees": 174,
-        "short": 37,
-        "social-studies": 175,
-        "adhd": 27
+        "short": 38,
+        "social-studies": 176,
+        "adhd": 28
       }
     },
     "01m2hqbzy3gmwsq8nhwmmadjb1": {
@@ -40767,13 +40830,13 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 214,
-        "social-studies": 121,
+        "lees": 215,
+        "social-studies": 122,
         "adhd": 17
       },
       "actualPositions": {
-        "lees": 214,
-        "social-studies": 121,
+        "lees": 215,
+        "social-studies": 122,
         "adhd": 17
       }
     },
@@ -40899,15 +40962,15 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 248,
+        "lees": 249,
         "luchtig": 47,
-        "social-studies": 237,
+        "social-studies": 238,
         "adhd": 23
       },
       "actualPositions": {
-        "lees": 248,
+        "lees": 249,
         "luchtig": 47,
-        "social-studies": 237,
+        "social-studies": 238,
         "adhd": 23
       }
     },
@@ -40995,7 +41058,7 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 397,
+        "lees": 396,
         "adhd": 48
       },
       "actualPositions": {
@@ -41122,13 +41185,13 @@ window.TOP_ARTICLE_PRIORITY = {
         "lees": 204,
         "short": 34,
         "front-end-development": 12,
-        "social-studies": 113
+        "social-studies": 114
       },
       "actualPositions": {
         "lees": 204,
         "short": 34,
         "front-end-development": 12,
-        "social-studies": 113
+        "social-studies": 114
       }
     },
     "01m2dzwjcxjqdxgxt665c5b2ya": {
@@ -41200,11 +41263,11 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 300,
+        "lees": 301,
         "software-development": 68
       },
       "actualPositions": {
-        "lees": 300,
+        "lees": 301,
         "software-development": 68
       }
     },
@@ -41408,12 +41471,12 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 133,
+        "lees": 134,
         "luchtig": 24,
         "adhd": 9
       },
       "actualPositions": {
-        "lees": 133,
+        "lees": 134,
         "luchtig": 24,
         "adhd": 9
       }
@@ -41502,11 +41565,11 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 229,
+        "lees": 230,
         "adhd": 21
       },
       "actualPositions": {
-        "lees": 229,
+        "lees": 230,
         "adhd": 21
       }
     },
@@ -41823,14 +41886,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 77,
-        "short": 6,
+        "lees": 78,
+        "short": 7,
         "scrum": 21,
         "social-studies": 66
       },
       "actualPositions": {
-        "lees": 77,
-        "short": 6,
+        "lees": 78,
+        "short": 7,
         "scrum": 21,
         "social-studies": 66
       }
@@ -42007,16 +42070,16 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 348,
-        "short": 72,
+        "lees": 349,
+        "short": 73,
         "scrum": 108,
-        "social-studies": 270
+        "social-studies": 271
       },
       "actualPositions": {
-        "lees": 348,
-        "short": 72,
+        "lees": 349,
+        "short": 73,
         "scrum": 108,
-        "social-studies": 270
+        "social-studies": 271
       }
     },
     "01m207r5gtkhknjq6ezh237a4s": {
@@ -42383,11 +42446,11 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 139,
+        "lees": 140,
         "adhd": 33
       },
       "actualPositions": {
-        "lees": 139,
+        "lees": 140,
         "adhd": 33
       }
     },
@@ -42526,15 +42589,15 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 74,
-        "short": 5,
+        "lees": 75,
+        "short": 6,
         "scrum": 19,
         "software-development": 11,
         "social-studies": 65
       },
       "actualPositions": {
-        "lees": 74,
-        "short": 5,
+        "lees": 75,
+        "short": 6,
         "scrum": 19,
         "software-development": 11,
         "social-studies": 65
@@ -42645,7 +42708,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "lees": 163,
         "short": 32,
         "software-development": 28,
-        "philosophy": 115
+        "philosophy": 116
       }
     },
     "01m1v3gmjamae3pe9yj4zdykh4": {
@@ -43090,11 +43153,11 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 228,
+        "lees": 229,
         "software-development": 67
       },
       "actualPositions": {
-        "lees": 228,
+        "lees": 229,
         "software-development": 67
       }
     },
@@ -43186,7 +43249,7 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 407,
+        "lees": 406,
         "software-development": 117,
         "front-end-development": 20
       },
@@ -43284,7 +43347,7 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 405,
+        "lees": 404,
         "software-development": 116,
         "front-end-development": 15
       },
@@ -43408,13 +43471,13 @@ window.TOP_ARTICLE_PRIORITY = {
         "lees": 185,
         "short": 24,
         "software-development": 47,
-        "social-studies": 253
+        "social-studies": 255
       },
       "actualPositions": {
         "lees": 185,
         "short": 24,
         "software-development": 47,
-        "social-studies": 253
+        "social-studies": 255
       }
     },
     "01m1q39c2bg52c45zpapazahcw": {
@@ -43505,12 +43568,12 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 368,
+        "lees": 369,
         "software-development": 111,
         "front-end-development": 10
       },
       "actualPositions": {
-        "lees": 368,
+        "lees": 370,
         "software-development": 111,
         "front-end-development": 10
       }
@@ -43608,7 +43671,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "front-end-development": 9
       },
       "actualPositions": {
-        "lees": 363,
+        "lees": 364,
         "software-development": 109,
         "front-end-development": 9
       }
@@ -43709,7 +43772,7 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 404,
+        "lees": 403,
         "short": 106,
         "software-development": 115,
         "front-end-development": 17
@@ -43824,14 +43887,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 227,
+        "lees": 228,
         "software-development": 66,
-        "social-studies": 225
+        "social-studies": 226
       },
       "actualPositions": {
-        "lees": 227,
+        "lees": 228,
         "software-development": 66,
-        "social-studies": 225
+        "social-studies": 226
       }
     },
     "01m1ptghcfvreqe0a796mr3f0z": {
@@ -43927,7 +43990,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "front-end-development": 8
       },
       "actualPositions": {
-        "lees": 362,
+        "lees": 363,
         "software-development": 108,
         "front-end-development": 8
       }
@@ -44001,11 +44064,11 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 226,
+        "lees": 227,
         "software-development": 65
       },
       "actualPositions": {
-        "lees": 226,
+        "lees": 227,
         "software-development": 65
       }
     },
@@ -44078,11 +44141,11 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 225,
+        "lees": 226,
         "software-development": 64
       },
       "actualPositions": {
-        "lees": 225,
+        "lees": 226,
         "software-development": 64
       }
     },
@@ -44189,14 +44252,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 294,
+        "lees": 295,
         "software-development": 56,
         "philosophy": 118
       },
       "actualPositions": {
-        "lees": 294,
+        "lees": 295,
         "software-development": 56,
-        "philosophy": 118
+        "philosophy": 119
       }
     },
     "01m1pkcmdmv93epp6nrb29me5b": {
@@ -44390,7 +44453,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "front-end-development": 7
       },
       "actualPositions": {
-        "lees": 361,
+        "lees": 362,
         "software-development": 107,
         "front-end-development": 7
       }
@@ -44568,14 +44631,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 249,
-        "short": 42,
+        "lees": 250,
+        "short": 43,
         "software-development": 78,
         "front-end-development": 1
       },
       "actualPositions": {
-        "lees": 249,
-        "short": 42,
+        "lees": 250,
+        "short": 43,
         "software-development": 78,
         "front-end-development": 1
       }
@@ -44694,13 +44757,13 @@ window.TOP_ARTICLE_PRIORITY = {
         "lees": 184,
         "short": 23,
         "software-development": 21,
-        "social-studies": 252
+        "social-studies": 254
       },
       "actualPositions": {
         "lees": 184,
         "short": 23,
         "software-development": 21,
-        "social-studies": 252
+        "social-studies": 254
       }
     },
     "01m1pc6gr3vhv7xva2751hmj1n": {
@@ -44868,7 +44931,7 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 403,
+        "lees": 402,
         "software-development": 114,
         "front-end-development": 16
       },
@@ -44971,7 +45034,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "front-end-development": 6
       },
       "actualPositions": {
-        "lees": 360,
+        "lees": 361,
         "software-development": 106,
         "front-end-development": 6
       }
@@ -45285,7 +45348,7 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 391,
+        "lees": 390,
         "software-development": 105,
         "front-end-development": 14
       },
@@ -45425,13 +45488,13 @@ window.TOP_ARTICLE_PRIORITY = {
         "lees": 262,
         "scrum": 122,
         "software-development": 61,
-        "social-studies": 181
+        "social-studies": 182
       },
       "actualPositions": {
         "lees": 262,
         "scrum": 122,
         "software-development": 61,
-        "social-studies": 181
+        "social-studies": 182
       }
     },
     "01m1p7327vfsy0dqn6zk81hgja": {
@@ -45527,7 +45590,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "front-end-development": 13
       },
       "actualPositions": {
-        "lees": 380,
+        "lees": 381,
         "software-development": 112,
         "front-end-development": 13
       }
@@ -45825,7 +45888,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "scrum": 106,
         "software-development": 44,
         "social-studies": 202,
-        "philosophy": 131
+        "philosophy": 130
       },
       "actualPositions": {
         "lees": 272,
@@ -45966,13 +46029,13 @@ window.TOP_ARTICLE_PRIORITY = {
         "lees": 109,
         "luchtig": 20,
         "social-studies": 60,
-        "philosophy": 32
+        "philosophy": 33
       },
       "actualPositions": {
         "lees": 109,
         "luchtig": 20,
         "social-studies": 60,
-        "philosophy": 32
+        "philosophy": 33
       }
     },
     "01m1ksca8b1devdvjcpj1ppqy1": {
@@ -46088,14 +46151,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 224,
+        "lees": 225,
         "scrum": 65,
-        "social-studies": 224
+        "social-studies": 225
       },
       "actualPositions": {
-        "lees": 224,
+        "lees": 225,
         "scrum": 65,
-        "social-studies": 224
+        "social-studies": 225
       }
     },
     "01m1ksc86m5k1hmr9avtmtw1eb": {
@@ -46211,14 +46274,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 223,
+        "lees": 224,
         "scrum": 64,
-        "social-studies": 180
+        "social-studies": 181
       },
       "actualPositions": {
-        "lees": 223,
+        "lees": 224,
         "scrum": 64,
-        "social-studies": 180
+        "social-studies": 181
       }
     },
     "01m1kppkgrbrrg09crtnnhtnr2": {
@@ -46329,14 +46392,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 222,
+        "lees": 223,
         "scrum": 63,
-        "social-studies": 223
+        "social-studies": 224
       },
       "actualPositions": {
-        "lees": 222,
+        "lees": 223,
         "scrum": 63,
-        "social-studies": 223
+        "social-studies": 224
       }
     },
     "01m1kpjvpkpjy10c0zp09d0hty": {
@@ -46431,12 +46494,12 @@ window.TOP_ARTICLE_PRIORITY = {
       "positions": {
         "lees": 168,
         "luchtig": 36,
-        "philosophy": 56
+        "philosophy": 57
       },
       "actualPositions": {
         "lees": 168,
         "luchtig": 36,
-        "philosophy": 56
+        "philosophy": 57
       }
     },
     "01m1kbpy0d4mhwm6pmkvkvf13z": {
@@ -46547,14 +46610,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 221,
+        "lees": 222,
         "scrum": 62,
-        "social-studies": 179
+        "social-studies": 180
       },
       "actualPositions": {
-        "lees": 221,
+        "lees": 222,
         "scrum": 62,
-        "social-studies": 179
+        "social-studies": 180
       }
     },
     "01m1k4njhg2tq0hr2s2c7q8mc2": {
@@ -46685,12 +46748,12 @@ window.TOP_ARTICLE_PRIORITY = {
       "positions": {
         "lees": 155,
         "scrum": 49,
-        "social-studies": 126
+        "social-studies": 127
       },
       "actualPositions": {
         "lees": 155,
         "scrum": 49,
-        "social-studies": 126
+        "social-studies": 127
       }
     },
     "01m1gp4waxm0cmf0dh788j4jvv": {
@@ -46834,18 +46897,18 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 119,
+        "lees": 120,
         "scrum": 112,
         "software-development": 17,
-        "social-studies": 178,
+        "social-studies": 179,
         "philosophy": 102
       },
       "actualPositions": {
-        "lees": 119,
+        "lees": 120,
         "scrum": 112,
         "software-development": 17,
-        "social-studies": 178,
-        "philosophy": 102
+        "social-studies": 179,
+        "philosophy": 103
       }
     },
     "01m1f3z0dj5te4w2sp8wkb7x1p": {
@@ -46959,10 +47022,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 399,
+        "lees": 398,
         "short": 104,
         "adhd": 49,
-        "philosophy": 150
+        "philosophy": 149
       },
       "actualPositions": {
         "lees": 399,
@@ -47264,12 +47327,12 @@ window.TOP_ARTICLE_PRIORITY = {
       "positions": {
         "lees": 271,
         "luchtig": 66,
-        "social-studies": 186
+        "social-studies": 187
       },
       "actualPositions": {
         "lees": 271,
         "luchtig": 66,
-        "social-studies": 186
+        "social-studies": 187
       }
     },
     "01m17hcyt40k1nn13p6cp7eyr9": {
@@ -47412,16 +47475,16 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 63,
+        "lees": 64,
         "scrum": 52,
         "social-studies": 33,
-        "philosophy": 31
+        "philosophy": 32
       },
       "actualPositions": {
-        "lees": 63,
+        "lees": 64,
         "scrum": 52,
         "social-studies": 33,
-        "philosophy": 31
+        "philosophy": 32
       }
     },
     "01m17hc9s31gyv0433ecry76qg": {
@@ -47633,10 +47696,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 2
+        "boek": 3
       },
       "actualPositions": {
-        "boek": 2
+        "boek": 3
       }
     },
     "01m1463q6ty4tpv1ezynjst4f5": {
@@ -47747,12 +47810,12 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 141,
+        "lees": 142,
         "scrum": 44,
         "social-studies": 168
       },
       "actualPositions": {
-        "lees": 141,
+        "lees": 142,
         "scrum": 44,
         "social-studies": 168
       }
@@ -47887,13 +47950,13 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "lees": 54,
-        "short": 4,
+        "short": 5,
         "scrum": 38,
         "social-studies": 41
       },
       "actualPositions": {
         "lees": 54,
-        "short": 4,
+        "short": 5,
         "scrum": 38,
         "social-studies": 41
       }
@@ -48073,12 +48136,12 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 331,
+        "lees": 332,
         "luchtig": 74,
         "adhd": 47
       },
       "actualPositions": {
-        "lees": 331,
+        "lees": 332,
         "luchtig": 74,
         "adhd": 47
       }
@@ -48311,16 +48374,16 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 242,
+        "lees": 243,
         "short": 50,
         "scrum": 89,
-        "social-studies": 111
+        "social-studies": 112
       },
       "actualPositions": {
-        "lees": 242,
+        "lees": 243,
         "short": 50,
         "scrum": 89,
-        "social-studies": 111
+        "social-studies": 112
       }
     },
     "01m0yytgcbktcptzp46cf14p2x": {
@@ -48558,13 +48621,13 @@ window.TOP_ARTICLE_PRIORITY = {
         "lees": 319,
         "luchtig": 70,
         "scrum": 100,
-        "social-studies": 240
+        "social-studies": 241
       },
       "actualPositions": {
         "lees": 319,
         "luchtig": 70,
         "scrum": 100,
-        "social-studies": 240
+        "social-studies": 241
       }
     },
     "01m0pngvw1pq8s12ss8bgyz5hj": {
@@ -48807,13 +48870,13 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 123,
+        "lees": 124,
         "scrum": 37,
         "social-studies": 64,
         "philosophy": 76
       },
       "actualPositions": {
-        "lees": 123,
+        "lees": 124,
         "scrum": 37,
         "social-studies": 64,
         "philosophy": 76
@@ -48916,11 +48979,11 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 247,
+        "lees": 248,
         "philosophy": 65
       },
       "actualPositions": {
-        "lees": 247,
+        "lees": 248,
         "philosophy": 65
       }
     },
@@ -49205,12 +49268,12 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "video": 11,
-        "social-studies": 222
+        "video": 12,
+        "social-studies": 223
       },
       "actualPositions": {
-        "video": 11,
-        "social-studies": 222
+        "video": 12,
+        "social-studies": 223
       }
     },
     "01m0kzvhp90e4w4ycfaqv26f31": {
@@ -49303,11 +49366,11 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "video": 14,
-        "social-studies": 239
+        "social-studies": 240
       },
       "actualPositions": {
         "video": 14,
-        "social-studies": 239
+        "social-studies": 240
       }
     },
     "01m0kzvbj6t6crzagc9kw1n43f": {
@@ -49408,11 +49471,11 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "video": 7,
-        "social-studies": 189
+        "social-studies": 190
       },
       "actualPositions": {
         "video": 7,
-        "social-studies": 189
+        "social-studies": 190
       }
     },
     "01m0kzv38gdmh51b4kzqg40mw9": {
@@ -49518,11 +49581,11 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "video": 2,
-        "social-studies": 125
+        "social-studies": 126
       },
       "actualPositions": {
         "video": 2,
-        "social-studies": 125
+        "social-studies": 126
       }
     },
     "01m0kztthka4bcp3a2mfxww828": {
@@ -49610,11 +49673,11 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "video": 17,
-        "social-studies": 269
+        "social-studies": 270
       },
       "actualPositions": {
         "video": 17,
-        "social-studies": 269
+        "social-studies": 270
       }
     },
     "01m0kztgwcc1d43t3sdahzhg08": {
@@ -49719,12 +49782,12 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "video": 10,
-        "social-studies": 215
+        "video": 11,
+        "social-studies": 216
       },
       "actualPositions": {
-        "video": 10,
-        "social-studies": 215
+        "video": 11,
+        "social-studies": 216
       }
     },
     "01m0kztar8p0q02aet41a6xn7w": {
@@ -49830,11 +49893,11 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "video": 4,
-        "social-studies": 177
+        "social-studies": 178
       },
       "actualPositions": {
         "video": 4,
-        "social-studies": 177
+        "social-studies": 178
       }
     },
     "01m0d9rt9b3a66m87wr62cjx7g": {
@@ -49927,12 +49990,12 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 288,
+        "lees": 289,
         "luchtig": 69,
         "philosophy": 89
       },
       "actualPositions": {
-        "lees": 288,
+        "lees": 289,
         "luchtig": 69,
         "philosophy": 89
       }
@@ -50156,7 +50219,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "adhd": 50
       },
       "actualPositions": {
-        "lees": 382,
+        "lees": 383,
         "adhd": 50
       }
     },
@@ -50244,11 +50307,11 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 293,
+        "lees": 294,
         "adhd": 43
       },
       "actualPositions": {
-        "lees": 293,
+        "lees": 294,
         "adhd": 43
       }
     },
@@ -50355,12 +50418,12 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 336,
+        "lees": 337,
         "luchtig": 79,
-        "philosophy": 138
+        "philosophy": 137
       },
       "actualPositions": {
-        "lees": 336,
+        "lees": 337,
         "luchtig": 79,
         "philosophy": 138
       }
@@ -50470,12 +50533,12 @@ window.TOP_ARTICLE_PRIORITY = {
       "positions": {
         "lees": 270,
         "luchtig": 65,
-        "social-studies": 185
+        "social-studies": 186
       },
       "actualPositions": {
         "lees": 270,
         "luchtig": 65,
-        "social-studies": 185
+        "social-studies": 186
       }
     },
     "01m059vn29v5bjn4nbhe0efecg": {
@@ -50600,14 +50663,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 246,
-        "luchtig": 54,
+        "lees": 247,
+        "luchtig": 55,
         "social-studies": 167,
         "philosophy": 80
       },
       "actualPositions": {
-        "lees": 246,
-        "luchtig": 54,
+        "lees": 247,
+        "luchtig": 55,
         "social-studies": 167,
         "philosophy": 80
       }
@@ -50901,11 +50964,11 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 69,
+        "lees": 70,
         "social-studies": 49
       },
       "actualPositions": {
-        "lees": 69,
+        "lees": 70,
         "social-studies": 49
       }
     },
@@ -51595,12 +51658,12 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 132,
+        "lees": 133,
         "social-studies": 59,
         "philosophy": 69
       },
       "actualPositions": {
-        "lees": 132,
+        "lees": 133,
         "social-studies": 59,
         "philosophy": 69
       }
@@ -51847,12 +51910,12 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 68,
+        "lees": 69,
         "social-studies": 48,
         "philosophy": 45
       },
       "actualPositions": {
-        "lees": 68,
+        "lees": 69,
         "social-studies": 48,
         "philosophy": 45
       }
@@ -51960,12 +52023,12 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 82,
+        "lees": 83,
         "luchtig": 19,
         "social-studies": 58
       },
       "actualPositions": {
-        "lees": 82,
+        "lees": 83,
         "luchtig": 19,
         "social-studies": 58
       }
@@ -52079,15 +52142,15 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 347,
+        "lees": 348,
         "luchtig": 78,
-        "social-studies": 214,
-        "philosophy": 135
+        "social-studies": 215,
+        "philosophy": 134
       },
       "actualPositions": {
-        "lees": 347,
+        "lees": 348,
         "luchtig": 78,
-        "social-studies": 214,
+        "social-studies": 215,
         "philosophy": 135
       }
     },
@@ -52322,15 +52385,15 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 343,
-        "short": 86,
-        "luchtig": 85,
-        "philosophy": 128
+        "lees": 344,
+        "short": 88,
+        "luchtig": 86,
+        "philosophy": 127
       },
       "actualPositions": {
-        "lees": 343,
-        "short": 86,
-        "luchtig": 85,
+        "lees": 344,
+        "short": 88,
+        "luchtig": 86,
         "philosophy": 128
       }
     },
@@ -52602,12 +52665,12 @@ window.TOP_ARTICLE_PRIORITY = {
       "positions": {
         "lees": 167,
         "luchtig": 35,
-        "philosophy": 55
+        "philosophy": 56
       },
       "actualPositions": {
         "lees": 167,
         "luchtig": 35,
-        "philosophy": 55
+        "philosophy": 56
       }
     },
     "01kxk0f5xscnb3hqq0r0r6s3xc": {
@@ -52798,10 +52861,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 67
+        "boek": 68
       },
       "actualPositions": {
-        "boek": 67
+        "boek": 68
       }
     },
     "01kxh3dc0gn9f96vqa7s1t9fnw": {
@@ -52903,10 +52966,10 @@ window.TOP_ARTICLE_PRIORITY = {
     },
     "01kxh3d92yh43t0kddha2vhyxz": {
       "judgmentSourceStatus": "complete",
-      "baseScore": 130,
+      "baseScore": 135,
       "adjustment": 30,
       "adjustmentReason": "Tag must-read: +30 bonuspunten.",
-      "score": 160,
+      "score": 165,
       "tier": "hoog",
       "components": {
         "kerninteresse": 31,
@@ -52915,7 +52978,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "duurzaamheid": 20,
         "bruikbaarheid": 15,
         "leeskans": 0,
-        "nederlandse_taal": 0,
+        "nederlandse_taal": 5,
         "aftrek": 0
       },
       "rationale": {
@@ -52933,7 +52996,9 @@ window.TOP_ARTICLE_PRIORITY = {
           "bruikbaarheid uit de medium-confidence inhoudsbeoordeling."
         ],
         "leeskans": [],
-        "nederlandse_taal": [],
+        "nederlandse_taal": [
+          "Nederlandse taal uit de medium-confidence inhoudsbeoordeling."
+        ],
         "aftrek": [],
         "kerninteresse": [
           "Filosofie: +12 (politieke filosofie).",
@@ -52986,23 +53051,23 @@ window.TOP_ARTICLE_PRIORITY = {
       ],
       "sequenceScores": {
         "boek": {
-          "score": 166,
+          "score": 171,
           "tier": "hoog",
           "mode": "global"
         }
       },
       "positions": {
-        "boek": 3
+        "boek": 2
       },
       "actualPositions": {
-        "boek": 3
+        "boek": 2
       }
     },
     "01kxh3d5wyz061tvv798szmrge": {
-      "baseScore": 82,
+      "baseScore": 87,
       "adjustment": 0,
       "adjustmentReason": null,
-      "score": 82,
+      "score": 87,
       "tier": "hoog",
       "components": {
         "kerninteresse": 0,
@@ -53011,7 +53076,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "duurzaamheid": 20,
         "bruikbaarheid": 20,
         "leeskans": 0,
-        "nederlandse_taal": 0,
+        "nederlandse_taal": 5,
         "aftrek": 0
       },
       "rationale": {
@@ -53029,7 +53094,9 @@ window.TOP_ARTICLE_PRIORITY = {
           "bruikbaarheid uit de low-confidence inhoudsbeoordeling."
         ],
         "leeskans": [],
-        "nederlandse_taal": [],
+        "nederlandse_taal": [
+          "Nederlandse taal uit de low-confidence inhoudsbeoordeling."
+        ],
         "aftrek": [],
         "kerninteresse": []
       },
@@ -53041,16 +53108,16 @@ window.TOP_ARTICLE_PRIORITY = {
       ],
       "sequenceScores": {
         "boek": {
-          "score": 88,
+          "score": 93,
           "tier": "hoog",
           "mode": "global"
         }
       },
       "positions": {
-        "boek": 115
+        "boek": 97
       },
       "actualPositions": {
-        "boek": 115
+        "boek": 97
       }
     },
     "01kxh3d3s4z22xfj6gfratdzr3": {
@@ -53102,10 +53169,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 114
+        "boek": 115
       },
       "actualPositions": {
-        "boek": 114
+        "boek": 115
       }
     },
     "01kxh3d2n0y4xzmz2rvatkatm6": {
@@ -53240,10 +53307,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 113
+        "boek": 114
       },
       "actualPositions": {
-        "boek": 113
+        "boek": 114
       }
     },
     "01kxh3czjr80mzr8pvskbk9jb8": {
@@ -53295,10 +53362,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 112
+        "boek": 113
       },
       "actualPositions": {
-        "boek": 112
+        "boek": 113
       }
     },
     "01kxh3cyaq8vgrybrcg1c5kz91": {
@@ -53350,10 +53417,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 66
+        "boek": 67
       },
       "actualPositions": {
-        "boek": 66
+        "boek": 67
       }
     },
     "01kxh3cwavw31x7t8azkzf0fcn": {
@@ -53648,10 +53715,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 77
+        "boek": 78
       },
       "actualPositions": {
-        "boek": 77
+        "boek": 78
       }
     },
     "01kxh3cr3pknc3hxnhsx33xdcx": {
@@ -53831,10 +53898,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 57
+        "boek": 59
       },
       "actualPositions": {
-        "boek": 57
+        "boek": 59
       }
     },
     "01kwragbn5fwjf0dvfyfvwvne8": {
@@ -53966,12 +54033,12 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 67,
+        "lees": 68,
         "social-studies": 38,
         "philosophy": 19
       },
       "actualPositions": {
-        "lees": 67,
+        "lees": 68,
         "social-studies": 38,
         "philosophy": 19
       }
@@ -54092,12 +54159,12 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 118,
+        "lees": 119,
         "adhd": 20,
         "philosophy": 44
       },
       "actualPositions": {
-        "lees": 118,
+        "lees": 119,
         "adhd": 20,
         "philosophy": 44
       }
@@ -54303,12 +54370,12 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "lees": 162,
-        "social-studies": 110,
+        "social-studies": 111,
         "adhd": 36
       },
       "actualPositions": {
         "lees": 162,
-        "social-studies": 110,
+        "social-studies": 111,
         "adhd": 36
       }
     },
@@ -54415,12 +54482,12 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 241,
+        "lees": 242,
         "luchtig": 51,
         "philosophy": 73
       },
       "actualPositions": {
-        "lees": 241,
+        "lees": 242,
         "luchtig": 51,
         "philosophy": 73
       }
@@ -54541,13 +54608,13 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 299,
-        "social-studies": 188,
+        "lees": 300,
+        "social-studies": 189,
         "adhd": 41
       },
       "actualPositions": {
-        "lees": 299,
-        "social-studies": 188,
+        "lees": 300,
+        "social-studies": 189,
         "adhd": 41
       }
     },
@@ -54655,12 +54722,12 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "lees": 192,
-        "social-studies": 174,
+        "social-studies": 175,
         "adhd": 38
       },
       "actualPositions": {
         "lees": 192,
-        "social-studies": 174,
+        "social-studies": 175,
         "adhd": 38
       }
     },
@@ -54768,12 +54835,12 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "lees": 161,
-        "social-studies": 96,
+        "social-studies": 97,
         "adhd": 24
       },
       "actualPositions": {
         "lees": 161,
-        "social-studies": 96,
+        "social-studies": 97,
         "adhd": 24
       }
     },
@@ -54861,11 +54928,11 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 213,
+        "lees": 214,
         "adhd": 31
       },
       "actualPositions": {
-        "lees": 213,
+        "lees": 214,
         "adhd": 31
       }
     },
@@ -55124,12 +55191,12 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 44,
+        "lees": 45,
         "social-studies": 29,
         "adhd": 10
       },
       "actualPositions": {
-        "lees": 44,
+        "lees": 45,
         "social-studies": 29,
         "adhd": 10
       }
@@ -55183,10 +55250,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 52
+        "boek": 53
       },
       "actualPositions": {
-        "boek": 52
+        "boek": 53
       }
     },
     "01ks96dy2nfby7cyd152ev2a9k": {
@@ -55286,11 +55353,11 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 138,
+        "lees": 139,
         "philosophy": 63
       },
       "actualPositions": {
-        "lees": 138,
+        "lees": 139,
         "philosophy": 63
       }
     },
@@ -55397,12 +55464,12 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 330,
+        "lees": 331,
         "social-studies": 309,
         "adhd": 35
       },
       "actualPositions": {
-        "lees": 330,
+        "lees": 331,
         "social-studies": 309,
         "adhd": 35
       }
@@ -55721,12 +55788,12 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "lees": 181,
-        "social-studies": 264,
+        "social-studies": 265,
         "adhd": 14
       },
       "actualPositions": {
         "lees": 181,
-        "social-studies": 264,
+        "social-studies": 265,
         "adhd": 14
       }
     },
@@ -56120,14 +56187,14 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "lees": 196,
-        "short": 38,
-        "adhd": 29,
+        "short": 39,
+        "adhd": 30,
         "philosophy": 84
       },
       "actualPositions": {
         "lees": 196,
-        "short": 38,
-        "adhd": 29,
+        "short": 39,
+        "adhd": 30,
         "philosophy": 84
       }
     },
@@ -56229,16 +56296,16 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 81,
-        "short": 8,
+        "lees": 82,
+        "short": 9,
         "luchtig": 17,
-        "philosophy": 30
+        "philosophy": 31
       },
       "actualPositions": {
-        "lees": 81,
-        "short": 8,
+        "lees": 82,
+        "short": 9,
         "luchtig": 17,
-        "philosophy": 30
+        "philosophy": 31
       }
     },
     "01krn1jdcn6b450yv1z0j92tz3": {
@@ -56351,12 +56418,12 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 79,
-        "philosophy": 25
+        "lees": 80,
+        "philosophy": 26
       },
       "actualPositions": {
-        "lees": 79,
-        "philosophy": 25
+        "lees": 80,
+        "philosophy": 26
       }
     },
     "01krmzwafvfaac9xjpgfsvsvyb": {
@@ -56428,11 +56495,11 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 287,
+        "lees": 288,
         "software-development": 60
       },
       "actualPositions": {
-        "lees": 287,
+        "lees": 288,
         "software-development": 60
       }
     },
@@ -56657,14 +56724,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 80,
+        "lees": 81,
         "software-development": 76,
-        "philosophy": 29
+        "philosophy": 30
       },
       "actualPositions": {
-        "lees": 80,
+        "lees": 81,
         "software-development": 76,
-        "philosophy": 29
+        "philosophy": 30
       }
     },
     "01kqn2zjmevdr865h4ah7q46ca": {
@@ -56971,12 +57038,12 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 66,
+        "lees": 67,
         "social-studies": 47,
         "philosophy": 43
       },
       "actualPositions": {
-        "lees": 66,
+        "lees": 67,
         "social-studies": 47,
         "philosophy": 43
       }
@@ -57192,10 +57259,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 47
+        "boek": 48
       },
       "actualPositions": {
-        "boek": 47
+        "boek": 48
       }
     },
     "01kkka1pgqxbayzs51vm34np4b": {
@@ -57296,11 +57363,11 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "video": 6,
-        "social-studies": 141
+        "social-studies": 142
       },
       "actualPositions": {
         "video": 6,
-        "social-studies": 141
+        "social-studies": 142
       }
     },
     "01kkh0xtww0ex0apwdnpkatc8s": {
@@ -57412,16 +57479,16 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 342,
-        "luchtig": 84,
+        "lees": 343,
+        "luchtig": 85,
         "scrum": 121,
-        "social-studies": 221
+        "social-studies": 222
       },
       "actualPositions": {
-        "lees": 342,
-        "luchtig": 84,
+        "lees": 343,
+        "luchtig": 85,
         "scrum": 121,
-        "social-studies": 221
+        "social-studies": 222
       }
     },
     "01kj5a1mnca55881qyj3jzm64b": {
@@ -57527,12 +57594,12 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 117,
+        "lees": 118,
         "luchtig": 21,
         "philosophy": 36
       },
       "actualPositions": {
-        "lees": 117,
+        "lees": 118,
         "luchtig": 21,
         "philosophy": 36
       }
@@ -57928,14 +57995,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 329,
-        "short": 78,
+        "lees": 330,
+        "short": 79,
         "software-development": 104,
-        "philosophy": 136
+        "philosophy": 135
       },
       "actualPositions": {
-        "lees": 329,
-        "short": 78,
+        "lees": 330,
+        "short": 79,
         "software-development": 104,
         "philosophy": 136
       }
@@ -58077,13 +58144,13 @@ window.TOP_ARTICLE_PRIORITY = {
       "positions": {
         "lees": 107,
         "software-development": 10,
-        "social-studies": 140,
+        "social-studies": 141,
         "philosophy": 88
       },
       "actualPositions": {
         "lees": 107,
         "software-development": 10,
-        "social-studies": 140,
+        "social-studies": 141,
         "philosophy": 88
       }
     },
@@ -58217,12 +58284,12 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "positions": {
         "video": 20,
-        "luchtig": 90,
+        "luchtig": 92,
         "software-development": 99
       },
       "actualPositions": {
         "video": 20,
-        "luchtig": 90,
+        "luchtig": 92,
         "software-development": 99
       }
     },
@@ -58689,10 +58756,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 99
+        "boek": 100
       },
       "actualPositions": {
-        "boek": 99
+        "boek": 100
       }
     },
     "01kehtft7xyq5df0c78mbcgnd0": {
@@ -58903,11 +58970,11 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 212,
+        "lees": 213,
         "software-development": 43
       },
       "actualPositions": {
-        "lees": 212,
+        "lees": 213,
         "software-development": 43
       }
     },
@@ -59282,10 +59349,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 62
+        "boek": 63
       },
       "actualPositions": {
-        "boek": 62
+        "boek": 63
       }
     },
     "01kcb7n6kftwmca7m6dgprpkwf": {
@@ -59498,11 +59565,11 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 131,
+        "lees": 132,
         "luchtig": 29
       },
       "actualPositions": {
-        "lees": 131,
+        "lees": 132,
         "luchtig": 29
       }
     },
@@ -59629,12 +59696,12 @@ window.TOP_ARTICLE_PRIORITY = {
       "positions": {
         "video": 1,
         "social-studies": 57,
-        "philosophy": 28
+        "philosophy": 29
       },
       "actualPositions": {
         "video": 1,
         "social-studies": 57,
-        "philosophy": 28
+        "philosophy": 29
       }
     },
     "01kc0e4wxqhr18yfp4mf49hg2n": {
@@ -59686,10 +59753,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 97
+        "boek": 98
       },
       "actualPositions": {
-        "boek": 97
+        "boek": 98
       }
     },
     "01kc0e03njf627g8qc72g98z28": {
@@ -60097,12 +60164,12 @@ window.TOP_ARTICLE_PRIORITY = {
       "positions": {
         "lees": 106,
         "software-development": 16,
-        "social-studies": 220
+        "social-studies": 221
       },
       "actualPositions": {
         "lees": 106,
         "software-development": 16,
-        "social-studies": 220
+        "social-studies": 221
       }
     },
     "01k9p5pa1athkkdm2j2nxfhf26": {
@@ -60340,13 +60407,13 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 260,
+        "lees": 261,
         "luchtig": 50,
         "social-studies": 151,
         "philosophy": 91
       },
       "actualPositions": {
-        "lees": 260,
+        "lees": 261,
         "luchtig": 50,
         "social-studies": 151,
         "philosophy": 91
@@ -61158,7 +61225,7 @@ window.TOP_ARTICLE_PRIORITY = {
       "actualPositions": {
         "pdf": 16,
         "social-studies": 294,
-        "philosophy": 117
+        "philosophy": 118
       }
     },
     "01k5r4d6q3vkqnk8tn09k2eqrd": {
@@ -61398,10 +61465,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 61
+        "boek": 62
       },
       "actualPositions": {
-        "boek": 61
+        "boek": 62
       }
     },
     "01k5r4cnzrn3zybwgkzzfxmc0n": {
@@ -61591,10 +61658,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 74
+        "boek": 75
       },
       "actualPositions": {
-        "boek": 74
+        "boek": 75
       }
     },
     "01k544vnd6tt5zdpkvyvvkv0hy": {
@@ -61661,10 +61728,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 56
+        "boek": 58
       },
       "actualPositions": {
-        "boek": 56
+        "boek": 58
       }
     },
     "01k53c86shnrvw46eb6mbrn6dt": {
@@ -61764,11 +61831,11 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 137,
+        "lees": 138,
         "adhd": 11
       },
       "actualPositions": {
-        "lees": 137,
+        "lees": 138,
         "adhd": 11
       }
     },
@@ -61822,10 +61889,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 103
+        "boek": 104
       },
       "actualPositions": {
-        "boek": 103
+        "boek": 104
       }
     },
     "01k4d2kxngyzjt0vzg9sav4hbn": {
@@ -61878,10 +61945,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 102
+        "boek": 103
       },
       "actualPositions": {
-        "boek": 102
+        "boek": 103
       }
     },
     "01k0mdvkd0e8bgcq04s7nky4wb": {
@@ -61933,10 +62000,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 42
+        "boek": 43
       },
       "actualPositions": {
-        "boek": 42
+        "boek": 43
       }
     },
     "01k0cqxq0sc86vbdcxk5zm8y75": {
@@ -62080,10 +62147,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 92
+        "boek": 93
       },
       "actualPositions": {
-        "boek": 92
+        "boek": 93
       }
     },
     "01jzcewgkt8vr8w5y9c16rq55v": {
@@ -62416,10 +62483,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 55
+        "boek": 57
       },
       "actualPositions": {
-        "boek": 55
+        "boek": 57
       }
     },
     "01jjc89qwjr4ry5xp4wneehw5x": {
@@ -62471,10 +62538,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 101
+        "boek": 102
       },
       "actualPositions": {
-        "boek": 101
+        "boek": 102
       }
     },
     "01jaraxstjdzrdw2zs4r638p2v": {
@@ -62596,10 +62663,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 45
+        "boek": 46
       },
       "actualPositions": {
-        "boek": 45
+        "boek": 46
       }
     },
     "01j7x2qde4aaycp5jtn9b23jqh": {
@@ -62732,14 +62799,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 344,
-        "luchtig": 88,
+        "lees": 345,
+        "luchtig": 89,
         "philosophy": 104
       },
       "actualPositions": {
-        "lees": 344,
-        "luchtig": 88,
-        "philosophy": 104
+        "lees": 345,
+        "luchtig": 89,
+        "philosophy": 105
       }
     },
     "01j6q1n1v6s769rr1vxcs8ztd1": {
@@ -62806,10 +62873,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 46
+        "boek": 47
       },
       "actualPositions": {
-        "boek": 46
+        "boek": 47
       }
     },
     "01j6f8r2v0xj1cgdnf7pqxqjyz": {
@@ -62946,10 +63013,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 44
+        "boek": 45
       },
       "actualPositions": {
-        "boek": 44
+        "boek": 45
       }
     },
     "01j5gahscsyzezft9tvjy6h15x": {
@@ -63115,10 +63182,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 49
+        "boek": 51
       },
       "actualPositions": {
-        "boek": 49
+        "boek": 51
       }
     },
     "01j422az0v87b7wzb7fx7f9r9t": {
@@ -63255,18 +63322,18 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 94
+        "boek": 95
       },
       "actualPositions": {
-        "boek": 94
+        "boek": 95
       }
     },
     "01j3xagwbegqfdev85fvd1v6f7": {
       "judgmentSourceStatus": "complete",
-      "baseScore": 136,
+      "baseScore": 141,
       "adjustment": 20,
       "adjustmentReason": "Tag shortlist: +20 bonuspunten.",
-      "score": 156,
+      "score": 161,
       "tier": "hoog",
       "components": {
         "kerninteresse": 29,
@@ -63275,7 +63342,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "duurzaamheid": 20,
         "bruikbaarheid": 15,
         "leeskans": 0,
-        "nederlandse_taal": 0,
+        "nederlandse_taal": 5,
         "aftrek": 0
       },
       "rationale": {
@@ -63293,7 +63360,9 @@ window.TOP_ARTICLE_PRIORITY = {
           "bruikbaarheid uit de medium-confidence inhoudsbeoordeling."
         ],
         "leeskans": [],
-        "nederlandse_taal": [],
+        "nederlandse_taal": [
+          "Nederlandse taal uit de medium-confidence inhoudsbeoordeling."
+        ],
         "aftrek": [],
         "kerninteresse": [
           "Filosofie: +12 (politieke filosofie).",
@@ -63346,7 +63415,7 @@ window.TOP_ARTICLE_PRIORITY = {
       ],
       "sequenceScores": {
         "boek": {
-          "score": 162,
+          "score": 167,
           "tier": "hoog",
           "mode": "global"
         }
@@ -63644,10 +63713,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 54
+        "boek": 56
       },
       "actualPositions": {
-        "boek": 54
+        "boek": 56
       }
     },
     "01j3175ma4rfsfx5ryhqvdcpy4": {
@@ -63699,18 +63768,18 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 65
+        "boek": 66
       },
       "actualPositions": {
-        "boek": 65
+        "boek": 66
       }
     },
     "01j2pppkbaxn15tdt0yj02g52k": {
       "judgmentSourceStatus": "complete",
-      "baseScore": 81,
+      "baseScore": 86,
       "adjustment": 20,
       "adjustmentReason": "Tag shortlist: +20 bonuspunten.",
-      "score": 101,
+      "score": 106,
       "tier": "hoog",
       "components": {
         "kerninteresse": 20,
@@ -63719,7 +63788,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "duurzaamheid": 10,
         "bruikbaarheid": 15,
         "leeskans": 0,
-        "nederlandse_taal": 0,
+        "nederlandse_taal": 5,
         "aftrek": 0
       },
       "rationale": {
@@ -63737,7 +63806,9 @@ window.TOP_ARTICLE_PRIORITY = {
           "bruikbaarheid uit de medium-confidence inhoudsbeoordeling."
         ],
         "leeskans": [],
-        "nederlandse_taal": [],
+        "nederlandse_taal": [
+          "Nederlandse taal uit de medium-confidence inhoudsbeoordeling."
+        ],
         "aftrek": [],
         "kerninteresse": [
           "Agile: +20 (Team Dynamics & Collaboration)."
@@ -63764,16 +63835,16 @@ window.TOP_ARTICLE_PRIORITY = {
       ],
       "sequenceScores": {
         "boek": {
-          "score": 107,
+          "score": 112,
           "tier": "hoog",
           "mode": "global"
         }
       },
       "positions": {
-        "boek": 70
+        "boek": 55
       },
       "actualPositions": {
-        "boek": 70
+        "boek": 55
       }
     },
     "01j29d3vyb3g8h2zwk7t0gcyrs": {
@@ -63841,10 +63912,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 64
+        "boek": 65
       },
       "actualPositions": {
-        "boek": 64
+        "boek": 65
       }
     },
     "01j29d3v4emc1z1ap0jt2jvqfh": {
@@ -63912,10 +63983,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 63
+        "boek": 64
       },
       "actualPositions": {
-        "boek": 63
+        "boek": 64
       }
     },
     "01j29d3tbesb7m09zyn0z78vjr": {
@@ -63968,10 +64039,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 93
+        "boek": 94
       },
       "actualPositions": {
-        "boek": 93
+        "boek": 94
       }
     },
     "01j29d3hp212xny83jkj13kan8": {
@@ -64024,10 +64095,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 90
+        "boek": 91
       },
       "actualPositions": {
-        "boek": 90
+        "boek": 91
       }
     },
     "01j29d3gwr2rypyn0gyfn4dym7": {
@@ -64433,10 +64504,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 76
+        "boek": 77
       },
       "actualPositions": {
-        "boek": 76
+        "boek": 77
       }
     },
     "01j29d3bqtx49g937cc5fnz2dc": {
@@ -64504,10 +64575,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 95
+        "boek": 96
       },
       "actualPositions": {
-        "boek": 95
+        "boek": 96
       }
     },
     "01j29d3aw87yzcwsjrejygem67": {
@@ -64560,10 +64631,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 53
+        "boek": 54
       },
       "actualPositions": {
-        "boek": 53
+        "boek": 54
       }
     },
     "01j29d39ky8ne144y1vxzs5wec": {
@@ -64636,10 +64707,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 43
+        "boek": 44
       },
       "actualPositions": {
-        "boek": 43
+        "boek": 44
       }
     },
     "01j29d38xxr3gp6z4x14nzw6es": {
@@ -64692,10 +64763,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 75
+        "boek": 76
       },
       "actualPositions": {
-        "boek": 75
+        "boek": 76
       }
     },
     "01j29d37x3cztmzd8trte1m38n": {
@@ -65159,10 +65230,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 48
+        "boek": 50
       },
       "actualPositions": {
-        "boek": 48
+        "boek": 50
       }
     },
     "01j29b7wmwqd8j7qn6fes4n48j": {
@@ -65389,10 +65460,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 69
+        "boek": 70
       },
       "actualPositions": {
-        "boek": 69
+        "boek": 70
       }
     },
     "01j29b7stf12s2wpwzqdtfzme7": {
@@ -65554,10 +65625,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 73
+        "boek": 74
       },
       "actualPositions": {
-        "boek": 73
+        "boek": 74
       }
     },
     "01j29b7q4wm936424r1keh3kz8": {
@@ -65610,10 +65681,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 100
+        "boek": 101
       },
       "actualPositions": {
-        "boek": 100
+        "boek": 101
       }
     },
     "01j29b7ntzajr6pssz3xz0h0gd": {
@@ -65848,10 +65919,10 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "boek": 72
+        "boek": 73
       },
       "actualPositions": {
-        "boek": 72
+        "boek": 73
       }
     },
     "01j28vse5rr7e97cxrbf3jh4h1": {
@@ -66039,10 +66110,10 @@ window.TOP_ARTICLE_PRIORITY = {
     },
     "01j28vk7ysb2em2twbr7zmfv0b": {
       "judgmentSourceStatus": "complete",
-      "baseScore": 87,
+      "baseScore": 92,
       "adjustment": 20,
       "adjustmentReason": "Tag shortlist: +20 bonuspunten.",
-      "score": 107,
+      "score": 112,
       "tier": "hoog",
       "components": {
         "kerninteresse": 8,
@@ -66051,7 +66122,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "duurzaamheid": 10,
         "bruikbaarheid": 15,
         "leeskans": 0,
-        "nederlandse_taal": 0,
+        "nederlandse_taal": 5,
         "aftrek": 0
       },
       "rationale": {
@@ -66069,7 +66140,9 @@ window.TOP_ARTICLE_PRIORITY = {
           "bruikbaarheid uit de medium-confidence inhoudsbeoordeling."
         ],
         "leeskans": [],
-        "nederlandse_taal": [],
+        "nederlandse_taal": [
+          "Nederlandse taal uit de medium-confidence inhoudsbeoordeling."
+        ],
         "aftrek": [],
         "kerninteresse": [
           "Schrijven: +8 (Writing & Essays)."
@@ -66096,24 +66169,24 @@ window.TOP_ARTICLE_PRIORITY = {
       ],
       "sequenceScores": {
         "boek": {
-          "score": 113,
+          "score": 118,
           "tier": "hoog",
           "mode": "global"
         }
       },
       "positions": {
-        "boek": 51
+        "boek": 42
       },
       "actualPositions": {
-        "boek": 51
+        "boek": 42
       }
     },
     "01j28vk6sshcs4s85dctd96np2": {
       "judgmentSourceStatus": "complete",
-      "baseScore": 66,
+      "baseScore": 71,
       "adjustment": 20,
       "adjustmentReason": "Tag shortlist: +20 bonuspunten.",
-      "score": 86,
+      "score": 91,
       "tier": "hoog",
       "components": {
         "kerninteresse": 0,
@@ -66122,7 +66195,7 @@ window.TOP_ARTICLE_PRIORITY = {
         "duurzaamheid": 10,
         "bruikbaarheid": 10,
         "leeskans": 0,
-        "nederlandse_taal": 0,
+        "nederlandse_taal": 5,
         "aftrek": 0
       },
       "rationale": {
@@ -66140,7 +66213,9 @@ window.TOP_ARTICLE_PRIORITY = {
           "bruikbaarheid uit de medium-confidence inhoudsbeoordeling."
         ],
         "leeskans": [],
-        "nederlandse_taal": [],
+        "nederlandse_taal": [
+          "Nederlandse taal uit de medium-confidence inhoudsbeoordeling."
+        ],
         "aftrek": [],
         "kerninteresse": []
       },
@@ -66152,16 +66227,16 @@ window.TOP_ARTICLE_PRIORITY = {
       ],
       "sequenceScores": {
         "boek": {
-          "score": 92,
+          "score": 97,
           "tier": "hoog",
           "mode": "global"
         }
       },
       "positions": {
-        "boek": 96
+        "boek": 90
       },
       "actualPositions": {
-        "boek": 96
+        "boek": 90
       }
     },
     "01j28vhxyk558cnpcqjsy3p80p": {
@@ -66323,14 +66398,14 @@ window.TOP_ARTICLE_PRIORITY = {
         }
       },
       "positions": {
-        "lees": 341,
-        "short": 71,
+        "lees": 342,
+        "short": 72,
         "luchtig": 76,
         "social-studies": 291
       },
       "actualPositions": {
-        "lees": 341,
-        "short": 71,
+        "lees": 342,
+        "short": 72,
         "luchtig": 76,
         "social-studies": 291
       }

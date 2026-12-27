@@ -4,9 +4,5176 @@ window.TOP_ARTICLES = {
     "version": 2,
     "scope": "later",
     "complete": true,
-    "profiles": {}
+    "profiles": {
+      "01m6w8hpewhyakgy2bw5379431": {
+        "effort": 1,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 1,
+          "afleiding": 2,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 4
+        },
+        "activation": 3,
+        "interruptibility": 2
+      },
+      "01m6vmppk19vq0m5sfhfwndknp": {
+        "effort": 0,
+        "emotionalWeight": 2,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 3,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m6vmp4cf9fdf5d3mgbtc4n4q": {
+        "effort": 0,
+        "emotionalWeight": 0,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 1,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m6s30wm16vpbywvyjfczb6av": {
+        "effort": 0,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 1,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 2
+      },
+      "01m6qzwm572de8kkxcksrz4m1z": {
+        "effort": 0,
+        "emotionalWeight": 2,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 3,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m6phcnk63qwn0xp5e71hgxfj": {
+        "effort": 2,
+        "emotionalWeight": 0,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 1,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m6phcnfq5nxz7z2h342ma8cf": {
+        "effort": 2,
+        "emotionalWeight": 0,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 1,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m6m9gqd12whecmf6esgnbnd9": {
+        "effort": 2,
+        "emotionalWeight": 0,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 1,
+          "afleiding": 2,
+          "herkenning": 1,
+          "verkennen": 3,
+          "verdieping": 4
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m6krn18z5ts8vs2g5x8yatdb": {
+        "effort": 1,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 1,
+          "afleiding": 2,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 4
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m6knewadxyksngqcjeq605c9": {
+        "effort": 1,
+        "emotionalWeight": 0,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 1,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m6kgdf12vf137vy60q6dzq11": {
+        "effort": 1,
+        "emotionalWeight": 0,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 1,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m6jzfg5wdcs3hvzsat1trtgn": {
+        "effort": 0,
+        "emotionalWeight": 0,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 3,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m6h5r2r0pyyht8p7vhbfs63y": {
+        "effort": 0,
+        "emotionalWeight": 0,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 3,
+          "afleiding": 4,
+          "herkenning": 1,
+          "verkennen": 3,
+          "verdieping": 4
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m6gbsmqtbdk0m3gejz91p6rx": {
+        "effort": 0,
+        "emotionalWeight": 0,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 1,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m6fxfea28zvchzpce15v3kxg": {
+        "effort": 0,
+        "emotionalWeight": 0,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 1,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m6fraa3jk50k6cpxfbgps5bv": {
+        "effort": 1,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 3,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 4
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m6egjxhp8983xtev5yhtf98c": {
+        "effort": 0,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 1,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 2
+      },
+      "01m6e0f5x4az6198vn48facpms": {
+        "effort": 0,
+        "emotionalWeight": 0,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 3,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m6dah9d2n78v8y9ykcrhd7zr": {
+        "effort": 4,
+        "emotionalWeight": 0,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 1,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m6c62das6e2b03ewbfv5t2ss": {
+        "effort": 1,
+        "emotionalWeight": 0,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 3,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 4
+        },
+        "activation": 3,
+        "interruptibility": 2
+      },
+      "01m6br48b9b1nmpr3y24rq1srh": {
+        "effort": 2,
+        "emotionalWeight": 0,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 1,
+          "afleiding": 2,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 4
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m6bkym7s4p07cdae95yt1xax": {
+        "effort": 0,
+        "emotionalWeight": 2,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 3,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m6b04ajvb0jy3rzkscgp3m1q": {
+        "effort": 0,
+        "emotionalWeight": 0,
+        "tone": "reflectief",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 3,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m6b01z1h24ztwc841c49a588": {
+        "effort": 0,
+        "emotionalWeight": 0,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 3,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m6b01e9q8w5gqzzdas6xbvqq": {
+        "effort": 0,
+        "emotionalWeight": 0,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 3,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m6b01a21mm1nznhemztgssdb": {
+        "effort": 1,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 1,
+          "afleiding": 2,
+          "herkenning": 1,
+          "verkennen": 3,
+          "verdieping": 4
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m69v8ens25w912z90bzwam7n": {
+        "effort": 4,
+        "emotionalWeight": 0,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 1,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m69v8afp0hg2z66scbvkhsh7": {
+        "effort": 4,
+        "emotionalWeight": 0,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 1,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m69v7v82e8d7zvcnfe1dyfb1": {
+        "effort": 4,
+        "emotionalWeight": 0,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 1,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m69v7gc4ay13h02w9906wdrf": {
+        "effort": 4,
+        "emotionalWeight": 0,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 1,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m69v7fa3bnb4as9m9akvkfhd": {
+        "effort": 4,
+        "emotionalWeight": 0,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 1,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m69v7bts10jhbw9xv56t4k76": {
+        "effort": 4,
+        "emotionalWeight": 0,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 3,
+          "afleiding": 4,
+          "herkenning": 1,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 1,
+        "interruptibility": 3
+      },
+      "01m69v79wrtbcjwkrm1h473w02": {
+        "effort": 4,
+        "emotionalWeight": 0,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 1,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m69v78whcavht4heemvs4e0a": {
+        "effort": 4,
+        "emotionalWeight": 0,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 1,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m69v77zfde4m3kghbqz2623n": {
+        "effort": 3,
+        "emotionalWeight": 0,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 1,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m68zjbhv63f7p1g5nrr6e0tw": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 1,
+          "afleiding": 2,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 4
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m68bad6b7r2vc5ms3a3hxbgv": {
+        "effort": 1,
+        "emotionalWeight": 0,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 1,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m677zjk10nzfpaa13xqzst16": {
+        "effort": 1,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 1,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m66xp7tm3cy6h89g8pky6gwg": {
+        "effort": 2,
+        "emotionalWeight": 0,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 1,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m66vzks3gb61wz1fc1e3epsv": {
+        "effort": 0,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 1,
+          "afleiding": 2,
+          "herkenning": 1,
+          "verkennen": 3,
+          "verdieping": 4
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m660y94f0w1zywfyhygbkdhw": {
+        "effort": 1,
+        "emotionalWeight": 0,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 1,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m65kspf0vytgckj1r6d5v0gq": {
+        "effort": 1,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 1,
+          "afleiding": 2,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 4
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m649bjfce5r8g5khpzxmmtb5": {
+        "effort": 1,
+        "emotionalWeight": 0,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 1,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m639w33trd4f76bf834pm1w1": {
+        "effort": 0,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 3,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m639vxnmqfn2c6q5bbgxkh4s": {
+        "effort": 1,
+        "emotionalWeight": 0,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 1,
+          "afleiding": 2,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 4
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m639vkv58dmakfm7pnyedren": {
+        "effort": 1,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 1,
+          "afleiding": 2,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 4
+        },
+        "activation": 3,
+        "interruptibility": 2
+      },
+      "01m630n1qbyvwk2m7e32eefkbv": {
+        "effort": 3,
+        "emotionalWeight": 1,
+        "tone": "zakelijk",
+        "needFit": {
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 2,
+          "verkennen": 3,
+          "verdieping": 4
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m61sjspffcbc39n5vdc1w1qx": {
+        "effort": 2,
+        "emotionalWeight": 0,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 1,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m61habhtbe0k6zmxsbcs2qms": {
+        "effort": 0,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 3,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m612xs15enyrdczas1szjjxs": {
+        "effort": 0,
+        "emotionalWeight": 0,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 1,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m60ynpvc0gfx60p3ake0bh6x": {
+        "effort": 0,
+        "emotionalWeight": 0,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 3,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m60pwpz7sc0fps3rvxe9ws31": {
+        "effort": 3,
+        "emotionalWeight": 2,
+        "tone": "zakelijk",
+        "needFit": {
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 2,
+          "verkennen": 3,
+          "verdieping": 4
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m60mzr2a4tdwwsbbzz1m6e8n": {
+        "effort": 3,
+        "emotionalWeight": 1,
+        "tone": "zakelijk",
+        "needFit": {
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 2,
+          "verkennen": 3,
+          "verdieping": 4
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m5yz1wfhvpdmg7b4tzkdn8va": {
+        "effort": 3,
+        "emotionalWeight": 2,
+        "tone": "reflectief",
+        "needFit": {
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 2,
+          "verkennen": 4,
+          "verdieping": 4
+        },
+        "activation": 3,
+        "interruptibility": 2
+      },
+      "01m5vybq0ht9t33pyk9gcmz48d": {
+        "effort": 3,
+        "emotionalWeight": 1,
+        "tone": "zakelijk",
+        "needFit": {
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 2,
+          "verkennen": 3,
+          "verdieping": 4
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m5vafph5qpkpeb8xgs237qsa": {
+        "effort": 4,
+        "emotionalWeight": 0,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 1,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m5sr3v4fqnpzrnc21nxekmj0": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 1,
+          "afleiding": 2,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 4
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m5rrrs6xz132z08z1se2h3yk": {
+        "effort": 0,
+        "emotionalWeight": 0,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 1,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m5qct518h61qwc5sfpnzerb8": {
+        "effort": 1,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 3,
+          "afleiding": 4,
+          "herkenning": 1,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 1,
+        "interruptibility": 3
+      },
+      "01m5q6hk0qgzwd84d3waztczp4": {
+        "effort": 0,
+        "emotionalWeight": 0,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 1,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m5pvkcdex7j8ycvxnyg3zsrd": {
+        "effort": 1,
+        "emotionalWeight": 0,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 1,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m5pjg0w7090h1rpxgn62420x": {
+        "effort": 3,
+        "emotionalWeight": 1,
+        "tone": "reflectief",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 1,
+          "herkenning": 2,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m5m4makfc0pnx0qq5sdbff6g": {
+        "effort": 2,
+        "emotionalWeight": 1,
+        "tone": "reflectief",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 1,
+          "herkenning": 3,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 1,
+        "interruptibility": 3
+      },
+      "01m5kyjm19f1gcpp9b5yxt47pb": {
+        "effort": 1,
+        "emotionalWeight": 0,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 1,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 2
+      },
+      "01m5kh3405p49fvxq2rksg70e7": {
+        "effort": 2,
+        "emotionalWeight": 1,
+        "tone": "reflectief",
+        "needFit": {
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 2,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m5j1d33arxpqw1qd9rshjbav": {
+        "effort": 2,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
+        "needFit": {
+          "ontspannen": 0,
+          "afleiding": 1,
+          "herkenning": 2,
+          "verkennen": 3,
+          "verdieping": 4
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m5hnfbyk6rm2rz9h5y3fvmea": {
+        "effort": 3,
+        "emotionalWeight": 1,
+        "tone": "reflectief",
+        "needFit": {
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 2,
+          "verkennen": 3,
+          "verdieping": 4
+        },
+        "activation": 3,
+        "interruptibility": 2
+      },
+      "01m5hjgkph09ab8rdqavngxtn0": {
+        "effort": 3,
+        "emotionalWeight": 2,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 1,
+          "verkennen": 4,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 2
+      },
+      "01m5hgqy7bjb7vb33mebh1xejg": {
+        "effort": 3,
+        "emotionalWeight": 2,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 0,
+          "afleiding": 1,
+          "herkenning": 1,
+          "verkennen": 4,
+          "verdieping": 4
+        },
+        "activation": 3,
+        "interruptibility": 2
+      },
+      "01m5h587y3eqrp3zge5mbd2e30": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 1,
+          "afleiding": 2,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 4
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m5gwp6ep6gvcf3xx3cb3y5p2": {
+        "effort": 2,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
+        "needFit": {
+          "ontspannen": 0,
+          "afleiding": 1,
+          "herkenning": 2,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m5f3r12kh3x5fyhkkevzb97a": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 0,
+          "afleiding": 1,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 2
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m5f35w655mhf1t523ektfpc6": {
+        "effort": 2,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
+        "needFit": {
+          "ontspannen": 0,
+          "afleiding": 1,
+          "herkenning": 2,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 2,
+        "interruptibility": 4
+      },
+      "01m5d012s33q4wxrzeyj7y5phy": {
+        "effort": 3,
+        "emotionalWeight": 2,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 0,
+          "afleiding": 1,
+          "herkenning": 3,
+          "verkennen": 4,
+          "verdieping": 4
+        },
+        "activation": 3,
+        "interruptibility": 2
+      },
+      "01m5cwnqaem9d87aapn8cay6gm": {
+        "effort": 2,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
+        "needFit": {
+          "ontspannen": 0,
+          "afleiding": 1,
+          "herkenning": 2,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m5a9ptck05yjm72kwx5j1e7t": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 0,
+          "afleiding": 1,
+          "herkenning": 4,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m57q748ckep9x7ma8d1fqjsk": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m57d8e3a9ne8da1thz27c8nz": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m579emchn8k54ag4kb0v3yh2": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m56pa85xwwv9nzyqz2kf4pkv": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m56p9757qs78686smx9cvxrp": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m5317zs6sr7nr7d49as3yvgg": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 1,
+          "afleiding": 2,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m51ejpsjb8q5bhqcmnyyha1k": {
+        "effort": 3,
+        "emotionalWeight": 1,
+        "tone": "zakelijk",
+        "needFit": {
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 1,
+          "verkennen": 3,
+          "verdieping": 4
+        },
+        "activation": 4,
+        "interruptibility": 2
+      },
+      "01m51ejm0qgx622x0rx7jbbbjf": {
+        "effort": 3,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
+        "needFit": {
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 1,
+          "verkennen": 2,
+          "verdieping": 4
+        },
+        "activation": 3,
+        "interruptibility": 2
+      },
+      "01m50n6gx619wydjfjq1wbc4ke": {
+        "effort": 4,
+        "emotionalWeight": 1,
+        "tone": "zakelijk",
+        "needFit": {
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 1,
+          "verkennen": 3,
+          "verdieping": 4
+        },
+        "activation": 4,
+        "interruptibility": 1
+      },
+      "01m50n6dyfbfy91gvy25mp411t": {
+        "effort": 3,
+        "emotionalWeight": 2,
+        "tone": "zakelijk",
+        "needFit": {
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 1,
+          "verkennen": 4,
+          "verdieping": 4
+        },
+        "activation": 3,
+        "interruptibility": 2
+      },
+      "01m50n6aq5pn58z6m5mjzfkrf8": {
+        "effort": 3,
+        "emotionalWeight": 1,
+        "tone": "zakelijk",
+        "needFit": {
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 2,
+          "verkennen": 4,
+          "verdieping": 4
+        },
+        "activation": 3,
+        "interruptibility": 2
+      },
+      "01m50n66d6sqs636zzz5fg2sqs": {
+        "effort": 3,
+        "emotionalWeight": 2,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 0,
+          "afleiding": 1,
+          "herkenning": 1,
+          "verkennen": 3,
+          "verdieping": 4
+        },
+        "activation": 4,
+        "interruptibility": 1
+      },
+      "01m4zyxsb59qr3v6e8t0tvtn61": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m4zgcewzqk1gt0q8qwsveyr2": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m4z5q54rtrdm9myd5phvam7t": {
+        "effort": 1,
+        "emotionalWeight": 0,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 1,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m4yvw2405j0m7sdqs200ng1s": {
+        "effort": 1,
+        "emotionalWeight": 0,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 3,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m4xteryt0azdkjsvhjbtf7y9": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m4xcnv7egn77n0n13c5f5zna": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m4x6088bqcrhfh2jyjg4amt0": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m4v2ys9hh1mpe9rdn4zamf25": {
+        "effort": 3,
+        "emotionalWeight": 2,
+        "tone": "warm",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 2
+      },
+      "01m4t6040xhse0dv9efp1v819x": {
+        "effort": 4,
+        "emotionalWeight": 2,
+        "tone": "speels",
+        "needFit": {
+          "ontspannen": 1,
+          "afleiding": 3,
+          "herkenning": 3,
+          "verkennen": 2,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m4sk7xbev0csngrkw7ezxfh0": {
+        "effort": 3,
+        "emotionalWeight": 2,
+        "tone": "speels",
+        "needFit": {
+          "ontspannen": 1,
+          "afleiding": 3,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 4,
+        "interruptibility": 4
+      },
+      "01m4rqdgmsv1r1wzrt02j9f70c": {
+        "effort": 3,
+        "emotionalWeight": 2,
+        "tone": "zakelijk",
+        "needFit": {
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 3,
+          "verkennen": 2,
+          "verdieping": 3
+        },
+        "activation": 4,
+        "interruptibility": 4
+      },
+      "01m4rcez7h7kp9gjqeryqwth0y": {
+        "effort": 2,
+        "emotionalWeight": 2,
+        "tone": "speels",
+        "needFit": {
+          "ontspannen": 3,
+          "afleiding": 3,
+          "herkenning": 3,
+          "verkennen": 2,
+          "verdieping": 3
+        },
+        "activation": 4,
+        "interruptibility": 4
+      },
+      "01m4ny01vqj9zf6y2qc6s2v79r": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m4naee920e4qrgqze303jwap": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m4nabx3t8bxk1n54pqnv3daz": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m4mxqnhzkjb13x7bdxszs4pa": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m4mxpxrevf72qey9pd30habf": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m4mxpcrp5ecfe1jnmgw97p9f": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m4mxbqftj1d6h8q7xvrq4xm4": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m4mtzabe83c0yjy7rxnwha7b": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m4krhezn8xrsbp9evcf5y6k3": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m4jp40rkevzjv5xyngmtthj0": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m4jp3xvpfnnr7d03trmxw5ny": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m4dcpyr9emw3hkp5y46gsvhy": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m4csxss254dyjb2mbec0vw3h": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m4arvyk84mgrbdaeptexwsa3": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m48ahd34prmsrfdgerqhjrj6": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m45j75m87y74yd60vb2hww00": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m45a14vq9drbgqajeqxzh3ge": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m43x3maqp34bay2egnk1wa2j": {
+        "effort": 2,
+        "emotionalWeight": 1,
+        "tone": "speels",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m43wq4jh5a6amm99p0epyqf6": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m43dhx8the2g12ar1anpr3na": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m42nfy60gm6jzew68zd47tab": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m40srag0pz4f6hw0hmn7xvjr": {
+        "effort": 3,
+        "emotionalWeight": 2,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 0,
+          "afleiding": 1,
+          "herkenning": 3,
+          "verkennen": 4,
+          "verdieping": 4
+        },
+        "activation": 4,
+        "interruptibility": 3
+      },
+      "01m3xsf7y0hmmx9v9c5h5sak2f": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3xnyrdf4c193pw1sqm67hj4": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3v78rp47de54c59j26vxrnn": {
+        "effort": 2,
+        "emotionalWeight": 1,
+        "tone": "speels",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3v78ns6nxcvnznp14pxqxw7": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3ty2za1jhp6bfwwmrvwqa83": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3tst948q776hmwh8rct7gp3": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3rbwfqmykrra79ycj6anysf": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3pjg369bw4jqvs3yyqshcxw": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3kv2jmg7pc5ttmc0yevfm8x": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3ks4gkwdvbpmnvzf5h5p3ww": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3kq1j9rwm5dcer9vhmvbncx": {
+        "effort": 3,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
+        "needFit": {
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 2,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 2,
+        "interruptibility": 4
+      },
+      "01m3j80hydy92jffjmba3qynrb": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3hr7cf5azvex6ja40dky9n4": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3hmttdtjvcq110wjk0zw9sx": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3h1gxyejcz42pg85wgrpwpe": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3gyq5ywy4dk43ebvasvy1jw": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3gr6gfvpw8z714qvbjnrf43": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3gc1908kt90m70325apbz7m": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3fe92ymyskn9x20za5fda1b": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3fe84fwzc84f7jtgs70hpj5": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3fb9vd5qc5gaw8dzcre20m6": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3ezmenqtajbtydymt9cvamt": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3dtcqa58z1qk7eks8ejrvxt": {
+        "effort": 3,
+        "emotionalWeight": 2,
+        "tone": "zakelijk",
+        "needFit": {
+          "ontspannen": 0,
+          "afleiding": 1,
+          "herkenning": 1,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 2,
+        "interruptibility": 4
+      },
+      "01m3dtarte45rdkdm6vgwmdf92": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 2,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3dtap1scx5019b5hgytbygy": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 2,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3dtajmfqyrzqccbxx6gb63p": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3d23yzdxhdbmn7g4xd0dszh": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3d23yhmvpcn09xxn036jd3a": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3d23y59bjbbg4m0fmbrv68n": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3d23wkezka5t8rkdmaes1kd": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3d23vwm7j1b5pgvhjmqaedm": {
+        "effort": 4,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
+        "needFit": {
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 0,
+          "verkennen": 2,
+          "verdieping": 4
+        },
+        "activation": 1,
+        "interruptibility": 3
+      },
+      "01m3d23rpk52c2w0wbveaf1ywq": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3cw5hemq4cabx1jxksx7k14": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3cb40jc9x524gherhdhpg3w": {
+        "effort": 1,
+        "emotionalWeight": 1,
+        "tone": "speels",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3cb3whaaxfkqzwdh0snehej": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3cb3m7rq080qjdpzyeyd7v4": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3cb3gpqmpsv8vqrtrmk8mfa": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3cb3dw9r8bbxaervxrhm68q": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3cb3ajq0dynkav0s12cn8p9": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3cb36ep292mj3ts6059wptc": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3c9ghtxbpfsjny1mvs5epae": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3c9g48smpwj7954pkvpp2zq": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3c9fqw050mxx7dsfhet3t6b": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3c9fnft0jarpf74b77mrne2": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3c9fkfk1r3wtzdszg03pecq": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3c9f6tb1yxz3jq92wk72j0q": {
+        "effort": 1,
+        "emotionalWeight": 0,
+        "tone": "reflectief",
+        "needFit": {
+          "ontspannen": 1,
+          "afleiding": 2,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 4
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3bcvez8mhjr798chtpekmj1": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m3994zp56c3bka9grq2k98tp": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m398yc7c60mgn63hvrfreqw8": {
+        "effort": 2,
+        "emotionalWeight": 1,
+        "tone": "reflectief",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 2,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m391vyzc65eeqdk1cc0ftrrp": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m38wkhc074q82fv1g1vzd2d4": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m37agy1w7er7trr8w91gpwwb": {
+        "effort": 4,
+        "emotionalWeight": 4,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 0,
+          "afleiding": 1,
+          "herkenning": 1,
+          "verkennen": 3,
+          "verdieping": 4
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m36qahevs5n3f4wrdr0xegg2": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m36e0e1mne2my12ancjax0fj": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m342p2njkgrn1qpn8acvxf52": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m34102prbcxcpgdx41yrr863": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m33svedqc2ndenjb8zzp9wqw": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m33sv6k8pxz000kd3nv0jm5j": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m33evj29qt4x77m8ex32erc3": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m31krew5wqhvvfn07r816aq7": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m31jcfg9vjf5zwbyszy0ab04": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m2yyxf6wvce5ek4b7rgq0knv": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m2yqbzyzcaeyktxzs2d07g03": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m2ymxwfncx98gmphge27wnje": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m2ykm2r74ak92tq0x6tfmr32": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m2wjkbt920wa5myh1hvz67v6": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m2w4xmwcmgdcpkjyjpqrjyjb": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m2w4wa0sspde6x1j82q8jhrd": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m2w4q0nawzn679w0k1s4v64h": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m2v58bxx1vadmtdmrb95vdsm": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m2trsgdcxhsc4gf0trmbfvzq": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m2sj3crywpy57w2k9nd8x35d": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m2sj2qe8ek1zbz9kxev71gxv": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m2q3jyb0n30vs5541sfrh5wk": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m2ptdshnt478e55y9hah3157": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m2nwzbeakn8gefz8s64p7gte": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m2n023e21pj4j48m398wy215": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m2msap2g98nwk78n4yxf36tf": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m2mpk5g0ptfm6wsn2w2db6nz": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m2mdj11mkw42apwdqw2v6ev6": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m2kqe102n76g6yvve5qmew7f": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m2kdst8ak0jx01eg6p6jg97n": {
+        "effort": 3,
+        "emotionalWeight": 1,
+        "tone": "zakelijk",
+        "needFit": {
+          "ontspannen": 0,
+          "afleiding": 1,
+          "herkenning": 1,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 1,
+        "interruptibility": 3
+      },
+      "01m2kabg6g2j7sa06n52eyn7v7": {
+        "effort": 4,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
+        "needFit": {
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 1,
+          "verkennen": 2,
+          "verdieping": 3
+        },
+        "activation": 1,
+        "interruptibility": 4
+      },
+      "01m2k7b9je6j7mz7cy45cfpkcc": {
+        "effort": 4,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
+        "needFit": {
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 0,
+          "verkennen": 2,
+          "verdieping": 4
+        },
+        "activation": 1,
+        "interruptibility": 2
+      },
+      "01m2k26569pzgzcmt79m9fyr5c": {
+        "effort": 2,
+        "emotionalWeight": 1,
+        "tone": "speels",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m2jr8g2y03ankmxwvt6k866v": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m2jr89jfxrk18w99tsfc48xg": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m2jm9r08d8ybdhqpqh2rqd3a": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m2jm9q1qegdm4sd2fdn65ajh": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m2jkgap4b0q9s0bsftq8bgta": {
+        "effort": 2,
+        "emotionalWeight": 1,
+        "tone": "speels",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m2jf1162hpbakpp87vn49yym": {
+        "effort": 3,
+        "emotionalWeight": 2,
+        "tone": "zakelijk",
+        "needFit": {
+          "ontspannen": 0,
+          "afleiding": 1,
+          "herkenning": 1,
+          "verkennen": 3,
+          "verdieping": 4
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m2jdambdhe703e1ecfvdkb9q": {
+        "effort": 3,
+        "emotionalWeight": 1,
+        "tone": "zakelijk",
+        "needFit": {
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 1,
+          "verkennen": 3,
+          "verdieping": 4
+        },
+        "activation": 2,
+        "interruptibility": 4
+      },
+      "01m2jd6aqkd7b84hw7sbwcdfvr": {
+        "effort": 4,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
+        "needFit": {
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 0,
+          "verkennen": 2,
+          "verdieping": 4
+        },
+        "activation": 1,
+        "interruptibility": 2
+      },
+      "01m2jbf3n6p58de83t7hsz1t95": {
+        "effort": 2,
+        "emotionalWeight": 1,
+        "tone": "speels",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01m2j0075w5khvczd7ryxe70z6": {
+        "effort": 2,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
+        "needFit": {
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 3,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 3,
+        "interruptibility": 1
+      },
+      "01m2j004hvhgzyfq7fx9y57rec": {
+        "effort": 3,
+        "emotionalWeight": 1,
+        "tone": "warm",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 3,
+          "verkennen": 2,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 1
+      },
+      "01m2hzz736ff6f5t97d1ctk4kk": {
+        "effort": 3,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
+        "needFit": {
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 1,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 2,
+        "interruptibility": 1
+      },
+      "01m2hqbzy3gmwsq8nhwmmadjb1": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m2gbthqrjaxjh99tqkckbc8f": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m2f1qrd2q395gz2wkwc8x1n7": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m2e4kdpwh1a7869hvqwxmkh3": {
+        "effort": 1,
+        "emotionalWeight": 1,
+        "tone": "speels",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m2dzwjcxjqdxgxt665c5b2ya": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m2dzwen6cfw2jhhrnmqv43xp": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m2dwzwz5mg1nhnb11zmmxyn0": {
+        "effort": 1,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 2
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m2d7sherfyb949cqy4k003xt": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m2cwyrq374986jczh0y8x91b": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m2a8v1prarfgvmkgwy4ercs4": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m227yg7yamdn2qq40a45gr71": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m207r5gtkhknjq6ezh237a4s": {
+        "effort": 2,
+        "emotionalWeight": 4,
+        "tone": "speels",
+        "needFit": {
+          "ontspannen": 3,
+          "afleiding": 3,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 2
+      },
+      "01m1xy92em8n4jbgr4g35t97vt": {
+        "effort": 3,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
+        "needFit": {
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 2,
+          "verkennen": 3,
+          "verdieping": 4
+        },
+        "activation": 3,
+        "interruptibility": 4
+      },
+      "01m1x3j7mcz6nr1h97j6pmj0y6": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1x3htad4kaatak8j78p7e11": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1w4fzwhgx8cz2g8nkap1pdq": {
+        "effort": 4,
+        "emotionalWeight": 2,
+        "tone": "zakelijk",
+        "needFit": {
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 3,
+          "verkennen": 2,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 1
+      },
+      "01m1v3gmjamae3pe9yj4zdykh4": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1rqhq0jsh1hs8h8v39a8etr": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 2,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1qrpd5gceesywwc4xbbs2d9": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1qrnm32e32se2m8gp9bvx2m": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1q5mmmtp4bapv8zdc44zcvg": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1q5mj32wmmzv65nwajcxaf3": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1q3a33tajs6z8x9f3pmvraf": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1q39c2bg52c45zpapazahcw": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1q397npt8pd2zgh8kkyx7g7": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 1,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1q393yn5qpbe7gv7dq3eqv9": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1ptj29cwr9k2jg48w4nvz74": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1ptghcfvreqe0a796mr3f0z": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1ptew1kmsww5mc9bbkkg26x": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1ptdtpgacgz9tkd640axtse": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1pkcqybtrart8abs9dmmcqd": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1pkcmdmv93epp6nrb29me5b": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1pc8cz444y77ecj8rn0s6jj": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1pc7vnnk9e86sew4myjsr7n": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1pc7fdpfh7wg782tb035r64": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1pc72x702cayjqqyg82aer8": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1pc6gr3vhv7xva2751hmj1n": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1pc5ty6322rn2cg1cjtt21p": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1pc5k1q6bd3ywk10j54kee5": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1pc5bft2s8qqbgsbptmv6my": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1p7skymwn1dbj14qd2xx2a4": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1p7414hg20qvstgwygjwdhv": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1p73a3z76hwhn4t9qqvpdch": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1p7327vfsy0dqn6zk81hgja": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1nbjzntew83f16xt14m9r2w": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1nbje7rssfyfzakc00nv9ja": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1kscgrbsgy40tyeqfk38mb2": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1ksca8b1devdvjcpj1ppqy1": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1ksc86m5k1hmr9avtmtw1eb": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1kppkgrbrrg09crtnnhtnr2": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1kpjvpkpjy10c0zp09d0hty": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1kbpy0d4mhwm6pmkvkvf13z": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1k4njhg2tq0hr2s2c7q8mc2": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1gp4waxm0cmf0dh788j4jvv": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1f3z0dj5te4w2sp8wkb7x1p": {
+        "effort": 3,
+        "emotionalWeight": 2,
+        "tone": "warm",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 3,
+          "verkennen": 2,
+          "verdieping": 3
+        },
+        "activation": 2,
+        "interruptibility": 1
+      },
+      "01m19mp23fe6k9kgv4ca02h3nc": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1971j070aamhztgxr4k22jg": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m17hcyt40k1nn13p6cp7eyr9": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m17hc9s31gyv0433ecry76qg": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m1463q6ty4tpv1ezynjst4f5": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m110gbsyqc7vv1ejwtptm5rf": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m0zs70wqrf8nvkmrwzg9843y": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m0yzc8acebxvxektbepqg0kc": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m0yzc4t547m4zm0yvgrk39xb": {
+        "effort": 4,
+        "emotionalWeight": 2,
+        "tone": "zakelijk",
+        "needFit": {
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 4
+      },
+      "01m0yytgcbktcptzp46cf14p2x": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m0ps324qabpwbvdtsbnhmkw7": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m0pngvw1pq8s12ss8bgyz5hj": {
+        "effort": 2,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
+        "needFit": {
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 1,
+          "verkennen": 3,
+          "verdieping": 2
+        },
+        "activation": 1,
+        "interruptibility": 4
+      },
+      "01m0phz82jsqawszgfebvkggxm": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m0nepq34v9hbtcm1z1rcjn1e": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m0d9rt9b3a66m87wr62cjx7g": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m0cw5jj79htrsnbqxj1qmn9x": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m0b3f62sb716wyqk6tqva87v": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m0b3f56gwerhja7mext6qpv8": {
+        "effort": 3,
+        "emotionalWeight": 1,
+        "tone": "speels",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m05be2mdpdf3vg9xy5xr0kcz": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m059vqea4t02392f7364m2jr": {
+        "effort": 3,
+        "emotionalWeight": 1,
+        "tone": "speels",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m059vn29v5bjn4nbhe0efecg": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01m02v2mszvk3cjaw44d26cmvx": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01kyy1z2njt280geg81vv0be2q": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01kyxyqrfvk85easc927qpwtns": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "reflectief",
+        "needFit": {
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 2,
+          "verkennen": 3,
+          "verdieping": 4
+        },
+        "activation": 2,
+        "interruptibility": 2
+      },
+      "01kyxa2yd57szp13ha57708606": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01kysnpk8azvdg0fmar8118yy0": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01kysnpjbzmxbkrjfbxzssm9ke": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01kysfkm9jz6j3neya2h22rqsb": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01kyexyg0m6s4a4nddcw8mm63e": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01kye6cwzsz29j9v1g53fzfy45": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01kyab47vf7vat0n76fpwrgrj6": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01ky7rxntf6dz2x70h2w6vgtqr": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01ky7jr9fzhv4h5e988f76rxth": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01kxy1qnae4npandc4x9mv4aw0": {
+        "effort": 0,
+        "emotionalWeight": 2,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 3,
+          "afleiding": 4,
+          "herkenning": 1,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 1,
+        "interruptibility": 3
+      },
+      "01kxy1qkwpt5xkmvy06pz6bqvr": {
+        "effort": 2,
+        "emotionalWeight": 2,
+        "tone": "warm",
+        "needFit": {
+          "ontspannen": 3,
+          "afleiding": 3,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 2,
+        "interruptibility": 2
+      },
+      "01kxrhtjs9wgt5ta83dd02hya3": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01kxn6sfvvpwapf12145w6x7sv": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01kwragbn5fwjf0dvfyfvwvne8": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01kwgtzbakxnx83f8txktj9t89": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01kw3yjp92dh7r7qzk3bja513n": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01kvjbgrqsftb77gs496c0p12t": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01kvhdf8kqbvctbnxfrt4r3nr5": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01kvcrmaw54bese7ww1vf68che": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01ktnkd8gctpytce8pvke8za97": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01ktc8xc2yj17jm5hf96e12crc": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01kt48nachk49100hbdvv2zqdr": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01kt3pyfje0y9z49fzqmtkjsse": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01ks96dy2nfby7cyd152ev2a9k": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01ks4x3trnj452tc0tmezwjcej": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01ks2b50wxejwag42nf6rnrq6d": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01ks0eq0r3x8h0fgzzn289mazj": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01ks0epa8kspp83kh75k75rxss": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01krtrc68m499tqp0qe471vq9c": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01krtrbnj1rtn0p7gt8fatgj7p": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01krtrbe7xpgnmyq707xyfa6dw": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01krqmh4tqphysje012p59hxec": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01krn1jdcn6b450yv1z0j92tz3": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01krmzwafvfaac9xjpgfsvsvyb": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01krm5d32nfhsa44jvbq4s6nny": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01kqsnmx2rdcaktjvwsjmmq2cn": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01kn4c4mv24kk2vjxqcn0y6efj": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01kmmsmygjapx4f6gb2bhxds2j": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01kmjjs1nc96hg1tq02gmgh657": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01kkh0xtww0ex0apwdnpkatc8s": {
+        "effort": 1,
+        "emotionalWeight": 1,
+        "tone": "speels",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 2
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01kj5a1mnca55881qyj3jzm64b": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01khxyazzfph3etb69en1bhzgw": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01khr5h2d75yj0yt1v6seck4nt": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01kh225h5t6y7800yd56j6mrkk": {
+        "effort": 3,
+        "emotionalWeight": 1,
+        "tone": "zakelijk",
+        "needFit": {
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 1
+      },
+      "01kg2bfknxdbdtasxyva7fdma3": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01kf916mwdxkdydep3wwes334d": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01keyjrqgd6xh0svcy2ce3bb6e": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01kehtft7xyq5df0c78mbcgnd0": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01keht5gn85sygznbg0h2ngzsm": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01ke8078ppphvc7nr28ecay5nf": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01kcb7n6kftwmca7m6dgprpkwf": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01kc53cvnp2fqe09v8vmbym5mx": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01kc0e03njf627g8qc72g98z28": {
+        "effort": 3,
+        "emotionalWeight": 1,
+        "tone": "zakelijk",
+        "needFit": {
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 2,
+          "verkennen": 3,
+          "verdieping": 4
+        },
+        "activation": 4,
+        "interruptibility": 3
+      },
+      "01kbfj8h0ds5fz6sa9b7vdeh3n": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01kbdvvwhgdyvavjfx3ey7ysak": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01k9p5pa1athkkdm2j2nxfhf26": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01k8v9cz0ah2x4qddn265e4cnt": {
+        "effort": 1,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 1,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 2,
+        "interruptibility": 3
+      },
+      "01k88fp60409w7wsaz01a69vq4": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01k7shq7r399ekxt6pavj3t3aa": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01k7j6p8a88r4t4zarr6pqya82": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01k7j6nyeb06gx7dcdxjaqp5ps": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01k7h9szzyxzgn4ywcv20zas73": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01k6c63we3f9ftg7xqkj272e01": {
+        "effort": 3,
+        "emotionalWeight": 1,
+        "tone": "reflectief",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 1,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 1,
+        "interruptibility": 3
+      },
+      "01k53c86shnrvw46eb6mbrn6dt": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01jzcewgkt8vr8w5y9c16rq55v": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01jkh2w2capy38f589kqkvyt4s": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01j79kewgmtnzh90zqn8ecv0at": {
+        "effort": 3,
+        "emotionalWeight": 2,
+        "tone": "reflectief",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 1,
+          "herkenning": 2,
+          "verkennen": 3,
+          "verdieping": 4
+        },
+        "activation": 3,
+        "interruptibility": 2
+      },
+      "01hzhvwh05p9f4hf86ghy6pnyw": {
+        "effort": 1,
+        "emotionalWeight": 1,
+        "tone": "speels",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01hzhvw6ytx5jnvzs4ppx7zc38": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01hzhvtw596p747p5hysvhdndz": {
+        "effort": 3,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      },
+      "01hvgq17yct5zke2svk47k1148": {
+        "effort": 2,
+        "emotionalWeight": 3,
+        "tone": "intens",
+        "needFit": {
+          "ontspannen": 4,
+          "afleiding": 4,
+          "herkenning": 3,
+          "verkennen": 3,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 3
+      }
+    }
   },
-  "generatedAt": "2026-12-26T11:15:47.232Z",
+  "generatedAt": "2026-12-27T11:41:55.497Z",
   "families": [
     {
       "id": "algemeen",
@@ -1669,6 +6836,43 @@ window.TOP_ARTICLES = {
             },
             {
               "position": 39,
+              "id": "01m5pjg0w7090h1rpxgn62420x",
+              "title": "Interessante dingen bestaan niet; geïnteresseerde mensen wel",
+              "author": "AI Report",
+              "siteName": "beehiiv.com",
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "7 mins",
+              "readingMinutes": 7,
+              "wordCount": 1715,
+              "publishedDate": "2026-10-24",
+              "savedDate": "2026-10-24T09:05:01.319000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m5pjg0w7090h1rpxgn62420x",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "ai ethics & society",
+                "personal growth & life philosophy",
+                "philosophy"
+              ],
+              "coreInterests": [
+                "filosofie"
+              ],
+              "alsoIn": [
+                "aaa-dutch-top-10",
+                "aaa-dutch-top-100",
+                "aaa-luchtig-top-10",
+                "aaa-luchtig-top-100",
+                "aaa-luchtig-nederlands-top-10",
+                "aaa-luchtig-nederlands-top-100",
+                "aaa-philosophy-top-100"
+              ]
+            },
+            {
+              "position": 40,
               "id": "01m34102prbcxcpgdx41yrr863",
               "title": "The Power That Subtly Shapes What You Want (Before You Know What You Really, Really Want)",
               "author": "Sven Brodmerkel | Off-Script At Work",
@@ -1703,7 +6907,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 40,
+              "position": 41,
               "id": "01m3cb3gpqmpsv8vqrtrmk8mfa",
               "title": "Building trust, active listening and constructive feedback: 3 core tools in coaching",
               "author": "wind4change.com",
@@ -1738,7 +6942,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 41,
+              "position": 42,
               "id": "01m2nwzbeakn8gefz8s64p7gte",
               "title": "Why Classic Brainstorming Fails Neurodivergent Brains (And Why It's Not You)",
               "author": "Sven Brodmerkel",
@@ -1774,7 +6978,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 42,
+              "position": 43,
               "id": "01m33svedqc2ndenjb8zzp9wqw",
               "title": "How the biblical King David and Machiavelli’s Prince can help us understand the dominant view of leaders as individualists",
               "author": "Moshik Temkin",
@@ -1809,7 +7013,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 43,
+              "position": 44,
               "id": "01m6knewadxyksngqcjeq605c9",
               "title": "🎓 Why Redistribution Alone Doesn't Move People Between Social Classes",
               "author": "Eleanor Konik",
@@ -1839,7 +7043,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 44,
+              "position": 45,
               "id": "01kt3pyfje0y9z49fzqmtkjsse",
               "title": "You're Not Too Sensitive. The Feeling Rules Were Written Without You.",
               "author": "Sven Brodmerkel | Off-Script At Work",
@@ -1873,7 +7077,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 45,
+              "position": 46,
               "id": "01m4yvw2405j0m7sdqs200ng1s",
               "title": "To Switch, or Not to Switch the AI Model",
               "author": "Stefan Wolpers",
@@ -1906,7 +7110,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 46,
+              "position": 47,
               "id": "01m630n1qbyvwk2m7e32eefkbv",
               "title": "The Product Backlog Refinement Agent",
               "author": "Stefan Wolpers",
@@ -1935,38 +7139,6 @@ window.TOP_ARTICLES = {
               "alsoIn": [
                 "aaa-scrum-top-100",
                 "aaa-social-studies-top-100",
-                "aaa-philosophy-top-100"
-              ]
-            },
-            {
-              "position": 47,
-              "id": "01m5pjg0w7090h1rpxgn62420x",
-              "title": "Interessante dingen bestaan niet; geïnteresseerde mensen wel",
-              "author": "AI Report",
-              "siteName": "beehiiv.com",
-              "category": "email",
-              "language": null,
-              "readingTime": "7 mins",
-              "readingMinutes": 7,
-              "wordCount": 1715,
-              "publishedDate": "2026-10-24",
-              "savedDate": "2026-10-24T09:05:01.319000+00:00",
-              "imageUrl": null,
-              "sourceUrl": null,
-              "readwiseUrl": "https://read.readwise.io/read/01m5pjg0w7090h1rpxgn62420x",
-              "summary": null,
-              "whyRead": null,
-              "bestMoment": null,
-              "tags": [
-                "ai ethics & society",
-                "personal growth & life philosophy",
-                "philosophy"
-              ],
-              "coreInterests": [
-                "filosofie"
-              ],
-              "alsoIn": [
-                "aaa-luchtig-top-100",
                 "aaa-philosophy-top-100"
               ]
             },
@@ -2130,7 +7302,6 @@ window.TOP_ARTICLES = {
                 "filosofie"
               ],
               "alsoIn": [
-                "aaa-luchtig-top-10",
                 "aaa-luchtig-top-100",
                 "aaa-philosophy-top-100"
               ]
@@ -2466,6 +7637,40 @@ window.TOP_ARTICLES = {
             },
             {
               "position": 63,
+              "id": "01m5m4makfc0pnx0qq5sdbff6g",
+              "title": "Je kunt ambitie niet wegmediteren",
+              "author": "Ernst-Jan Pfauth",
+              "siteName": null,
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "2 mins",
+              "readingMinutes": 2,
+              "wordCount": 473,
+              "publishedDate": "2026-10-23",
+              "savedDate": "2026-10-23T10:24:13.423000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m5m4makfc0pnx0qq5sdbff6g",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "behavioral psychology & coaching",
+                "personal growth & life philosophy",
+                "professional development"
+              ],
+              "coreInterests": [],
+              "alsoIn": [
+                "aaa-dutch-top-10",
+                "aaa-dutch-top-100",
+                "aaa-short-top-10",
+                "aaa-short-top-100",
+                "aaa-short-dutch-top-10",
+                "aaa-short-dutch-top-100"
+              ]
+            },
+            {
+              "position": 64,
               "id": "01m17hcyt40k1nn13p6cp7eyr9",
               "title": "the tyranny of the measurable",
               "author": "erinmerylstudy",
@@ -2499,7 +7704,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 64,
+              "position": 65,
               "id": "01m4jp40rkevzjv5xyngmtthj0",
               "title": "How to make your team read your mind",
               "author": "Anton Zaides",
@@ -2531,7 +7736,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 65,
+              "position": 66,
               "id": "01m4z5q54rtrdm9myd5phvam7t",
               "title": "Why does music move us?",
               "author": "Henrik Karlsson",
@@ -2563,7 +7768,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 66,
+              "position": 67,
               "id": "01kmmsmygjapx4f6gb2bhxds2j",
               "title": "We Haven’t Seen the Worst of What Gambling Will Do to American Sports and Politics",
               "author": "Derek Thompson",
@@ -2598,7 +7803,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 67,
+              "position": 68,
               "id": "01kwragbn5fwjf0dvfyfvwvne8",
               "title": "The incredible story of Benjamin Lay: abolitionist, vegan, and centuries ahead of his time",
               "author": "Rutger Bregman",
@@ -2633,7 +7838,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 68,
+              "position": 69,
               "id": "01kyab47vf7vat0n76fpwrgrj6",
               "title": "Your Book Review: Breakdown In Pakistan",
               "author": "Astral Codex Ten",
@@ -2667,7 +7872,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 69,
+              "position": 70,
               "id": "01kyy1z2njt280geg81vv0be2q",
               "title": "The Art of Disagreement",
               "author": "Dr. Ian Hallett",
@@ -2698,7 +7903,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 70,
+              "position": 71,
               "id": "01m45a14vq9drbgqajeqxzh3ge",
               "title": "First women of philosophy",
               "author": "Dag Herbjørnsrud",
@@ -2732,7 +7937,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 71,
+              "position": 72,
               "id": "01m4zyxsb59qr3v6e8t0tvtn61",
               "title": "I'm not asking for a Scrum Master. I'm asking for a name on a line.",
               "author": "Vibhor Chandel",
@@ -2763,7 +7968,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 72,
+              "position": 73,
               "id": "01m57q748ckep9x7ma8d1fqjsk",
               "title": "Why not to hire a Scrum Master",
               "author": "Vibhor Chandel",
@@ -2794,7 +7999,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 73,
+              "position": 74,
               "id": "01m60mzr2a4tdwwsbbzz1m6e8n",
               "title": "More output, less progress?",
               "author": "Anton from Manager.dev",
@@ -2828,7 +8033,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 74,
+              "position": 75,
               "id": "01m1x3htad4kaatak8j78p7e11",
               "title": "Team autonomy only works when leadership shows trust",
               "author": "Willem-Jan Ageling",
@@ -2863,7 +8068,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 75,
+              "position": 76,
               "id": "01m2yyxf6wvce5ek4b7rgq0knv",
               "title": "Difficult Product Owner? Here’s What to Do When You Have No Authority Over Them",
               "author": "Dejan Majkic",
@@ -2895,7 +8100,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 76,
+              "position": 77,
               "id": "01m3fb9vd5qc5gaw8dzcre20m6",
               "title": "Plan mode is dead",
               "author": "Ayman Nadeem",
@@ -2924,7 +8129,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 77,
+              "position": 78,
               "id": "01m2a8v1prarfgvmkgwy4ercs4",
               "title": "Beyond Autonomous Teams in Software Product Development",
               "author": "Ben Linders",
@@ -2959,7 +8164,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 78,
+              "position": 79,
               "id": "01m43x3maqp34bay2egnk1wa2j",
               "title": "I don't want the details",
               "author": "Power Skills",
@@ -2993,7 +8198,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 79,
+              "position": 80,
               "id": "01krn1jdcn6b450yv1z0j92tz3",
               "title": "The Radical Sunzi",
               "author": "scholars-stage.org",
@@ -3026,7 +8231,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 80,
+              "position": 81,
               "id": "01kqsnmx2rdcaktjvwsjmmq2cn",
               "title": "The games we want to be playing",
               "author": "Jared Henderson from Commonplace Philosophy",
@@ -3059,7 +8264,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 81,
+              "position": 82,
               "id": "01krqmh4tqphysje012p59hxec",
               "title": "Novels Tell Us Who We Are",
               "author": "Carl Hendrick from The Learning Dispatch",
@@ -3093,7 +8298,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 82,
+              "position": 83,
               "id": "01ky7rxntf6dz2x70h2w6vgtqr",
               "title": "The Height Gap | The New Yorker",
               "author": "newyorker.com",
@@ -3123,36 +8328,6 @@ window.TOP_ARTICLES = {
               "alsoIn": [
                 "aaa-luchtig-top-100",
                 "aaa-social-studies-top-100"
-              ]
-            },
-            {
-              "position": 83,
-              "id": "01m5m4makfc0pnx0qq5sdbff6g",
-              "title": "Je kunt ambitie niet wegmediteren",
-              "author": "Ernst-Jan Pfauth",
-              "siteName": null,
-              "category": "email",
-              "language": null,
-              "readingTime": "2 mins",
-              "readingMinutes": 2,
-              "wordCount": 473,
-              "publishedDate": "2026-10-23",
-              "savedDate": "2026-10-23T10:24:13.423000+00:00",
-              "imageUrl": null,
-              "sourceUrl": null,
-              "readwiseUrl": "https://read.readwise.io/read/01m5m4makfc0pnx0qq5sdbff6g",
-              "summary": null,
-              "whyRead": null,
-              "bestMoment": null,
-              "tags": [
-                "behavioral psychology & coaching",
-                "personal growth & life philosophy",
-                "professional development"
-              ],
-              "coreInterests": [],
-              "alsoIn": [
-                "aaa-short-top-10",
-                "aaa-short-top-100"
               ]
             },
             {
@@ -3722,11 +8897,653 @@ window.TOP_ARTICLES = {
       "lists": {
         "top-10": {
           "tag": "aaa-dutch-top-10",
-          "items": []
+          "items": [
+            {
+              "position": 1,
+              "id": "01m5pjg0w7090h1rpxgn62420x",
+              "title": "Interessante dingen bestaan niet; geïnteresseerde mensen wel",
+              "author": "AI Report",
+              "siteName": "beehiiv.com",
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "7 mins",
+              "readingMinutes": 7,
+              "wordCount": 1715,
+              "publishedDate": "2026-10-24",
+              "savedDate": "2026-10-24T09:05:01.319000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m5pjg0w7090h1rpxgn62420x",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "ai ethics & society",
+                "personal growth & life philosophy",
+                "philosophy"
+              ],
+              "coreInterests": [
+                "filosofie"
+              ],
+              "alsoIn": [
+                "aaa-top-100",
+                "aaa-dutch-top-100",
+                "aaa-luchtig-top-10",
+                "aaa-luchtig-top-100",
+                "aaa-luchtig-nederlands-top-10",
+                "aaa-luchtig-nederlands-top-100",
+                "aaa-philosophy-top-100"
+              ]
+            },
+            {
+              "position": 2,
+              "id": "01m5m4makfc0pnx0qq5sdbff6g",
+              "title": "Je kunt ambitie niet wegmediteren",
+              "author": "Ernst-Jan Pfauth",
+              "siteName": null,
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "2 mins",
+              "readingMinutes": 2,
+              "wordCount": 473,
+              "publishedDate": "2026-10-23",
+              "savedDate": "2026-10-23T10:24:13.423000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m5m4makfc0pnx0qq5sdbff6g",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "behavioral psychology & coaching",
+                "personal growth & life philosophy",
+                "professional development"
+              ],
+              "coreInterests": [],
+              "alsoIn": [
+                "aaa-top-100",
+                "aaa-dutch-top-100",
+                "aaa-short-top-10",
+                "aaa-short-top-100",
+                "aaa-short-dutch-top-10",
+                "aaa-short-dutch-top-100"
+              ]
+            },
+            {
+              "position": 3,
+              "id": "01m68bad6b7r2vc5ms3a3hxbgv",
+              "title": "Geld is onze god geworden. Hoe worden we weer vrij?",
+              "author": "De Ongelooflijke",
+              "siteName": "Substack",
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "16 mins",
+              "readingMinutes": 16,
+              "wordCount": 4225,
+              "publishedDate": "2026-10-31",
+              "savedDate": "2026-10-31T06:45:57.067000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m68bad6b7r2vc5ms3a3hxbgv",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "economics",
+                "philosophy",
+                "sociology & social structures"
+              ],
+              "coreInterests": [
+                "filosofie",
+                "sociologie"
+              ],
+              "alsoIn": [
+                "aaa-dutch-top-100",
+                "aaa-social-studies-top-100",
+                "aaa-philosophy-top-100"
+              ]
+            },
+            {
+              "position": 4,
+              "id": "01m81wzp91vwf4wjy4yprztgyv",
+              "title": "Kantoorplicht lost de leegte niet op",
+              "author": "Thought of the week | Annelies van Ek",
+              "siteName": "Substack",
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "3 mins",
+              "readingMinutes": 3,
+              "wordCount": 583,
+              "publishedDate": "2026-11-22",
+              "savedDate": "2026-11-22T15:11:22.914000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m81wzp91vwf4wjy4yprztgyv",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "organizational behavior & culture",
+                "sociology & social structures",
+                "team dynamics & collaboration"
+              ],
+              "coreInterests": [
+                "sociologie",
+                "agile"
+              ],
+              "alsoIn": [
+                "aaa-dutch-top-100",
+                "aaa-short-top-100",
+                "aaa-short-dutch-top-10",
+                "aaa-short-dutch-top-100",
+                "aaa-philosophy-top-100"
+              ]
+            },
+            {
+              "position": 5,
+              "id": "01m3bpsh6614fsx82s8zcb014y",
+              "title": "Van stigma naar talent | Herwaarderen van neurodivergente eigenschappen",
+              "author": "AllMindsThrive",
+              "siteName": "YouTube",
+              "category": "video",
+              "language": "Nederlands",
+              "readingTime": null,
+              "readingMinutes": null,
+              "wordCount": null,
+              "publishedDate": "2026-09-16",
+              "savedDate": "2026-09-25T07:17:04.838000+00:00",
+              "imageUrl": "https://i.ytimg.com/vi/84oNeIxAJ0s/sddefault.jpg?sqp=-oaymwEmCIAFEOAD8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGEAgUyhlMA8=&rs=AOn4CLBbZN5bLgvmWx-Tdy_Wvn4Infdd2A",
+              "sourceUrl": "https://www.youtube.com/watch?v=84oNeIxAJ0s",
+              "readwiseUrl": "https://read.readwise.io/read/01m3bpsh6614fsx82s8zcb014y",
+              "summary": "Heb je wel eens iemand koppig of chaotisch genoemd? De woorden die we gebruiken om mensen te beschrijven doen er meer toe dan we denken. Eén woord maakt het verschil tussen iemand die zich gezien voelt en iemand die zich een probleem voelt.\n\nIn deze video laat Pauline Alberts-Wijers van AllMindsThrive zien hoe je labels herwaardeert: koppig wordt volhardend, hak op de tak wordt associatief denken, lui wordt efficiënt en dramatisch wordt expressief. Dit gaat niet alleen over mensen die zichzelf neurodivergent noemen - deze labels kennen we allemaal.\n\nAls we de taal veranderen, veranderen we hoe we naar mensen kijken. En als we mensen anders zien, benutten we wat ze echt te bieden hebben in plaats van te managen wat we denken dat ze missen. Taal is een van de eenvoudigste middelen om werkplekken en scholen inclusiever te maken - en het kost niets.\n\n📌 Gratis poster met meer dan 50 herwaarderingen: https://allmindsthrive.com/herwaardering-van-neurodivergente-eigenschappen/\n\n🔗 Bekijk de volledige video-pagina: https://allmindsthrive.com/video-herwaarderen-neurodivergente-eigenschappen/\n\n👥 Maak kennis met ons team: https://allmindsthrive.com/team-neurodiversiteit/\n\n🎓 Trainingen over neurodiversiteit op de werkvloer: https://allmindsthrive.com/aanbod-trainingen/\n\n📖 Inzichten en blogs: https://allmindsthrive.com/inzichten-neurodiversiteit/\n\nHoofdstukken: \n00:00 Welke labels plakken we op mensen? \n00:20 Wat is herwaarderen? \n00:35 Koppig of volhardend? \n00:50 Hak op de tak of associatief denker? \n01:05 Dit gaat over ons allemaal \n01:25 Andere taal, andere blik op talent \n01:45 Gratis poster downloaden\n\nAllMindsThrive helpt organisaties om neuro-inclusief te werken, zodat alle breinen tot hun recht komen.\n\n#neurodiversiteit #neurodivergent #inclusie #werkvloer #talent",
+              "whyRead": "Raakt je interesse in ADHD & neurodivergentie en menselijke interactie: deze korte video laat zien hoe taal labels kan verschuiven van tekortkomingen naar kwaliteiten en inclusie in teams en scholen ondersteunen.",
+              "bestMoment": "leergierig",
+              "tags": [
+                "adhd & neurodivergence",
+                "social psychology & interpersonal dynamics",
+                "team dynamics & collaboration"
+              ],
+              "coreInterests": [
+                "sociologie",
+                "adhd",
+                "agile"
+              ],
+              "alsoIn": [
+                "aaa-dutch-top-100",
+                "video-top-10",
+                "video-top-100",
+                "aaa-adhd-top-100"
+              ]
+            },
+            {
+              "position": 6,
+              "id": "01m6tqfc309dsa303dxwv37m0y",
+              "title": "Hoe de paniek rond AI-teksten ons slechtere schrijvers maakt",
+              "author": "AI Report",
+              "siteName": "beehiiv.com",
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "5 mins",
+              "readingMinutes": 5,
+              "wordCount": 1315,
+              "publishedDate": "2026-11-07",
+              "savedDate": "2026-11-07T10:04:42.465000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m6tqfc309dsa303dxwv37m0y",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "ai ethics & society",
+                "arts & culture",
+                "learning & meta-learning"
+              ],
+              "coreInterests": [],
+              "alsoIn": [
+                "aaa-dutch-top-100",
+                "aaa-luchtig-top-100",
+                "aaa-luchtig-nederlands-top-10",
+                "aaa-luchtig-nederlands-top-100"
+              ]
+            },
+            {
+              "position": 7,
+              "id": "01m612xs15enyrdczas1szjjxs",
+              "title": "De urgentieval: de hele dag ben je druk, maar belangrijk werk blijft liggen",
+              "author": "Lars Tummers - Werknotities",
+              "siteName": "Substack",
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "4 mins",
+              "readingMinutes": 4,
+              "wordCount": 925,
+              "publishedDate": "2026-10-28",
+              "savedDate": "2026-10-28T11:04:33.573000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m612xs15enyrdczas1szjjxs",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "organizational behavior & culture",
+                "professional development",
+                "team dynamics & collaboration"
+              ],
+              "coreInterests": [
+                "agile"
+              ],
+              "alsoIn": [
+                "aaa-dutch-top-100",
+                "aaa-short-top-100",
+                "aaa-short-dutch-top-10",
+                "aaa-short-dutch-top-100"
+              ]
+            },
+            {
+              "position": 8,
+              "id": "01m9344bg71z97fjesga6hn14g",
+              "title": "De beste series van 2026 en hun veranderlessen - deel 3",
+              "author": "Annelies van Ek | Hoop, pop & paradoxen",
+              "siteName": "Substack",
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "4 mins",
+              "readingMinutes": 4,
+              "wordCount": 896,
+              "publishedDate": "2026-12-05",
+              "savedDate": "2026-12-05T12:51:12.007000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m9344bg71z97fjesga6hn14g",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "agile",
+                "behavioral psychology & coaching",
+                "entertainment & pop culture"
+              ],
+              "coreInterests": [
+                "cultuur_games_film",
+                "agile"
+              ],
+              "alsoIn": [
+                "aaa-dutch-top-100",
+                "aaa-short-top-100",
+                "aaa-short-dutch-top-10",
+                "aaa-short-dutch-top-100",
+                "aaa-luchtig-top-100",
+                "aaa-luchtig-nederlands-top-10",
+                "aaa-luchtig-nederlands-top-100"
+              ]
+            },
+            {
+              "position": 9,
+              "id": "01m2jbf3n6p58de83t7hsz1t95",
+              "title": "Alle kunst is politiek, zelfs die van Ed Sheeran",
+              "author": "Rocher",
+              "siteName": "substack.com",
+              "category": "article",
+              "language": "Nederlands",
+              "readingTime": "4 mins",
+              "readingMinutes": 4,
+              "wordCount": 828,
+              "publishedDate": "2026-09-15",
+              "savedDate": "2026-09-15T10:58:08.103000+00:00",
+              "imageUrl": "https://substackcdn.com/image/fetch/$s_!VUVn!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb1c9b8b5-4e82-44f3-9370-1f39f10c419d_1200x675.jpeg",
+              "sourceUrl": "https://rocherkoendjbiharie.substack.com/p/alle-kunst-is-politiek-zelfs-die",
+              "readwiseUrl": "https://read.readwise.io/read/01m2jbf3n6p58de83t7hsz1t95",
+              "summary": "Over waarom iedere vorm van kunst altijd politiek zal zijn.",
+              "whyRead": "Een toegankelijke Nederlandse reflectie op de stelling dat alle kunst politiek is, ook kunst die zichzelf apolitiek noemt. Het essay verbindt kunst, identiteit, voorrecht en machtsverdeling — een goede ingang voor culturele analyse.",
+              "bestMoment": "kritisch",
+              "tags": [
+                "arts & culture",
+                "political philosophy",
+                "sociology & social structures"
+              ],
+              "coreInterests": [
+                "filosofie",
+                "ideologie",
+                "sociologie"
+              ],
+              "alsoIn": [
+                "aaa-dutch-top-100",
+                "aaa-short-top-100",
+                "aaa-short-dutch-top-10",
+                "aaa-short-dutch-top-100",
+                "aaa-luchtig-top-100",
+                "aaa-luchtig-nederlands-top-10",
+                "aaa-luchtig-nederlands-top-100"
+              ]
+            }
+          ]
         },
         "top-100": {
           "tag": "aaa-dutch-top-100",
-          "items": []
+          "items": [
+            {
+              "position": 1,
+              "id": "01m5pjg0w7090h1rpxgn62420x",
+              "title": "Interessante dingen bestaan niet; geïnteresseerde mensen wel",
+              "author": "AI Report",
+              "siteName": "beehiiv.com",
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "7 mins",
+              "readingMinutes": 7,
+              "wordCount": 1715,
+              "publishedDate": "2026-10-24",
+              "savedDate": "2026-10-24T09:05:01.319000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m5pjg0w7090h1rpxgn62420x",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "ai ethics & society",
+                "personal growth & life philosophy",
+                "philosophy"
+              ],
+              "coreInterests": [
+                "filosofie"
+              ],
+              "alsoIn": [
+                "aaa-top-100",
+                "aaa-dutch-top-10",
+                "aaa-luchtig-top-10",
+                "aaa-luchtig-top-100",
+                "aaa-luchtig-nederlands-top-10",
+                "aaa-luchtig-nederlands-top-100",
+                "aaa-philosophy-top-100"
+              ]
+            },
+            {
+              "position": 2,
+              "id": "01m5m4makfc0pnx0qq5sdbff6g",
+              "title": "Je kunt ambitie niet wegmediteren",
+              "author": "Ernst-Jan Pfauth",
+              "siteName": null,
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "2 mins",
+              "readingMinutes": 2,
+              "wordCount": 473,
+              "publishedDate": "2026-10-23",
+              "savedDate": "2026-10-23T10:24:13.423000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m5m4makfc0pnx0qq5sdbff6g",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "behavioral psychology & coaching",
+                "personal growth & life philosophy",
+                "professional development"
+              ],
+              "coreInterests": [],
+              "alsoIn": [
+                "aaa-top-100",
+                "aaa-dutch-top-10",
+                "aaa-short-top-10",
+                "aaa-short-top-100",
+                "aaa-short-dutch-top-10",
+                "aaa-short-dutch-top-100"
+              ]
+            },
+            {
+              "position": 3,
+              "id": "01m68bad6b7r2vc5ms3a3hxbgv",
+              "title": "Geld is onze god geworden. Hoe worden we weer vrij?",
+              "author": "De Ongelooflijke",
+              "siteName": "Substack",
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "16 mins",
+              "readingMinutes": 16,
+              "wordCount": 4225,
+              "publishedDate": "2026-10-31",
+              "savedDate": "2026-10-31T06:45:57.067000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m68bad6b7r2vc5ms3a3hxbgv",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "economics",
+                "philosophy",
+                "sociology & social structures"
+              ],
+              "coreInterests": [
+                "filosofie",
+                "sociologie"
+              ],
+              "alsoIn": [
+                "aaa-dutch-top-10",
+                "aaa-social-studies-top-100",
+                "aaa-philosophy-top-100"
+              ]
+            },
+            {
+              "position": 4,
+              "id": "01m81wzp91vwf4wjy4yprztgyv",
+              "title": "Kantoorplicht lost de leegte niet op",
+              "author": "Thought of the week | Annelies van Ek",
+              "siteName": "Substack",
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "3 mins",
+              "readingMinutes": 3,
+              "wordCount": 583,
+              "publishedDate": "2026-11-22",
+              "savedDate": "2026-11-22T15:11:22.914000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m81wzp91vwf4wjy4yprztgyv",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "organizational behavior & culture",
+                "sociology & social structures",
+                "team dynamics & collaboration"
+              ],
+              "coreInterests": [
+                "sociologie",
+                "agile"
+              ],
+              "alsoIn": [
+                "aaa-dutch-top-10",
+                "aaa-short-top-100",
+                "aaa-short-dutch-top-10",
+                "aaa-short-dutch-top-100",
+                "aaa-philosophy-top-100"
+              ]
+            },
+            {
+              "position": 5,
+              "id": "01m3bpsh6614fsx82s8zcb014y",
+              "title": "Van stigma naar talent | Herwaarderen van neurodivergente eigenschappen",
+              "author": "AllMindsThrive",
+              "siteName": "YouTube",
+              "category": "video",
+              "language": "Nederlands",
+              "readingTime": null,
+              "readingMinutes": null,
+              "wordCount": null,
+              "publishedDate": "2026-09-16",
+              "savedDate": "2026-09-25T07:17:04.838000+00:00",
+              "imageUrl": "https://i.ytimg.com/vi/84oNeIxAJ0s/sddefault.jpg?sqp=-oaymwEmCIAFEOAD8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGEAgUyhlMA8=&rs=AOn4CLBbZN5bLgvmWx-Tdy_Wvn4Infdd2A",
+              "sourceUrl": "https://www.youtube.com/watch?v=84oNeIxAJ0s",
+              "readwiseUrl": "https://read.readwise.io/read/01m3bpsh6614fsx82s8zcb014y",
+              "summary": "Heb je wel eens iemand koppig of chaotisch genoemd? De woorden die we gebruiken om mensen te beschrijven doen er meer toe dan we denken. Eén woord maakt het verschil tussen iemand die zich gezien voelt en iemand die zich een probleem voelt.\n\nIn deze video laat Pauline Alberts-Wijers van AllMindsThrive zien hoe je labels herwaardeert: koppig wordt volhardend, hak op de tak wordt associatief denken, lui wordt efficiënt en dramatisch wordt expressief. Dit gaat niet alleen over mensen die zichzelf neurodivergent noemen - deze labels kennen we allemaal.\n\nAls we de taal veranderen, veranderen we hoe we naar mensen kijken. En als we mensen anders zien, benutten we wat ze echt te bieden hebben in plaats van te managen wat we denken dat ze missen. Taal is een van de eenvoudigste middelen om werkplekken en scholen inclusiever te maken - en het kost niets.\n\n📌 Gratis poster met meer dan 50 herwaarderingen: https://allmindsthrive.com/herwaardering-van-neurodivergente-eigenschappen/\n\n🔗 Bekijk de volledige video-pagina: https://allmindsthrive.com/video-herwaarderen-neurodivergente-eigenschappen/\n\n👥 Maak kennis met ons team: https://allmindsthrive.com/team-neurodiversiteit/\n\n🎓 Trainingen over neurodiversiteit op de werkvloer: https://allmindsthrive.com/aanbod-trainingen/\n\n📖 Inzichten en blogs: https://allmindsthrive.com/inzichten-neurodiversiteit/\n\nHoofdstukken: \n00:00 Welke labels plakken we op mensen? \n00:20 Wat is herwaarderen? \n00:35 Koppig of volhardend? \n00:50 Hak op de tak of associatief denker? \n01:05 Dit gaat over ons allemaal \n01:25 Andere taal, andere blik op talent \n01:45 Gratis poster downloaden\n\nAllMindsThrive helpt organisaties om neuro-inclusief te werken, zodat alle breinen tot hun recht komen.\n\n#neurodiversiteit #neurodivergent #inclusie #werkvloer #talent",
+              "whyRead": "Raakt je interesse in ADHD & neurodivergentie en menselijke interactie: deze korte video laat zien hoe taal labels kan verschuiven van tekortkomingen naar kwaliteiten en inclusie in teams en scholen ondersteunen.",
+              "bestMoment": "leergierig",
+              "tags": [
+                "adhd & neurodivergence",
+                "social psychology & interpersonal dynamics",
+                "team dynamics & collaboration"
+              ],
+              "coreInterests": [
+                "sociologie",
+                "adhd",
+                "agile"
+              ],
+              "alsoIn": [
+                "aaa-dutch-top-10",
+                "video-top-10",
+                "video-top-100",
+                "aaa-adhd-top-100"
+              ]
+            },
+            {
+              "position": 6,
+              "id": "01m6tqfc309dsa303dxwv37m0y",
+              "title": "Hoe de paniek rond AI-teksten ons slechtere schrijvers maakt",
+              "author": "AI Report",
+              "siteName": "beehiiv.com",
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "5 mins",
+              "readingMinutes": 5,
+              "wordCount": 1315,
+              "publishedDate": "2026-11-07",
+              "savedDate": "2026-11-07T10:04:42.465000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m6tqfc309dsa303dxwv37m0y",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "ai ethics & society",
+                "arts & culture",
+                "learning & meta-learning"
+              ],
+              "coreInterests": [],
+              "alsoIn": [
+                "aaa-dutch-top-10",
+                "aaa-luchtig-top-100",
+                "aaa-luchtig-nederlands-top-10",
+                "aaa-luchtig-nederlands-top-100"
+              ]
+            },
+            {
+              "position": 7,
+              "id": "01m612xs15enyrdczas1szjjxs",
+              "title": "De urgentieval: de hele dag ben je druk, maar belangrijk werk blijft liggen",
+              "author": "Lars Tummers - Werknotities",
+              "siteName": "Substack",
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "4 mins",
+              "readingMinutes": 4,
+              "wordCount": 925,
+              "publishedDate": "2026-10-28",
+              "savedDate": "2026-10-28T11:04:33.573000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m612xs15enyrdczas1szjjxs",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "organizational behavior & culture",
+                "professional development",
+                "team dynamics & collaboration"
+              ],
+              "coreInterests": [
+                "agile"
+              ],
+              "alsoIn": [
+                "aaa-dutch-top-10",
+                "aaa-short-top-100",
+                "aaa-short-dutch-top-10",
+                "aaa-short-dutch-top-100"
+              ]
+            },
+            {
+              "position": 8,
+              "id": "01m9344bg71z97fjesga6hn14g",
+              "title": "De beste series van 2026 en hun veranderlessen - deel 3",
+              "author": "Annelies van Ek | Hoop, pop & paradoxen",
+              "siteName": "Substack",
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "4 mins",
+              "readingMinutes": 4,
+              "wordCount": 896,
+              "publishedDate": "2026-12-05",
+              "savedDate": "2026-12-05T12:51:12.007000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m9344bg71z97fjesga6hn14g",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "agile",
+                "behavioral psychology & coaching",
+                "entertainment & pop culture"
+              ],
+              "coreInterests": [
+                "cultuur_games_film",
+                "agile"
+              ],
+              "alsoIn": [
+                "aaa-dutch-top-10",
+                "aaa-short-top-100",
+                "aaa-short-dutch-top-10",
+                "aaa-short-dutch-top-100",
+                "aaa-luchtig-top-100",
+                "aaa-luchtig-nederlands-top-10",
+                "aaa-luchtig-nederlands-top-100"
+              ]
+            },
+            {
+              "position": 9,
+              "id": "01m2jbf3n6p58de83t7hsz1t95",
+              "title": "Alle kunst is politiek, zelfs die van Ed Sheeran",
+              "author": "Rocher",
+              "siteName": "substack.com",
+              "category": "article",
+              "language": "Nederlands",
+              "readingTime": "4 mins",
+              "readingMinutes": 4,
+              "wordCount": 828,
+              "publishedDate": "2026-09-15",
+              "savedDate": "2026-09-15T10:58:08.103000+00:00",
+              "imageUrl": "https://substackcdn.com/image/fetch/$s_!VUVn!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb1c9b8b5-4e82-44f3-9370-1f39f10c419d_1200x675.jpeg",
+              "sourceUrl": "https://rocherkoendjbiharie.substack.com/p/alle-kunst-is-politiek-zelfs-die",
+              "readwiseUrl": "https://read.readwise.io/read/01m2jbf3n6p58de83t7hsz1t95",
+              "summary": "Over waarom iedere vorm van kunst altijd politiek zal zijn.",
+              "whyRead": "Een toegankelijke Nederlandse reflectie op de stelling dat alle kunst politiek is, ook kunst die zichzelf apolitiek noemt. Het essay verbindt kunst, identiteit, voorrecht en machtsverdeling — een goede ingang voor culturele analyse.",
+              "bestMoment": "kritisch",
+              "tags": [
+                "arts & culture",
+                "political philosophy",
+                "sociology & social structures"
+              ],
+              "coreInterests": [
+                "filosofie",
+                "ideologie",
+                "sociologie"
+              ],
+              "alsoIn": [
+                "aaa-dutch-top-10",
+                "aaa-short-top-100",
+                "aaa-short-dutch-top-10",
+                "aaa-short-dutch-top-100",
+                "aaa-luchtig-top-100",
+                "aaa-luchtig-nederlands-top-10",
+                "aaa-luchtig-nederlands-top-100"
+              ]
+            }
+          ]
         }
       }
     },
@@ -3846,6 +9663,40 @@ window.TOP_ARTICLES = {
             },
             {
               "position": 4,
+              "id": "01m5m4makfc0pnx0qq5sdbff6g",
+              "title": "Je kunt ambitie niet wegmediteren",
+              "author": "Ernst-Jan Pfauth",
+              "siteName": null,
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "2 mins",
+              "readingMinutes": 2,
+              "wordCount": 473,
+              "publishedDate": "2026-10-23",
+              "savedDate": "2026-10-23T10:24:13.423000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m5m4makfc0pnx0qq5sdbff6g",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "behavioral psychology & coaching",
+                "personal growth & life philosophy",
+                "professional development"
+              ],
+              "coreInterests": [],
+              "alsoIn": [
+                "aaa-top-100",
+                "aaa-dutch-top-10",
+                "aaa-dutch-top-100",
+                "aaa-short-top-100",
+                "aaa-short-dutch-top-10",
+                "aaa-short-dutch-top-100"
+              ]
+            },
+            {
+              "position": 5,
               "id": "01m110gbsyqc7vv1ejwtptm5rf",
               "title": "Communication Is … Dialogue",
               "author": "Sven Brodmerkel | Off-Script At Work",
@@ -3880,7 +9731,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 5,
+              "position": 6,
               "id": "01m1x3htad4kaatak8j78p7e11",
               "title": "Team autonomy only works when leadership shows trust",
               "author": "Willem-Jan Ageling",
@@ -3915,7 +9766,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 6,
+              "position": 7,
               "id": "01m2a8v1prarfgvmkgwy4ercs4",
               "title": "Beyond Autonomous Teams in Software Product Development",
               "author": "Ben Linders",
@@ -3950,7 +9801,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 7,
+              "position": 8,
               "id": "01m43x3maqp34bay2egnk1wa2j",
               "title": "I don't want the details",
               "author": "Power Skills",
@@ -3984,7 +9835,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 8,
+              "position": 9,
               "id": "01krqmh4tqphysje012p59hxec",
               "title": "Novels Tell Us Who We Are",
               "author": "Carl Hendrick from The Learning Dispatch",
@@ -4015,36 +9866,6 @@ window.TOP_ARTICLES = {
                 "aaa-short-top-100",
                 "aaa-luchtig-top-100",
                 "aaa-philosophy-top-100"
-              ]
-            },
-            {
-              "position": 9,
-              "id": "01m5m4makfc0pnx0qq5sdbff6g",
-              "title": "Je kunt ambitie niet wegmediteren",
-              "author": "Ernst-Jan Pfauth",
-              "siteName": null,
-              "category": "email",
-              "language": null,
-              "readingTime": "2 mins",
-              "readingMinutes": 2,
-              "wordCount": 473,
-              "publishedDate": "2026-10-23",
-              "savedDate": "2026-10-23T10:24:13.423000+00:00",
-              "imageUrl": null,
-              "sourceUrl": null,
-              "readwiseUrl": "https://read.readwise.io/read/01m5m4makfc0pnx0qq5sdbff6g",
-              "summary": null,
-              "whyRead": null,
-              "bestMoment": null,
-              "tags": [
-                "behavioral psychology & coaching",
-                "personal growth & life philosophy",
-                "professional development"
-              ],
-              "coreInterests": [],
-              "alsoIn": [
-                "aaa-top-100",
-                "aaa-short-top-100"
               ]
             },
             {
@@ -4195,6 +10016,40 @@ window.TOP_ARTICLES = {
             },
             {
               "position": 4,
+              "id": "01m5m4makfc0pnx0qq5sdbff6g",
+              "title": "Je kunt ambitie niet wegmediteren",
+              "author": "Ernst-Jan Pfauth",
+              "siteName": null,
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "2 mins",
+              "readingMinutes": 2,
+              "wordCount": 473,
+              "publishedDate": "2026-10-23",
+              "savedDate": "2026-10-23T10:24:13.423000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m5m4makfc0pnx0qq5sdbff6g",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "behavioral psychology & coaching",
+                "personal growth & life philosophy",
+                "professional development"
+              ],
+              "coreInterests": [],
+              "alsoIn": [
+                "aaa-top-100",
+                "aaa-dutch-top-10",
+                "aaa-dutch-top-100",
+                "aaa-short-top-10",
+                "aaa-short-dutch-top-10",
+                "aaa-short-dutch-top-100"
+              ]
+            },
+            {
+              "position": 5,
               "id": "01m110gbsyqc7vv1ejwtptm5rf",
               "title": "Communication Is … Dialogue",
               "author": "Sven Brodmerkel | Off-Script At Work",
@@ -4229,7 +10084,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 5,
+              "position": 6,
               "id": "01m1x3htad4kaatak8j78p7e11",
               "title": "Team autonomy only works when leadership shows trust",
               "author": "Willem-Jan Ageling",
@@ -4264,7 +10119,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 6,
+              "position": 7,
               "id": "01m2a8v1prarfgvmkgwy4ercs4",
               "title": "Beyond Autonomous Teams in Software Product Development",
               "author": "Ben Linders",
@@ -4299,7 +10154,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 7,
+              "position": 8,
               "id": "01m43x3maqp34bay2egnk1wa2j",
               "title": "I don't want the details",
               "author": "Power Skills",
@@ -4333,7 +10188,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 8,
+              "position": 9,
               "id": "01krqmh4tqphysje012p59hxec",
               "title": "Novels Tell Us Who We Are",
               "author": "Carl Hendrick from The Learning Dispatch",
@@ -4364,36 +10219,6 @@ window.TOP_ARTICLES = {
                 "aaa-short-top-10",
                 "aaa-luchtig-top-100",
                 "aaa-philosophy-top-100"
-              ]
-            },
-            {
-              "position": 9,
-              "id": "01m5m4makfc0pnx0qq5sdbff6g",
-              "title": "Je kunt ambitie niet wegmediteren",
-              "author": "Ernst-Jan Pfauth",
-              "siteName": null,
-              "category": "email",
-              "language": null,
-              "readingTime": "2 mins",
-              "readingMinutes": 2,
-              "wordCount": 473,
-              "publishedDate": "2026-10-23",
-              "savedDate": "2026-10-23T10:24:13.423000+00:00",
-              "imageUrl": null,
-              "sourceUrl": null,
-              "readwiseUrl": "https://read.readwise.io/read/01m5m4makfc0pnx0qq5sdbff6g",
-              "summary": null,
-              "whyRead": null,
-              "bestMoment": null,
-              "tags": [
-                "behavioral psychology & coaching",
-                "personal growth & life philosophy",
-                "professional development"
-              ],
-              "coreInterests": [],
-              "alsoIn": [
-                "aaa-top-100",
-                "aaa-short-top-10"
               ]
             },
             {
@@ -5212,6 +11037,42 @@ window.TOP_ARTICLES = {
             },
             {
               "position": 36,
+              "id": "01m81wzp91vwf4wjy4yprztgyv",
+              "title": "Kantoorplicht lost de leegte niet op",
+              "author": "Thought of the week | Annelies van Ek",
+              "siteName": "Substack",
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "3 mins",
+              "readingMinutes": 3,
+              "wordCount": 583,
+              "publishedDate": "2026-11-22",
+              "savedDate": "2026-11-22T15:11:22.914000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m81wzp91vwf4wjy4yprztgyv",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "organizational behavior & culture",
+                "sociology & social structures",
+                "team dynamics & collaboration"
+              ],
+              "coreInterests": [
+                "sociologie",
+                "agile"
+              ],
+              "alsoIn": [
+                "aaa-dutch-top-10",
+                "aaa-dutch-top-100",
+                "aaa-short-dutch-top-10",
+                "aaa-short-dutch-top-100",
+                "aaa-philosophy-top-100"
+              ]
+            },
+            {
+              "position": 37,
               "id": "01m9kk5a7fgy86gkx84czfk6e7",
               "title": "“Oh, I Thought We’d Agreed.”",
               "author": "Sven Brodmerkel | The Reception Gap",
@@ -5240,7 +11101,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 37,
+              "position": 38,
               "id": "01m2hzz736ff6f5t97d1ctk4kk",
               "title": "NEUROQUEER HERESIES",
               "author": "neuroqueer.com",
@@ -5272,7 +11133,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 38,
+              "position": 39,
               "id": "01krtrbe7xpgnmyq707xyfa6dw",
               "title": "Intellectual Loneliness: A Field Guide",
               "author": "Sven Brodmerkel (PhD)",
@@ -5305,7 +11166,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 39,
+              "position": 40,
               "id": "01m2w4xmwcmgdcpkjyjpqrjyjb",
               "title": "DoorDash Uses Multi Agent LLMs to Clean up 60,000 Feature Flags",
               "author": "r.updates.infoq.com",
@@ -5336,7 +11197,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 40,
+              "position": 41,
               "id": "01m3bcvez8mhjr798chtpekmj1",
               "title": "Building a Collaborative Platform Culture in a Bank",
               "author": "Ben Linders",
@@ -5367,7 +11228,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 41,
+              "position": 42,
               "id": "01ma6eaa840r5zbc1m5k2qxxqy",
               "title": "The Sprint Validates Goals and Outcomes, Also with Agentic AI",
               "author": "Scrum.org",
@@ -5398,7 +11259,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 42,
+              "position": 43,
               "id": "01m1pc7fdpfh7wg782tb035r64",
               "title": "JavaScript isn’t always available and it’s not the user’s fault",
               "author": "adamsilver.io",
@@ -5429,7 +11290,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 43,
+              "position": 44,
               "id": "01m3rbwfqmykrra79ycj6anysf",
               "title": "Case Study: How one company replaced micromanagement with team ownership",
               "author": "Joe Foley",
@@ -5460,7 +11321,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 44,
+              "position": 45,
               "id": "01m5hnfbyk6rm2rz9h5y3fvmea",
               "title": "Hell Is Other People: What Sartre Actually Meant",
               "author": "Philosophy Stuff from Philosophy Stuff",
@@ -5492,7 +11353,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 45,
+              "position": 46,
               "id": "01m6b01e9q8w5gqzzdas6xbvqq",
               "title": "Defining What Good Looks Likes - All Things Product Podcast with Teresa Torres & Petra Wille",
               "author": "Teresa Torres",
@@ -5515,36 +11376,6 @@ window.TOP_ARTICLES = {
                 "product management"
               ],
               "coreInterests": [
-                "agile"
-              ],
-              "alsoIn": []
-            },
-            {
-              "position": 46,
-              "id": "01m81wzp91vwf4wjy4yprztgyv",
-              "title": "Kantoorplicht lost de leegte niet op",
-              "author": "Thought of the week | Annelies van Ek",
-              "siteName": "Substack",
-              "category": "email",
-              "language": null,
-              "readingTime": "3 mins",
-              "readingMinutes": 3,
-              "wordCount": 583,
-              "publishedDate": "2026-11-22",
-              "savedDate": "2026-11-22T15:11:22.914000+00:00",
-              "imageUrl": null,
-              "sourceUrl": null,
-              "readwiseUrl": "https://read.readwise.io/read/01m81wzp91vwf4wjy4yprztgyv",
-              "summary": null,
-              "whyRead": null,
-              "bestMoment": null,
-              "tags": [
-                "organizational behavior & culture",
-                "sociology & social structures",
-                "team dynamics & collaboration"
-              ],
-              "coreInterests": [
-                "sociologie",
                 "agile"
               ],
               "alsoIn": []
@@ -6161,6 +11992,40 @@ window.TOP_ARTICLES = {
             },
             {
               "position": 67,
+              "id": "01m612xs15enyrdczas1szjjxs",
+              "title": "De urgentieval: de hele dag ben je druk, maar belangrijk werk blijft liggen",
+              "author": "Lars Tummers - Werknotities",
+              "siteName": "Substack",
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "4 mins",
+              "readingMinutes": 4,
+              "wordCount": 925,
+              "publishedDate": "2026-10-28",
+              "savedDate": "2026-10-28T11:04:33.573000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m612xs15enyrdczas1szjjxs",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "organizational behavior & culture",
+                "professional development",
+                "team dynamics & collaboration"
+              ],
+              "coreInterests": [
+                "agile"
+              ],
+              "alsoIn": [
+                "aaa-dutch-top-10",
+                "aaa-dutch-top-100",
+                "aaa-short-dutch-top-10",
+                "aaa-short-dutch-top-100"
+              ]
+            },
+            {
+              "position": 68,
               "id": "01m639vxnmqfn2c6q5bbgxkh4s",
               "title": "Balance of Leadership and Control in Scrum",
               "author": "engineering-leadership.hinshelwood.com",
@@ -6189,7 +12054,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 68,
+              "position": 69,
               "id": "01m8p3jhkk20gsq2tbq18nhk8b",
               "title": "Letting it fail is HARD",
               "author": "Bob Galen from Agile Moose",
@@ -6218,7 +12083,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 69,
+              "position": 70,
               "id": "01m9t5437hv7pe485kqd7br3e7",
               "title": "Unlearning",
               "author": "Bob Galen from Agile Moose",
@@ -6247,7 +12112,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 70,
+              "position": 71,
               "id": "01m8736jecgkay0k8vbqx59d2d",
               "title": "OSS Social Graph Builder: map how your engineering team actually collaborates",
               "author": "getunblocked.com",
@@ -6277,7 +12142,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 71,
+              "position": 72,
               "id": "01hzhvwh05p9f4hf86ghy6pnyw",
               "title": "Personal Energy Management (PEM)",
               "author": "Harisk",
@@ -6306,7 +12171,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 72,
+              "position": 73,
               "id": "01m227yg7yamdn2qq40a45gr71",
               "title": "The AI4Agile Practitioners Report 2026",
               "author": "Scrum.org",
@@ -6335,7 +12200,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 73,
+              "position": 74,
               "id": "01m391vyzc65eeqdk1cc0ftrrp",
               "title": "Waar is de 'flow' gebleven?",
               "author": "Max Brouwer from Mensenwerk - De menselijke maat in een wereld vol AI",
@@ -6364,7 +12229,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 74,
+              "position": 75,
               "id": "01m4ny01vqj9zf6y2qc6s2v79r",
               "title": "The Tech Lead said we only needed sixty percent of a Scrum Master",
               "author": "Vibhor Chandel",
@@ -6385,35 +12250,6 @@ window.TOP_ARTICLES = {
               "tags": [
                 "organizational behavior & culture",
                 "scrum",
-                "team dynamics & collaboration"
-              ],
-              "coreInterests": [
-                "agile"
-              ],
-              "alsoIn": []
-            },
-            {
-              "position": 75,
-              "id": "01m612xs15enyrdczas1szjjxs",
-              "title": "De urgentieval: de hele dag ben je druk, maar belangrijk werk blijft liggen",
-              "author": "Lars Tummers - Werknotities",
-              "siteName": "Substack",
-              "category": "email",
-              "language": null,
-              "readingTime": "4 mins",
-              "readingMinutes": 4,
-              "wordCount": 925,
-              "publishedDate": "2026-10-28",
-              "savedDate": "2026-10-28T11:04:33.573000+00:00",
-              "imageUrl": null,
-              "sourceUrl": null,
-              "readwiseUrl": "https://read.readwise.io/read/01m612xs15enyrdczas1szjjxs",
-              "summary": null,
-              "whyRead": null,
-              "bestMoment": null,
-              "tags": [
-                "organizational behavior & culture",
-                "professional development",
                 "team dynamics & collaboration"
               ],
               "coreInterests": [
@@ -6456,6 +12292,44 @@ window.TOP_ARTICLES = {
             },
             {
               "position": 77,
+              "id": "01m9344bg71z97fjesga6hn14g",
+              "title": "De beste series van 2026 en hun veranderlessen - deel 3",
+              "author": "Annelies van Ek | Hoop, pop & paradoxen",
+              "siteName": "Substack",
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "4 mins",
+              "readingMinutes": 4,
+              "wordCount": 896,
+              "publishedDate": "2026-12-05",
+              "savedDate": "2026-12-05T12:51:12.007000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m9344bg71z97fjesga6hn14g",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "agile",
+                "behavioral psychology & coaching",
+                "entertainment & pop culture"
+              ],
+              "coreInterests": [
+                "cultuur_games_film",
+                "agile"
+              ],
+              "alsoIn": [
+                "aaa-dutch-top-10",
+                "aaa-dutch-top-100",
+                "aaa-short-dutch-top-10",
+                "aaa-short-dutch-top-100",
+                "aaa-luchtig-top-100",
+                "aaa-luchtig-nederlands-top-10",
+                "aaa-luchtig-nederlands-top-100"
+              ]
+            },
+            {
+              "position": 78,
               "id": "01ma6ebtghs75mjke0xet2zphn",
               "title": "Is This the First Corporate Psychopath?",
               "author": "Jake Currie",
@@ -6486,7 +12360,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 78,
+              "position": 79,
               "id": "01kh225h5t6y7800yd56j6mrkk",
               "title": "AI Doesn’t Reduce Work—It Intensifies It",
               "author": "Aruna Ranganathan, Xingqi Maggie Ye",
@@ -6513,7 +12387,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 79,
+              "position": 80,
               "id": "01m5317zs6sr7nr7d49as3yvgg",
               "title": "Watch me build a real feature with Claude Code",
               "author": "Matt Pocock (AI Hero)",
@@ -6542,7 +12416,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 80,
+              "position": 81,
               "id": "01m579emchn8k54ag4kb0v3yh2",
               "title": "AI, Rising Inequality and Rising Oligarchy",
               "author": "Paul Krugman",
@@ -6571,7 +12445,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 81,
+              "position": 82,
               "id": "01m5vybq0ht9t33pyk9gcmz48d",
               "title": "The future of large files in Git is Git",
               "author": "tylercipriani.com",
@@ -6600,7 +12474,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 82,
+              "position": 83,
               "id": "01m6bkym7s4p07cdae95yt1xax",
               "title": "Stop beating yourself up over impossible KPIs",
               "author": "Hustling Tortoise",
@@ -6629,7 +12503,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 83,
+              "position": 84,
               "id": "01m6h5r2r0pyyht8p7vhbfs63y",
               "title": "A Brief History of Courage",
               "author": "Odysseas",
@@ -6657,7 +12531,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 84,
+              "position": 85,
               "id": "01m6w8hmejnbhpfrvj8wfddvve",
               "title": "Drop the Hierarchy and Roles: How Self-Organizing LLM Agents Outperform Designed Structures",
               "author": "arxiv.org",
@@ -6688,7 +12562,46 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 85,
+              "position": 86,
+              "id": "01m2jbf3n6p58de83t7hsz1t95",
+              "title": "Alle kunst is politiek, zelfs die van Ed Sheeran",
+              "author": "Rocher",
+              "siteName": "substack.com",
+              "category": "article",
+              "language": "Nederlands",
+              "readingTime": "4 mins",
+              "readingMinutes": 4,
+              "wordCount": 828,
+              "publishedDate": "2026-09-15",
+              "savedDate": "2026-09-15T10:58:08.103000+00:00",
+              "imageUrl": "https://substackcdn.com/image/fetch/$s_!VUVn!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb1c9b8b5-4e82-44f3-9370-1f39f10c419d_1200x675.jpeg",
+              "sourceUrl": "https://rocherkoendjbiharie.substack.com/p/alle-kunst-is-politiek-zelfs-die",
+              "readwiseUrl": "https://read.readwise.io/read/01m2jbf3n6p58de83t7hsz1t95",
+              "summary": "Over waarom iedere vorm van kunst altijd politiek zal zijn.",
+              "whyRead": "Een toegankelijke Nederlandse reflectie op de stelling dat alle kunst politiek is, ook kunst die zichzelf apolitiek noemt. Het essay verbindt kunst, identiteit, voorrecht en machtsverdeling — een goede ingang voor culturele analyse.",
+              "bestMoment": "kritisch",
+              "tags": [
+                "arts & culture",
+                "political philosophy",
+                "sociology & social structures"
+              ],
+              "coreInterests": [
+                "filosofie",
+                "ideologie",
+                "sociologie"
+              ],
+              "alsoIn": [
+                "aaa-dutch-top-10",
+                "aaa-dutch-top-100",
+                "aaa-short-dutch-top-10",
+                "aaa-short-dutch-top-100",
+                "aaa-luchtig-top-100",
+                "aaa-luchtig-nederlands-top-10",
+                "aaa-luchtig-nederlands-top-100"
+              ]
+            },
+            {
+              "position": 87,
               "id": "01m5hjgkph09ab8rdqavngxtn0",
               "title": "It’s Time to Take Starlink Away from Elon Musk",
               "author": "Paul Krugman",
@@ -6718,7 +12631,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 86,
+              "position": 88,
               "id": "01kxy1qkwpt5xkmvy06pz6bqvr",
               "title": "Technology and Barbarism",
               "author": "amazon.com",
@@ -6750,7 +12663,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 87,
+              "position": 89,
               "id": "01m3j80hydy92jffjmba3qynrb",
               "title": "the senior engineer death spiral",
               "author": "Sunil Pai",
@@ -6781,7 +12694,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 88,
+              "position": 90,
               "id": "01m4jp3xvpfnnr7d03trmxw5ny",
               "title": "The slow death of the hands-on engineering manager",
               "author": "Anton Zaides",
@@ -6812,7 +12725,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 89,
+              "position": 91,
               "id": "01m4nabx3t8bxk1n54pqnv3daz",
               "title": "Where do AI norms come from?",
               "author": "charity.wtf",
@@ -6841,7 +12754,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 90,
+              "position": 92,
               "id": "01m5x19xt9b6pmpc0xkdddpdc5",
               "title": "Cognitive Trap: Accountability Diffusion | Scrum.org",
               "author": "click.sender.scrum.org",
@@ -6870,7 +12783,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 91,
+              "position": 93,
               "id": "01m6egjxhp8983xtev5yhtf98c",
               "title": "Migration myth 5/22: Development in poor countries will reduce migration",
               "author": "Hein de Haas from Hein de Haas",
@@ -6899,7 +12812,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 92,
+              "position": 94,
               "id": "01m81ezes551b7kk541bbaywbf",
               "title": "Why Most AI Product Strategies Have No Clue What Kind of Work They’re Replacing",
               "author": "Mike Goitein",
@@ -6928,39 +12841,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 93,
-              "id": "01m9344bg71z97fjesga6hn14g",
-              "title": "De beste series van 2026 en hun veranderlessen - deel 3",
-              "author": "Annelies van Ek | Hoop, pop & paradoxen",
-              "siteName": "Substack",
-              "category": "email",
-              "language": null,
-              "readingTime": "4 mins",
-              "readingMinutes": 4,
-              "wordCount": 896,
-              "publishedDate": "2026-12-05",
-              "savedDate": "2026-12-05T12:51:12.007000+00:00",
-              "imageUrl": null,
-              "sourceUrl": null,
-              "readwiseUrl": "https://read.readwise.io/read/01m9344bg71z97fjesga6hn14g",
-              "summary": null,
-              "whyRead": null,
-              "bestMoment": null,
-              "tags": [
-                "agile",
-                "behavioral psychology & coaching",
-                "entertainment & pop culture"
-              ],
-              "coreInterests": [
-                "cultuur_games_film",
-                "agile"
-              ],
-              "alsoIn": [
-                "aaa-luchtig-top-100"
-              ]
-            },
-            {
-              "position": 94,
+              "position": 95,
               "id": "01m94tdg8s0saz8ztacsha1rys",
               "title": "A Declaration of the Independence of Cyberspace",
               "author": "eff.org",
@@ -6991,7 +12872,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 95,
+              "position": 96,
               "id": "01m6s30wm16vpbywvyjfczb6av",
               "title": "Immigration, Migration, and \"100% Americanism\"",
               "author": "onlineexhibits.library.yale.edu",
@@ -7020,7 +12901,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 96,
+              "position": 97,
               "id": "01m639w33trd4f76bf834pm1w1",
               "title": "Stop normalizing unprofessional behaviour in the name of agility",
               "author": "engineering-leadership.hinshelwood.com",
@@ -7046,39 +12927,6 @@ window.TOP_ARTICLES = {
                 "agile"
               ],
               "alsoIn": []
-            },
-            {
-              "position": 97,
-              "id": "01m2jbf3n6p58de83t7hsz1t95",
-              "title": "Alle kunst is politiek, zelfs die van Ed Sheeran",
-              "author": "Rocher",
-              "siteName": "substack.com",
-              "category": "article",
-              "language": null,
-              "readingTime": "4 mins",
-              "readingMinutes": 4,
-              "wordCount": 828,
-              "publishedDate": "2026-09-15",
-              "savedDate": "2026-09-15T10:58:08.103000+00:00",
-              "imageUrl": "https://substackcdn.com/image/fetch/$s_!VUVn!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb1c9b8b5-4e82-44f3-9370-1f39f10c419d_1200x675.jpeg",
-              "sourceUrl": "https://rocherkoendjbiharie.substack.com/p/alle-kunst-is-politiek-zelfs-die",
-              "readwiseUrl": "https://read.readwise.io/read/01m2jbf3n6p58de83t7hsz1t95",
-              "summary": "Over waarom iedere vorm van kunst altijd politiek zal zijn.",
-              "whyRead": "Een toegankelijke Nederlandse reflectie op de stelling dat alle kunst politiek is, ook kunst die zichzelf apolitiek noemt. Het essay verbindt kunst, identiteit, voorrecht en machtsverdeling — een goede ingang voor culturele analyse.",
-              "bestMoment": "kritisch",
-              "tags": [
-                "arts & culture",
-                "political philosophy",
-                "sociology & social structures"
-              ],
-              "coreInterests": [
-                "filosofie",
-                "ideologie",
-                "sociologie"
-              ],
-              "alsoIn": [
-                "aaa-luchtig-top-100"
-              ]
             },
             {
               "position": 98,
@@ -7185,11 +13033,375 @@ window.TOP_ARTICLES = {
       "lists": {
         "top-10": {
           "tag": "aaa-short-dutch-top-10",
-          "items": []
+          "items": [
+            {
+              "position": 1,
+              "id": "01m5m4makfc0pnx0qq5sdbff6g",
+              "title": "Je kunt ambitie niet wegmediteren",
+              "author": "Ernst-Jan Pfauth",
+              "siteName": null,
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "2 mins",
+              "readingMinutes": 2,
+              "wordCount": 473,
+              "publishedDate": "2026-10-23",
+              "savedDate": "2026-10-23T10:24:13.423000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m5m4makfc0pnx0qq5sdbff6g",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "behavioral psychology & coaching",
+                "personal growth & life philosophy",
+                "professional development"
+              ],
+              "coreInterests": [],
+              "alsoIn": [
+                "aaa-top-100",
+                "aaa-dutch-top-10",
+                "aaa-dutch-top-100",
+                "aaa-short-top-10",
+                "aaa-short-top-100",
+                "aaa-short-dutch-top-100"
+              ]
+            },
+            {
+              "position": 2,
+              "id": "01m81wzp91vwf4wjy4yprztgyv",
+              "title": "Kantoorplicht lost de leegte niet op",
+              "author": "Thought of the week | Annelies van Ek",
+              "siteName": "Substack",
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "3 mins",
+              "readingMinutes": 3,
+              "wordCount": 583,
+              "publishedDate": "2026-11-22",
+              "savedDate": "2026-11-22T15:11:22.914000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m81wzp91vwf4wjy4yprztgyv",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "organizational behavior & culture",
+                "sociology & social structures",
+                "team dynamics & collaboration"
+              ],
+              "coreInterests": [
+                "sociologie",
+                "agile"
+              ],
+              "alsoIn": [
+                "aaa-dutch-top-10",
+                "aaa-dutch-top-100",
+                "aaa-short-top-100",
+                "aaa-short-dutch-top-100",
+                "aaa-philosophy-top-100"
+              ]
+            },
+            {
+              "position": 3,
+              "id": "01m612xs15enyrdczas1szjjxs",
+              "title": "De urgentieval: de hele dag ben je druk, maar belangrijk werk blijft liggen",
+              "author": "Lars Tummers - Werknotities",
+              "siteName": "Substack",
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "4 mins",
+              "readingMinutes": 4,
+              "wordCount": 925,
+              "publishedDate": "2026-10-28",
+              "savedDate": "2026-10-28T11:04:33.573000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m612xs15enyrdczas1szjjxs",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "organizational behavior & culture",
+                "professional development",
+                "team dynamics & collaboration"
+              ],
+              "coreInterests": [
+                "agile"
+              ],
+              "alsoIn": [
+                "aaa-dutch-top-10",
+                "aaa-dutch-top-100",
+                "aaa-short-top-100",
+                "aaa-short-dutch-top-100"
+              ]
+            },
+            {
+              "position": 4,
+              "id": "01m9344bg71z97fjesga6hn14g",
+              "title": "De beste series van 2026 en hun veranderlessen - deel 3",
+              "author": "Annelies van Ek | Hoop, pop & paradoxen",
+              "siteName": "Substack",
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "4 mins",
+              "readingMinutes": 4,
+              "wordCount": 896,
+              "publishedDate": "2026-12-05",
+              "savedDate": "2026-12-05T12:51:12.007000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m9344bg71z97fjesga6hn14g",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "agile",
+                "behavioral psychology & coaching",
+                "entertainment & pop culture"
+              ],
+              "coreInterests": [
+                "cultuur_games_film",
+                "agile"
+              ],
+              "alsoIn": [
+                "aaa-dutch-top-10",
+                "aaa-dutch-top-100",
+                "aaa-short-top-100",
+                "aaa-short-dutch-top-100",
+                "aaa-luchtig-top-100",
+                "aaa-luchtig-nederlands-top-10",
+                "aaa-luchtig-nederlands-top-100"
+              ]
+            },
+            {
+              "position": 5,
+              "id": "01m2jbf3n6p58de83t7hsz1t95",
+              "title": "Alle kunst is politiek, zelfs die van Ed Sheeran",
+              "author": "Rocher",
+              "siteName": "substack.com",
+              "category": "article",
+              "language": "Nederlands",
+              "readingTime": "4 mins",
+              "readingMinutes": 4,
+              "wordCount": 828,
+              "publishedDate": "2026-09-15",
+              "savedDate": "2026-09-15T10:58:08.103000+00:00",
+              "imageUrl": "https://substackcdn.com/image/fetch/$s_!VUVn!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb1c9b8b5-4e82-44f3-9370-1f39f10c419d_1200x675.jpeg",
+              "sourceUrl": "https://rocherkoendjbiharie.substack.com/p/alle-kunst-is-politiek-zelfs-die",
+              "readwiseUrl": "https://read.readwise.io/read/01m2jbf3n6p58de83t7hsz1t95",
+              "summary": "Over waarom iedere vorm van kunst altijd politiek zal zijn.",
+              "whyRead": "Een toegankelijke Nederlandse reflectie op de stelling dat alle kunst politiek is, ook kunst die zichzelf apolitiek noemt. Het essay verbindt kunst, identiteit, voorrecht en machtsverdeling — een goede ingang voor culturele analyse.",
+              "bestMoment": "kritisch",
+              "tags": [
+                "arts & culture",
+                "political philosophy",
+                "sociology & social structures"
+              ],
+              "coreInterests": [
+                "filosofie",
+                "ideologie",
+                "sociologie"
+              ],
+              "alsoIn": [
+                "aaa-dutch-top-10",
+                "aaa-dutch-top-100",
+                "aaa-short-top-100",
+                "aaa-short-dutch-top-100",
+                "aaa-luchtig-top-100",
+                "aaa-luchtig-nederlands-top-10",
+                "aaa-luchtig-nederlands-top-100"
+              ]
+            }
+          ]
         },
         "top-100": {
           "tag": "aaa-short-dutch-top-100",
-          "items": []
+          "items": [
+            {
+              "position": 1,
+              "id": "01m5m4makfc0pnx0qq5sdbff6g",
+              "title": "Je kunt ambitie niet wegmediteren",
+              "author": "Ernst-Jan Pfauth",
+              "siteName": null,
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "2 mins",
+              "readingMinutes": 2,
+              "wordCount": 473,
+              "publishedDate": "2026-10-23",
+              "savedDate": "2026-10-23T10:24:13.423000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m5m4makfc0pnx0qq5sdbff6g",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "behavioral psychology & coaching",
+                "personal growth & life philosophy",
+                "professional development"
+              ],
+              "coreInterests": [],
+              "alsoIn": [
+                "aaa-top-100",
+                "aaa-dutch-top-10",
+                "aaa-dutch-top-100",
+                "aaa-short-top-10",
+                "aaa-short-top-100",
+                "aaa-short-dutch-top-10"
+              ]
+            },
+            {
+              "position": 2,
+              "id": "01m81wzp91vwf4wjy4yprztgyv",
+              "title": "Kantoorplicht lost de leegte niet op",
+              "author": "Thought of the week | Annelies van Ek",
+              "siteName": "Substack",
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "3 mins",
+              "readingMinutes": 3,
+              "wordCount": 583,
+              "publishedDate": "2026-11-22",
+              "savedDate": "2026-11-22T15:11:22.914000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m81wzp91vwf4wjy4yprztgyv",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "organizational behavior & culture",
+                "sociology & social structures",
+                "team dynamics & collaboration"
+              ],
+              "coreInterests": [
+                "sociologie",
+                "agile"
+              ],
+              "alsoIn": [
+                "aaa-dutch-top-10",
+                "aaa-dutch-top-100",
+                "aaa-short-top-100",
+                "aaa-short-dutch-top-10",
+                "aaa-philosophy-top-100"
+              ]
+            },
+            {
+              "position": 3,
+              "id": "01m612xs15enyrdczas1szjjxs",
+              "title": "De urgentieval: de hele dag ben je druk, maar belangrijk werk blijft liggen",
+              "author": "Lars Tummers - Werknotities",
+              "siteName": "Substack",
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "4 mins",
+              "readingMinutes": 4,
+              "wordCount": 925,
+              "publishedDate": "2026-10-28",
+              "savedDate": "2026-10-28T11:04:33.573000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m612xs15enyrdczas1szjjxs",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "organizational behavior & culture",
+                "professional development",
+                "team dynamics & collaboration"
+              ],
+              "coreInterests": [
+                "agile"
+              ],
+              "alsoIn": [
+                "aaa-dutch-top-10",
+                "aaa-dutch-top-100",
+                "aaa-short-top-100",
+                "aaa-short-dutch-top-10"
+              ]
+            },
+            {
+              "position": 4,
+              "id": "01m9344bg71z97fjesga6hn14g",
+              "title": "De beste series van 2026 en hun veranderlessen - deel 3",
+              "author": "Annelies van Ek | Hoop, pop & paradoxen",
+              "siteName": "Substack",
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "4 mins",
+              "readingMinutes": 4,
+              "wordCount": 896,
+              "publishedDate": "2026-12-05",
+              "savedDate": "2026-12-05T12:51:12.007000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m9344bg71z97fjesga6hn14g",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "agile",
+                "behavioral psychology & coaching",
+                "entertainment & pop culture"
+              ],
+              "coreInterests": [
+                "cultuur_games_film",
+                "agile"
+              ],
+              "alsoIn": [
+                "aaa-dutch-top-10",
+                "aaa-dutch-top-100",
+                "aaa-short-top-100",
+                "aaa-short-dutch-top-10",
+                "aaa-luchtig-top-100",
+                "aaa-luchtig-nederlands-top-10",
+                "aaa-luchtig-nederlands-top-100"
+              ]
+            },
+            {
+              "position": 5,
+              "id": "01m2jbf3n6p58de83t7hsz1t95",
+              "title": "Alle kunst is politiek, zelfs die van Ed Sheeran",
+              "author": "Rocher",
+              "siteName": "substack.com",
+              "category": "article",
+              "language": "Nederlands",
+              "readingTime": "4 mins",
+              "readingMinutes": 4,
+              "wordCount": 828,
+              "publishedDate": "2026-09-15",
+              "savedDate": "2026-09-15T10:58:08.103000+00:00",
+              "imageUrl": "https://substackcdn.com/image/fetch/$s_!VUVn!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb1c9b8b5-4e82-44f3-9370-1f39f10c419d_1200x675.jpeg",
+              "sourceUrl": "https://rocherkoendjbiharie.substack.com/p/alle-kunst-is-politiek-zelfs-die",
+              "readwiseUrl": "https://read.readwise.io/read/01m2jbf3n6p58de83t7hsz1t95",
+              "summary": "Over waarom iedere vorm van kunst altijd politiek zal zijn.",
+              "whyRead": "Een toegankelijke Nederlandse reflectie op de stelling dat alle kunst politiek is, ook kunst die zichzelf apolitiek noemt. Het essay verbindt kunst, identiteit, voorrecht en machtsverdeling — een goede ingang voor culturele analyse.",
+              "bestMoment": "kritisch",
+              "tags": [
+                "arts & culture",
+                "political philosophy",
+                "sociology & social structures"
+              ],
+              "coreInterests": [
+                "filosofie",
+                "ideologie",
+                "sociologie"
+              ],
+              "alsoIn": [
+                "aaa-dutch-top-10",
+                "aaa-dutch-top-100",
+                "aaa-short-top-100",
+                "aaa-short-dutch-top-10",
+                "aaa-luchtig-top-100",
+                "aaa-luchtig-nederlands-top-10",
+                "aaa-luchtig-nederlands-top-100"
+              ]
+            }
+          ]
         }
       }
     },
@@ -7476,6 +13688,43 @@ window.TOP_ARTICLES = {
             },
             {
               "position": 9,
+              "id": "01m5pjg0w7090h1rpxgn62420x",
+              "title": "Interessante dingen bestaan niet; geïnteresseerde mensen wel",
+              "author": "AI Report",
+              "siteName": "beehiiv.com",
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "7 mins",
+              "readingMinutes": 7,
+              "wordCount": 1715,
+              "publishedDate": "2026-10-24",
+              "savedDate": "2026-10-24T09:05:01.319000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m5pjg0w7090h1rpxgn62420x",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "ai ethics & society",
+                "personal growth & life philosophy",
+                "philosophy"
+              ],
+              "coreInterests": [
+                "filosofie"
+              ],
+              "alsoIn": [
+                "aaa-top-100",
+                "aaa-dutch-top-10",
+                "aaa-dutch-top-100",
+                "aaa-luchtig-top-100",
+                "aaa-luchtig-nederlands-top-10",
+                "aaa-luchtig-nederlands-top-100",
+                "aaa-philosophy-top-100"
+              ]
+            },
+            {
+              "position": 10,
               "id": "01m3994zp56c3bka9grq2k98tp",
               "title": "Why We Need to Consider Switching to a 4-Day Workweek",
               "author": "Alex Soojung-Kim Pang",
@@ -7506,39 +13755,6 @@ window.TOP_ARTICLES = {
                 "aaa-top-100",
                 "aaa-luchtig-top-100",
                 "aaa-social-studies-top-100"
-              ]
-            },
-            {
-              "position": 10,
-              "id": "01m95ghnz1jxm7dv1w3pkxyar2",
-              "title": "Bliss—a-second-by-second joy and gratitude at the gift of being alive, conscious—lies on the other side of crushin…",
-              "author": "Henrik Karlsson",
-              "siteName": "Substack",
-              "category": "email",
-              "language": null,
-              "readingTime": "16 mins",
-              "readingMinutes": 16,
-              "wordCount": 4111,
-              "publishedDate": "2026-12-06",
-              "savedDate": "2026-12-06T11:06:40.482000+00:00",
-              "imageUrl": null,
-              "sourceUrl": null,
-              "readwiseUrl": "https://read.readwise.io/read/01m95ghnz1jxm7dv1w3pkxyar2",
-              "summary": null,
-              "whyRead": null,
-              "bestMoment": null,
-              "tags": [
-                "arts & culture",
-                "personal growth & life philosophy",
-                "philosophy"
-              ],
-              "coreInterests": [
-                "filosofie"
-              ],
-              "alsoIn": [
-                "aaa-top-100",
-                "aaa-luchtig-top-100",
-                "aaa-philosophy-top-100"
               ]
             }
           ]
@@ -7819,6 +14035,43 @@ window.TOP_ARTICLES = {
             },
             {
               "position": 9,
+              "id": "01m5pjg0w7090h1rpxgn62420x",
+              "title": "Interessante dingen bestaan niet; geïnteresseerde mensen wel",
+              "author": "AI Report",
+              "siteName": "beehiiv.com",
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "7 mins",
+              "readingMinutes": 7,
+              "wordCount": 1715,
+              "publishedDate": "2026-10-24",
+              "savedDate": "2026-10-24T09:05:01.319000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m5pjg0w7090h1rpxgn62420x",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "ai ethics & society",
+                "personal growth & life philosophy",
+                "philosophy"
+              ],
+              "coreInterests": [
+                "filosofie"
+              ],
+              "alsoIn": [
+                "aaa-top-100",
+                "aaa-dutch-top-10",
+                "aaa-dutch-top-100",
+                "aaa-luchtig-top-10",
+                "aaa-luchtig-nederlands-top-10",
+                "aaa-luchtig-nederlands-top-100",
+                "aaa-philosophy-top-100"
+              ]
+            },
+            {
+              "position": 10,
               "id": "01m3994zp56c3bka9grq2k98tp",
               "title": "Why We Need to Consider Switching to a 4-Day Workweek",
               "author": "Alex Soojung-Kim Pang",
@@ -7852,7 +14105,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 10,
+              "position": 11,
               "id": "01m95ghnz1jxm7dv1w3pkxyar2",
               "title": "Bliss—a-second-by-second joy and gratitude at the gift of being alive, conscious—lies on the other side of crushin…",
               "author": "Henrik Karlsson",
@@ -7872,39 +14125,6 @@ window.TOP_ARTICLES = {
               "bestMoment": null,
               "tags": [
                 "arts & culture",
-                "personal growth & life philosophy",
-                "philosophy"
-              ],
-              "coreInterests": [
-                "filosofie"
-              ],
-              "alsoIn": [
-                "aaa-top-100",
-                "aaa-luchtig-top-10",
-                "aaa-philosophy-top-100"
-              ]
-            },
-            {
-              "position": 11,
-              "id": "01m5pjg0w7090h1rpxgn62420x",
-              "title": "Interessante dingen bestaan niet; geïnteresseerde mensen wel",
-              "author": "AI Report",
-              "siteName": "beehiiv.com",
-              "category": "email",
-              "language": null,
-              "readingTime": "7 mins",
-              "readingMinutes": 7,
-              "wordCount": 1715,
-              "publishedDate": "2026-10-24",
-              "savedDate": "2026-10-24T09:05:01.319000+00:00",
-              "imageUrl": null,
-              "sourceUrl": null,
-              "readwiseUrl": "https://read.readwise.io/read/01m5pjg0w7090h1rpxgn62420x",
-              "summary": null,
-              "whyRead": null,
-              "bestMoment": null,
-              "tags": [
-                "ai ethics & society",
                 "personal growth & life philosophy",
                 "philosophy"
               ],
@@ -9249,6 +15469,38 @@ window.TOP_ARTICLES = {
             },
             {
               "position": 54,
+              "id": "01m6tqfc309dsa303dxwv37m0y",
+              "title": "Hoe de paniek rond AI-teksten ons slechtere schrijvers maakt",
+              "author": "AI Report",
+              "siteName": "beehiiv.com",
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "5 mins",
+              "readingMinutes": 5,
+              "wordCount": 1315,
+              "publishedDate": "2026-11-07",
+              "savedDate": "2026-11-07T10:04:42.465000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m6tqfc309dsa303dxwv37m0y",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "ai ethics & society",
+                "arts & culture",
+                "learning & meta-learning"
+              ],
+              "coreInterests": [],
+              "alsoIn": [
+                "aaa-dutch-top-10",
+                "aaa-dutch-top-100",
+                "aaa-luchtig-nederlands-top-10",
+                "aaa-luchtig-nederlands-top-100"
+              ]
+            },
+            {
+              "position": 55,
               "id": "01m059vn29v5bjn4nbhe0efecg",
               "title": "The Proletarian Writer",
               "author": "orwellfoundation.com",
@@ -9281,7 +15533,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 55,
+              "position": 56,
               "id": "01m3kv2jmg7pc5ttmc0yevfm8x",
               "title": "Managing with the Brain in Mind",
               "author": "strategy-business.com",
@@ -9310,7 +15562,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 56,
+              "position": 57,
               "id": "01m50n66d6sqs636zzz5fg2sqs",
               "title": "The Right Words in the Right Order",
               "author": "theideasletter.org",
@@ -9341,7 +15593,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 57,
+              "position": 58,
               "id": "01m5qct518h61qwc5sfpnzerb8",
               "title": "Religion in Fiction",
               "author": "Evan Þ from Papyrus Rampant",
@@ -9370,7 +15622,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 58,
+              "position": 59,
               "id": "01m2j004hvhgzyfq7fx9y57rec",
               "title": "How to make things easier with ADHD",
               "author": "divergentkellywrites.substack.com",
@@ -9402,7 +15654,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 59,
+              "position": 60,
               "id": "01m2j0075w5khvczd7ryxe70z6",
               "title": "How to ACTUALLY rest when you have ADHD",
               "author": "divergentkellywrites.substack.com",
@@ -9434,7 +15686,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 60,
+              "position": 61,
               "id": "01m2trsgdcxhsc4gf0trmbfvzq",
               "title": "No, But",
               "author": "https://www.facebook.com/TheBafflerMagazine",
@@ -9463,7 +15715,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 61,
+              "position": 62,
               "id": "01m48ahd34prmsrfdgerqhjrj6",
               "title": "The Unforeseen Something",
               "author": "Longreads",
@@ -9492,7 +15744,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 62,
+              "position": 63,
               "id": "01m5a9ptck05yjm72kwx5j1e7t",
               "title": "Your job should not be a traumatic experience",
               "author": "Hustling Tortoise",
@@ -9524,7 +15776,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 63,
+              "position": 64,
               "id": "01m5gwp6ep6gvcf3xx3cb3y5p2",
               "title": "AI-Assisted Product Discovery",
               "author": "Stefan Wolpers",
@@ -9551,33 +15803,6 @@ window.TOP_ARTICLES = {
               "alsoIn": [
                 "aaa-software-development-top-100"
               ]
-            },
-            {
-              "position": 64,
-              "id": "01m6tqfc309dsa303dxwv37m0y",
-              "title": "Hoe de paniek rond AI-teksten ons slechtere schrijvers maakt",
-              "author": "AI Report",
-              "siteName": "beehiiv.com",
-              "category": "email",
-              "language": null,
-              "readingTime": "5 mins",
-              "readingMinutes": 5,
-              "wordCount": 1315,
-              "publishedDate": "2026-11-07",
-              "savedDate": "2026-11-07T10:04:42.465000+00:00",
-              "imageUrl": null,
-              "sourceUrl": null,
-              "readwiseUrl": "https://read.readwise.io/read/01m6tqfc309dsa303dxwv37m0y",
-              "summary": null,
-              "whyRead": null,
-              "bestMoment": null,
-              "tags": [
-                "ai ethics & society",
-                "arts & culture",
-                "learning & meta-learning"
-              ],
-              "coreInterests": [],
-              "alsoIn": []
             },
             {
               "position": 65,
@@ -10121,6 +16346,44 @@ window.TOP_ARTICLES = {
             },
             {
               "position": 83,
+              "id": "01m9344bg71z97fjesga6hn14g",
+              "title": "De beste series van 2026 en hun veranderlessen - deel 3",
+              "author": "Annelies van Ek | Hoop, pop & paradoxen",
+              "siteName": "Substack",
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "4 mins",
+              "readingMinutes": 4,
+              "wordCount": 896,
+              "publishedDate": "2026-12-05",
+              "savedDate": "2026-12-05T12:51:12.007000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m9344bg71z97fjesga6hn14g",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "agile",
+                "behavioral psychology & coaching",
+                "entertainment & pop culture"
+              ],
+              "coreInterests": [
+                "cultuur_games_film",
+                "agile"
+              ],
+              "alsoIn": [
+                "aaa-dutch-top-10",
+                "aaa-dutch-top-100",
+                "aaa-short-top-100",
+                "aaa-short-dutch-top-10",
+                "aaa-short-dutch-top-100",
+                "aaa-luchtig-nederlands-top-10",
+                "aaa-luchtig-nederlands-top-100"
+              ]
+            },
+            {
+              "position": 84,
               "id": "01m4zgcewzqk1gt0q8qwsveyr2",
               "title": "Beyond the Glass",
               "author": "Daniel Barnum",
@@ -10150,7 +16413,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 84,
+              "position": 85,
               "id": "01kkh0xtww0ex0apwdnpkatc8s",
               "title": "Negative Pre-Game Speeches Don’t Work. Here’s What Does.",
               "author": "Steve Magness",
@@ -10179,7 +16442,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 85,
+              "position": 86,
               "id": "01kxy1qkwpt5xkmvy06pz6bqvr",
               "title": "Technology and Barbarism",
               "author": "amazon.com",
@@ -10211,7 +16474,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 86,
+              "position": 87,
               "id": "01m5f3r12kh3x5fyhkkevzb97a",
               "title": "What to do if you feel so, so angry at the state of the world",
               "author": "Casper ter Kuile",
@@ -10238,7 +16501,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 87,
+              "position": 88,
               "id": "01m5kh3405p49fvxq2rksg70e7",
               "title": "Essay: Het lege vakje - by Saskia Toonen",
               "author": "Substack",
@@ -10264,7 +16527,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 88,
+              "position": 89,
               "id": "01j79kewgmtnzh90zqn8ecv0at",
               "title": "Why A.I. Isn’t Going to Make Art | The New Yorker",
               "author": "Ted Chiang",
@@ -10291,7 +16554,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 89,
+              "position": 90,
               "id": "01m798ns7ejpk2s5pav3a2mj0f",
               "title": "Unmoored",
               "author": "The Ideas Letter",
@@ -10324,7 +16587,46 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 90,
+              "position": 91,
+              "id": "01m2jbf3n6p58de83t7hsz1t95",
+              "title": "Alle kunst is politiek, zelfs die van Ed Sheeran",
+              "author": "Rocher",
+              "siteName": "substack.com",
+              "category": "article",
+              "language": "Nederlands",
+              "readingTime": "4 mins",
+              "readingMinutes": 4,
+              "wordCount": 828,
+              "publishedDate": "2026-09-15",
+              "savedDate": "2026-09-15T10:58:08.103000+00:00",
+              "imageUrl": "https://substackcdn.com/image/fetch/$s_!VUVn!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb1c9b8b5-4e82-44f3-9370-1f39f10c419d_1200x675.jpeg",
+              "sourceUrl": "https://rocherkoendjbiharie.substack.com/p/alle-kunst-is-politiek-zelfs-die",
+              "readwiseUrl": "https://read.readwise.io/read/01m2jbf3n6p58de83t7hsz1t95",
+              "summary": "Over waarom iedere vorm van kunst altijd politiek zal zijn.",
+              "whyRead": "Een toegankelijke Nederlandse reflectie op de stelling dat alle kunst politiek is, ook kunst die zichzelf apolitiek noemt. Het essay verbindt kunst, identiteit, voorrecht en machtsverdeling — een goede ingang voor culturele analyse.",
+              "bestMoment": "kritisch",
+              "tags": [
+                "arts & culture",
+                "political philosophy",
+                "sociology & social structures"
+              ],
+              "coreInterests": [
+                "filosofie",
+                "ideologie",
+                "sociologie"
+              ],
+              "alsoIn": [
+                "aaa-dutch-top-10",
+                "aaa-dutch-top-100",
+                "aaa-short-top-100",
+                "aaa-short-dutch-top-10",
+                "aaa-short-dutch-top-100",
+                "aaa-luchtig-nederlands-top-10",
+                "aaa-luchtig-nederlands-top-100"
+              ]
+            },
+            {
+              "position": 92,
               "id": "01kgdfp777bge0tsbfpzway43h",
               "title": "Why Designers Can No Longer Trust the Design Process",
               "author": "Hatch Conference",
@@ -10354,7 +16656,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 91,
+              "position": 93,
               "id": "01m34k3sy8z3axkjz3rsy0t06a",
               "title": "The World We've Built Is Making Us Sick",
               "author": "Cole Hastings",
@@ -10382,71 +16684,6 @@ window.TOP_ARTICLES = {
               ],
               "alsoIn": [
                 "video-top-100"
-              ]
-            },
-            {
-              "position": 92,
-              "id": "01m9344bg71z97fjesga6hn14g",
-              "title": "De beste series van 2026 en hun veranderlessen - deel 3",
-              "author": "Annelies van Ek | Hoop, pop & paradoxen",
-              "siteName": "Substack",
-              "category": "email",
-              "language": null,
-              "readingTime": "4 mins",
-              "readingMinutes": 4,
-              "wordCount": 896,
-              "publishedDate": "2026-12-05",
-              "savedDate": "2026-12-05T12:51:12.007000+00:00",
-              "imageUrl": null,
-              "sourceUrl": null,
-              "readwiseUrl": "https://read.readwise.io/read/01m9344bg71z97fjesga6hn14g",
-              "summary": null,
-              "whyRead": null,
-              "bestMoment": null,
-              "tags": [
-                "agile",
-                "behavioral psychology & coaching",
-                "entertainment & pop culture"
-              ],
-              "coreInterests": [
-                "cultuur_games_film",
-                "agile"
-              ],
-              "alsoIn": [
-                "aaa-short-top-100"
-              ]
-            },
-            {
-              "position": 93,
-              "id": "01m2jbf3n6p58de83t7hsz1t95",
-              "title": "Alle kunst is politiek, zelfs die van Ed Sheeran",
-              "author": "Rocher",
-              "siteName": "substack.com",
-              "category": "article",
-              "language": null,
-              "readingTime": "4 mins",
-              "readingMinutes": 4,
-              "wordCount": 828,
-              "publishedDate": "2026-09-15",
-              "savedDate": "2026-09-15T10:58:08.103000+00:00",
-              "imageUrl": "https://substackcdn.com/image/fetch/$s_!VUVn!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb1c9b8b5-4e82-44f3-9370-1f39f10c419d_1200x675.jpeg",
-              "sourceUrl": "https://rocherkoendjbiharie.substack.com/p/alle-kunst-is-politiek-zelfs-die",
-              "readwiseUrl": "https://read.readwise.io/read/01m2jbf3n6p58de83t7hsz1t95",
-              "summary": "Over waarom iedere vorm van kunst altijd politiek zal zijn.",
-              "whyRead": "Een toegankelijke Nederlandse reflectie op de stelling dat alle kunst politiek is, ook kunst die zichzelf apolitiek noemt. Het essay verbindt kunst, identiteit, voorrecht en machtsverdeling — een goede ingang voor culturele analyse.",
-              "bestMoment": "kritisch",
-              "tags": [
-                "arts & culture",
-                "political philosophy",
-                "sociology & social structures"
-              ],
-              "coreInterests": [
-                "filosofie",
-                "ideologie",
-                "sociologie"
-              ],
-              "alsoIn": [
-                "aaa-short-top-100"
               ]
             },
             {
@@ -10663,11 +16900,305 @@ window.TOP_ARTICLES = {
       "lists": {
         "top-10": {
           "tag": "aaa-luchtig-nederlands-top-10",
-          "items": []
+          "items": [
+            {
+              "position": 1,
+              "id": "01m5pjg0w7090h1rpxgn62420x",
+              "title": "Interessante dingen bestaan niet; geïnteresseerde mensen wel",
+              "author": "AI Report",
+              "siteName": "beehiiv.com",
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "7 mins",
+              "readingMinutes": 7,
+              "wordCount": 1715,
+              "publishedDate": "2026-10-24",
+              "savedDate": "2026-10-24T09:05:01.319000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m5pjg0w7090h1rpxgn62420x",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "ai ethics & society",
+                "personal growth & life philosophy",
+                "philosophy"
+              ],
+              "coreInterests": [
+                "filosofie"
+              ],
+              "alsoIn": [
+                "aaa-top-100",
+                "aaa-dutch-top-10",
+                "aaa-dutch-top-100",
+                "aaa-luchtig-top-10",
+                "aaa-luchtig-top-100",
+                "aaa-luchtig-nederlands-top-100",
+                "aaa-philosophy-top-100"
+              ]
+            },
+            {
+              "position": 2,
+              "id": "01m6tqfc309dsa303dxwv37m0y",
+              "title": "Hoe de paniek rond AI-teksten ons slechtere schrijvers maakt",
+              "author": "AI Report",
+              "siteName": "beehiiv.com",
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "5 mins",
+              "readingMinutes": 5,
+              "wordCount": 1315,
+              "publishedDate": "2026-11-07",
+              "savedDate": "2026-11-07T10:04:42.465000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m6tqfc309dsa303dxwv37m0y",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "ai ethics & society",
+                "arts & culture",
+                "learning & meta-learning"
+              ],
+              "coreInterests": [],
+              "alsoIn": [
+                "aaa-dutch-top-10",
+                "aaa-dutch-top-100",
+                "aaa-luchtig-top-100",
+                "aaa-luchtig-nederlands-top-100"
+              ]
+            },
+            {
+              "position": 3,
+              "id": "01m9344bg71z97fjesga6hn14g",
+              "title": "De beste series van 2026 en hun veranderlessen - deel 3",
+              "author": "Annelies van Ek | Hoop, pop & paradoxen",
+              "siteName": "Substack",
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "4 mins",
+              "readingMinutes": 4,
+              "wordCount": 896,
+              "publishedDate": "2026-12-05",
+              "savedDate": "2026-12-05T12:51:12.007000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m9344bg71z97fjesga6hn14g",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "agile",
+                "behavioral psychology & coaching",
+                "entertainment & pop culture"
+              ],
+              "coreInterests": [
+                "cultuur_games_film",
+                "agile"
+              ],
+              "alsoIn": [
+                "aaa-dutch-top-10",
+                "aaa-dutch-top-100",
+                "aaa-short-top-100",
+                "aaa-short-dutch-top-10",
+                "aaa-short-dutch-top-100",
+                "aaa-luchtig-top-100",
+                "aaa-luchtig-nederlands-top-100"
+              ]
+            },
+            {
+              "position": 4,
+              "id": "01m2jbf3n6p58de83t7hsz1t95",
+              "title": "Alle kunst is politiek, zelfs die van Ed Sheeran",
+              "author": "Rocher",
+              "siteName": "substack.com",
+              "category": "article",
+              "language": "Nederlands",
+              "readingTime": "4 mins",
+              "readingMinutes": 4,
+              "wordCount": 828,
+              "publishedDate": "2026-09-15",
+              "savedDate": "2026-09-15T10:58:08.103000+00:00",
+              "imageUrl": "https://substackcdn.com/image/fetch/$s_!VUVn!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb1c9b8b5-4e82-44f3-9370-1f39f10c419d_1200x675.jpeg",
+              "sourceUrl": "https://rocherkoendjbiharie.substack.com/p/alle-kunst-is-politiek-zelfs-die",
+              "readwiseUrl": "https://read.readwise.io/read/01m2jbf3n6p58de83t7hsz1t95",
+              "summary": "Over waarom iedere vorm van kunst altijd politiek zal zijn.",
+              "whyRead": "Een toegankelijke Nederlandse reflectie op de stelling dat alle kunst politiek is, ook kunst die zichzelf apolitiek noemt. Het essay verbindt kunst, identiteit, voorrecht en machtsverdeling — een goede ingang voor culturele analyse.",
+              "bestMoment": "kritisch",
+              "tags": [
+                "arts & culture",
+                "political philosophy",
+                "sociology & social structures"
+              ],
+              "coreInterests": [
+                "filosofie",
+                "ideologie",
+                "sociologie"
+              ],
+              "alsoIn": [
+                "aaa-dutch-top-10",
+                "aaa-dutch-top-100",
+                "aaa-short-top-100",
+                "aaa-short-dutch-top-10",
+                "aaa-short-dutch-top-100",
+                "aaa-luchtig-top-100",
+                "aaa-luchtig-nederlands-top-100"
+              ]
+            }
+          ]
         },
         "top-100": {
           "tag": "aaa-luchtig-nederlands-top-100",
-          "items": []
+          "items": [
+            {
+              "position": 1,
+              "id": "01m5pjg0w7090h1rpxgn62420x",
+              "title": "Interessante dingen bestaan niet; geïnteresseerde mensen wel",
+              "author": "AI Report",
+              "siteName": "beehiiv.com",
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "7 mins",
+              "readingMinutes": 7,
+              "wordCount": 1715,
+              "publishedDate": "2026-10-24",
+              "savedDate": "2026-10-24T09:05:01.319000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m5pjg0w7090h1rpxgn62420x",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "ai ethics & society",
+                "personal growth & life philosophy",
+                "philosophy"
+              ],
+              "coreInterests": [
+                "filosofie"
+              ],
+              "alsoIn": [
+                "aaa-top-100",
+                "aaa-dutch-top-10",
+                "aaa-dutch-top-100",
+                "aaa-luchtig-top-10",
+                "aaa-luchtig-top-100",
+                "aaa-luchtig-nederlands-top-10",
+                "aaa-philosophy-top-100"
+              ]
+            },
+            {
+              "position": 2,
+              "id": "01m6tqfc309dsa303dxwv37m0y",
+              "title": "Hoe de paniek rond AI-teksten ons slechtere schrijvers maakt",
+              "author": "AI Report",
+              "siteName": "beehiiv.com",
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "5 mins",
+              "readingMinutes": 5,
+              "wordCount": 1315,
+              "publishedDate": "2026-11-07",
+              "savedDate": "2026-11-07T10:04:42.465000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m6tqfc309dsa303dxwv37m0y",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "ai ethics & society",
+                "arts & culture",
+                "learning & meta-learning"
+              ],
+              "coreInterests": [],
+              "alsoIn": [
+                "aaa-dutch-top-10",
+                "aaa-dutch-top-100",
+                "aaa-luchtig-top-100",
+                "aaa-luchtig-nederlands-top-10"
+              ]
+            },
+            {
+              "position": 3,
+              "id": "01m9344bg71z97fjesga6hn14g",
+              "title": "De beste series van 2026 en hun veranderlessen - deel 3",
+              "author": "Annelies van Ek | Hoop, pop & paradoxen",
+              "siteName": "Substack",
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "4 mins",
+              "readingMinutes": 4,
+              "wordCount": 896,
+              "publishedDate": "2026-12-05",
+              "savedDate": "2026-12-05T12:51:12.007000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m9344bg71z97fjesga6hn14g",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "agile",
+                "behavioral psychology & coaching",
+                "entertainment & pop culture"
+              ],
+              "coreInterests": [
+                "cultuur_games_film",
+                "agile"
+              ],
+              "alsoIn": [
+                "aaa-dutch-top-10",
+                "aaa-dutch-top-100",
+                "aaa-short-top-100",
+                "aaa-short-dutch-top-10",
+                "aaa-short-dutch-top-100",
+                "aaa-luchtig-top-100",
+                "aaa-luchtig-nederlands-top-10"
+              ]
+            },
+            {
+              "position": 4,
+              "id": "01m2jbf3n6p58de83t7hsz1t95",
+              "title": "Alle kunst is politiek, zelfs die van Ed Sheeran",
+              "author": "Rocher",
+              "siteName": "substack.com",
+              "category": "article",
+              "language": "Nederlands",
+              "readingTime": "4 mins",
+              "readingMinutes": 4,
+              "wordCount": 828,
+              "publishedDate": "2026-09-15",
+              "savedDate": "2026-09-15T10:58:08.103000+00:00",
+              "imageUrl": "https://substackcdn.com/image/fetch/$s_!VUVn!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb1c9b8b5-4e82-44f3-9370-1f39f10c419d_1200x675.jpeg",
+              "sourceUrl": "https://rocherkoendjbiharie.substack.com/p/alle-kunst-is-politiek-zelfs-die",
+              "readwiseUrl": "https://read.readwise.io/read/01m2jbf3n6p58de83t7hsz1t95",
+              "summary": "Over waarom iedere vorm van kunst altijd politiek zal zijn.",
+              "whyRead": "Een toegankelijke Nederlandse reflectie op de stelling dat alle kunst politiek is, ook kunst die zichzelf apolitiek noemt. Het essay verbindt kunst, identiteit, voorrecht en machtsverdeling — een goede ingang voor culturele analyse.",
+              "bestMoment": "kritisch",
+              "tags": [
+                "arts & culture",
+                "political philosophy",
+                "sociology & social structures"
+              ],
+              "coreInterests": [
+                "filosofie",
+                "ideologie",
+                "sociologie"
+              ],
+              "alsoIn": [
+                "aaa-dutch-top-10",
+                "aaa-dutch-top-100",
+                "aaa-short-top-100",
+                "aaa-short-dutch-top-10",
+                "aaa-short-dutch-top-100",
+                "aaa-luchtig-top-100",
+                "aaa-luchtig-nederlands-top-10"
+              ]
+            }
+          ]
         }
       }
     },
@@ -12342,9 +18873,7 @@ window.TOP_ARTICLES = {
               "coreInterests": [
                 "agile"
               ],
-              "alsoIn": [
-                "aaa-social-studies-top-100"
-              ]
+              "alsoIn": []
             },
             {
               "position": 40,
@@ -17732,6 +24261,40 @@ window.TOP_ARTICLES = {
             },
             {
               "position": 94,
+              "id": "01m68bad6b7r2vc5ms3a3hxbgv",
+              "title": "Geld is onze god geworden. Hoe worden we weer vrij?",
+              "author": "De Ongelooflijke",
+              "siteName": "Substack",
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "16 mins",
+              "readingMinutes": 16,
+              "wordCount": 4225,
+              "publishedDate": "2026-10-31",
+              "savedDate": "2026-10-31T06:45:57.067000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m68bad6b7r2vc5ms3a3hxbgv",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "economics",
+                "philosophy",
+                "sociology & social structures"
+              ],
+              "coreInterests": [
+                "filosofie",
+                "sociologie"
+              ],
+              "alsoIn": [
+                "aaa-dutch-top-10",
+                "aaa-dutch-top-100",
+                "aaa-philosophy-top-100"
+              ]
+            },
+            {
+              "position": 95,
               "id": "01m6qzwm572de8kkxcksrz4m1z",
               "title": "The Paradox of Collaboration: You Need Troublemakers",
               "author": "Maarten Dalmijn from Maarten’s Newsletter",
@@ -17762,7 +24325,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 95,
+              "position": 96,
               "id": "01m77qbk9etd6y99zenj5azz8p",
               "title": "Talking Past Each Other",
               "author": "Tommy Blanchard from Cognitive Wonderland",
@@ -17794,7 +24357,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 96,
+              "position": 97,
               "id": "01ktnkd8gctpytce8pvke8za97",
               "title": "The Trouble With Grit",
               "author": "Sven Brodmerkel | Off-Script At Work",
@@ -17825,7 +24388,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 97,
+              "position": 98,
               "id": "01m50n6dyfbfy91gvy25mp411t",
               "title": "Book Review: Nationalism as a Way of Life",
               "author": "thesiseleven.com",
@@ -17859,7 +24422,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 98,
+              "position": 99,
               "id": "01ma1fg0xz8q93f84wbxpffnxy",
               "title": "“I Didn’t Think You’d Be Interested.”",
               "author": "Sven Brodmerkel | The Reception Gap",
@@ -17891,7 +24454,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 99,
+              "position": 100,
               "id": "01m2mpk5g0ptfm6wsn2w2db6nz",
               "title": "One Outcome Per Hour: How to Design Any Workshop in 45 Minutes",
               "author": "Nick Martin from WorkshopBank's Substack",
@@ -17912,37 +24475,6 @@ window.TOP_ARTICLES = {
               "tags": [
                 "facilitation",
                 "learning & meta-learning",
-                "team coaching"
-              ],
-              "coreInterests": [
-                "agile"
-              ],
-              "alsoIn": [
-                "aaa-scrum-top-100"
-              ]
-            },
-            {
-              "position": 100,
-              "id": "01m2w4wa0sspde6x1j82q8jhrd",
-              "title": "Escaping The Retrospective Theatre – How to Make Real Impact Again",
-              "author": "Joe Foley",
-              "siteName": "Agile Alliance |",
-              "category": "article",
-              "language": null,
-              "readingTime": "18 mins",
-              "readingMinutes": 18,
-              "wordCount": 4759,
-              "publishedDate": "2025-07-30",
-              "savedDate": "2026-09-19T06:15:24.953000+00:00",
-              "imageUrl": "https://www.aafix23.wpengine.com/wp-content/uploads/2021/11/agile-logo-new-1200x28-1.jpg",
-              "sourceUrl": "https://agilealliance.org/resources/experience-reports/escaping-the-retrospective-theatre-how-to-make-real-impact-again/",
-              "readwiseUrl": "https://read.readwise.io/read/01m2w4wa0sspde6x1j82q8jhrd",
-              "summary": "This experience report explores the journey of two Scrum Masters as they experimented with different approaches to create impactful retrospectives.",
-              "whyRead": "Raakt direct je werk als Scrum Master en je interesse in teamdynamiek en faciliteren. De meerwaarde is een concreet kader om retrospectieven niet te laten ontaarden in theater, maar te richten op echte problemen en verbeteringen.",
-              "bestMoment": "analytisch",
-              "tags": [
-                "facilitation",
-                "scrum",
                 "team coaching"
               ],
               "coreInterests": [
@@ -22361,6 +28893,40 @@ window.TOP_ARTICLES = {
             },
             {
               "position": 2,
+              "id": "01kxh3d92yh43t0kddha2vhyxz",
+              "title": "Het Begin Van Alles. Een Nieuwe Geschiedenis Van De Mensheid",
+              "author": "read.readwise.io",
+              "siteName": "readwise.io",
+              "category": "epub",
+              "language": "Nederlands",
+              "readingTime": "16 hrs 45 mins",
+              "readingMinutes": 1005,
+              "wordCount": 266259,
+              "publishedDate": "2026-07-14",
+              "savedDate": "2026-07-14T19:59:38.262000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01kxh3d92yh43t0kddha2vhyxz",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "history",
+                "political philosophy",
+                "sociology & social structures"
+              ],
+              "coreInterests": [
+                "filosofie",
+                "ideologie",
+                "geschiedenis",
+                "sociologie"
+              ],
+              "alsoIn": [
+                "boek-top-100"
+              ]
+            },
+            {
+              "position": 3,
               "id": "01m14b59vrnen78wazwke624cs",
               "title": "Coachen van agile Teams",
               "author": "Lyssa Adkins",
@@ -22391,47 +28957,13 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 3,
-              "id": "01kxh3d92yh43t0kddha2vhyxz",
-              "title": "Het Begin Van Alles. Een Nieuwe Geschiedenis Van De Mensheid",
-              "author": "read.readwise.io",
-              "siteName": "readwise.io",
-              "category": "epub",
-              "language": null,
-              "readingTime": "16 hrs 45 mins",
-              "readingMinutes": 1005,
-              "wordCount": 266259,
-              "publishedDate": "2026-07-14",
-              "savedDate": "2026-07-14T19:59:38.262000+00:00",
-              "imageUrl": null,
-              "sourceUrl": null,
-              "readwiseUrl": "https://read.readwise.io/read/01kxh3d92yh43t0kddha2vhyxz",
-              "summary": null,
-              "whyRead": null,
-              "bestMoment": null,
-              "tags": [
-                "history",
-                "political philosophy",
-                "sociology & social structures"
-              ],
-              "coreInterests": [
-                "filosofie",
-                "ideologie",
-                "geschiedenis",
-                "sociologie"
-              ],
-              "alsoIn": [
-                "boek-top-100"
-              ]
-            },
-            {
               "position": 4,
               "id": "01j3xagwbegqfdev85fvd1v6f7",
               "title": "De vrijheid om vrij te zijn",
               "author": "Hannah Arendt",
               "siteName": "readwise.io",
               "category": "epub",
-              "language": null,
+              "language": "Nederlands",
               "readingTime": "42 mins",
               "readingMinutes": 42,
               "wordCount": 11085,
@@ -22687,6 +29219,40 @@ window.TOP_ARTICLES = {
             },
             {
               "position": 2,
+              "id": "01kxh3d92yh43t0kddha2vhyxz",
+              "title": "Het Begin Van Alles. Een Nieuwe Geschiedenis Van De Mensheid",
+              "author": "read.readwise.io",
+              "siteName": "readwise.io",
+              "category": "epub",
+              "language": "Nederlands",
+              "readingTime": "16 hrs 45 mins",
+              "readingMinutes": 1005,
+              "wordCount": 266259,
+              "publishedDate": "2026-07-14",
+              "savedDate": "2026-07-14T19:59:38.262000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01kxh3d92yh43t0kddha2vhyxz",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "history",
+                "political philosophy",
+                "sociology & social structures"
+              ],
+              "coreInterests": [
+                "filosofie",
+                "ideologie",
+                "geschiedenis",
+                "sociologie"
+              ],
+              "alsoIn": [
+                "boek-top-10"
+              ]
+            },
+            {
+              "position": 3,
               "id": "01m14b59vrnen78wazwke624cs",
               "title": "Coachen van agile Teams",
               "author": "Lyssa Adkins",
@@ -22717,47 +29283,13 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 3,
-              "id": "01kxh3d92yh43t0kddha2vhyxz",
-              "title": "Het Begin Van Alles. Een Nieuwe Geschiedenis Van De Mensheid",
-              "author": "read.readwise.io",
-              "siteName": "readwise.io",
-              "category": "epub",
-              "language": null,
-              "readingTime": "16 hrs 45 mins",
-              "readingMinutes": 1005,
-              "wordCount": 266259,
-              "publishedDate": "2026-07-14",
-              "savedDate": "2026-07-14T19:59:38.262000+00:00",
-              "imageUrl": null,
-              "sourceUrl": null,
-              "readwiseUrl": "https://read.readwise.io/read/01kxh3d92yh43t0kddha2vhyxz",
-              "summary": null,
-              "whyRead": null,
-              "bestMoment": null,
-              "tags": [
-                "history",
-                "political philosophy",
-                "sociology & social structures"
-              ],
-              "coreInterests": [
-                "filosofie",
-                "ideologie",
-                "geschiedenis",
-                "sociologie"
-              ],
-              "alsoIn": [
-                "boek-top-10"
-              ]
-            },
-            {
               "position": 4,
               "id": "01j3xagwbegqfdev85fvd1v6f7",
               "title": "De vrijheid om vrij te zijn",
               "author": "Hannah Arendt",
               "siteName": "readwise.io",
               "category": "epub",
-              "language": null,
+              "language": "Nederlands",
               "readingTime": "42 mins",
               "readingMinutes": 42,
               "wordCount": 11085,
@@ -23884,6 +30416,35 @@ window.TOP_ARTICLES = {
             },
             {
               "position": 42,
+              "id": "01j28vk7ysb2em2twbr7zmfv0b",
+              "title": "Een kleine geschiedenis van bijna alles",
+              "author": "Bill Bryson",
+              "siteName": "readwise.io",
+              "category": "epub",
+              "language": "Nederlands",
+              "readingTime": "12 hrs 53 mins",
+              "readingMinutes": 773,
+              "wordCount": 204761,
+              "publishedDate": "2016-11-22",
+              "savedDate": "2024-07-08T09:42:59.814000+00:00",
+              "imageUrl": "",
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01j28vk7ysb2em2twbr7zmfv0b",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "personal growth & life philosophy",
+                "popular science",
+                "writing & essays"
+              ],
+              "coreInterests": [
+                "schrijven"
+              ],
+              "alsoIn": []
+            },
+            {
+              "position": 43,
               "id": "01k0mdvkd0e8bgcq04s7nky4wb",
               "title": "Rest: Why You Get More Done When You Work Less",
               "author": "Alex Soojung-Kim Pang",
@@ -23910,7 +30471,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 43,
+              "position": 44,
               "id": "01j29d39ky8ne144y1vxzs5wec",
               "title": "Meditations",
               "author": "Marcus Marcus Aurelius",
@@ -23939,7 +30500,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 44,
+              "position": 45,
               "id": "01j5m80ektv0bcx45xmy2a5kdy",
               "title": "Crime and Punishment",
               "author": "Fyodor Dostoevsky",
@@ -23968,7 +30529,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 45,
+              "position": 46,
               "id": "01j9hge0y4p2at8emp4c3kkhwp",
               "title": "Good Work: Reclaiming Your Inner Ambition",
               "author": "Paul Millerd",
@@ -23997,7 +30558,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 46,
+              "position": 47,
               "id": "01j6q1n1v6s769rr1vxcs8ztd1",
               "title": "How to Live on 24 Hours a Day",
               "author": "Arnold Bennett",
@@ -24025,7 +30586,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 47,
+              "position": 48,
               "id": "01kksm80zx4vk4cskkm9r0nddv",
               "title": "On the Art of Reading",
               "author": "Arthur Quiller-Couch",
@@ -24051,7 +30612,36 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 48,
+              "position": 49,
+              "id": "01ma7k7mws9h6vpjy6w9z90sb7",
+              "title": "Over het verdwijnen van rituelen",
+              "author": "Byung-Chul Han",
+              "siteName": "readwise-upload-epub",
+              "category": "epub",
+              "language": "Nederlands",
+              "readingTime": "1 hr 36 mins",
+              "readingMinutes": 96,
+              "wordCount": 25211,
+              "publishedDate": "2025-03-20",
+              "savedDate": "2026-12-19T16:47:48.139000+00:00",
+              "imageUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/533782573/9lY8RqbLdxd1lV-6meXzagNUnw-wUrwzvtaCWUgU8vI-cove_Z3nuNNz.jpg",
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01ma7k7mws9h6vpjy6w9z90sb7",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "philosophy",
+                "sociology & social structures"
+              ],
+              "coreInterests": [
+                "filosofie",
+                "sociologie"
+              ],
+              "alsoIn": []
+            },
+            {
+              "position": 50,
               "id": "01j29b7xf9vas2b7q4308ts4bb",
               "title": "Writing to Learn",
               "author": "William Knowlton Zinsser",
@@ -24080,7 +30670,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 49,
+              "position": 51,
               "id": "01j422azr657ycnf0hesy20s0f",
               "title": "Stuurloos",
               "author": "Kustaw Bessems",
@@ -24111,7 +30701,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 50,
+              "position": 52,
               "id": "01m61xcbtbphxk6pwr75kt9wq3",
               "title": "Ik zie wat ik geloof",
               "author": "Roxane van Iperen",
@@ -24142,36 +30732,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 51,
-              "id": "01j28vk7ysb2em2twbr7zmfv0b",
-              "title": "Een kleine geschiedenis van bijna alles",
-              "author": "Bill Bryson",
-              "siteName": "readwise.io",
-              "category": "epub",
-              "language": null,
-              "readingTime": "12 hrs 53 mins",
-              "readingMinutes": 773,
-              "wordCount": 204761,
-              "publishedDate": "2016-11-22",
-              "savedDate": "2024-07-08T09:42:59.814000+00:00",
-              "imageUrl": "",
-              "sourceUrl": null,
-              "readwiseUrl": "https://read.readwise.io/read/01j28vk7ysb2em2twbr7zmfv0b",
-              "summary": null,
-              "whyRead": null,
-              "bestMoment": null,
-              "tags": [
-                "personal growth & life philosophy",
-                "popular science",
-                "writing & essays"
-              ],
-              "coreInterests": [
-                "schrijven"
-              ],
-              "alsoIn": []
-            },
-            {
-              "position": 52,
+              "position": 53,
               "id": "01ksdsnsw2mbeb6y7y17ghhey9",
               "title": "The Way of Excellence",
               "author": "Brad Stulberg",
@@ -24194,7 +30755,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 53,
+              "position": 54,
               "id": "01j29d3aw87yzcwsjrejygem67",
               "title": "Mind Gym: Achieve More by Thinking Differently",
               "author": "Sebastian Bailey",
@@ -24221,7 +30782,36 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 54,
+              "position": 55,
+              "id": "01j2pppkbaxn15tdt0yj02g52k",
+              "title": "Het boek waarvan je baas niet wil dat je het leest",
+              "author": "Roland Grootenboer",
+              "siteName": "readwise.io",
+              "category": "epub",
+              "language": "Nederlands",
+              "readingTime": "6 hrs 35 mins",
+              "readingMinutes": 395,
+              "wordCount": 104536,
+              "publishedDate": "2024-05-26",
+              "savedDate": "2024-07-13T18:46:48.953000+00:00",
+              "imageUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAwAAAASACAYAAABIlirYAAAgAElEQVR4Xux9B4CcV3Xumbo7W9UtybJkW7IlWbbcu8HGdJKQl4LzIDxDKCbwqDbFFCMBoYdmqsGYnoBDEhIgDQM2BIJ7latsdVnFkrbv1H/e951778w/s7PaXUnG1tszsF7t7sz/3/+75557vtNuQuxlCBgChoAhYAgYAoaAIWAIGALTBoHEtHlSe1BDwBAwBAwBQ8AQMAQMAUPAEBAjACYEhoAhYAgYAoaAIWAIGAKGwDRCwAjANJpse1RDwBAwBAwBQ8AQMAQMAUPACIDJgCFgCBgChoAhYAgYAoaAITCNEDACMI0m2x7VEDAEDAFDwBAwBAwBQ8AQMAJgMmAIGAKGgCFgCBgChoAhYAhMIwSMAEyjybZHNQQMAUPAEDAEDAFDwBAwBIwAmAwYAoaAIWAIGAKGgCFgCBgC0wgBIwDTaLLtUQ0BQ8AQMAQMAUPAEDAEDAEjACYDhoAhYAgYAoaAIWAIGAKGwDRCwAjANJpse1RDwBAwBAwBQ8AQMAQMAUPACIDJgCFgCBgChoAhYAgYAoaAITCNEDACMI0m2x7VEDAEDAFDwBAwBAwBQ8AQMAJgMmAIGAKGgCFgCBgChoAhYAhMIwSMAEyjybZHNQQMAUPAEDAEDAFDwBAwBIwAmAwYAoaAIWAIGAKGgCFgCBgC0wgBIwDTaLLtUQ0BQ8AQMAQMAUPAEDAEDAEjACYDhoAhYAgYAoaAIWAIGAKGwDRCwAjANJpse1RDwBAwBAwBQ8AQMAQMAUPACIDJgCFgCBgChoAhYAgYAoaAITCNEDACMI0m2x7VEDAEDAFDwBAwBAwBQ8AQMAJgMmAIGAKGgCFgCBgChoAhYAhMIwSMAEyjybZHNQQMAUPAEDAEDAFDwBAwBIwAmAwYAoaAIWAIGAKGgCFgCBgC0wgBIwDTaLLtUQ0BQ8AQMAQMAUPAEDAEDAEjACYDhoAhYAgYAoaAIWAIGAKGwDRCwAjANJpse1RDwBAwBAwBQ8AQMAQMAUPACIDJgCFgCBgChoAhYAgYAoaAITCNEDACMI0m2x7VEDAEDAFDwBAwBAwBQ8AQMAJgMmAIGAKGgCFgCBgChoAhYAhMIwSMAEyjybZHNQQMAUPAEDAEDAFDwBAwBIwAmAwYAoaAIWAIGAKGgCFgCBgC0wgBIwDTaLLtUQ0BQ8AQMAQMAUPAEDAEDAEjACYDhoAhYAgYAoaAIWAIGAKGwDRCwAjANJpse1RDwBAwBAwBQ8AQMAQMAUPACIDJgCFgCBgChoAhYAgYAoaAITCNEDACMI0m2x7VEDAEDAFDwBAwBAwBQ8AQMAJgMmAIGAKGgCFgCBgChoAhYAhMIwSMAEyjybZHNQQMAUPAEDAEDAFDwBAwBIwAmAwYAoaAIWAIGAKGgCFgCBgC0wgBIwDTaLLtUQ0BQ8AQMAQMAUPAEDAEDAEjACYDhoAhYAgYAoaAIWAIGAKGwDRCwAjANJpse1RDwBAwBAwBQ8AQMAQMAUPACIDJgCFgCBgChoAhYAgYAoaAITCNEDACMI0m2x7VEDAEDAFDwBAwBAwBQ8AQMAJgMmAIGAKGgCFgCBgChoAhYAhMIwSMAEyjybZHNQQMAUPAEDAEDAFDwBAwBIwAmAwYAoaAIWAIGAKGgCFgCBgC0wiBw4oAVKvVw2q800iO7FENAUPAEDAEDAFDwBCY1ggkEonq4QKAGdSHy0zZOA0BQ8AQMAQMAUPAEDAEDIFDgMBhQwDg/V+O530WvsiuDptxH4I5sksYAoaAIWAIGAKGgCFgCDx9EQie/wcRBbjp6TvM+sgOG0MaBOAVGPa1+EoaATgcRMvGaAgYAoaAIWAIGAKGwLRBIMKTXgcCcBlT1p/u6UBGAKaNXNqDGgKGgCFgCBgChoAhYAg8CQiECMDXPQFI4jsJwdP2dbgSAEYB7GUIGAKGgCFgCBgChoAhYAg81QiQAPDLCMChnommFCAjAIcaYLueIWAIGAKGgCFgCBgChsCBIDCGAHhCULsWIgLh30+LTkEWATiQabbPGAKGgCFgCBgChoAhYAgYAg6BqUQA4rb3U0YGjACY6BoChoAhYAgYAoaAIWAIGAIHjsC4BCCcYRWLAATC0HC32Pt+L6TACMCBT7Z90hAwBAwBQ8AQMAQMAUPAEFACEEXRdalU6rXXX3996pJLLglFwK0MerW/q/gLMoNg++MbvrvfuUNvn+wuQkYATGgNAUPAEDAEDAFDwBAwBAyBA0cAdru+lADgewqXUgLwgQ98IGZrr5W1a2Ho+xOtAgHwZMAb/o4IhNeT1VLUCMCBT7Z90hAwBAwBQ8AQMAQMAUPAEKD3n4a7EoBf/vKX6ZtuuqnWBnTNGgK0Rg37OiGokwEyguDxjxn8tNFJKp6UiIARABNaQ8AQMAQMAUPAEDAEDAFD4MARgDNfM3muSyUSr73mmmsyjz/+eGXdunWJVatWqeEf/7fSgTWNhGDtmrUuBciTAWYH8Wf8pxYROJTRACMABz7Z9klDwBAwBAwBQ8AQMAQMAUNAawAqEn0jnUi9hgTghhtuaDgILBABQnXCCSck7r///pphXycDrlcoIgY4SjjUBLj6gENp/HticXjMmp0DcHjMk43SEDAEDAFDwBAwBAyBaYZA6AL0DVjrr1m7dm32xhtvbCAAc+fOrRn8E0cFEok1vlbAE4HgsD9kRMAiANNMQu1xDQFDwBAwBAwBQ8AQMAQOKQIuAhAhApBKvebqq69uu++++xoIwMMPP9xQ3DsRIWBUgPUCIBOhaBifZz1AotY16GCiAkYADun828UMAUPAEDAEDAFDwBAwBKYZAkoASlHlm9lUmhGANuT8R6s8CNtnzqwb/7eLPNw9Phl4ibxE7l/l0oMcCXBpQdo9yNUDaHFwi+9TgtwIwJTgsjcbAoaAIWAIGAKGgCFgCBgCDQiEcwC+iS5Ar7nssstyxWIx2rlzZ83w7+rqqqcA4aOOFIAN4PXww93Vi+QiWTd3nb4nXi/gGgjVogH8SSMLrDgmDzjQ8wKMAJgEGwKGgCFgCBgChoAhYAgYAgeMADv6IwJQKn0rm2179dvf/vaOTZs2qaG+u3O3GvW5nTn9vgxfs2NkIEQHQopQc2rQCegkdD86CYVoQCwSEEbr2oXqmWKNZwjs73GMABzwZNsHDQFDwBAwBAwBQ8AQMAQMAUcAisXCt9vacq/Cq2vr1q1RW1tbdQHBWbBA9u3bpwSgs7OzKhs3SncuV12Pn88GGVjnAZzpU4WayUCICLhuQQla+rTfXSRgioZ/nDUcFvNmXYAOi2myQRoChoAhYAgYAoaAITDNEKhFAL6NCMCrkALUs2PHDiUA/f39avgfga8+/Mx/t7e3OzKwG2QAr50n7ax27XApQq1IwEteIvIP/+BSg5pIgN44ZtQ3FBrvbxIsAjDNRNQe9zBGICzrw2bVHsZY29CfWgRCedtTOwq7uyEwFgEvm/FqzP9vVbKtwymsANrh1Wo+P/qdXK7rVS972ct6d+3aFWUyGd253fc9MjCQqWaPylZlpwjJAYlA5+7d1Y14Tw4RAb6XtQKBBMjtt6NguLsa0oLGRAL4AX9eQBjsZCMCh43cPvURgHg3p6SLu+znRWDHAzcojlYf39/npiCJ/q0cZRJf8Tvy50P8OsSGaRj1gY8yzM6T8Kw68/u57iHGoo6Bn8Mq7n3AqzbIQeP44080kVxPCdEnDYtJSMbvZeMiWmNXbDSBjEwJw0k86tTf0nrcU79O8ye4/3nhnJSMNksbkGlyZT2ZK7nWQyOmLeNP9NTP08HPSO0Kh3A9TCQ9rbXMeM8ytXcfQkQO7FKKo0OA9ZcB1kmJ+zh3bL2jOMmv/+3QWgaTfvhDJDctVvqkh3D4vLFGAL4LAvDqSy+9tHfPnj0xAjBUzQ5lqnvxQCQDbW0DQHeuMDoQiACfdTfIwBgi0EACXoIoQK1DkKBNqLYHWgtxiRv+kyEBByO3v9d5eeoJgFNUbn9KtqyyaAZzfwQggFff79y/nFqJKxf+HNTAxNPVaHNVGuZI40S...",
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01j2pppkbaxn15tdt0yj02g52k",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "business & startups",
+                "personal growth & life philosophy",
+                "team dynamics & collaboration"
+              ],
+              "coreInterests": [
+                "agile"
+              ],
+              "alsoIn": []
+            },
+            {
+              "position": 56,
               "id": "01j3291sr3ramzk98nw3hqwcpc",
               "title": "Flow: Psychologie van de optimale ervaring",
               "author": "Mihaly Csikszentmihalyi",
@@ -24251,7 +30841,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 55,
+              "position": 57,
               "id": "01jjp69txapfggvjvr95mrfp46",
               "title": "Co-intelligentie",
               "author": "Ethan Mollick",
@@ -24278,7 +30868,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 56,
+              "position": 58,
               "id": "01k544vnd6tt5zdpkvyvvkv0hy",
               "title": "All Things Shining",
               "author": "Hubert Dreyfus",
@@ -24306,7 +30896,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 57,
+              "position": 59,
               "id": "01kxh3cnkmne0bwxm5vvjzsnvy",
               "title": "Rapt_ Attention and the Focused Life",
               "author": "read.readwise.io",
@@ -24333,7 +30923,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 58,
+              "position": 60,
               "id": "01m7k2q3nqpbhhcx7z5mx6snkp",
               "title": "The Dregs of Empire: A Tale of the Sun Eater",
               "author": "Christopher Ruocchio",
@@ -24362,7 +30952,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 59,
+              "position": 61,
               "id": "01m7k2q9773xp9c0rxad6ddh6p",
               "title": "Queen Amid Ashes",
               "author": "Christopher Ruocchio",
@@ -24392,36 +30982,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 60,
-              "id": "01ma7k7mws9h6vpjy6w9z90sb7",
-              "title": "Over het verdwijnen van rituelen",
-              "author": "Byung-Chul Han",
-              "siteName": "readwise-upload-epub",
-              "category": "epub",
-              "language": null,
-              "readingTime": "1 hr 36 mins",
-              "readingMinutes": 96,
-              "wordCount": 25211,
-              "publishedDate": "2025-03-20",
-              "savedDate": "2026-12-19T16:47:48.139000+00:00",
-              "imageUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/533782573/9lY8RqbLdxd1lV-6meXzagNUnw-wUrwzvtaCWUgU8vI-cove_Z3nuNNz.jpg",
-              "sourceUrl": null,
-              "readwiseUrl": "https://read.readwise.io/read/01ma7k7mws9h6vpjy6w9z90sb7",
-              "summary": null,
-              "whyRead": null,
-              "bestMoment": null,
-              "tags": [
-                "philosophy",
-                "sociology & social structures"
-              ],
-              "coreInterests": [
-                "filosofie",
-                "sociologie"
-              ],
-              "alsoIn": []
-            },
-            {
-              "position": 61,
+              "position": 62,
               "id": "01k5r4ct2znt611x3k9c2v3bqd",
               "title": "The Road to Character",
               "author": "David Brooks",
@@ -24450,7 +31011,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 62,
+              "position": 63,
               "id": "01kcfce24153fpqayz3qftq7ch",
               "title": "Chop Wood, Carry Water: The Yoga of Work",
               "author": "Andrew Taggart",
@@ -24478,7 +31039,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 63,
+              "position": 64,
               "id": "01j29d3v4emc1z1ap0jt2jvqfh",
               "title": "Your Brain's Not Broken",
               "author": "Tamara Phd Rosier",
@@ -24507,7 +31068,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 64,
+              "position": 65,
               "id": "01j29d3vyb3g8h2zwk7t0gcyrs",
               "title": "Your Life Can Be Better Second Edition: Using Strategies for Adult ADHD",
               "author": "Douglas A Puryear",
@@ -24536,7 +31097,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 65,
+              "position": 66,
               "id": "01j3175ma4rfsfx5ryhqvdcpy4",
               "title": "A System for Writing",
               "author": "Bob Doto",
@@ -24562,7 +31123,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 66,
+              "position": 67,
               "id": "01kxh3cyaq8vgrybrcg1c5kz91",
               "title": "Tiny Experiments",
               "author": "read.readwise.io",
@@ -24588,7 +31149,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 67,
+              "position": 68,
               "id": "01kxh3de9mx3etpeb0vtg4cz7d",
               "title": "How to Know a Person_ The Art of Seeing Others Deeply and Being Deeply Seen",
               "author": "read.readwise.io",
@@ -24614,7 +31175,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 68,
+              "position": 69,
               "id": "01m9js599bkqk051kz6exgvcah",
               "title": "PSM II Studiegids",
               "author": "",
@@ -24643,7 +31204,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 69,
+              "position": 70,
               "id": "01j29b7tpmzr9ms5g74w2v2s5s",
               "title": "The 12 Week Year",
               "author": "Brian P. Moran",
@@ -24668,35 +31229,6 @@ window.TOP_ARTICLES = {
               ],
               "coreInterests": [
                 "filosofie"
-              ],
-              "alsoIn": []
-            },
-            {
-              "position": 70,
-              "id": "01j2pppkbaxn15tdt0yj02g52k",
-              "title": "Het boek waarvan je baas niet wil dat je het leest",
-              "author": "Roland Grootenboer",
-              "siteName": "readwise.io",
-              "category": "epub",
-              "language": null,
-              "readingTime": "6 hrs 35 mins",
-              "readingMinutes": 395,
-              "wordCount": 104536,
-              "publishedDate": "2024-05-26",
-              "savedDate": "2024-07-13T18:46:48.953000+00:00",
-              "imageUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAwAAAASACAYAAABIlirYAAAgAElEQVR4Xux9B4CcV3Xumbo7W9UtybJkW7IlWbbcu8HGdJKQl4LzIDxDKCbwqDbFFCMBoYdmqsGYnoBDEhIgDQM2BIJ7latsdVnFkrbv1H/e951778w/s7PaXUnG1tszsF7t7sz/3/+75557vtNuQuxlCBgChoAhYAgYAoaAIWAIGALTBoHEtHlSe1BDwBAwBAwBQ8AQMAQMAUPAEBAjACYEhoAhYAgYAoaAIWAIGAKGwDRCwAjANJpse1RDwBAwBAwBQ8AQMAQMAUPACIDJgCFgCBgChoAhYAgYAoaAITCNEDACMI0m2x7VEDAEDAFDwBAwBAwBQ8AQMAJgMmAIGAKGgCFgCBgChoAhYAhMIwSMAEyjybZHNQQMAUPAEDAEDAFDwBAwBIwAmAwYAoaAIWAIGAKGgCFgCBgC0wgBIwDTaLLtUQ0BQ8AQMAQMAUPAEDAEDAEjACYDhoAhYAgYAoaAIWAIGAKGwDRCwAjANJpse1RDwBAwBAwBQ8AQMAQMAUPACIDJgCFgCBgChoAhYAgYAoaAITCNEDACMI0m2x7VEDAEDAFDwBAwBAwBQ8AQMAJgMmAIGAKGgCFgCBgChoAhYAhMIwSMAEyjybZHNQQMAUPAEDAEDAFDwBAwBIwAmAwYAoaAIWAIGAKGgCFgCBgC0wgBIwDTaLLtUQ0BQ8AQMAQMAUPAEDAEDAEjACYDhoAhYAgYAoaAIWAIGAKGwDRCwAjANJpse1RDwBAwBAwBQ8AQMAQMAUPACIDJgCFgCBgChoAhYAgYAoaAITCNEDACMI0m2x7VEDAEDAFDwBAwBAwBQ8AQMAJgMmAIGAKGgCFgCBgChoAhYAhMIwSMAEyjybZHNQQMAUPAEDAEDAFDwBAwBIwAmAwYAoaAIWAIGAKGgCFgCBgC0wgBIwDTaLLtUQ0BQ8AQMAQMAUPAEDAEDAEjACYDhoAhYAgYAoaAIWAIGAKGwDRCwAjANJpse1RDwBAwBAwBQ8AQMAQMAUPACIDJgCFgCBgChoAhYAgYAoaAITCNEDACMI0m2x7VEDAEDAFDwBAwBAwBQ8AQMAJgMmAIGAKGgCFgCBgChoAhYAhMIwSMAEyjybZHNQQMAUPAEDAEDAFDwBAwBIwAmAwYAoaAIWAIGAKGgCFgCBgC0wgBIwDTaLLtUQ0BQ8AQMAQMAUPAEDAEDAEjACYDhoAhYAgYAoaAIWAIGAKGwDRCwAjANJpse1RDwBAwBAwBQ8AQMAQMAUPACIDJgCFgCBgChoAhYAgYAoaAITCNEDACMI0m2x7VEDAEDAFDwBAwBAwBQ8AQMAJgMmAIGAKGgCFgCBgChoAhYAhMIwSMAEyjybZHNQQMAUPAEDAEDAFDwBAwBIwAmAwYAoaAIWAIGAKGgCFgCBgC0wgBIwDTaLLtUQ0BQ8AQMAQMAUPAEDAEDAEjACYDhoAhYAgYAoaAIWAIGAKGwDRCwAjANJpse1RDwBAwBAwBQ8AQMAQMAUPACIDJgCFgCBgChoAhYAgYAoaAITCNEDACMI0m2x7VEDAEDAFDwBAwBAwBQ8AQMAJgMmAIGAKGgCFgCBgChoAhYAhMIwSMAEyjybZHNQQMAUPAEDAEDAFDwBAwBIwAmAwYAoaAIWAIGAKGgCFgCBgC0wiBw4oAVKvVw2q800iO7FENAUPAEDAEDAFDwBCY1ggkEonq4QKAGdSHy0zZOA0BQ8AQMAQMAUPAEDAEDIFDgMBhQwDg/V+O530WvsiuDptxH4I5sksYAoaAIWAIGAKGgCFgCDx9EQie/wcRBbjp6TvM+sgOG0MaBOAVGPa1+EoaATgcRMvGaAgYAoaAIWAIGAKGwLRBIMKTXgcCcBlT1p/u6UBGAKaNXNqDGgKGgCFgCBgChoAhYAg8CQiECMDXPQFI4jsJwdP2dbgSAEYB7GUIGAKGgCFgCBgChoAhYAg81QiQAPDLCMChnommFCAjAIcaYLueIWAIGAKGgCFgCBgChsCBIDCGAHhCULsWIgLh30+LTkEWATiQabbPGAKGgCFgCBgChoAhYAgYAg6BqUQA4rb3U0YGjACY6BoChoAhYAgYAoaAIWAIGAIHjsC4BCCcYRWLAATC0HC32Pt+L6TACMCBT7Z90hAwBAwBQ8AQMAQMAUPAEFACEEXRdalU6rXXX3996pJLLglFwK0MerW/q/gLMoNg++MbvrvfuUNvn+wuQkYATGgNAUPAEDAEDAFDwBAwBAyBA0cAdru+lADgewqXUgLwgQ98IGZrr5W1a2Ho+xOtAgHwZMAb/o4IhNeT1VLUCMCBT7Z90hAwBAwBQ8AQMAQMAUPAEKD3n4a7EoBf/vKX6ZtuuqnWBnTNGgK0Rg37OiGokwEyguDxjxn8tNFJKp6UiIARABNaQ8AQMAQMAUPAEDAEDAFD4MARgDNfM3muSyUSr73mmmsyjz/+eGXdunWJVatWqeEf/7fSgTWNhGDtmrUuBciTAWYH8Wf8pxYROJTRACMABz7Z9klDwBAwBAwBQ8AQMAQMAUNAawAqEn0jnUi9hgTghhtuaDgILBABQnXCCSck7r///pphXycDrlcoIgY4SjjUBLj6gENp/HticXjMmp0DcHjMk43SEDAEDAFDwBAwBAyBaYZA6AL0DVjrr1m7dm32xhtvbCAAc+fOrRn8E0cFEok1vlbAE4HgsD9kRMAiANNMQu1xDQFDwBAwBAwBQ8AQMAQOKQIuAhAhApBKvebqq69uu++++xoIwMMPP9xQ3DsRIWBUgPUCIBOhaBifZz1AotY16GCiAkYADun828UMAUPAEDAEDAFDwBAwBKYZAkoASlHlm9lUmhGANuT8R6s8CNtnzqwb/7eLPNw9Phl4ibxE7l/l0oMcCXBpQdo9yNUDaHFwi+9TgtwIwJTgsjcbAoaAIWAIGAKGgCFgCBgCDQiEcwC+iS5Ar7nssstyxWIx2rlzZ83w7+rqqqcA4aOOFIAN4PXww93Vi+QiWTd3nb4nXi/gGgjVogH8SSMLrDgmDzjQ8wKMAJgEGwKGgCFgCBgChoAhYAgYAgeMADv6IwJQKn0rm2179dvf/vaOTZs2qaG+u3O3GvW5nTn9vgxfs2NkIEQHQopQc2rQCegkdD86CYVoQCwSEEbr2oXqmWKNZwjs73GMABzwZNsHDQFDwBAwBAwBQ8AQMAQMAUcAisXCt9vacq/Cq2vr1q1RW1tbdQHBWbBA9u3bpwSgs7OzKhs3SncuV12Pn88GGVjnAZzpU4WayUCICLhuQQla+rTfXSRgioZ/nDUcFvNmXYAOi2myQRoChoAhYAgYAoaAITDNEKhFAL6NCMCrkALUs2PHDiUA/f39avgfga8+/Mx/t7e3OzKwG2QAr50n7ax27XApQq1IwEteIvIP/+BSg5pIgN44ZtQ3FBrvbxIsAjDNRNQe9zBGICzrw2bVHsZY29CfWgRCedtTOwq7uyEwFgEvm/FqzP9vVbKtwymsANrh1Wo+P/qdXK7rVS972ct6d+3aFWUyGd253fc9MjCQqWaPylZlpwjJAYlA5+7d1Y14Tw4RAb6XtQKBBMjtt6NguLsa0oLGRAL4AX9eQBjsZCMCh43cPvURgHg3p6SLu+znRWDHAzcojlYf39/npiCJ/q0cZRJf8Tvy50P8OsSGaRj1gY8yzM6T8Kw68/u57iHGoo6Bn8Mq7n3AqzbIQeP44080kVxPCdEnDYtJSMbvZeMiWmNXbDSBjEwJw0k86tTf0nrcU79O8ye4/3nhnJSMNksbkGlyZT2ZK7nWQyOmLeNP9NTP08HPSO0Kh3A9TCQ9rbXMeM8ytXcfQkQO7FKKo0OA9ZcB1kmJ+zh3bL2jOMmv/+3QWgaTfvhDJDctVvqkh3D4vLFGAL4LAvDqSy+9tHfPnj0xAjBUzQ5lqnvxQCQDbW0DQHeuMDoQiACfdTfIwBgi0EACXoIoQK1DkKBNqLYHWgtxiRv+kyEBByO3v9d5eeoJgFNUbn9KtqyyaAZzfwQggFff79y/nFqJKxf+HNTAxNPVaHNVGuZI40S...",
-              "sourceUrl": null,
-              "readwiseUrl": "https://read.readwise.io/read/01j2pppkbaxn15tdt0yj02g52k",
-              "summary": null,
-              "whyRead": null,
-              "bestMoment": null,
-              "tags": [
-                "business & startups",
-                "personal growth & life philosophy",
-                "team dynamics & collaboration"
-              ],
-              "coreInterests": [
-                "agile"
               ],
               "alsoIn": []
             },
@@ -24729,6 +31261,34 @@ window.TOP_ARTICLES = {
             },
             {
               "position": 72,
+              "id": "01m7f66hx7672k4f9v444ccjhc",
+              "title": "Op een andere planeet kunnen ze me redden",
+              "author": "Lieke Marsman",
+              "siteName": "readwise-upload-epub",
+              "category": "epub",
+              "language": "Nederlands",
+              "readingTime": "2 hrs 7 mins",
+              "readingMinutes": 127,
+              "wordCount": 33608,
+              "publishedDate": "2025-01-08",
+              "savedDate": "2026-11-15T08:46:50.812000+00:00",
+              "imageUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/520298578/jEmX1zV4ClodJtb1jVDGep7Lbo3dhuaZbNN7OVseEgM-omsl_wqRQUom.jpg",
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m7f66hx7672k4f9v444ccjhc",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "personal growth & life philosophy",
+                "philosophy"
+              ],
+              "coreInterests": [
+                "filosofie"
+              ],
+              "alsoIn": []
+            },
+            {
+              "position": 73,
               "id": "01j29arv27jhq09z72ajwp9kjy",
               "title": "The Pathless Path: Imagining a New Story for Work and Life",
               "author": "Paul Millerd",
@@ -24757,7 +31317,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 73,
+              "position": 74,
               "id": "01j29b7rm4eskpwwc52cxc3029",
               "title": "Mind Mapping: Improve Memory, Concentration, Communication, Organization, Creativity, and Time Management",
               "author": "Kam Knight",
@@ -24787,7 +31347,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 74,
+              "position": 75,
               "id": "01k5450gkevfxv0ag824t5vmk1",
               "title": "Rapt",
               "author": "Winifred Gallagher",
@@ -24814,7 +31374,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 75,
+              "position": 76,
               "id": "01j29d38xxr3gp6z4x14nzw6es",
               "title": "How to Win Friends and Influence People",
               "author": "Dale Carnegie",
@@ -24841,7 +31401,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 76,
+              "position": 77,
               "id": "01j29d3cds6c9f3v6jjbwjd0m8",
               "title": "Never Binge Again(tm): Reprogram Yourself to Think Like a Permanently Thin Person. Stop Overeating and Binge Eating and Stick to the Food Plan of Your Choice!",
               "author": "Glenn Livingston, Ph.d.",
@@ -24870,7 +31430,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 77,
+              "position": 78,
               "id": "01kxh3cs7g026yxg2v0sfmvjby",
               "title": "The Road to Character",
               "author": "read.readwise.io",
@@ -24896,34 +31456,6 @@ window.TOP_ARTICLES = {
               "coreInterests": [
                 "filosofie",
                 "ideologie"
-              ],
-              "alsoIn": []
-            },
-            {
-              "position": 78,
-              "id": "01m7f66hx7672k4f9v444ccjhc",
-              "title": "Op een andere planeet kunnen ze me redden",
-              "author": "Lieke Marsman",
-              "siteName": "readwise-upload-epub",
-              "category": "epub",
-              "language": null,
-              "readingTime": "2 hrs 7 mins",
-              "readingMinutes": 127,
-              "wordCount": 33608,
-              "publishedDate": "2025-01-08",
-              "savedDate": "2026-11-15T08:46:50.812000+00:00",
-              "imageUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/520298578/jEmX1zV4ClodJtb1jVDGep7Lbo3dhuaZbNN7OVseEgM-omsl_wqRQUom.jpg",
-              "sourceUrl": null,
-              "readwiseUrl": "https://read.readwise.io/read/01m7f66hx7672k4f9v444ccjhc",
-              "summary": null,
-              "whyRead": null,
-              "bestMoment": null,
-              "tags": [
-                "personal growth & life philosophy",
-                "philosophy"
-              ],
-              "coreInterests": [
-                "filosofie"
               ],
               "alsoIn": []
             },
@@ -25250,6 +31782,33 @@ window.TOP_ARTICLES = {
             },
             {
               "position": 90,
+              "id": "01j28vk6sshcs4s85dctd96np2",
+              "title": "Hoe we een klimaatramp kunnen vermijden",
+              "author": "Bill Gates",
+              "siteName": "readwise.io",
+              "category": "epub",
+              "language": "Nederlands",
+              "readingTime": "5 hrs 31 mins",
+              "readingMinutes": 331,
+              "wordCount": 87452,
+              "publishedDate": null,
+              "savedDate": "2024-07-08T09:42:58.631000+00:00",
+              "imageUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/192314169/759N8eq8U7e10AK05OScCGNaF7F439DleaKmQQVRCs0-cove_iL5oLHi.jpg",
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01j28vk6sshcs4s85dctd96np2",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "current affairs & politics",
+                "environment & sustainability",
+                "software development"
+              ],
+              "coreInterests": [],
+              "alsoIn": []
+            },
+            {
+              "position": 91,
               "id": "01j29d3hp212xny83jkj13kan8",
               "title": "Think and Grow Rich",
               "author": "Napoleon Hill",
@@ -25276,7 +31835,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 91,
+              "position": 92,
               "id": "01m6dahydg800t0wj21evmkja5",
               "title": "The Commanding Heights",
               "author": "Will Manidis",
@@ -25304,7 +31863,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 92,
+              "position": 93,
               "id": "01k04hd67cscrapj1n35btr6tg",
               "title": "The Inner Compass: Cultivating the Courage to Trust Yourself",
               "author": "Lawrence Yeo",
@@ -25332,7 +31891,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 93,
+              "position": 94,
               "id": "01j29d3tbesb7m09zyn0z78vjr",
               "title": "Wait But Why Year One: We finally figured out how to put a blog onto an e-reader",
               "author": "Tim Urban",
@@ -25358,7 +31917,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 94,
+              "position": 95,
               "id": "01j422ay10wfm6whm7md7qny8s",
               "title": "Vertel me het einde",
               "author": "Valeria Luiselli",
@@ -25386,7 +31945,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 95,
+              "position": 96,
               "id": "01j29d3bqtx49g937cc5fnz2dc",
               "title": "Mind Management, Not Time Management",
               "author": "David Kadavy",
@@ -25416,34 +31975,33 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 96,
-              "id": "01j28vk6sshcs4s85dctd96np2",
-              "title": "Hoe we een klimaatramp kunnen vermijden",
-              "author": "Bill Gates",
+              "position": 97,
+              "id": "01kxh3d5wyz061tvv798szmrge",
+              "title": "Diep Werk_ Werken Met Aandacht in Een Wereld Vol Afleiding",
+              "author": "read.readwise.io",
               "siteName": "readwise.io",
               "category": "epub",
-              "language": null,
-              "readingTime": "5 hrs 31 mins",
-              "readingMinutes": 331,
-              "wordCount": 87452,
-              "publishedDate": null,
-              "savedDate": "2024-07-08T09:42:58.631000+00:00",
-              "imageUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/192314169/759N8eq8U7e10AK05OScCGNaF7F439DleaKmQQVRCs0-cove_iL5oLHi.jpg",
+              "language": "Nederlands",
+              "readingTime": "4 hrs 53 mins",
+              "readingMinutes": 293,
+              "wordCount": 77522,
+              "publishedDate": "2026-07-14",
+              "savedDate": "2026-07-14T19:59:33.259000+00:00",
+              "imageUrl": null,
               "sourceUrl": null,
-              "readwiseUrl": "https://read.readwise.io/read/01j28vk6sshcs4s85dctd96np2",
+              "readwiseUrl": "https://read.readwise.io/read/01kxh3d5wyz061tvv798szmrge",
               "summary": null,
               "whyRead": null,
               "bestMoment": null,
               "tags": [
-                "current affairs & politics",
-                "environment & sustainability",
-                "software development"
+                "learning & meta-learning",
+                "professional development"
               ],
               "coreInterests": [],
               "alsoIn": []
             },
             {
-              "position": 97,
+              "position": 98,
               "id": "01kc0e4wxqhr18yfp4mf49hg2n",
               "title": "Short Science Fiction",
               "author": "Isaac Asimov",
@@ -25470,7 +32028,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 98,
+              "position": 99,
               "id": "01m4p9vrm6q6hzcbh8mgm9m7qs",
               "title": "Anatomy of a Breakthrough: How to Get Unstuck When It Matters Most",
               "author": "Adam Alter",
@@ -25497,7 +32055,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 99,
+              "position": 100,
               "id": "01keqeq7nyxjpnsd031e66kmej",
               "title": "As I Lay Dying",
               "author": "William Faulkner",
@@ -25523,33 +32081,6 @@ window.TOP_ARTICLES = {
               "coreInterests": [
                 "filosofie"
               ],
-              "alsoIn": []
-            },
-            {
-              "position": 100,
-              "id": "01j29b7q4wm936424r1keh3kz8",
-              "title": "How to Read a Book",
-              "author": "Mortimer J. Adler",
-              "siteName": "readwise.io",
-              "category": "epub",
-              "language": null,
-              "readingTime": "9 hrs 6 mins",
-              "readingMinutes": 546,
-              "wordCount": 144637,
-              "publishedDate": "2011-05-10",
-              "savedDate": "2024-07-08T14:16:19.367000+00:00",
-              "imageUrl": "https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/192393491/XBSJXWZbNb9n7UbtLwVri1Uj-2GNZHUwQZd2F-jI_XI-cover-cover.jpeg",
-              "sourceUrl": null,
-              "readwiseUrl": "https://read.readwise.io/read/01j29b7q4wm936424r1keh3kz8",
-              "summary": null,
-              "whyRead": null,
-              "bestMoment": null,
-              "tags": [
-                "arts & culture",
-                "learning & meta-learning",
-                "professional development"
-              ],
-              "coreInterests": [],
               "alsoIn": []
             }
           ]
@@ -27199,6 +33730,42 @@ window.TOP_ARTICLES = {
             },
             {
               "position": 9,
+              "id": "01m3bpsh6614fsx82s8zcb014y",
+              "title": "Van stigma naar talent | Herwaarderen van neurodivergente eigenschappen",
+              "author": "AllMindsThrive",
+              "siteName": "YouTube",
+              "category": "video",
+              "language": "Nederlands",
+              "readingTime": null,
+              "readingMinutes": null,
+              "wordCount": null,
+              "publishedDate": "2026-09-16",
+              "savedDate": "2026-09-25T07:17:04.838000+00:00",
+              "imageUrl": "https://i.ytimg.com/vi/84oNeIxAJ0s/sddefault.jpg?sqp=-oaymwEmCIAFEOAD8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGEAgUyhlMA8=&rs=AOn4CLBbZN5bLgvmWx-Tdy_Wvn4Infdd2A",
+              "sourceUrl": "https://www.youtube.com/watch?v=84oNeIxAJ0s",
+              "readwiseUrl": "https://read.readwise.io/read/01m3bpsh6614fsx82s8zcb014y",
+              "summary": "Heb je wel eens iemand koppig of chaotisch genoemd? De woorden die we gebruiken om mensen te beschrijven doen er meer toe dan we denken. Eén woord maakt het verschil tussen iemand die zich gezien voelt en iemand die zich een probleem voelt.\n\nIn deze video laat Pauline Alberts-Wijers van AllMindsThrive zien hoe je labels herwaardeert: koppig wordt volhardend, hak op de tak wordt associatief denken, lui wordt efficiënt en dramatisch wordt expressief. Dit gaat niet alleen over mensen die zichzelf neurodivergent noemen - deze labels kennen we allemaal.\n\nAls we de taal veranderen, veranderen we hoe we naar mensen kijken. En als we mensen anders zien, benutten we wat ze echt te bieden hebben in plaats van te managen wat we denken dat ze missen. Taal is een van de eenvoudigste middelen om werkplekken en scholen inclusiever te maken - en het kost niets.\n\n📌 Gratis poster met meer dan 50 herwaarderingen: https://allmindsthrive.com/herwaardering-van-neurodivergente-eigenschappen/\n\n🔗 Bekijk de volledige video-pagina: https://allmindsthrive.com/video-herwaarderen-neurodivergente-eigenschappen/\n\n👥 Maak kennis met ons team: https://allmindsthrive.com/team-neurodiversiteit/\n\n🎓 Trainingen over neurodiversiteit op de werkvloer: https://allmindsthrive.com/aanbod-trainingen/\n\n📖 Inzichten en blogs: https://allmindsthrive.com/inzichten-neurodiversiteit/\n\nHoofdstukken: \n00:00 Welke labels plakken we op mensen? \n00:20 Wat is herwaarderen? \n00:35 Koppig of volhardend? \n00:50 Hak op de tak of associatief denker? \n01:05 Dit gaat over ons allemaal \n01:25 Andere taal, andere blik op talent \n01:45 Gratis poster downloaden\n\nAllMindsThrive helpt organisaties om neuro-inclusief te werken, zodat alle breinen tot hun recht komen.\n\n#neurodiversiteit #neurodivergent #inclusie #werkvloer #talent",
+              "whyRead": "Raakt je interesse in ADHD & neurodivergentie en menselijke interactie: deze korte video laat zien hoe taal labels kan verschuiven van tekortkomingen naar kwaliteiten en inclusie in teams en scholen ondersteunen.",
+              "bestMoment": "leergierig",
+              "tags": [
+                "adhd & neurodivergence",
+                "social psychology & interpersonal dynamics",
+                "team dynamics & collaboration"
+              ],
+              "coreInterests": [
+                "sociologie",
+                "adhd",
+                "agile"
+              ],
+              "alsoIn": [
+                "aaa-dutch-top-10",
+                "aaa-dutch-top-100",
+                "video-top-100",
+                "aaa-adhd-top-100"
+              ]
+            },
+            {
+              "position": 10,
               "id": "01m3gr90hcvqgmr68cddm54222",
               "title": "Socratic Prompting — Hack #10, AI4Agile Online Course v2",
               "author": "Age of Product",
@@ -27226,38 +33793,6 @@ window.TOP_ARTICLES = {
               ],
               "alsoIn": [
                 "aaa-scrum-top-100",
-                "video-top-100"
-              ]
-            },
-            {
-              "position": 10,
-              "id": "01m0kztgwcc1d43t3sdahzhg08",
-              "title": "Can a Scrum Master Transition to a Delivery Manager? Here's the Truth",
-              "author": "Scrum Facilitators",
-              "siteName": "YouTube",
-              "category": "video",
-              "language": null,
-              "readingTime": null,
-              "readingMinutes": null,
-              "wordCount": null,
-              "publishedDate": "2025-01-17",
-              "savedDate": "2026-08-22T05:41:44.460000+00:00",
-              "imageUrl": "https://i.ytimg.com/vi/7OVQ2vLk8S4/sddefault.jpg",
-              "sourceUrl": "https://www.youtube.com/watch?v=7OVQ2vLk8S4&list=PL8g6psFkuAKP3aFyGUTD6cPJ3Dp2S4QXi&index=2",
-              "readwiseUrl": "https://read.readwise.io/read/01m0kztgwcc1d43t3sdahzhg08",
-              "summary": "Can a Scrum Master also serve as a Delivery Manager? This question has sparked plenty of debate in Agile circles. In this video, we dive deep into the similarities and differences between these two pivotal roles, sharing expert insights and practical advice to help you navigate the overlap. Whether you’re a Scrum Master exploring career growth or an organization wondering about role clarity, this discussion will shed light on the topic.\n\n🔥 What You'll Learn:\n\nKey differences between Scrum Master and Delivery Manager roles\nSituations where the roles might overlap\nChallenges and benefits of combining these roles\nReal-world insights from Agile experts Steve Traps and Andy Hiles\nWe’ll unpack the myths, explore career paths, and discuss whether combining these roles can truly work. Don’t miss this engaging conversation!\n\n👉 Like, comment, and subscribe for more insights on Agile practices, Scrum, and leadership roles in modern organizations!",
-              "whyRead": "Raakt je interesse in scrum & agile werken — een informeel maar scherp gesprek over de vraag of Scrum Masters delivery managers moeten worden, met een concrete verklaring waarom de rol onder druk staat.",
-              "bestMoment": "analytisch",
-              "tags": [
-                "organizational behavior & culture",
-                "social psychology & interpersonal dynamics",
-                "team dynamics & collaboration"
-              ],
-              "coreInterests": [
-                "sociologie",
-                "agile"
-              ],
-              "alsoIn": [
                 "video-top-100"
               ]
             }
@@ -27522,6 +34057,42 @@ window.TOP_ARTICLES = {
             },
             {
               "position": 9,
+              "id": "01m3bpsh6614fsx82s8zcb014y",
+              "title": "Van stigma naar talent | Herwaarderen van neurodivergente eigenschappen",
+              "author": "AllMindsThrive",
+              "siteName": "YouTube",
+              "category": "video",
+              "language": "Nederlands",
+              "readingTime": null,
+              "readingMinutes": null,
+              "wordCount": null,
+              "publishedDate": "2026-09-16",
+              "savedDate": "2026-09-25T07:17:04.838000+00:00",
+              "imageUrl": "https://i.ytimg.com/vi/84oNeIxAJ0s/sddefault.jpg?sqp=-oaymwEmCIAFEOAD8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGEAgUyhlMA8=&rs=AOn4CLBbZN5bLgvmWx-Tdy_Wvn4Infdd2A",
+              "sourceUrl": "https://www.youtube.com/watch?v=84oNeIxAJ0s",
+              "readwiseUrl": "https://read.readwise.io/read/01m3bpsh6614fsx82s8zcb014y",
+              "summary": "Heb je wel eens iemand koppig of chaotisch genoemd? De woorden die we gebruiken om mensen te beschrijven doen er meer toe dan we denken. Eén woord maakt het verschil tussen iemand die zich gezien voelt en iemand die zich een probleem voelt.\n\nIn deze video laat Pauline Alberts-Wijers van AllMindsThrive zien hoe je labels herwaardeert: koppig wordt volhardend, hak op de tak wordt associatief denken, lui wordt efficiënt en dramatisch wordt expressief. Dit gaat niet alleen over mensen die zichzelf neurodivergent noemen - deze labels kennen we allemaal.\n\nAls we de taal veranderen, veranderen we hoe we naar mensen kijken. En als we mensen anders zien, benutten we wat ze echt te bieden hebben in plaats van te managen wat we denken dat ze missen. Taal is een van de eenvoudigste middelen om werkplekken en scholen inclusiever te maken - en het kost niets.\n\n📌 Gratis poster met meer dan 50 herwaarderingen: https://allmindsthrive.com/herwaardering-van-neurodivergente-eigenschappen/\n\n🔗 Bekijk de volledige video-pagina: https://allmindsthrive.com/video-herwaarderen-neurodivergente-eigenschappen/\n\n👥 Maak kennis met ons team: https://allmindsthrive.com/team-neurodiversiteit/\n\n🎓 Trainingen over neurodiversiteit op de werkvloer: https://allmindsthrive.com/aanbod-trainingen/\n\n📖 Inzichten en blogs: https://allmindsthrive.com/inzichten-neurodiversiteit/\n\nHoofdstukken: \n00:00 Welke labels plakken we op mensen? \n00:20 Wat is herwaarderen? \n00:35 Koppig of volhardend? \n00:50 Hak op de tak of associatief denker? \n01:05 Dit gaat over ons allemaal \n01:25 Andere taal, andere blik op talent \n01:45 Gratis poster downloaden\n\nAllMindsThrive helpt organisaties om neuro-inclusief te werken, zodat alle breinen tot hun recht komen.\n\n#neurodiversiteit #neurodivergent #inclusie #werkvloer #talent",
+              "whyRead": "Raakt je interesse in ADHD & neurodivergentie en menselijke interactie: deze korte video laat zien hoe taal labels kan verschuiven van tekortkomingen naar kwaliteiten en inclusie in teams en scholen ondersteunen.",
+              "bestMoment": "leergierig",
+              "tags": [
+                "adhd & neurodivergence",
+                "social psychology & interpersonal dynamics",
+                "team dynamics & collaboration"
+              ],
+              "coreInterests": [
+                "sociologie",
+                "adhd",
+                "agile"
+              ],
+              "alsoIn": [
+                "aaa-dutch-top-10",
+                "aaa-dutch-top-100",
+                "video-top-10",
+                "aaa-adhd-top-100"
+              ]
+            },
+            {
+              "position": 10,
               "id": "01m3gr90hcvqgmr68cddm54222",
               "title": "Socratic Prompting — Hack #10, AI4Agile Online Course v2",
               "author": "Age of Product",
@@ -27553,7 +34124,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 10,
+              "position": 11,
               "id": "01m0kztgwcc1d43t3sdahzhg08",
               "title": "Can a Scrum Master Transition to a Delivery Manager? Here's the Truth",
               "author": "Scrum Facilitators",
@@ -27580,12 +34151,10 @@ window.TOP_ARTICLES = {
                 "sociologie",
                 "agile"
               ],
-              "alsoIn": [
-                "video-top-10"
-              ]
+              "alsoIn": []
             },
             {
-              "position": 11,
+              "position": 12,
               "id": "01m0kzwkwp6cjx5m2jn5stztex",
               "title": "Scrum 101 Series - Episode 8 - Sprint Retrospective",
               "author": "Scrum Facilitators",
@@ -27610,39 +34179,6 @@ window.TOP_ARTICLES = {
                 "agile"
               ],
               "alsoIn": []
-            },
-            {
-              "position": 12,
-              "id": "01m3bpsh6614fsx82s8zcb014y",
-              "title": "Van stigma naar talent | Herwaarderen van neurodivergente eigenschappen",
-              "author": "AllMindsThrive",
-              "siteName": "YouTube",
-              "category": "video",
-              "language": null,
-              "readingTime": null,
-              "readingMinutes": null,
-              "wordCount": null,
-              "publishedDate": "2026-09-16",
-              "savedDate": "2026-09-25T07:17:04.838000+00:00",
-              "imageUrl": "https://i.ytimg.com/vi/84oNeIxAJ0s/sddefault.jpg?sqp=-oaymwEmCIAFEOAD8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGEAgUyhlMA8=&rs=AOn4CLBbZN5bLgvmWx-Tdy_Wvn4Infdd2A",
-              "sourceUrl": "https://www.youtube.com/watch?v=84oNeIxAJ0s",
-              "readwiseUrl": "https://read.readwise.io/read/01m3bpsh6614fsx82s8zcb014y",
-              "summary": "Heb je wel eens iemand koppig of chaotisch genoemd? De woorden die we gebruiken om mensen te beschrijven doen er meer toe dan we denken. Eén woord maakt het verschil tussen iemand die zich gezien voelt en iemand die zich een probleem voelt.\n\nIn deze video laat Pauline Alberts-Wijers van AllMindsThrive zien hoe je labels herwaardeert: koppig wordt volhardend, hak op de tak wordt associatief denken, lui wordt efficiënt en dramatisch wordt expressief. Dit gaat niet alleen over mensen die zichzelf neurodivergent noemen - deze labels kennen we allemaal.\n\nAls we de taal veranderen, veranderen we hoe we naar mensen kijken. En als we mensen anders zien, benutten we wat ze echt te bieden hebben in plaats van te managen wat we denken dat ze missen. Taal is een van de eenvoudigste middelen om werkplekken en scholen inclusiever te maken - en het kost niets.\n\n📌 Gratis poster met meer dan 50 herwaarderingen: https://allmindsthrive.com/herwaardering-van-neurodivergente-eigenschappen/\n\n🔗 Bekijk de volledige video-pagina: https://allmindsthrive.com/video-herwaarderen-neurodivergente-eigenschappen/\n\n👥 Maak kennis met ons team: https://allmindsthrive.com/team-neurodiversiteit/\n\n🎓 Trainingen over neurodiversiteit op de werkvloer: https://allmindsthrive.com/aanbod-trainingen/\n\n📖 Inzichten en blogs: https://allmindsthrive.com/inzichten-neurodiversiteit/\n\nHoofdstukken: \n00:00 Welke labels plakken we op mensen? \n00:20 Wat is herwaarderen? \n00:35 Koppig of volhardend? \n00:50 Hak op de tak of associatief denker? \n01:05 Dit gaat over ons allemaal \n01:25 Andere taal, andere blik op talent \n01:45 Gratis poster downloaden\n\nAllMindsThrive helpt organisaties om neuro-inclusief te werken, zodat alle breinen tot hun recht komen.\n\n#neurodiversiteit #neurodivergent #inclusie #werkvloer #talent",
-              "whyRead": "Raakt je interesse in ADHD & neurodivergentie en menselijke interactie: deze korte video laat zien hoe taal labels kan verschuiven van tekortkomingen naar kwaliteiten en inclusie in teams en scholen ondersteunen.",
-              "bestMoment": "leergierig",
-              "tags": [
-                "adhd & neurodivergence",
-                "social psychology & interpersonal dynamics",
-                "team dynamics & collaboration"
-              ],
-              "coreInterests": [
-                "sociologie",
-                "adhd",
-                "agile"
-              ],
-              "alsoIn": [
-                "aaa-adhd-top-100"
-              ]
             },
             {
               "position": 13,
@@ -29553,6 +36089,42 @@ window.TOP_ARTICLES = {
             },
             {
               "position": 27,
+              "id": "01m3bpsh6614fsx82s8zcb014y",
+              "title": "Van stigma naar talent | Herwaarderen van neurodivergente eigenschappen",
+              "author": "AllMindsThrive",
+              "siteName": "YouTube",
+              "category": "video",
+              "language": "Nederlands",
+              "readingTime": null,
+              "readingMinutes": null,
+              "wordCount": null,
+              "publishedDate": "2026-09-16",
+              "savedDate": "2026-09-25T07:17:04.838000+00:00",
+              "imageUrl": "https://i.ytimg.com/vi/84oNeIxAJ0s/sddefault.jpg?sqp=-oaymwEmCIAFEOAD8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGEAgUyhlMA8=&rs=AOn4CLBbZN5bLgvmWx-Tdy_Wvn4Infdd2A",
+              "sourceUrl": "https://www.youtube.com/watch?v=84oNeIxAJ0s",
+              "readwiseUrl": "https://read.readwise.io/read/01m3bpsh6614fsx82s8zcb014y",
+              "summary": "Heb je wel eens iemand koppig of chaotisch genoemd? De woorden die we gebruiken om mensen te beschrijven doen er meer toe dan we denken. Eén woord maakt het verschil tussen iemand die zich gezien voelt en iemand die zich een probleem voelt.\n\nIn deze video laat Pauline Alberts-Wijers van AllMindsThrive zien hoe je labels herwaardeert: koppig wordt volhardend, hak op de tak wordt associatief denken, lui wordt efficiënt en dramatisch wordt expressief. Dit gaat niet alleen over mensen die zichzelf neurodivergent noemen - deze labels kennen we allemaal.\n\nAls we de taal veranderen, veranderen we hoe we naar mensen kijken. En als we mensen anders zien, benutten we wat ze echt te bieden hebben in plaats van te managen wat we denken dat ze missen. Taal is een van de eenvoudigste middelen om werkplekken en scholen inclusiever te maken - en het kost niets.\n\n📌 Gratis poster met meer dan 50 herwaarderingen: https://allmindsthrive.com/herwaardering-van-neurodivergente-eigenschappen/\n\n🔗 Bekijk de volledige video-pagina: https://allmindsthrive.com/video-herwaarderen-neurodivergente-eigenschappen/\n\n👥 Maak kennis met ons team: https://allmindsthrive.com/team-neurodiversiteit/\n\n🎓 Trainingen over neurodiversiteit op de werkvloer: https://allmindsthrive.com/aanbod-trainingen/\n\n📖 Inzichten en blogs: https://allmindsthrive.com/inzichten-neurodiversiteit/\n\nHoofdstukken: \n00:00 Welke labels plakken we op mensen? \n00:20 Wat is herwaarderen? \n00:35 Koppig of volhardend? \n00:50 Hak op de tak of associatief denker? \n01:05 Dit gaat over ons allemaal \n01:25 Andere taal, andere blik op talent \n01:45 Gratis poster downloaden\n\nAllMindsThrive helpt organisaties om neuro-inclusief te werken, zodat alle breinen tot hun recht komen.\n\n#neurodiversiteit #neurodivergent #inclusie #werkvloer #talent",
+              "whyRead": "Raakt je interesse in ADHD & neurodivergentie en menselijke interactie: deze korte video laat zien hoe taal labels kan verschuiven van tekortkomingen naar kwaliteiten en inclusie in teams en scholen ondersteunen.",
+              "bestMoment": "leergierig",
+              "tags": [
+                "adhd & neurodivergence",
+                "social psychology & interpersonal dynamics",
+                "team dynamics & collaboration"
+              ],
+              "coreInterests": [
+                "sociologie",
+                "adhd",
+                "agile"
+              ],
+              "alsoIn": [
+                "aaa-dutch-top-10",
+                "aaa-dutch-top-100",
+                "video-top-10",
+                "video-top-100"
+              ]
+            },
+            {
+              "position": 28,
               "id": "01m2hzz736ff6f5t97d1ctk4kk",
               "title": "NEUROQUEER HERESIES",
               "author": "neuroqueer.com",
@@ -29584,7 +36156,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 28,
+              "position": 29,
               "id": "01m92kkh9pw86h6yvhsmk2r39m",
               "title": "“But It Was Still a Draft!”",
               "author": "Sven Brodmerkel | The Reception Gap",
@@ -29614,7 +36186,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 29,
+              "position": 30,
               "id": "01krtrbe7xpgnmyq707xyfa6dw",
               "title": "Intellectual Loneliness: A Field Guide",
               "author": "Sven Brodmerkel (PhD)",
@@ -29644,39 +36216,6 @@ window.TOP_ARTICLES = {
               "alsoIn": [
                 "aaa-short-top-100",
                 "aaa-philosophy-top-100"
-              ]
-            },
-            {
-              "position": 30,
-              "id": "01m3bpsh6614fsx82s8zcb014y",
-              "title": "Van stigma naar talent | Herwaarderen van neurodivergente eigenschappen",
-              "author": "AllMindsThrive",
-              "siteName": "YouTube",
-              "category": "video",
-              "language": null,
-              "readingTime": null,
-              "readingMinutes": null,
-              "wordCount": null,
-              "publishedDate": "2026-09-16",
-              "savedDate": "2026-09-25T07:17:04.838000+00:00",
-              "imageUrl": "https://i.ytimg.com/vi/84oNeIxAJ0s/sddefault.jpg?sqp=-oaymwEmCIAFEOAD8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGEAgUyhlMA8=&rs=AOn4CLBbZN5bLgvmWx-Tdy_Wvn4Infdd2A",
-              "sourceUrl": "https://www.youtube.com/watch?v=84oNeIxAJ0s",
-              "readwiseUrl": "https://read.readwise.io/read/01m3bpsh6614fsx82s8zcb014y",
-              "summary": "Heb je wel eens iemand koppig of chaotisch genoemd? De woorden die we gebruiken om mensen te beschrijven doen er meer toe dan we denken. Eén woord maakt het verschil tussen iemand die zich gezien voelt en iemand die zich een probleem voelt.\n\nIn deze video laat Pauline Alberts-Wijers van AllMindsThrive zien hoe je labels herwaardeert: koppig wordt volhardend, hak op de tak wordt associatief denken, lui wordt efficiënt en dramatisch wordt expressief. Dit gaat niet alleen over mensen die zichzelf neurodivergent noemen - deze labels kennen we allemaal.\n\nAls we de taal veranderen, veranderen we hoe we naar mensen kijken. En als we mensen anders zien, benutten we wat ze echt te bieden hebben in plaats van te managen wat we denken dat ze missen. Taal is een van de eenvoudigste middelen om werkplekken en scholen inclusiever te maken - en het kost niets.\n\n📌 Gratis poster met meer dan 50 herwaarderingen: https://allmindsthrive.com/herwaardering-van-neurodivergente-eigenschappen/\n\n🔗 Bekijk de volledige video-pagina: https://allmindsthrive.com/video-herwaarderen-neurodivergente-eigenschappen/\n\n👥 Maak kennis met ons team: https://allmindsthrive.com/team-neurodiversiteit/\n\n🎓 Trainingen over neurodiversiteit op de werkvloer: https://allmindsthrive.com/aanbod-trainingen/\n\n📖 Inzichten en blogs: https://allmindsthrive.com/inzichten-neurodiversiteit/\n\nHoofdstukken: \n00:00 Welke labels plakken we op mensen? \n00:20 Wat is herwaarderen? \n00:35 Koppig of volhardend? \n00:50 Hak op de tak of associatief denker? \n01:05 Dit gaat over ons allemaal \n01:25 Andere taal, andere blik op talent \n01:45 Gratis poster downloaden\n\nAllMindsThrive helpt organisaties om neuro-inclusief te werken, zodat alle breinen tot hun recht komen.\n\n#neurodiversiteit #neurodivergent #inclusie #werkvloer #talent",
-              "whyRead": "Raakt je interesse in ADHD & neurodivergentie en menselijke interactie: deze korte video laat zien hoe taal labels kan verschuiven van tekortkomingen naar kwaliteiten en inclusie in teams en scholen ondersteunen.",
-              "bestMoment": "leergierig",
-              "tags": [
-                "adhd & neurodivergence",
-                "social psychology & interpersonal dynamics",
-                "team dynamics & collaboration"
-              ],
-              "coreInterests": [
-                "sociologie",
-                "adhd",
-                "agile"
-              ],
-              "alsoIn": [
-                "video-top-100"
               ]
             },
             {
@@ -31192,7 +37731,6 @@ window.TOP_ARTICLES = {
               ],
               "alsoIn": [
                 "aaa-top-100",
-                "aaa-luchtig-top-10",
                 "aaa-luchtig-top-100"
               ]
             },
@@ -31500,6 +38038,43 @@ window.TOP_ARTICLES = {
             },
             {
               "position": 25,
+              "id": "01m5pjg0w7090h1rpxgn62420x",
+              "title": "Interessante dingen bestaan niet; geïnteresseerde mensen wel",
+              "author": "AI Report",
+              "siteName": "beehiiv.com",
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "7 mins",
+              "readingMinutes": 7,
+              "wordCount": 1715,
+              "publishedDate": "2026-10-24",
+              "savedDate": "2026-10-24T09:05:01.319000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m5pjg0w7090h1rpxgn62420x",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "ai ethics & society",
+                "personal growth & life philosophy",
+                "philosophy"
+              ],
+              "coreInterests": [
+                "filosofie"
+              ],
+              "alsoIn": [
+                "aaa-top-100",
+                "aaa-dutch-top-10",
+                "aaa-dutch-top-100",
+                "aaa-luchtig-top-10",
+                "aaa-luchtig-top-100",
+                "aaa-luchtig-nederlands-top-10",
+                "aaa-luchtig-nederlands-top-100"
+              ]
+            },
+            {
+              "position": 26,
               "id": "01krn1jdcn6b450yv1z0j92tz3",
               "title": "The Radical Sunzi",
               "author": "scholars-stage.org",
@@ -31532,7 +38107,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 26,
+              "position": 27,
               "id": "01m3fe92ymyskn9x20za5fda1b",
               "title": "Code of Ethical Conduct for Agile Coaching",
               "author": "Agile Alliance |",
@@ -31567,7 +38142,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 27,
+              "position": 28,
               "id": "01m677zjk10nzfpaa13xqzst16",
               "title": "Love with nowhere to go",
               "author": "Aeon",
@@ -31597,7 +38172,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 28,
+              "position": 29,
               "id": "01kc3qh6f73jpx7bkeq1j800wh",
               "title": "John Rawls--Modern Political Philosophy--Lecture 1 (audio only)",
               "author": "Harvard Philosophy Department",
@@ -31632,7 +38207,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 29,
+              "position": 30,
               "id": "01kqsnmx2rdcaktjvwsjmmq2cn",
               "title": "The games we want to be playing",
               "author": "Jared Henderson from Commonplace Philosophy",
@@ -31665,7 +38240,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 30,
+              "position": 31,
               "id": "01krqmh4tqphysje012p59hxec",
               "title": "Novels Tell Us Who We Are",
               "author": "Carl Hendrick from The Learning Dispatch",
@@ -31699,7 +38274,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 31,
+              "position": 32,
               "id": "01m17hcyt40k1nn13p6cp7eyr9",
               "title": "the tyranny of the measurable",
               "author": "erinmerylstudy",
@@ -31733,7 +38308,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 32,
+              "position": 33,
               "id": "01m1kscgrbsgy40tyeqfk38mb2",
               "title": "Opinion | Was This Ancient Taoist the First Philosopher of Disability? - The New York Times",
               "author": "nytimes.com",
@@ -31767,7 +38342,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 33,
+              "position": 34,
               "id": "01m2kqe102n76g6yvve5qmew7f",
               "title": "Plurality philosophy in an incredibly oversized nutshell",
               "author": "vitalik.eth.limo",
@@ -31800,7 +38375,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 34,
+              "position": 35,
               "id": "01m43wq4jh5a6amm99p0epyqf6",
               "title": "Ideologie, evidence-informed werken en de vraag wie de doelen bepaalt",
               "author": "Substack",
@@ -31830,38 +38405,6 @@ window.TOP_ARTICLES = {
               ],
               "alsoIn": [
                 "aaa-social-studies-top-100"
-              ]
-            },
-            {
-              "position": 35,
-              "id": "01m5pjg0w7090h1rpxgn62420x",
-              "title": "Interessante dingen bestaan niet; geïnteresseerde mensen wel",
-              "author": "AI Report",
-              "siteName": "beehiiv.com",
-              "category": "email",
-              "language": null,
-              "readingTime": "7 mins",
-              "readingMinutes": 7,
-              "wordCount": 1715,
-              "publishedDate": "2026-10-24",
-              "savedDate": "2026-10-24T09:05:01.319000+00:00",
-              "imageUrl": null,
-              "sourceUrl": null,
-              "readwiseUrl": "https://read.readwise.io/read/01m5pjg0w7090h1rpxgn62420x",
-              "summary": null,
-              "whyRead": null,
-              "bestMoment": null,
-              "tags": [
-                "ai ethics & society",
-                "personal growth & life philosophy",
-                "philosophy"
-              ],
-              "coreInterests": [
-                "filosofie"
-              ],
-              "alsoIn": [
-                "aaa-top-100",
-                "aaa-luchtig-top-100"
               ]
             },
             {
@@ -32325,6 +38868,40 @@ window.TOP_ARTICLES = {
             },
             {
               "position": 50,
+              "id": "01m68bad6b7r2vc5ms3a3hxbgv",
+              "title": "Geld is onze god geworden. Hoe worden we weer vrij?",
+              "author": "De Ongelooflijke",
+              "siteName": "Substack",
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "16 mins",
+              "readingMinutes": 16,
+              "wordCount": 4225,
+              "publishedDate": "2026-10-31",
+              "savedDate": "2026-10-31T06:45:57.067000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m68bad6b7r2vc5ms3a3hxbgv",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
+              "tags": [
+                "economics",
+                "philosophy",
+                "sociology & social structures"
+              ],
+              "coreInterests": [
+                "filosofie",
+                "sociologie"
+              ],
+              "alsoIn": [
+                "aaa-dutch-top-10",
+                "aaa-dutch-top-100",
+                "aaa-social-studies-top-100"
+              ]
+            },
+            {
+              "position": 51,
               "id": "01m77qbk9etd6y99zenj5azz8p",
               "title": "Talking Past Each Other",
               "author": "Tommy Blanchard from Cognitive Wonderland",
@@ -32356,7 +38933,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 51,
+              "position": 52,
               "id": "01m50n6aq5pn58z6m5mjzfkrf8",
               "title": "The Varieties of Postliberalism",
               "author": "theideasletter.org",
@@ -32386,7 +38963,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 52,
+              "position": 53,
               "id": "01m50n6gx619wydjfjq1wbc4ke",
               "title": "A Social Theory of Law in Capitalism",
               "author": "lpeproject.org",
@@ -32417,7 +38994,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 53,
+              "position": 54,
               "id": "01m2sj3crywpy57w2k9nd8x35d",
               "title": "A 17th-century classic of Ethiopian philosophy might be a fake. Does it matter, or is that just how philosophy works?",
               "author": "Jonathan Egid",
@@ -32449,7 +39026,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 54,
+              "position": 55,
               "id": "01m5rrrs6xz132z08z1se2h3yk",
               "title": "It’s okay to be evil if you're talented",
               "author": "georgie",
@@ -32481,7 +39058,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 55,
+              "position": 56,
               "id": "01kxn6sfvvpwapf12145w6x7sv",
               "title": "Essays In Support of the Null Hypothesis",
               "author": "Tommy Blanchard from Cognitive Wonderland",
@@ -32512,7 +39089,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 56,
+              "position": 57,
               "id": "01m1kpjvpkpjy10c0zp09d0hty",
               "title": "How to be useless",
               "author": "psyche.co",
@@ -32543,7 +39120,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 57,
+              "position": 58,
               "id": "01m2jr8g2y03ankmxwvt6k866v",
               "title": "The importance of full-stack openness and verifiability",
               "author": "eth.limo",
@@ -32573,36 +39150,6 @@ window.TOP_ARTICLES = {
               "alsoIn": [
                 "aaa-software-development-top-100"
               ]
-            },
-            {
-              "position": 58,
-              "id": "01m68bad6b7r2vc5ms3a3hxbgv",
-              "title": "Geld is onze god geworden. Hoe worden we weer vrij?",
-              "author": "De Ongelooflijke",
-              "siteName": "Substack",
-              "category": "email",
-              "language": null,
-              "readingTime": "16 mins",
-              "readingMinutes": 16,
-              "wordCount": 4225,
-              "publishedDate": "2026-10-31",
-              "savedDate": "2026-10-31T06:45:57.067000+00:00",
-              "imageUrl": null,
-              "sourceUrl": null,
-              "readwiseUrl": "https://read.readwise.io/read/01m68bad6b7r2vc5ms3a3hxbgv",
-              "summary": null,
-              "whyRead": null,
-              "bestMoment": null,
-              "tags": [
-                "economics",
-                "philosophy",
-                "sociology & social structures"
-              ],
-              "coreInterests": [
-                "filosofie",
-                "sociologie"
-              ],
-              "alsoIn": []
             },
             {
               "position": 59,
@@ -33926,34 +40473,39 @@ window.TOP_ARTICLES = {
             },
             {
               "position": 100,
-              "id": "01m4zx1a1pn6z4da6vt7atg4ce",
-              "title": "RIVYAYR PIMICÎWAN: We Are Always Somewhere",
-              "author": "Brennan Kenneth Brown",
-              "siteName": "brennan.day",
-              "category": "rss",
-              "language": null,
-              "readingTime": "12 mins",
-              "readingMinutes": 12,
-              "wordCount": 3106,
-              "publishedDate": "2026-10-16",
-              "savedDate": "2026-10-15T13:46:38.590000+00:00",
-              "imageUrl": "https://brennan.day/assets/images/blog/typicalnatives.jpg",
-              "sourceUrl": "https://brennan.day/rivyayr-pimiciwan-we-are-always-somewhere/",
-              "readwiseUrl": "https://read.readwise.io/read/01m4zx1a1pn6z4da6vt7atg4ce",
-              "summary": "On October 11, 1869, nineteen unarmed Métis stopped a Canadian survey crew by standing on its chain, refusing to let a square grid be laid over our river lots. On the Whanganui River, declared a legal person in 2017 after 140 years of Māori struggle; Te Urewera, which owns itself; the Atrato, the Magpie, the Klamath, and wild rice suing the state of Minnesota. On Two-Spirit, a word that arrived in a dream in Winnipeg in 1990, Balboa's dogs, We'wha shaking the president's hand, and a province named for the sound water makes. Liquid has no shape of its own, and bodies can refuse the container. On Shoal Lake 40, acknowledgement, and rewilding ourselves. Both us, in whole, and our land must be sovereign.",
-              "whyRead": "Raakt je interesse in politieke filosofie, geschiedenis en de verhouding tussen mens, land en gemeenschap. Brown verbindt Indigenous sovereignty, rechten van de natuur en persoonlijke identiteit in een beeldend essay.",
-              "bestMoment": "reflectief",
+              "id": "01m81wzp91vwf4wjy4yprztgyv",
+              "title": "Kantoorplicht lost de leegte niet op",
+              "author": "Thought of the week | Annelies van Ek",
+              "siteName": "Substack",
+              "category": "email",
+              "language": "Nederlands",
+              "readingTime": "3 mins",
+              "readingMinutes": 3,
+              "wordCount": 583,
+              "publishedDate": "2026-11-22",
+              "savedDate": "2026-11-22T15:11:22.914000+00:00",
+              "imageUrl": null,
+              "sourceUrl": null,
+              "readwiseUrl": "https://read.readwise.io/read/01m81wzp91vwf4wjy4yprztgyv",
+              "summary": null,
+              "whyRead": null,
+              "bestMoment": null,
               "tags": [
-                "environment & sustainability",
-                "history",
-                "political philosophy"
+                "organizational behavior & culture",
+                "sociology & social structures",
+                "team dynamics & collaboration"
               ],
               "coreInterests": [
-                "filosofie",
-                "ideologie",
-                "geschiedenis"
+                "sociologie",
+                "agile"
               ],
-              "alsoIn": []
+              "alsoIn": [
+                "aaa-dutch-top-10",
+                "aaa-dutch-top-100",
+                "aaa-short-top-100",
+                "aaa-short-dutch-top-10",
+                "aaa-short-dutch-top-100"
+              ]
             }
           ]
         }
@@ -34057,7 +40609,7 @@ window.TOP_ARTICLES = {
         "author": "Byung-Chul Han",
         "siteName": "readwise-upload-epub",
         "category": "epub",
-        "language": null,
+        "language": "Nederlands",
         "readingTime": "1 hr 36 mins",
         "readingMinutes": 96,
         "wordCount": 25211,
@@ -34084,7 +40636,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 60
+            "position": 49
           }
         ]
       },
@@ -34124,7 +40676,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 77
+            "position": 78
           }
         ]
       },
@@ -34163,7 +40715,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 41
+            "position": 42
           },
           {
             "familyId": "scrum",
@@ -34286,7 +40838,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 98
+            "position": 99
           },
           {
             "familyId": "adhd",
@@ -34329,7 +40881,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 69
+            "position": 70
           }
         ]
       },
@@ -34394,7 +40946,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 36
+            "position": 37
           }
         ]
       },
@@ -34432,7 +40984,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 68
+            "position": 69
           }
         ]
       },
@@ -34532,7 +41084,6 @@ window.TOP_ARTICLES = {
         ],
         "alsoIn": [
           "aaa-top-100",
-          "aaa-luchtig-top-10",
           "aaa-luchtig-top-100",
           "aaa-philosophy-top-100"
         ],
@@ -34544,13 +41095,8 @@ window.TOP_ARTICLES = {
           },
           {
             "familyId": "luchtig",
-            "size": "top-10",
-            "position": 10
-          },
-          {
-            "familyId": "luchtig",
             "size": "top-100",
-            "position": 10
+            "position": 11
           },
           {
             "familyId": "philosophy",
@@ -34758,7 +41304,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 94
+            "position": 95
           }
         ]
       },
@@ -34769,7 +41315,7 @@ window.TOP_ARTICLES = {
         "author": "Annelies van Ek | Hoop, pop & paradoxen",
         "siteName": "Substack",
         "category": "email",
-        "language": null,
+        "language": "Nederlands",
         "readingTime": "4 mins",
         "readingMinutes": 4,
         "wordCount": 896,
@@ -34791,19 +41337,55 @@ window.TOP_ARTICLES = {
           "agile"
         ],
         "alsoIn": [
+          "aaa-dutch-top-10",
+          "aaa-dutch-top-100",
           "aaa-short-top-100",
-          "aaa-luchtig-top-100"
+          "aaa-short-dutch-top-10",
+          "aaa-short-dutch-top-100",
+          "aaa-luchtig-top-100",
+          "aaa-luchtig-nederlands-top-10",
+          "aaa-luchtig-nederlands-top-100"
         ],
         "memberships": [
           {
+            "familyId": "nederlands",
+            "size": "top-10",
+            "position": 8
+          },
+          {
+            "familyId": "nederlands",
+            "size": "top-100",
+            "position": 8
+          },
+          {
             "familyId": "kort",
             "size": "top-100",
-            "position": 93
+            "position": 77
+          },
+          {
+            "familyId": "kort-nederlands",
+            "size": "top-10",
+            "position": 4
+          },
+          {
+            "familyId": "kort-nederlands",
+            "size": "top-100",
+            "position": 4
           },
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 92
+            "position": 83
+          },
+          {
+            "familyId": "luchtig-nederlands",
+            "size": "top-10",
+            "position": 3
+          },
+          {
+            "familyId": "luchtig-nederlands",
+            "size": "top-100",
+            "position": 3
           }
         ]
       },
@@ -34842,7 +41424,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 28
+            "position": 29
           }
         ]
       },
@@ -35199,7 +41781,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 68
+            "position": 69
           }
         ]
       },
@@ -35714,7 +42296,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 70
+            "position": 71
           },
           {
             "familyId": "software-development",
@@ -35768,7 +42350,7 @@ window.TOP_ARTICLES = {
         "author": "Thought of the week | Annelies van Ek",
         "siteName": "Substack",
         "category": "email",
-        "language": null,
+        "language": "Nederlands",
         "readingTime": "3 mins",
         "readingMinutes": 3,
         "wordCount": 583,
@@ -35790,13 +42372,43 @@ window.TOP_ARTICLES = {
           "agile"
         ],
         "alsoIn": [
-          "aaa-short-top-100"
+          "aaa-dutch-top-10",
+          "aaa-dutch-top-100",
+          "aaa-short-top-100",
+          "aaa-short-dutch-top-10",
+          "aaa-short-dutch-top-100",
+          "aaa-philosophy-top-100"
         ],
         "memberships": [
           {
+            "familyId": "nederlands",
+            "size": "top-10",
+            "position": 4
+          },
+          {
+            "familyId": "nederlands",
+            "size": "top-100",
+            "position": 4
+          },
+          {
             "familyId": "kort",
             "size": "top-100",
-            "position": 46
+            "position": 36
+          },
+          {
+            "familyId": "kort-nederlands",
+            "size": "top-10",
+            "position": 2
+          },
+          {
+            "familyId": "kort-nederlands",
+            "size": "top-100",
+            "position": 2
+          },
+          {
+            "familyId": "philosophy",
+            "size": "top-100",
+            "position": 100
           }
         ]
       },
@@ -35834,7 +42446,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 92
+            "position": 94
           }
         ]
       },
@@ -36662,7 +43274,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 59
+            "position": 61
           }
         ]
       },
@@ -36875,7 +43487,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 58
+            "position": 60
           }
         ]
       },
@@ -37295,7 +43907,7 @@ window.TOP_ARTICLES = {
         "author": "Lieke Marsman",
         "siteName": "readwise-upload-epub",
         "category": "epub",
-        "language": null,
+        "language": "Nederlands",
         "readingTime": "2 hrs 7 mins",
         "readingMinutes": 127,
         "wordCount": 33608,
@@ -37321,7 +43933,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 78
+            "position": 72
           }
         ]
       },
@@ -37400,7 +44012,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 89
+            "position": 90
           },
           {
             "familyId": "philosophy",
@@ -37495,12 +44107,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 95
+            "position": 96
           },
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 50
+            "position": 51
           }
         ]
       },
@@ -37959,7 +44571,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 84
+            "position": 85
           },
           {
             "familyId": "software-development",
@@ -38109,7 +44721,7 @@ window.TOP_ARTICLES = {
         "author": "AI Report",
         "siteName": "beehiiv.com",
         "category": "email",
-        "language": null,
+        "language": "Nederlands",
         "readingTime": "5 mins",
         "readingMinutes": 5,
         "wordCount": 1315,
@@ -38128,13 +44740,37 @@ window.TOP_ARTICLES = {
         ],
         "coreInterests": [],
         "alsoIn": [
-          "aaa-luchtig-top-100"
+          "aaa-dutch-top-10",
+          "aaa-dutch-top-100",
+          "aaa-luchtig-top-100",
+          "aaa-luchtig-nederlands-top-10",
+          "aaa-luchtig-nederlands-top-100"
         ],
         "memberships": [
           {
+            "familyId": "nederlands",
+            "size": "top-10",
+            "position": 6
+          },
+          {
+            "familyId": "nederlands",
+            "size": "top-100",
+            "position": 6
+          },
+          {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 64
+            "position": 54
+          },
+          {
+            "familyId": "luchtig-nederlands",
+            "size": "top-10",
+            "position": 2
+          },
+          {
+            "familyId": "luchtig-nederlands",
+            "size": "top-100",
+            "position": 2
           }
         ]
       },
@@ -38172,7 +44808,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 95
+            "position": 96
           }
         ]
       },
@@ -38216,7 +44852,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 94
+            "position": 95
           }
         ]
       },
@@ -38451,7 +45087,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "algemeen",
             "size": "top-100",
-            "position": 43
+            "position": 44
           },
           {
             "familyId": "social-studies",
@@ -38581,7 +45217,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 83
+            "position": 84
           }
         ]
       },
@@ -38734,7 +45370,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 91
+            "position": 93
           }
         ]
       },
@@ -38809,7 +45445,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 91
+            "position": 92
           }
         ]
       },
@@ -38972,7 +45608,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 82
+            "position": 83
           }
         ]
       },
@@ -39134,7 +45770,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 45
+            "position": 46
           }
         ]
       },
@@ -40414,7 +47050,7 @@ window.TOP_ARTICLES = {
         "author": "De Ongelooflijke",
         "siteName": "Substack",
         "category": "email",
-        "language": null,
+        "language": "Nederlands",
         "readingTime": "16 mins",
         "readingMinutes": 16,
         "wordCount": 4225,
@@ -40436,13 +47072,31 @@ window.TOP_ARTICLES = {
           "sociologie"
         ],
         "alsoIn": [
+          "aaa-dutch-top-10",
+          "aaa-dutch-top-100",
+          "aaa-social-studies-top-100",
           "aaa-philosophy-top-100"
         ],
         "memberships": [
           {
+            "familyId": "nederlands",
+            "size": "top-10",
+            "position": 3
+          },
+          {
+            "familyId": "nederlands",
+            "size": "top-100",
+            "position": 3
+          },
+          {
+            "familyId": "social-studies",
+            "size": "top-100",
+            "position": 94
+          },
+          {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 58
+            "position": 50
           }
         ]
       },
@@ -40481,7 +47135,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 27
+            "position": 28
           }
         ]
       },
@@ -40730,7 +47384,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 96
+            "position": 97
           }
         ]
       },
@@ -40768,7 +47422,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 67
+            "position": 68
           }
         ]
       },
@@ -40854,7 +47508,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "algemeen",
             "size": "top-100",
-            "position": 46
+            "position": 47
           },
           {
             "familyId": "scrum",
@@ -40909,7 +47563,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 50
+            "position": 52
           }
         ]
       },
@@ -41024,7 +47678,7 @@ window.TOP_ARTICLES = {
         "author": "Lars Tummers - Werknotities",
         "siteName": "Substack",
         "category": "email",
-        "language": null,
+        "language": "Nederlands",
         "readingTime": "4 mins",
         "readingMinutes": 4,
         "wordCount": 925,
@@ -41045,13 +47699,37 @@ window.TOP_ARTICLES = {
           "agile"
         ],
         "alsoIn": [
-          "aaa-short-top-100"
+          "aaa-dutch-top-10",
+          "aaa-dutch-top-100",
+          "aaa-short-top-100",
+          "aaa-short-dutch-top-10",
+          "aaa-short-dutch-top-100"
         ],
         "memberships": [
           {
+            "familyId": "nederlands",
+            "size": "top-10",
+            "position": 7
+          },
+          {
+            "familyId": "nederlands",
+            "size": "top-100",
+            "position": 7
+          },
+          {
             "familyId": "kort",
             "size": "top-100",
-            "position": 75
+            "position": 67
+          },
+          {
+            "familyId": "kort-nederlands",
+            "size": "top-10",
+            "position": 3
+          },
+          {
+            "familyId": "kort-nederlands",
+            "size": "top-100",
+            "position": 3
           }
         ]
       },
@@ -41168,7 +47846,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "algemeen",
             "size": "top-100",
-            "position": 73
+            "position": 74
           },
           {
             "familyId": "scrum",
@@ -41341,7 +48019,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 90
+            "position": 92
           }
         ]
       },
@@ -41498,7 +48176,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 81
+            "position": 82
           },
           {
             "familyId": "software-development",
@@ -41675,7 +48353,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 54
+            "position": 55
           }
         ]
       },
@@ -41713,7 +48391,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 57
+            "position": 58
           }
         ]
       },
@@ -41789,7 +48467,7 @@ window.TOP_ARTICLES = {
         "author": "AI Report",
         "siteName": "beehiiv.com",
         "category": "email",
-        "language": null,
+        "language": "Nederlands",
         "readingTime": "7 mins",
         "readingMinutes": 7,
         "wordCount": 1715,
@@ -41811,24 +48489,54 @@ window.TOP_ARTICLES = {
         ],
         "alsoIn": [
           "aaa-top-100",
+          "aaa-dutch-top-10",
+          "aaa-dutch-top-100",
+          "aaa-luchtig-top-10",
           "aaa-luchtig-top-100",
+          "aaa-luchtig-nederlands-top-10",
+          "aaa-luchtig-nederlands-top-100",
           "aaa-philosophy-top-100"
         ],
         "memberships": [
           {
             "familyId": "algemeen",
             "size": "top-100",
-            "position": 47
+            "position": 39
+          },
+          {
+            "familyId": "nederlands",
+            "size": "top-10",
+            "position": 1
+          },
+          {
+            "familyId": "nederlands",
+            "size": "top-100",
+            "position": 1
+          },
+          {
+            "familyId": "luchtig",
+            "size": "top-10",
+            "position": 9
           },
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 11
+            "position": 9
+          },
+          {
+            "familyId": "luchtig-nederlands",
+            "size": "top-10",
+            "position": 1
+          },
+          {
+            "familyId": "luchtig-nederlands",
+            "size": "top-100",
+            "position": 1
           },
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 35
+            "position": 25
           }
         ]
       },
@@ -41839,7 +48547,7 @@ window.TOP_ARTICLES = {
         "author": "Ernst-Jan Pfauth",
         "siteName": null,
         "category": "email",
-        "language": null,
+        "language": "Nederlands",
         "readingTime": "2 mins",
         "readingMinutes": 2,
         "wordCount": 473,
@@ -41859,24 +48567,48 @@ window.TOP_ARTICLES = {
         "coreInterests": [],
         "alsoIn": [
           "aaa-top-100",
+          "aaa-dutch-top-10",
+          "aaa-dutch-top-100",
           "aaa-short-top-10",
-          "aaa-short-top-100"
+          "aaa-short-top-100",
+          "aaa-short-dutch-top-10",
+          "aaa-short-dutch-top-100"
         ],
         "memberships": [
           {
             "familyId": "algemeen",
             "size": "top-100",
-            "position": 83
+            "position": 63
+          },
+          {
+            "familyId": "nederlands",
+            "size": "top-10",
+            "position": 2
+          },
+          {
+            "familyId": "nederlands",
+            "size": "top-100",
+            "position": 2
           },
           {
             "familyId": "kort",
             "size": "top-10",
-            "position": 9
+            "position": 4
           },
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 9
+            "position": 4
+          },
+          {
+            "familyId": "kort-nederlands",
+            "size": "top-10",
+            "position": 1
+          },
+          {
+            "familyId": "kort-nederlands",
+            "size": "top-100",
+            "position": 1
           }
         ]
       },
@@ -41953,7 +48685,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 87
+            "position": 88
           }
         ]
       },
@@ -42031,7 +48763,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 44
+            "position": 45
           },
           {
             "familyId": "philosophy",
@@ -42075,7 +48807,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 85
+            "position": 87
           }
         ]
       },
@@ -42200,7 +48932,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 63
+            "position": 64
           },
           {
             "familyId": "software-development",
@@ -42241,7 +48973,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 86
+            "position": 87
           }
         ]
       },
@@ -42416,7 +49148,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 62
+            "position": 63
           }
         ]
       },
@@ -42455,7 +49187,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "algemeen",
             "size": "top-100",
-            "position": 72
+            "position": 73
           },
           {
             "familyId": "scrum",
@@ -42536,7 +49268,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 80
+            "position": 81
           }
         ]
       },
@@ -42705,7 +49437,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 79
+            "position": 80
           },
           {
             "familyId": "software-development",
@@ -42832,7 +49564,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 52
+            "position": 53
           }
         ]
       },
@@ -42874,7 +49606,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 97
+            "position": 98
           },
           {
             "familyId": "philosophy",
@@ -42918,7 +49650,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 51
+            "position": 52
           }
         ]
       },
@@ -42957,7 +49689,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 56
+            "position": 57
           },
           {
             "familyId": "philosophy",
@@ -43001,52 +49733,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "algemeen",
             "size": "top-100",
-            "position": 71
+            "position": 72
           },
           {
             "familyId": "scrum",
             "size": "top-100",
             "position": 28
-          }
-        ]
-      },
-      {
-        "position": null,
-        "id": "01m4zx1a1pn6z4da6vt7atg4ce",
-        "title": "RIVYAYR PIMICÎWAN: We Are Always Somewhere",
-        "author": "Brennan Kenneth Brown",
-        "siteName": "brennan.day",
-        "category": "rss",
-        "language": null,
-        "readingTime": "12 mins",
-        "readingMinutes": 12,
-        "wordCount": 3106,
-        "publishedDate": "2026-10-16",
-        "savedDate": "2026-10-15T13:46:38.590000+00:00",
-        "imageUrl": "https://brennan.day/assets/images/blog/typicalnatives.jpg",
-        "sourceUrl": "https://brennan.day/rivyayr-pimiciwan-we-are-always-somewhere/",
-        "readwiseUrl": "https://read.readwise.io/read/01m4zx1a1pn6z4da6vt7atg4ce",
-        "summary": "On October 11, 1869, nineteen unarmed Métis stopped a Canadian survey crew by standing on its chain, refusing to let a square grid be laid over our river lots. On the Whanganui River, declared a legal person in 2017 after 140 years of Māori struggle; Te Urewera, which owns itself; the Atrato, the Magpie, the Klamath, and wild rice suing the state of Minnesota. On Two-Spirit, a word that arrived in a dream in Winnipeg in 1990, Balboa's dogs, We'wha shaking the president's hand, and a province named for the sound water makes. Liquid has no shape of its own, and bodies can refuse the container. On Shoal Lake 40, acknowledgement, and rewilding ourselves. Both us, in whole, and our land must be sovereign.",
-        "whyRead": "Raakt je interesse in politieke filosofie, geschiedenis en de verhouding tussen mens, land en gemeenschap. Brown verbindt Indigenous sovereignty, rechten van de natuur en persoonlijke identiteit in een beeldend essay.",
-        "bestMoment": "reflectief",
-        "tags": [
-          "environment & sustainability",
-          "history",
-          "political philosophy"
-        ],
-        "coreInterests": [
-          "filosofie",
-          "ideologie",
-          "geschiedenis"
-        ],
-        "alsoIn": [
-          "aaa-philosophy-top-100"
-        ],
-        "memberships": [
-          {
-            "familyId": "philosophy",
-            "size": "top-100",
-            "position": 100
           }
         ]
       },
@@ -43085,7 +49777,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 83
+            "position": 84
           }
         ]
       },
@@ -43125,7 +49817,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "algemeen",
             "size": "top-100",
-            "position": 65
+            "position": 66
           },
           {
             "familyId": "luchtig",
@@ -43250,7 +49942,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "algemeen",
             "size": "top-100",
-            "position": 45
+            "position": 46
           },
           {
             "familyId": "scrum",
@@ -43639,7 +50331,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 98
+            "position": 99
           }
         ]
       },
@@ -43715,7 +50407,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 74
+            "position": 75
           }
         ]
       },
@@ -43798,7 +50490,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 89
+            "position": 91
           }
         ]
       },
@@ -44123,7 +50815,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "algemeen",
             "size": "top-100",
-            "position": 64
+            "position": 65
           },
           {
             "familyId": "scrum",
@@ -44172,7 +50864,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 88
+            "position": 90
           },
           {
             "familyId": "software-development",
@@ -44410,7 +51102,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 61
+            "position": 62
           }
         ]
       },
@@ -44497,7 +51189,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "algemeen",
             "size": "top-100",
-            "position": 70
+            "position": 71
           },
           {
             "familyId": "social-studies",
@@ -44549,17 +51241,17 @@ window.TOP_ARTICLES = {
           {
             "familyId": "algemeen",
             "size": "top-100",
-            "position": 78
+            "position": 79
           },
           {
             "familyId": "kort",
             "size": "top-10",
-            "position": 7
+            "position": 8
           },
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 7
+            "position": 8
           },
           {
             "familyId": "scrum",
@@ -44615,7 +51307,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 34
+            "position": 35
           }
         ]
       },
@@ -45159,7 +51851,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 43
+            "position": 44
           },
           {
             "familyId": "scrum",
@@ -45247,7 +51939,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 55
+            "position": 56
           }
         ]
       },
@@ -45419,7 +52111,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 87
+            "position": 89
           },
           {
             "familyId": "software-development",
@@ -45626,12 +52318,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "videos",
             "size": "top-10",
-            "position": 9
+            "position": 10
           },
           {
             "familyId": "videos",
             "size": "top-100",
-            "position": 9
+            "position": 10
           }
         ]
       },
@@ -45771,7 +52463,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 26
+            "position": 27
           }
         ]
       },
@@ -45846,7 +52538,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "algemeen",
             "size": "top-100",
-            "position": 76
+            "position": 77
           },
           {
             "familyId": "software-development",
@@ -46627,7 +53319,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "algemeen",
             "size": "top-100",
-            "position": 40
+            "position": 41
           },
           {
             "familyId": "kort",
@@ -47185,7 +53877,7 @@ window.TOP_ARTICLES = {
         "author": "AllMindsThrive",
         "siteName": "YouTube",
         "category": "video",
-        "language": null,
+        "language": "Nederlands",
         "readingTime": null,
         "readingMinutes": null,
         "wordCount": null,
@@ -47208,19 +53900,37 @@ window.TOP_ARTICLES = {
           "agile"
         ],
         "alsoIn": [
+          "aaa-dutch-top-10",
+          "aaa-dutch-top-100",
+          "video-top-10",
           "video-top-100",
           "aaa-adhd-top-100"
         ],
         "memberships": [
           {
+            "familyId": "nederlands",
+            "size": "top-10",
+            "position": 5
+          },
+          {
+            "familyId": "nederlands",
+            "size": "top-100",
+            "position": 5
+          },
+          {
+            "familyId": "videos",
+            "size": "top-10",
+            "position": 9
+          },
+          {
             "familyId": "videos",
             "size": "top-100",
-            "position": 12
+            "position": 9
           },
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 30
+            "position": 27
           }
         ]
       },
@@ -47259,7 +53969,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 40
+            "position": 41
           },
           {
             "familyId": "software-development",
@@ -47311,12 +54021,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-10",
-            "position": 9
+            "position": 10
           },
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 9
+            "position": 10
           },
           {
             "familyId": "social-studies",
@@ -47429,7 +54139,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 73
+            "position": 74
           }
         ]
       },
@@ -47635,7 +54345,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 91
+            "position": 93
           },
           {
             "familyId": "videos",
@@ -47753,7 +54463,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "algemeen",
             "size": "top-100",
-            "position": 39
+            "position": 40
           },
           {
             "familyId": "social-studies",
@@ -47806,7 +54516,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "algemeen",
             "size": "top-100",
-            "position": 42
+            "position": 43
           },
           {
             "familyId": "social-studies",
@@ -48048,7 +54758,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "algemeen",
             "size": "top-100",
-            "position": 75
+            "position": 76
           },
           {
             "familyId": "scrum",
@@ -48284,7 +54994,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 39
+            "position": 40
           },
           {
             "familyId": "software-development",
@@ -48321,19 +55031,13 @@ window.TOP_ARTICLES = {
           "agile"
         ],
         "alsoIn": [
-          "aaa-scrum-top-100",
-          "aaa-social-studies-top-100"
+          "aaa-scrum-top-100"
         ],
         "memberships": [
           {
             "familyId": "scrum",
             "size": "top-100",
             "position": 39
-          },
-          {
-            "familyId": "social-studies",
-            "size": "top-100",
-            "position": 100
           }
         ]
       },
@@ -48460,7 +55164,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 60
+            "position": 61
           }
         ]
       },
@@ -48505,7 +55209,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 53
+            "position": 54
           }
         ]
       },
@@ -48682,7 +55386,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "algemeen",
             "size": "top-100",
-            "position": 41
+            "position": 42
           },
           {
             "familyId": "scrum",
@@ -48840,7 +55544,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 99
+            "position": 100
           }
         ]
       },
@@ -48924,7 +55628,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 33
+            "position": 34
           }
         ]
       },
@@ -49113,7 +55817,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 57
+            "position": 58
           }
         ]
       },
@@ -49424,7 +56128,7 @@ window.TOP_ARTICLES = {
         "author": "Rocher",
         "siteName": "substack.com",
         "category": "article",
-        "language": null,
+        "language": "Nederlands",
         "readingTime": "4 mins",
         "readingMinutes": 4,
         "wordCount": 828,
@@ -49447,19 +56151,55 @@ window.TOP_ARTICLES = {
           "sociologie"
         ],
         "alsoIn": [
+          "aaa-dutch-top-10",
+          "aaa-dutch-top-100",
           "aaa-short-top-100",
-          "aaa-luchtig-top-100"
+          "aaa-short-dutch-top-10",
+          "aaa-short-dutch-top-100",
+          "aaa-luchtig-top-100",
+          "aaa-luchtig-nederlands-top-10",
+          "aaa-luchtig-nederlands-top-100"
         ],
         "memberships": [
           {
+            "familyId": "nederlands",
+            "size": "top-10",
+            "position": 9
+          },
+          {
+            "familyId": "nederlands",
+            "size": "top-100",
+            "position": 9
+          },
+          {
             "familyId": "kort",
             "size": "top-100",
-            "position": 97
+            "position": 86
+          },
+          {
+            "familyId": "kort-nederlands",
+            "size": "top-10",
+            "position": 5
+          },
+          {
+            "familyId": "kort-nederlands",
+            "size": "top-100",
+            "position": 5
           },
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 93
+            "position": 91
+          },
+          {
+            "familyId": "luchtig-nederlands",
+            "size": "top-10",
+            "position": 4
+          },
+          {
+            "familyId": "luchtig-nederlands",
+            "size": "top-100",
+            "position": 4
           }
         ]
       },
@@ -49504,7 +56244,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 59
+            "position": 60
           },
           {
             "familyId": "adhd",
@@ -49554,7 +56294,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 58
+            "position": 59
           },
           {
             "familyId": "adhd",
@@ -49599,12 +56339,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 37
+            "position": 38
           },
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 27
+            "position": 28
           }
         ]
       },
@@ -50058,17 +56798,17 @@ window.TOP_ARTICLES = {
           {
             "familyId": "algemeen",
             "size": "top-100",
-            "position": 77
+            "position": 78
           },
           {
             "familyId": "kort",
             "size": "top-10",
-            "position": 6
+            "position": 7
           },
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 6
+            "position": 7
           },
           {
             "familyId": "scrum",
@@ -50152,7 +56892,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 72
+            "position": 73
           }
         ]
       },
@@ -50344,17 +57084,17 @@ window.TOP_ARTICLES = {
           {
             "familyId": "algemeen",
             "size": "top-100",
-            "position": 74
+            "position": 75
           },
           {
             "familyId": "kort",
             "size": "top-10",
-            "position": 5
+            "position": 6
           },
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 5
+            "position": 6
           },
           {
             "familyId": "scrum",
@@ -51208,7 +57948,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 42
+            "position": 43
           },
           {
             "familyId": "software-development",
@@ -51750,7 +58490,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 32
+            "position": 33
           }
         ]
       },
@@ -51908,7 +58648,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 56
+            "position": 57
           }
         ]
       },
@@ -52222,7 +58962,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "algemeen",
             "size": "top-100",
-            "position": 63
+            "position": 64
           },
           {
             "familyId": "scrum",
@@ -52237,7 +58977,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 31
+            "position": 32
           }
         ]
       },
@@ -52323,12 +59063,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-10",
-            "position": 2
+            "position": 3
           },
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 2
+            "position": 3
           }
         ]
       },
@@ -52414,12 +59154,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-10",
-            "position": 4
+            "position": 5
           },
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 4
+            "position": 5
           },
           {
             "familyId": "scrum",
@@ -52951,7 +59691,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "videos",
             "size": "top-100",
-            "position": 11
+            "position": 12
           }
         ]
       },
@@ -53146,19 +59886,13 @@ window.TOP_ARTICLES = {
           "agile"
         ],
         "alsoIn": [
-          "video-top-10",
           "video-top-100"
         ],
         "memberships": [
           {
             "familyId": "videos",
-            "size": "top-10",
-            "position": 10
-          },
-          {
-            "familyId": "videos",
             "size": "top-100",
-            "position": 10
+            "position": 11
           }
         ]
       },
@@ -53478,7 +60212,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 54
+            "position": 55
           },
           {
             "familyId": "philosophy",
@@ -53618,7 +60352,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "algemeen",
             "size": "top-100",
-            "position": 69
+            "position": 70
           },
           {
             "familyId": "social-studies",
@@ -54003,7 +60737,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "algemeen",
             "size": "top-100",
-            "position": 68
+            "position": 69
           },
           {
             "familyId": "social-studies",
@@ -54054,7 +60788,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "algemeen",
             "size": "top-100",
-            "position": 82
+            "position": 83
           },
           {
             "familyId": "luchtig",
@@ -54209,12 +60943,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 86
+            "position": 88
           },
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 85
+            "position": 86
           }
         ]
       },
@@ -54346,7 +61080,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 55
+            "position": 56
           }
         ]
       },
@@ -54453,7 +61187,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 67
+            "position": 68
           }
         ]
       },
@@ -54510,7 +61244,7 @@ window.TOP_ARTICLES = {
         "author": "read.readwise.io",
         "siteName": "readwise.io",
         "category": "epub",
-        "language": null,
+        "language": "Nederlands",
         "readingTime": "16 hrs 45 mins",
         "readingMinutes": 1005,
         "wordCount": 266259,
@@ -54541,12 +61275,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-10",
-            "position": 3
+            "position": 2
           },
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 3
+            "position": 2
           }
         ]
       },
@@ -54557,7 +61291,7 @@ window.TOP_ARTICLES = {
         "author": "read.readwise.io",
         "siteName": "readwise.io",
         "category": "epub",
-        "language": null,
+        "language": "Nederlands",
         "readingTime": "4 hrs 53 mins",
         "readingMinutes": 293,
         "wordCount": 77522,
@@ -54574,8 +61308,16 @@ window.TOP_ARTICLES = {
           "professional development"
         ],
         "coreInterests": [],
-        "alsoIn": [],
-        "memberships": []
+        "alsoIn": [
+          "boek-top-100"
+        ],
+        "memberships": [
+          {
+            "familyId": "boeken",
+            "size": "top-100",
+            "position": 97
+          }
+        ]
       },
       {
         "position": null,
@@ -54728,7 +61470,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 66
+            "position": 67
           }
         ]
       },
@@ -54880,7 +61622,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 77
+            "position": 78
           }
         ]
       },
@@ -54983,7 +61725,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 57
+            "position": 59
           }
         ]
       },
@@ -55026,7 +61768,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "algemeen",
             "size": "top-100",
-            "position": 67
+            "position": 68
           },
           {
             "familyId": "social-studies",
@@ -55327,7 +62069,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "social-studies",
             "size": "top-100",
-            "position": 96
+            "position": 97
           },
           {
             "familyId": "adhd",
@@ -55470,7 +62212,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "algemeen",
             "size": "top-100",
-            "position": 44
+            "position": 45
           },
           {
             "familyId": "social-studies",
@@ -55517,7 +62259,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 52
+            "position": 53
           }
         ]
       },
@@ -55894,12 +62636,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 38
+            "position": 39
           },
           {
             "familyId": "adhd",
             "size": "top-100",
-            "position": 29
+            "position": 30
           },
           {
             "familyId": "philosophy",
@@ -55946,17 +62688,17 @@ window.TOP_ARTICLES = {
           {
             "familyId": "algemeen",
             "size": "top-100",
-            "position": 81
+            "position": 82
           },
           {
             "familyId": "kort",
             "size": "top-10",
-            "position": 8
+            "position": 9
           },
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 8
+            "position": 9
           },
           {
             "familyId": "luchtig",
@@ -55966,7 +62708,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 30
+            "position": 31
           }
         ]
       },
@@ -56007,12 +62749,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "algemeen",
             "size": "top-100",
-            "position": 79
+            "position": 80
           },
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 25
+            "position": 26
           }
         ]
       },
@@ -56151,7 +62893,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "algemeen",
             "size": "top-100",
-            "position": 80
+            "position": 81
           },
           {
             "familyId": "software-development",
@@ -56161,7 +62903,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 29
+            "position": 30
           }
         ]
       },
@@ -56295,7 +63037,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "algemeen",
             "size": "top-100",
-            "position": 66
+            "position": 67
           },
           {
             "familyId": "social-studies",
@@ -56420,7 +63162,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 47
+            "position": 48
           }
         ]
       },
@@ -56503,7 +63245,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 84
+            "position": 85
           }
         ]
       },
@@ -56723,7 +63465,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 78
+            "position": 79
           }
         ]
       },
@@ -56840,7 +63582,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 90
+            "position": 92
           },
           {
             "familyId": "software-development",
@@ -57079,7 +63821,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 99
+            "position": 100
           }
         ]
       },
@@ -57343,7 +64085,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 62
+            "position": 63
           }
         ]
       },
@@ -57491,7 +64233,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "philosophy",
             "size": "top-100",
-            "position": 28
+            "position": 29
           }
         ]
       },
@@ -57527,7 +64269,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 97
+            "position": 98
           }
         ]
       },
@@ -58284,7 +65026,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 61
+            "position": 62
           }
         ]
       },
@@ -58386,7 +65128,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 74
+            "position": 75
           }
         ]
       },
@@ -58423,7 +65165,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 56
+            "position": 58
           }
         ]
       },
@@ -58552,7 +65294,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 42
+            "position": 43
           }
         ]
       },
@@ -58625,7 +65367,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 92
+            "position": 93
           }
         ]
       },
@@ -58802,7 +65544,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 55
+            "position": 57
           }
         ]
       },
@@ -58894,7 +65636,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 45
+            "position": 46
           }
         ]
       },
@@ -58957,7 +65699,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "luchtig",
             "size": "top-100",
-            "position": 88
+            "position": 89
           }
         ]
       },
@@ -58994,7 +65736,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 46
+            "position": 47
           }
         ]
       },
@@ -59062,7 +65804,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 44
+            "position": 45
           }
         ]
       },
@@ -59140,7 +65882,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 49
+            "position": 51
           }
         ]
       },
@@ -59207,7 +65949,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 94
+            "position": 95
           }
         ]
       },
@@ -59218,7 +65960,7 @@ window.TOP_ARTICLES = {
         "author": "Hannah Arendt",
         "siteName": "readwise.io",
         "category": "epub",
-        "language": null,
+        "language": "Nederlands",
         "readingTime": "42 mins",
         "readingMinutes": 42,
         "wordCount": 11085,
@@ -59406,7 +66148,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 54
+            "position": 56
           }
         ]
       },
@@ -59441,7 +66183,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 65
+            "position": 66
           }
         ]
       },
@@ -59452,7 +66194,7 @@ window.TOP_ARTICLES = {
         "author": "Roland Grootenboer",
         "siteName": "readwise.io",
         "category": "epub",
-        "language": null,
+        "language": "Nederlands",
         "readingTime": "6 hrs 35 mins",
         "readingMinutes": 395,
         "wordCount": 104536,
@@ -59479,7 +66221,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 70
+            "position": 55
           }
         ]
       },
@@ -59517,7 +66259,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 64
+            "position": 65
           }
         ]
       },
@@ -59555,7 +66297,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 63
+            "position": 64
           }
         ]
       },
@@ -59590,7 +66332,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 93
+            "position": 94
           }
         ]
       },
@@ -59626,7 +66368,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 90
+            "position": 91
           }
         ]
       },
@@ -59849,7 +66591,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 76
+            "position": 77
           }
         ]
       },
@@ -59888,7 +66630,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 95
+            "position": 96
           }
         ]
       },
@@ -59924,7 +66666,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 53
+            "position": 54
           }
         ]
       },
@@ -59962,7 +66704,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 43
+            "position": 44
           }
         ]
       },
@@ -59998,7 +66740,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 75
+            "position": 76
           }
         ]
       },
@@ -60242,7 +66984,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 48
+            "position": 50
           }
         ]
       },
@@ -60356,7 +67098,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 69
+            "position": 70
           }
         ]
       },
@@ -60433,7 +67175,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 73
+            "position": 74
           }
         ]
       },
@@ -60462,16 +67204,8 @@ window.TOP_ARTICLES = {
           "professional development"
         ],
         "coreInterests": [],
-        "alsoIn": [
-          "boek-top-100"
-        ],
-        "memberships": [
-          {
-            "familyId": "boeken",
-            "size": "top-100",
-            "position": 100
-          }
-        ]
+        "alsoIn": [],
+        "memberships": []
       },
       {
         "position": null,
@@ -60592,7 +67326,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 72
+            "position": 73
           }
         ]
       },
@@ -60702,7 +67436,7 @@ window.TOP_ARTICLES = {
         "author": "Bill Bryson",
         "siteName": "readwise.io",
         "category": "epub",
-        "language": null,
+        "language": "Nederlands",
         "readingTime": "12 hrs 53 mins",
         "readingMinutes": 773,
         "wordCount": 204761,
@@ -60729,7 +67463,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 51
+            "position": 42
           }
         ]
       },
@@ -60740,7 +67474,7 @@ window.TOP_ARTICLES = {
         "author": "Bill Gates",
         "siteName": "readwise.io",
         "category": "epub",
-        "language": null,
+        "language": "Nederlands",
         "readingTime": "5 hrs 31 mins",
         "readingMinutes": 331,
         "wordCount": 87452,
@@ -60765,7 +67499,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "boeken",
             "size": "top-100",
-            "position": 96
+            "position": 90
           }
         ]
       },
@@ -60841,7 +67575,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "kort",
             "size": "top-100",
-            "position": 71
+            "position": 72
           },
           {
             "familyId": "luchtig",
@@ -61171,38 +67905,38 @@ window.TOP_ARTICLES = {
           "position": 11
         },
         {
+          "id": "01m5pjg0w7090h1rpxgn62420x",
+          "title": "Interessante dingen bestaan niet; geïnteresseerde mensen wel",
+          "position": 12
+        },
+        {
           "id": "01m95ghnz1jxm7dv1w3pkxyar2",
           "title": "Bliss—a-second-by-second joy and gratitude at the gift of being alive, conscious—lies on the other side of crushin…",
-          "position": 12
+          "position": 13
         },
         {
           "id": "01m3pjg369bw4jqvs3yyqshcxw",
           "title": "The Power That Shapes Who You Think You Should Be (Often Without You Even Noticing)",
-          "position": 13
+          "position": 14
         },
         {
           "id": "01m4yvw2405j0m7sdqs200ng1s",
           "title": "To Switch, or Not to Switch the AI Model",
-          "position": 14
+          "position": 15
         },
         {
           "id": "01m630n1qbyvwk2m7e32eefkbv",
           "title": "The Product Backlog Refinement Agent",
-          "position": 15
+          "position": 16
         },
         {
           "id": "01m4jp40rkevzjv5xyngmtthj0",
           "title": "How to make your team read your mind",
-          "position": 16
+          "position": 17
         },
         {
           "id": "01m4z5q54rtrdm9myd5phvam7t",
           "title": "Why does music move us?",
-          "position": 17
-        },
-        {
-          "id": "01m5pjg0w7090h1rpxgn62420x",
-          "title": "Interessante dingen bestaan niet; geïnteresseerde mensen wel",
           "position": 18
         },
         {
@@ -61221,23 +67955,23 @@ window.TOP_ARTICLES = {
           "position": 21
         },
         {
+          "id": "01m5m4makfc0pnx0qq5sdbff6g",
+          "title": "Je kunt ambitie niet wegmediteren",
+          "position": 22
+        },
+        {
           "id": "01m649bjfce5r8g5khpzxmmtb5",
           "title": "What I learned about power from LBJ and Robert Moses",
-          "position": 22
+          "position": 23
         },
         {
           "id": "01m3xsf7y0hmmx9v9c5h5sak2f",
           "title": "Inventing and Implementing “The Scrum Master Dilemma Game”",
-          "position": 23
+          "position": 24
         },
         {
           "id": "01m42nfy60gm6jzew68zd47tab",
           "title": "The Ticket Is Not The Work",
-          "position": 24
-        },
-        {
-          "id": "01m4zyxsb59qr3v6e8t0tvtn61",
-          "title": "I'm not asking for a Scrum Master. I'm asking for a name on a line.",
           "position": 25
         }
       ]
