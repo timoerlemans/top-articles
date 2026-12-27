@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-// Verstuurt bij iedere run een willekeurig kort artikel uit een
-// willekeurig gekozen kerninteresse.
+// Verstuurt bij iedere run het leesmenu van de dag. Zonder bruikbaar hoofdgerecht valt de mail
+// terug op één willekeurig kort artikel uit een willekeurig gekozen kerninteresse.
 
 import { readFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
@@ -9,6 +9,8 @@ import { z } from "zod";
 
 import { buildCoreInterestEmail, CORE_INTEREST_LABELS, coreInterestRandomFor, selectCoreInterestArticle } from "./lib/core-interest-email.js";
 import type { CoreInterestCandidate, CoreInterestPriorityWeights } from "./lib/core-interest-email.js";
+import { buildReadingMenuEmail, planDailyMenu } from "./lib/reading-menu-email.js";
+import { parseTopArticlePriority, parseTopArticles } from "../src/types/browser-data.js";
 import { DIRECT_DOMAIN_TAGS } from "./lib/priority-document.js";
 import type { DirectDomain } from "./lib/priority-document.js";
 import { resendEmailResponseSchema } from "./lib/external-schemas.js";
@@ -69,13 +71,13 @@ const prioritySchema = z.object({
   })),
 });
 
-async function loadGenerated<T>(path: string, globalName: string, schema: z.ZodType<T>): Promise<T> {
+async function loadGenerated(path: string, globalName: string): Promise<unknown> {
   const raw = await readFile(path, "utf8");
   const match = raw.match(new RegExp(`${globalName}\\s*=\\s*(\\{[\\s\\S]*\\});?\\s*$`));
   if (!match?.[1]) {
     throw new Error(`Kon ${globalName} niet vinden in ${path}`);
   }
-  return schema.parse(JSON.parse(match[1]));
+  return JSON.parse(match[1]);
 }
 
 function dateLabel(date: Date): string {
@@ -85,6 +87,10 @@ function dateLabel(date: Date): string {
     month: "long",
     year: "numeric",
   }).format(date);
+}
+
+function menuDateLabel(date: Date): string {
+  return new Intl.DateTimeFormat("nl-NL", { timeZone: TIME_ZONE, weekday: "long", day: "numeric", month: "long" }).format(date);
 }
 
 interface MailSettings { apiKey: string; from: string; to: string; }
@@ -119,10 +125,28 @@ async function main(): Promise<void> {
   const now = new Date();
   const mailSettings = readMailSettings();
 
-  const [data, priority] = await Promise.all([
-    loadGenerated(DATA_FILE, "window.TOP_ARTICLES", dataSchema),
-    loadGenerated(PRIORITY_FILE, "window.TOP_ARTICLE_PRIORITY", prioritySchema),
+  const [rawData, rawPriority] = await Promise.all([
+    loadGenerated(DATA_FILE, "window.TOP_ARTICLES"),
+    loadGenerated(PRIORITY_FILE, "window.TOP_ARTICLE_PRIORITY"),
   ]);
+  const articles = parseTopArticles(rawData);
+  const menu = articles?.readingMenu
+    ? planDailyMenu({
+      catalog: articles.catalog.items,
+      profiles: articles.readingMenu.profiles,
+      scores: parseTopArticlePriority(rawPriority)?.items ?? {},
+      readIds: [],
+    }, now)
+    : [];
+  if (menu.some(({ course }) => course === "hoofdgerecht")) {
+    await sendEmail(mailSettings, buildReadingMenuEmail(menu, menuDateLabel(now)));
+    console.log(`Leesmenu verstuurd met ${String(menu.length)} gangen.`);
+    return;
+  }
+  console.warn("Geen bruikbaar leesmenu; de mail valt terug op één kerninteresse-artikel.");
+
+  const data = dataSchema.parse(rawData);
+  const priority = prioritySchema.parse(rawPriority);
   const coreInterestPriority: CoreInterestPriorityWeights = {
     order: priority.coreInterestPriority.order,
     weights: priority.coreInterestPriority.weights,

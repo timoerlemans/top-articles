@@ -325,8 +325,8 @@ Open daarna `index.html` direct in de browser (geen webserver nodig).
 priority-sync. Daarna volgen alleen na succes de algemene archive-flow, archive-cleanup en de
 finale refresh/publicatie. Alleen de root-workflow is handmatig dispatchbaar; gebruik voor een
 expliciete run een unieke `request_id`, waarna de child-runs via `workflow_run` automatisch volgen.
-De refresh-workflow verstuurt daarna de bestaande top-1-mail. De core-interest-mail behoudt zijn
-eigen schema. Vereist een repo-secret `READWISE_TOKEN`
+De refresh-workflow verstuurt daarna de bestaande top-1-mail. De leesmenu-mail behoudt zijn
+eigen schema (zie [Leesmenu in de mail](#leesmenu-in-de-mail)). Vereist een repo-secret `READWISE_TOKEN`
 (token ophalen via https://readwise.io/access_token):
 
 ```bash
@@ -427,3 +427,14 @@ Tijdens de volledige v2-herbeoordeling blijven oude productieprofielen via het
 legacy-menu bruikbaar voor Zelf samenstellen; ze krijgen geen verzonnen activerings-
 of onderbreekbaarheidsscores en tellen niet mee voor nieuwe situaties. De vaste
 lokale migratiesnapshot en batchindeling staan beschreven in de rubric.
+
+### Leesmenu in de mail
+
+`.github/workflows/core-interest-email.yml` verstuurt dagelijks een voorgerecht, hoofdgerecht en
+nagerecht, volgens dezelfde profielregels als het leesmenu op de site. Voor- en nagerecht duren
+hooguit 7 minuten. Op werkdagen is het hoofdgerecht een frisse invalshoek van 8 tot 20 minuten, in
+het weekend een verdiepend stuk van 15 tot 45 minuten. Ieder artikel is één op de veertien dagen aan
+de beurt, zodat de mail zonder verzendgeschiedenis afwisselt. Is er op een dag niets aan de beurt,
+dan kiest de mail iets dat ongeveer een week van zijn eigen beurt af ligt. Gearchiveerde artikelen
+verdwijnen na de volgende databuild. Zonder hoofdgerecht valt de mail terug op één artikel uit je
+kerninteresses. De keuzes staan in `scripts/lib/reading-menu-email.ts`.

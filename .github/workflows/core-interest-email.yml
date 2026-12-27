@@ -1,4 +1,4 @@
-name: Send core interest article email
+name: Send reading menu email
 
 on:
   schedule:
@@ -26,7 +26,7 @@ jobs:
       - name: Compile TypeScript
         run: npm run compile
 
-      - name: Send core interest article email
+      - name: Send reading menu email
         env:
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           MAIL_FROM: ${{ secrets.MAIL_FROM }}
