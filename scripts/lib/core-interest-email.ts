@@ -34,7 +34,7 @@ export interface SelectedCoreInterestArticle {
   article: CoreInterestArticle;
 }
 
-export interface CoreInterestEmail {
+export interface ReadingEmail {
   subject: string;
   html: string;
   text: string;
@@ -142,7 +142,7 @@ export function selectCoreInterestArticle(
   };
 }
 
-function escapeHtml(text: string): string {
+export function escapeHtml(text: string): string {
   return text.replace(/[&<>"']/g, (character) => {
     switch (character) {
       case "&": return "&amp;";
@@ -158,7 +158,7 @@ function escapeHtml(text: string): string {
 export function buildCoreInterestEmail(
   selected: SelectedCoreInterestArticle,
   dateLabel: string,
-): CoreInterestEmail {
+): ReadingEmail {
   const label = CORE_INTEREST_LABELS[selected.interest];
   const { article } = selected;
   const readingMinutes = article.readingMinutes ?? 0;
