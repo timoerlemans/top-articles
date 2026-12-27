@@ -11,7 +11,7 @@ export type SearchableArticle = {
 /** 0: alle woorden staan in titel, auteur, site of tags. 1: minstens één woord staat alleen in de tekst. */
 export type SearchRank = 0 | 1;
 
-function normalizeText(text: string): string {
+export function normalizeText(text: string): string {
   return text.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 }
 

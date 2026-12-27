@@ -82,6 +82,10 @@ toon en passende leesbehoeften van een leesstuk.
 De wens om tijdens het huidige leesmoment een ander voorstel te krijgen.
 Een wisselverzoek is geen oordeel over de blijvende leeswaarde van een leesstuk.
 
+**Verwant artikel**:
+Een ander leesstuk in Later over hetzelfde onderwerp, blijkend uit minstens twee
+gedeelde interessetags. Per leesstuk zijn er maximaal drie; boeken doen niet mee.
+
 **Locatie**:
 De plek van een Reader-document binnen Reader, zoals `later` of `archive`.
 Een locatie is iets anders dan een tag of een prioriteitsreeks.

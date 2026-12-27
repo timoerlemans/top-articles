@@ -1,4 +1,4 @@
-function normalizeText(text) {
+export function normalizeText(text) {
     return text.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 }
 function joinNormalized(parts) {
