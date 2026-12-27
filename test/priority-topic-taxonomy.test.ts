@@ -7,6 +7,8 @@ import {
   fallbackTopicRelevanceFor,
   topicTagStrengthFor,
 } from "../scripts/lib/priority-topic-taxonomy.js";
+import { sequencesForDocument } from "../scripts/lib/priority-membership.js";
+import { classifyReaderDocument } from "../scripts/lib/reader-document-classification.js";
 import { TOPIC_SEQUENCE_ORDER } from "../scripts/lib/priority-sequences.js";
 import type { PriorityDocument } from "../scripts/lib/readwise-priority-v2.js";
 
@@ -64,4 +66,12 @@ test("an unrelated document has neutral low-confidence fallback relevance", () =
   assert.equal(result.source, "fallback");
   assert.equal(result.confidence, "low");
   assert.deepEqual(result.evidence, []);
+});
+
+test("de canonieke Readwise-tag front-end software development hoort bij de front-end-reeks", () => {
+  const tagged = document({ "front-end software development": {} });
+  assert.equal(fallbackTopicRelevanceFor(tagged, "front-end-development").relevance, 4);
+  assert.ok(classifyReaderDocument(tagged).sequences.includes("front-end-development"));
+  assert.ok(sequencesForDocument(tagged).includes("front-end-development"));
+  assert.equal(classifyReaderDocument({ ...tagged, category: "epub" }).sequences.includes("front-end-development"), false);
 });

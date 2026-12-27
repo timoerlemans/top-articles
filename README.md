@@ -45,8 +45,8 @@ De onderwerpreeksen Agile, Software development, Front-end development, Sociale 
 hebben elk eigen top-10- en top-100-lijsten en genummerde tags (`software-development-001`,
 `front-end-development-001`, `social-studies-001`, `adhd-001` en `philosophy-001`).
 Software development herkent `software development`, `software-development` en `programming & software`.
-Front-end development herkent `front-end development`, `frontend development`, `front end development`
-en `front-end-development`. Sociale studies & samenwerking gebruikt het gedeelde profiel voor
+Front-end development herkent `front-end software development`, `front-end development`,
+`frontend development`, `front end development`, `front-end-development` en `accessibility`. Sociale studies & samenwerking gebruikt het gedeelde profiel voor
 sociale vraagstukken en samenwerken: `social psychology & interpersonal dynamics`,
 `team dynamics & collaboration`, `organizational behavior & culture`, `behavioral psychology & coaching`,
 `sociology & social structures`, `team coaching`, `facilitation`, `organizational culture`,
