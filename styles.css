@@ -4,9 +4,10 @@
   --border: #e0ddd5;
   --text: #2a2822;
   --text-muted: #6b665c;
-  --text-dim: #948e81;
-  --accent: #8a5a3b;
-  --accent-bg: rgba(138, 90, 59, 0.1);
+  --text-dim: #6f6a5f;
+  --accent: #825436;
+  --on-accent: #fff;
+  --accent-bg: rgba(130, 84, 54, 0.1);
   --content-width: 820px;
   --content-gutter: 1.25rem;
   --font-serif: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, serif;
@@ -20,8 +21,9 @@
     --border: #3a372f;
     --text: #ece8e0;
     --text-muted: #b2ac9d;
-    --text-dim: #837c6e;
+    --text-dim: #9a9384;
     --accent: #d3a17a;
+    --on-accent: #1c1b18;
     --accent-bg: rgba(211, 161, 122, 0.14);
   }
 }
@@ -277,11 +279,11 @@ body {
 
 .size-toggle button[aria-selected="true"] {
   background: var(--accent);
-  color: #fff;
+  color: var(--on-accent);
 }
 
 .toggle-search-btn {
-  display: none;
+  display: inline-flex;
   align-items: center;
   gap: 0.4rem;
   background: var(--surface);
@@ -313,7 +315,7 @@ body {
   padding: 0 0.35rem;
   border-radius: 999px;
   background: var(--accent);
-  color: #fff;
+  color: var(--on-accent);
   font-size: 0.72rem;
   font-weight: 700;
   line-height: 1;
@@ -396,12 +398,6 @@ body {
   width: 100%;
 }
 
-/* Op desktop blijft het paneel altijd zichtbaar, ongeacht het hidden-attribuut
-   dat de mobiele toggle-knop bedient. */
-.search-filters-panel[hidden] {
-  display: flex;
-}
-
 .search-input {
   width: 100%;
   max-width: none;
@@ -409,7 +405,7 @@ body {
   padding: 0 0.8rem 0 2.1rem;
   border-radius: 999px;
   border: 1px solid var(--border);
-  background: var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23948e81' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cline x1='21' y1='21' x2='16.65' y2='16.65'/%3E%3C/svg%3E") no-repeat 0.7rem center;
+  background: var(--bg) url("icons/search.svg") no-repeat 0.7rem center;
   background-size: 14px 14px;
   color: var(--text);
   font-family: var(--font-sans);
@@ -518,7 +514,7 @@ body {
 .sort-chip.active {
   background: var(--accent);
   border-color: var(--accent);
-  color: #fff;
+  color: var(--on-accent);
 }
 
 .sort-chip .sort-chip-arrow {
@@ -561,7 +557,7 @@ body {
 .tag-chip.active {
   background: var(--accent);
   border-color: var(--accent);
-  color: #fff;
+  color: var(--on-accent);
 }
 
 .item-tags {
@@ -988,7 +984,7 @@ main {
   .tabs .tab[aria-selected="true"] {
     border-color: var(--accent);
     background: var(--accent);
-    color: #fff;
+    color: var(--on-accent);
   }
 
   .discover-controls {
@@ -1026,10 +1022,6 @@ main {
     display: inline-flex;
     justify-content: center;
     flex: 0 0 100%;
-  }
-
-  .search-filters-panel[hidden] {
-    display: none;
   }
 
   .search-input {

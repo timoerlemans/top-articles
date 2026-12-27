@@ -4,6 +4,7 @@ const APP_SHELL_URLS = [
   "./",
   "index.html",
   "styles.css",
+  "icons/search.svg",
   "favicon.svg",
   "icons/icon-192.png",
   "icons/icon-512.png",

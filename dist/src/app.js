@@ -398,9 +398,21 @@ registerServiceWorker();
         }
     }
     function closeMobileMenu() {
-        setMobileMenuOpen(false);
+        setMobileMenuOpen(false, { restoreFocus: true });
+    }
+    // Knoppenrijen worden bij elke keuze opnieuw opgebouwd. Zonder herstel valt de
+    // toetsenbordfocus dan terug naar het begin van de pagina.
+    function rememberFocus(container) {
+        const index = [...container.children].findIndex((child) => child === document.activeElement);
+        return () => {
+            const next = container.children[index];
+            if (next instanceof HTMLElement) {
+                next.focus({ preventScroll: true });
+            }
+        };
     }
     function renderTabs() {
+        const restoreFocus = rememberFocus(tabsEl);
         tabsEl.textContent = "";
         mobileMenuLabelEl.textContent = activeMenuLabel();
         const menuOpen = mobileMenuToggleEl.getAttribute("aria-expanded") === "true";
@@ -455,6 +467,7 @@ registerServiceWorker();
             render();
         });
         tabsEl.appendChild(discoverBtn);
+        restoreFocus();
     }
     function renderSizeToggle() {
         sizeToggleEl.hidden = state.view === "discover" || state.view === "priority";
@@ -560,6 +573,7 @@ registerServiceWorker();
         searchEl.placeholder = `Zoek binnen ${activeSequence}…`;
         searchEl.setAttribute("aria-label", `Zoek binnen de reeks ${activeSequence}`);
         priorityErrorEl.hidden = priorityAvailable;
+        const restoreFocus = rememberFocus(prioritySequenceChipsEl);
         prioritySequenceChipsEl.textContent = "";
         if (!priorityAvailable) {
             return;
@@ -579,6 +593,7 @@ registerServiceWorker();
             });
             prioritySequenceChipsEl.appendChild(button);
         }
+        restoreFocus();
     }
     let allTags = [];
     let lastScopeKey = null;
@@ -717,6 +732,7 @@ registerServiceWorker();
         renderList();
     }
     function renderTagFilterChips() {
+        const restoreFocus = rememberFocus(tagFilterListEl);
         tagFilterListEl.textContent = "";
         for (const tag of allTags) {
             const btn = document.createElement("button");
@@ -728,11 +744,13 @@ registerServiceWorker();
             btn.addEventListener("click", () => { toggleTagFilter(tag); });
             tagFilterListEl.appendChild(btn);
         }
+        restoreFocus();
     }
     // Eén rij tikbare chips i.p.v. een native <select> + apart richting-knopje:
     // tikken op een niet-actief veld selecteert het met de default-richting,
     // tikken op het al-actieve veld draait de richting om.
     function renderSortChips() {
+        const restoreFocus = rememberFocus(sortChipListEl);
         sortChipListEl.textContent = "";
         for (const field of SORT_FIELDS) {
             const btn = document.createElement("button");
@@ -763,6 +781,7 @@ registerServiceWorker();
             });
             sortChipListEl.appendChild(btn);
         }
+        restoreFocus();
         if (sortSelectEl.options.length === 0) {
             for (const field of SORT_FIELDS) {
                 const option = document.createElement("option");
@@ -1426,7 +1445,9 @@ registerServiceWorker();
             return;
         }
         renderSizeToggle();
+        const restoreDiscoverFocus = rememberFocus(discoverListChipsEl);
         renderDiscoverControls();
+        restoreDiscoverFocus();
         renderPriorityControls();
         renderList();
     }
