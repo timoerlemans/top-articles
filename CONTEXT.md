@@ -86,6 +86,11 @@ Een wisselverzoek is geen oordeel over de blijvende leeswaarde van een leesstuk.
 Een ander leesstuk in Later over hetzelfde onderwerp, blijkend uit minstens twee
 gedeelde interessetags. Per leesstuk zijn er maximaal drie; boeken doen niet mee.
 
+**Opruimlijst**:
+Een wekelijkse selectie uit Later om te lezen of te archiveren, op basis van
+bewaartijd, leesprioriteit en voltooide leesvoortgang in Reader. De lezer beslist;
+opname in de lijst verandert niets aan het Reader-document.
+
 **Locatie**:
 De plek van een Reader-document binnen Reader, zoals `later` of `archive`.
 Een locatie is iets anders dan een tag of een prioriteitsreeks.

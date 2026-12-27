@@ -75,12 +75,22 @@ test("de mail toont gangen, leestijd, links en toelichting, met veilige HTML", (
 
 test("de mail toont begonnen artikelen onder het menu en laat het kopje anders weg", () => {
   const menu = [{ course: "hoofdgerecht" as const, item: article("b", 12), minutes: 12 }];
-  const email = buildReadingMenuEmail(menu, "maandag 28 december", [
+  const email = buildReadingMenuEmail(menu, "maandag 28 december", { started: [
     { id: "c", title: "Half & <i>af</i>", url: "https://read.readwise.io/read/c", source: "Bron", percent: 72, minutesLeft: 1 },
-  ]);
+  ] });
   assert.equal(email.subject, "Je leesmenu — maandag 28 december — 12 minuten");
   assert.match(email.html, /Hoofdgerecht[\s\S]*Verder lezen[\s\S]*Half &amp; &lt;i&gt;af&lt;\/i&gt;[\s\S]*Liever iets anders/);
   assert.match(email.html, /72% gelezen · nog 1 minuut · Bron/);
   assert.match(email.text, /Verder lezen\n\nHalf & <i>af<\/i>\n72% gelezen · nog 1 minuut · Bron\nhttps:\/\/read\.readwise\.io\/read\/c\n/);
   assert.doesNotMatch(buildReadingMenuEmail(menu, "maandag 28 december").html, /Verder lezen/);
+});
+
+test("de opruimlijst staat onderaan met reden, bewaarmaand en leestijd", () => {
+  const menu = [{ course: "hoofdgerecht" as const, item: article("b", 12), minutes: 12 }];
+  const email = buildReadingMenuEmail(menu, "zaterdag 2 januari", { cleanUp: [
+    { id: "d", title: "Oud & <i>lang</i>", url: "https://read.readwise.io/read/d", source: "Bron", minutes: 15, progress: 0, savedAt: Date.parse("2025-09-30T10:00:00Z"), reason: "langst" },
+  ] });
+  assert.match(email.html, /Hoofdgerecht[\s\S]*Opruimen: lezen of archiveren\?[\s\S]*Oud &amp; &lt;i&gt;lang&lt;\/i&gt;[\s\S]*Liever iets anders/);
+  assert.match(email.text, /Ligt er al lang · bewaard in september 2025 · 15 minuten · Bron\nhttps:\/\/read\.readwise\.io\/read\/d\n/);
+  assert.doesNotMatch(buildReadingMenuEmail(menu, "zaterdag 2 januari").html, /Opruimen/);
 });

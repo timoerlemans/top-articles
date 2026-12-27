@@ -441,6 +441,13 @@ kerninteresses. De keuzes staan in `scripts/lib/reading-menu-email.ts`.
 
 Onder het menu staat "Verder lezen": hooguit drie artikelen, e-mails of PDF's uit Later die voor 10 tot
 95% gelezen zijn. Het laatst geopende stuk staat veertien dagen vooraan, de overige wisselen per dag.
-Boeken en video's doen niet mee. De mail haalt de leesvoortgang live op met `READWISE_TOKEN`; die
+Boeken en video's doen niet mee. De mail haalt Later en de leesvoortgang live op met `READWISE_TOKEN`; die
 gegevens zijn privé en komen niet in `data/`, op de site of in de workflowlogs. Lukt het ophalen niet,
-dan gaat de mail zonder dit onderdeel. De keuzes staan in `scripts/lib/continue-reading.ts`.
+dan gaat de mail zonder dit onderdeel en zonder opruimlijst. De keuzes staan in
+`scripts/lib/continue-reading.ts`.
+
+Op zaterdag volgt een opruimlijst van hooguit vijf artikelen, e-mails, RSS-stukken of PDF's om te lezen
+of te archiveren: eerst stukken die al uitgelezen zijn, dan de twee oudste van die beurt, aangevuld
+met de laagste leesprioriteit. Behalve uitgelezen stukken staat alles er minstens negentig dagen en is
+het nog niet begonnen. Een stuk is één op de vier weken aan de beurt. De mail archiveert zelf niets.
+De keuzes staan in `scripts/lib/clean-up.ts`.

@@ -12,7 +12,8 @@ import { z } from "zod";
 import { buildCoreInterestEmail, CORE_INTEREST_LABELS, coreInterestRandomFor, selectCoreInterestArticle } from "./lib/core-interest-email.js";
 import type { CoreInterestCandidate, CoreInterestPriorityWeights } from "./lib/core-interest-email.js";
 import { buildReadingMenuEmail, planDailyMenu } from "./lib/reading-menu-email.js";
-import { loadStartedArticles } from "./lib/continue-reading.js";
+import { pickCleanUpArticles } from "./lib/clean-up.js";
+import { loadLaterDocuments, pickStartedArticles } from "./lib/continue-reading.js";
 import { createReadwiseRequester } from "./lib/readwise-request.js";
 import { parseTopArticlePriority, parseTopArticles } from "../src/types/browser-data.js";
 import { DIRECT_DOMAIN_TAGS } from "./lib/priority-document.js";
@@ -138,18 +139,23 @@ async function main(): Promise<void> {
     loadGenerated(PRIORITY_FILE, "window.TOP_ARTICLE_PRIORITY"),
   ]);
   const articles = parseTopArticles(rawData);
+  const scores = parseTopArticlePriority(rawPriority)?.items ?? {};
   const menu = articles?.readingMenu
     ? planDailyMenu({
       catalog: articles.catalog.items,
       profiles: articles.readingMenu.profiles,
-      scores: parseTopArticlePriority(rawPriority)?.items ?? {},
+      scores,
       readIds: [],
     }, now)
     : [];
   if (menu.some(({ course }) => course === "hoofdgerecht")) {
-    const started = await loadStartedArticles(runReadwise, now, menu.map(({ item }) => item.id));
-    if (started === null) { console.warn("Leesvoortgang niet beschikbaar; de mail gaat zonder \"Verder lezen\"."); }
-    await sendEmail(mailSettings, buildReadingMenuEmail(menu, menuDateLabel(now), started ?? []));
+    const menuIds = menu.map(({ item }) => item.id);
+    const later = await loadLaterDocuments(runReadwise);
+    if (later === null) { console.warn("Later niet beschikbaar; de mail gaat zonder \"Verder lezen\" en opruimlijst."); }
+    await sendEmail(mailSettings, buildReadingMenuEmail(menu, menuDateLabel(now), {
+      started: pickStartedArticles(later ?? [], now, menuIds),
+      cleanUp: pickCleanUpArticles(later ?? [], scores, now, menuIds),
+    }));
     console.log(`Leesmenu verstuurd met ${String(menu.length)} gangen.`);
     return;
   }
