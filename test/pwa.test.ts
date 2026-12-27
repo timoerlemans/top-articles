@@ -51,6 +51,7 @@ test("worker bewaart een volledige shell voor offline gebruik en activeert updat
     "data/data.js",
     "data/score.js",
     "dist/src/app.js",
+    "dist/src/article-search.js",
     "dist/src/reading-policy.js",
     "dist/src/reading-profiles.js",
     "dist/src/reading-menu.js",
