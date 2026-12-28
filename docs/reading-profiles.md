@@ -12,7 +12,10 @@ uit evidence, `judgedBy`, ISO `judgedAt`, `evidenceRefs`, korte eigen `reason`, 
 `traits`. Accepteer alleen complete traits met medium/high confidence en concrete
 brontekst of voldoende volledige inhoudelijke evidence. Ruwe tekst/feedback hoort niet
 in config. Titel, tags, huidige rang of “Beste moment” alleen bewijzen geen toegankelijkheid.
-Boeken/video of onleesbare/paywall-inhoud: rejected. Ontbrekende tekst/zekerheid: draft;
+Boeken/video of onleesbare/paywall-inhoud: rejected.
+Podcasts met alleen begeleidende tekst (shownotes, samenvatting, tijdcodes): rejected, ook als
+Reader ze als artikel of e-mail bewaart; hun leestijd zegt niets over de luistertijd. Een volledig
+transcript is wel leesbaar en beoordeel je als gewone tekst. Ontbrekende tekst/zekerheid: draft;
 haal meer broninhoud op voordat je beslist.
 Vervang een actueel geaccepteerd profiel nooit door een draft omdat een run de tekst niet kon
 ophalen. `review:publish` behoudt het geaccepteerde profiel zolang bron, rubric en voorkeuren

@@ -417,7 +417,7 @@ De incrementele priority- en profielruns rapporteren hergebruik, gerichte review
 De preparation schrijft private evidence en batches van maximaal 25 naar
 `.tmp/readwise/reading-profiles/`. Lees de tekst voordat je een profiel accepteert.
 Gebruik `draft` bij onvoldoende evidence en `rejected` voor niet-leesbare/niet-toegelaten
-inhoud; die worden niet voorgesteld. Beoordeel `effort` en `emotionalWeight` (0–4),
+inhoud, zoals podcasts zonder volledig transcript; die worden niet voorgesteld. Beoordeel `effort` en `emotionalWeight` (0–4),
 `tone`, de vijf `needFit`-scores en `activation`/`interruptibility` (0–4) onafhankelijk
 van lengte, onderwerp, rang en curatietags. Zie
 [het rubric](docs/reading-profiles.md). De build publiceert alleen actuele,

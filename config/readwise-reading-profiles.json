@@ -4135,28 +4135,14 @@
       "sourceFingerprint": "3c52017d0297dd56fe31f9972d90cd827f3713ef7e1176af80ee43c93eede321",
       "evidenceFingerprint": "3add3a633782d7682625af24439ce081574acfc16c5ac553bc65e5bbe53dc1ef",
       "preferencesFingerprint": "c1486cebcec75197eec6fd6db5ba18cdab9b05e4813eae0df5a7d3fe86bde8e7",
-      "judgedBy": "claude-reading-menu-rerating-2026-12-27",
-      "judgedAt": "2026-12-27T14:15:54Z",
+      "judgedBy": "claude-reading-menu-podcast-review-2026-12-28",
+      "judgedAt": "2026-12-28T17:43:02Z",
       "evidenceRefs": [
         "content"
       ],
-      "status": "accepted",
+      "status": "rejected",
       "confidence": "high",
-      "reason": "Toegankelijke samenvatting van onderzoek naar burn-out die achter zichtbare drukte schuilgaat.",
-      "traits": {
-        "effort": 2,
-        "emotionalWeight": 2,
-        "tone": "zakelijk",
-        "needFit": {
-          "ontspannen": 0,
-          "afleiding": 0,
-          "herkenning": 4,
-          "verkennen": 2,
-          "verdieping": 3
-        },
-        "activation": 2,
-        "interruptibility": 3
-      }
+      "reason": "Podcastaflevering met alleen begeleidende tekst; de leestijd is niet de luistertijd en er is geen volledig transcript."
     },
     "01m0q9g0mw4fqpnb351j8763gb": {
       "rubricVersion": "reading-profile-v2",
@@ -14239,28 +14225,14 @@
       "sourceFingerprint": "5b5366c8fdea09dd7d0188c5f919bd40d60f1df98621b3841292cbeece999d4f",
       "evidenceFingerprint": "c1dfa93746954b5a2ad596ed37a71be13ddb19093372b99be4ff0af161735bb8",
       "preferencesFingerprint": "c1486cebcec75197eec6fd6db5ba18cdab9b05e4813eae0df5a7d3fe86bde8e7",
-      "judgedBy": "claude-reading-menu-rerating-2026-12-27",
-      "judgedAt": "2026-12-27T14:15:54Z",
+      "judgedBy": "claude-reading-menu-podcast-review-2026-12-28",
+      "judgedAt": "2026-12-28T17:43:02Z",
       "evidenceRefs": [
         "content"
       ],
-      "status": "accepted",
+      "status": "rejected",
       "confidence": "high",
-      "reason": "Losse, zelfstandige punten over product en financiën; makkelijk te onderbreken.",
-      "traits": {
-        "effort": 2,
-        "emotionalWeight": 0,
-        "tone": "zakelijk",
-        "needFit": {
-          "ontspannen": 1,
-          "afleiding": 1,
-          "herkenning": 3,
-          "verkennen": 2,
-          "verdieping": 3
-        },
-        "activation": 2,
-        "interruptibility": 4
-      }
+      "reason": "Podcastaflevering met alleen begeleidende tekst; de leestijd is niet de luistertijd en er is geen volledig transcript."
     },
     "01m56pcg1mnefzyy8geb24p9bg": {
       "rubricVersion": "reading-profile-v2",
@@ -19820,34 +19792,18 @@
       }
     },
     "01m6c62das6e2b03ewbfv5t2ss": {
-      "status": "accepted",
-      "confidence": "medium",
+      "status": "rejected",
+      "confidence": "high",
       "rubricVersion": "reading-profile-v2",
       "sourceFingerprint": "0df1f51f4cd08ca8080105c1c905e026e422889f6be8b64b32b808f30372c2c2",
       "evidenceFingerprint": "d1d2443c0cf0c4a4dee946eb5d8566adf1ecb5e45e7f3798b645037edfe9986a",
       "preferencesFingerprint": "c1486cebcec75197eec6fd6db5ba18cdab9b05e4813eae0df5a7d3fe86bde8e7",
-      "judgedBy": "codex-local-reading-profile-review",
-      "judgedAt": "2026-11-08T09:07:51.565Z",
+      "judgedBy": "claude-reading-menu-podcast-review-2026-12-28",
+      "judgedAt": "2026-12-28T17:43:02Z",
       "evidenceRefs": [
-        "content",
-        "notes",
-        "summary"
+        "content"
       ],
-      "reason": "Actuele inhoudelijke leesprofielbeoordeling op basis van beschikbare broninhoud, notities en samenvatting.",
-      "traits": {
-        "effort": 1,
-        "emotionalWeight": 0,
-        "tone": "intens",
-        "needFit": {
-          "ontspannen": 3,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 4
-        },
-        "activation": 3,
-        "interruptibility": 2
-      }
+      "reason": "Podcastaflevering met alleen begeleidende tekst; de leestijd is niet de luistertijd en er is geen volledig transcript."
     },
     "01m6br48b9b1nmpr3y24rq1srh": {
       "status": "accepted",
@@ -19955,64 +19911,32 @@
       }
     },
     "01m6b01z1h24ztwc841c49a588": {
-      "status": "accepted",
-      "confidence": "medium",
+      "status": "rejected",
+      "confidence": "high",
       "rubricVersion": "reading-profile-v2",
       "sourceFingerprint": "480678e0a3812f3e5853e9db058606e5c59eb3406f1b18aeebbfeb7c46826b67",
       "evidenceFingerprint": "3752f06f0b0d90d3c9ef5aae82cb7398020c253a08c48ad29f8f35bbde24b393",
       "preferencesFingerprint": "c1486cebcec75197eec6fd6db5ba18cdab9b05e4813eae0df5a7d3fe86bde8e7",
-      "judgedBy": "codex-local-reading-profile-review",
-      "judgedAt": "2026-11-08T09:07:51.565Z",
+      "judgedBy": "claude-reading-menu-podcast-review-2026-12-28",
+      "judgedAt": "2026-12-28T17:43:02Z",
       "evidenceRefs": [
-        "content",
-        "notes",
-        "summary"
+        "content"
       ],
-      "reason": "Actuele inhoudelijke leesprofielbeoordeling op basis van beschikbare broninhoud, notities en samenvatting.",
-      "traits": {
-        "effort": 0,
-        "emotionalWeight": 0,
-        "tone": "intens",
-        "needFit": {
-          "ontspannen": 2,
-          "afleiding": 2,
-          "herkenning": 3,
-          "verkennen": 2,
-          "verdieping": 2
-        },
-        "activation": 2,
-        "interruptibility": 3
-      }
+      "reason": "Podcastaflevering met alleen begeleidende tekst; de leestijd is niet de luistertijd en er is geen volledig transcript."
     },
     "01m6b01e9q8w5gqzzdas6xbvqq": {
-      "status": "accepted",
-      "confidence": "medium",
+      "status": "rejected",
+      "confidence": "high",
       "rubricVersion": "reading-profile-v2",
       "sourceFingerprint": "045f64e3290c359a14493447c296f6c2d0e2e5cb1f3546b14d0ccf96edc67e56",
       "evidenceFingerprint": "e2a69c5624b5489cf5192ed2a12188c9c1e3ae81672d3be8b549ef6e647c14a8",
       "preferencesFingerprint": "c1486cebcec75197eec6fd6db5ba18cdab9b05e4813eae0df5a7d3fe86bde8e7",
-      "judgedBy": "codex-local-reading-profile-review",
-      "judgedAt": "2026-11-08T09:07:51.565Z",
+      "judgedBy": "claude-reading-menu-podcast-review-2026-12-28",
+      "judgedAt": "2026-12-28T17:43:02Z",
       "evidenceRefs": [
-        "content",
-        "notes",
-        "summary"
+        "content"
       ],
-      "reason": "Actuele inhoudelijke leesprofielbeoordeling op basis van beschikbare broninhoud, notities en samenvatting.",
-      "traits": {
-        "effort": 0,
-        "emotionalWeight": 0,
-        "tone": "intens",
-        "needFit": {
-          "ontspannen": 2,
-          "afleiding": 2,
-          "herkenning": 3,
-          "verkennen": 2,
-          "verdieping": 2
-        },
-        "activation": 2,
-        "interruptibility": 3
-      }
+      "reason": "Podcastaflevering met alleen begeleidende tekst; de leestijd is niet de luistertijd en er is geen volledig transcript."
     },
     "01m6b01a21mm1nznhemztgssdb": {
       "status": "accepted",
