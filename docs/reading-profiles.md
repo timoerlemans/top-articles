@@ -12,8 +12,12 @@ uit evidence, `judgedBy`, ISO `judgedAt`, `evidenceRefs`, korte eigen `reason`, 
 `traits`. Accepteer alleen complete traits met medium/high confidence en concrete
 brontekst of voldoende volledige inhoudelijke evidence. Ruwe tekst/feedback hoort niet
 in config. Titel, tags, huidige rang of “Beste moment” alleen bewijzen geen toegankelijkheid.
-Boeken/video of onleesbare/paywall-inhoud: rejected. Ontbrekende tekst/zekerheid: draft;
-haal meer broninhoud op voordat je beslist.
+Boeken/video of onleesbare/paywall-inhoud: rejected.
+Podcastafleveringen: rejected met `format: "podcast"`, ook met een volledig transcript en ook als
+Reader ze als artikel of e-mail bewaart. De build houdt ze daarmee uit het leesmenu, de toplijsten
+en de ontdeklijsten. Een artikel of lezing die een podcast alleen noemt of ook als audio bestaat,
+is geen podcastaflevering. Video's houden hun eigen lijst en krijgen dit veld niet.
+Ontbrekende tekst/zekerheid: draft; haal meer broninhoud op voordat je beslist.
 Vervang een actueel geaccepteerd profiel nooit door een draft omdat een run de tekst niet kon
 ophalen. `review:publish` behoudt het geaccepteerde profiel zolang bron, rubric en voorkeuren
 gelijk zijn. De dagelijkse sitecontrole faalt wanneer het leesmenu minder dan 25 profielen bevat

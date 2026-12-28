@@ -141,7 +141,9 @@ ADHD, Boeken, PDF's, Video's) met bijbehorende Readwise-toplijsttags (`aaa-top-1
 `buildUnifiedLists` sorteert elke familie op de eigen reeks-score (bij
 gelijkspel: oudste `saved_at`, dan document-ID) en berekent drie afgeleide ontdeklijsten over
 niet-boeken: Consensus (≥2 familie-top-100-lidmaatschappen), Nieuw (saved_at binnen 90 dagen),
-Tijdloos (published_date ouder dan 3 jaar) — elk gelimiteerd tot 25 items.
+Tijdloos (published_date ouder dan 3 jaar) — elk gelimiteerd tot 25 items. De build laat podcasts
+(`format: "podcast"` in `config/readwise-reading-profiles.json`, of Reader-categorie `podcast`) uit
+al deze lijsten weg. Ze blijven in de catalogus en de prioriteitsreeksen, dus Reader-tags wijzigen niet.
 
 ### Tag-synchronisatie (`scripts/priority-cli.ts` + `scripts/lib/priority-tag-plan.ts`)
 

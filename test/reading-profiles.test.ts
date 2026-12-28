@@ -23,7 +23,7 @@ test("v2 browser profiles require both complete ratings and project away private
   assert.deepEqual(parseReadingMenu({ version: 1, scope: "later", complete: true, profiles: { a: traits } })?.profiles.a, traits);
 });
 
-import { buildReadingProfileCoverage, fingerprint, profileSourceFingerprint, publicReadingMenu, validateReadingProfiles, PROFILE_RUBRIC } from "../scripts/lib/reading-profiles.js";
+import { buildReadingProfileCoverage, fingerprint, podcastIds, profileSourceFingerprint, publicReadingMenu, validateReadingProfiles, PROFILE_RUBRIC } from "../scripts/lib/reading-profiles.js";
 import type { ReadingProfile } from "../scripts/lib/reading-profiles.js";
 
 function document(id: string): { id: string; title: string; category: string } {
@@ -164,4 +164,18 @@ test("incomplete profile evidence is visible and never reused as a menu-ready as
   }], { version: 1, items: { partial: profile } }, preferences), {
     total: 1, reused: 0, toReview: 1, incomplete: 1, accepted: 0, draft: 0, rejected: 0, missing: 0, stale: 0, newlyReviewed: 0,
   });
+});
+
+test("podcasts are recognised by review format or Reader category, also when the review is stale", () => {
+  const rejected: ReadingProfile = { status: "rejected", confidence: "high", rubricVersion: PROFILE_RUBRIC, sourceFingerprint: fingerprint("old"), evidenceFingerprint: fingerprint("text"), preferencesFingerprint: fingerprint("prefs"), judgedBy: "Reviewer", judgedAt: "2026-12-28", evidenceRefs: ["content"], reason: "Podcast" };
+  const config = { version: 1 as const, items: { transcript: { ...rejected, format: "podcast" as const }, book: rejected } };
+  const documents = [document("transcript"), document("book"), document("unreviewed"), { ...document("native"), category: "podcast" }];
+  assert.deepEqual([...podcastIds(documents, config)], ["transcript", "native"]);
+});
+
+test("a podcast can never be an accepted reading profile", () => {
+  const profile = { status: "rejected", confidence: "high", rubricVersion: PROFILE_RUBRIC, sourceFingerprint: fingerprint("a"), evidenceFingerprint: fingerprint("b"), preferencesFingerprint: fingerprint("c"), judgedBy: "Reviewer", judgedAt: "2026-12-28", evidenceRefs: ["content"], reason: "Podcast", traits: completeTraits };
+  assert.equal(validateReadingProfiles({ version: 1, items: { a: { ...profile, format: "podcast" } } }), true);
+  assert.equal(validateReadingProfiles({ version: 1, items: { a: { ...profile, status: "accepted", format: "podcast" } } }), false);
+  assert.equal(validateReadingProfiles({ version: 1, items: { a: { ...profile, format: "video" } } }), false);
 });
