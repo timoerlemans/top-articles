@@ -1070,69 +1070,41 @@ window.TOP_ARTICLES = {
         "interruptibility": 3
       },
       "01m57q748ckep9x7ma8d1fqjsk": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
-        "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
-        },
-        "activation": 3,
-        "interruptibility": 3
-      },
-      "01m57d8e3a9ne8da1thz27c8nz": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
-        },
-        "activation": 3,
-        "interruptibility": 3
-      },
-      "01m579emchn8k54ag4kb0v3yh2": {
-        "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
-        "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 4,
+          "verkennen": 2,
+          "verdieping": 4
         },
         "activation": 3,
         "interruptibility": 3
       },
       "01m56pa85xwwv9nzyqz2kf4pkv": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 1,
+          "afleiding": 1,
           "herkenning": 3,
-          "verkennen": 3,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 4
       },
       "01m56p9757qs78686smx9cvxrp": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 1,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 1,
+          "afleiding": 2,
+          "herkenning": 4,
           "verkennen": 3,
           "verdieping": 3
         },
@@ -1238,32 +1210,32 @@ window.TOP_ARTICLES = {
         "interruptibility": 1
       },
       "01m4zyxsb59qr3v6e8t0tvtn61": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 4,
+          "verkennen": 2,
+          "verdieping": 4
         },
-        "activation": 3,
+        "activation": 2,
         "interruptibility": 3
       },
       "01m4zgcewzqk1gt0q8qwsveyr2": {
         "effort": 3,
-        "emotionalWeight": 3,
+        "emotionalWeight": 4,
         "tone": "intens",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 0,
+          "afleiding": 1,
+          "herkenning": 1,
           "verkennen": 3,
-          "verdieping": 3
+          "verdieping": 2
         },
         "activation": 3,
-        "interruptibility": 3
+        "interruptibility": 1
       },
       "01m4z5q54rtrdm9myd5phvam7t": {
         "effort": 1,
@@ -1294,46 +1266,46 @@ window.TOP_ARTICLES = {
         "interruptibility": 3
       },
       "01m4xteryt0azdkjsvhjbtf7y9": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 1,
+        "emotionalWeight": 2,
+        "tone": "warm",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 4,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
+        "activation": 2,
         "interruptibility": 3
       },
       "01m4xcnv7egn77n0n13c5f5zna": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 1,
+          "afleiding": 2,
+          "herkenning": 2,
           "verkennen": 3,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 2
       },
       "01m4x6088bqcrhfh2jyjg4amt0": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 2,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 0,
+          "afleiding": 1,
+          "herkenning": 2,
+          "verkennen": 4,
           "verdieping": 3
         },
         "activation": 3,
-        "interruptibility": 3
+        "interruptibility": 2
       },
       "01m4v2ys9hh1mpe9rdn4zamf25": {
         "effort": 3,
@@ -1405,242 +1377,228 @@ window.TOP_ARTICLES = {
         "activation": 4,
         "interruptibility": 4
       },
-      "01m4ny01vqj9zf6y2qc6s2v79r": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
-        "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
-        },
-        "activation": 3,
-        "interruptibility": 3
-      },
       "01m4naee920e4qrgqze303jwap": {
-        "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 1,
+        "emotionalWeight": 0,
+        "tone": "rustig",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 4,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
+        "activation": 1,
         "interruptibility": 3
       },
       "01m4nabx3t8bxk1n54pqnv3daz": {
-        "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 1,
+        "emotionalWeight": 1,
+        "tone": "speels",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 2,
+          "afleiding": 2,
           "herkenning": 3,
           "verkennen": 3,
-          "verdieping": 3
+          "verdieping": 2
         },
-        "activation": 3,
+        "activation": 2,
         "interruptibility": 3
       },
       "01m4mxqnhzkjb13x7bdxszs4pa": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 0,
+          "afleiding": 1,
           "herkenning": 3,
           "verkennen": 3,
-          "verdieping": 3
+          "verdieping": 4
         },
         "activation": 3,
-        "interruptibility": 3
+        "interruptibility": 2
       },
       "01m4mxpxrevf72qey9pd30habf": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 1,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 4,
+          "verkennen": 2,
+          "verdieping": 4
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 4
       },
       "01m4mxpcrp5ecfe1jnmgw97p9f": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 1,
+        "tone": "speels",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 1,
+          "afleiding": 2,
+          "herkenning": 4,
           "verkennen": 3,
           "verdieping": 3
         },
         "activation": 3,
-        "interruptibility": 3
+        "interruptibility": 2
       },
       "01m4mxbqftj1d6h8q7xvrq4xm4": {
-        "effort": 2,
-        "emotionalWeight": 3,
+        "effort": 3,
+        "emotionalWeight": 1,
         "tone": "intens",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 0,
+          "afleiding": 1,
           "herkenning": 3,
           "verkennen": 3,
           "verdieping": 3
         },
         "activation": 3,
-        "interruptibility": 3
+        "interruptibility": 1
       },
       "01m4mtzabe83c0yjy7rxnwha7b": {
-        "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 0,
+        "emotionalWeight": 0,
+        "tone": "speels",
         "needFit": {
           "ontspannen": 4,
           "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "herkenning": 4,
+          "verkennen": 1,
+          "verdieping": 2
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 4
       },
       "01m4krhezn8xrsbp9evcf5y6k3": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 1,
+        "emotionalWeight": 0,
+        "tone": "warm",
         "needFit": {
           "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "afleiding": 3,
+          "herkenning": 2,
           "verkennen": 3,
-          "verdieping": 3
+          "verdieping": 2
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 4
       },
       "01m4jp40rkevzjv5xyngmtthj0": {
-        "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 1,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 2,
+          "afleiding": 1,
           "herkenning": 3,
-          "verkennen": 3,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 4
       },
       "01m4jp3xvpfnnr7d03trmxw5ny": {
-        "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 1,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 2,
+          "verkennen": 2,
+          "verdieping": 2
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 4
       },
       "01m4dcpyr9emw3hkp5y46gsvhy": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 1,
+        "tone": "warm",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 2,
+          "afleiding": 3,
+          "herkenning": 1,
           "verkennen": 3,
-          "verdieping": 3
+          "verdieping": 2
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 2
       },
       "01m4csxss254dyjb2mbec0vw3h": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 1,
+        "tone": "warm",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 1,
+          "afleiding": 1,
           "herkenning": 3,
           "verkennen": 3,
           "verdieping": 3
         },
         "activation": 3,
-        "interruptibility": 3
+        "interruptibility": 2
       },
       "01m4arvyk84mgrbdaeptexwsa3": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 1,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 4,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 4
       },
       "01m48ahd34prmsrfdgerqhjrj6": {
-        "effort": 3,
+        "effort": 1,
         "emotionalWeight": 3,
-        "tone": "intens",
+        "tone": "warm",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 1,
+          "afleiding": 2,
+          "herkenning": 1,
           "verkennen": 3,
-          "verdieping": 3
+          "verdieping": 1
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 1
       },
       "01m45j75m87y74yd60vb2hww00": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 1,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 1,
+          "afleiding": 2,
+          "herkenning": 2,
+          "verkennen": 4,
+          "verdieping": 4
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 1
       },
       "01m45a14vq9drbgqajeqxzh3ge": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 1,
+          "afleiding": 3,
+          "herkenning": 1,
+          "verkennen": 4,
           "verdieping": 3
         },
-        "activation": 3,
+        "activation": 2,
         "interruptibility": 3
       },
       "01m43x3maqp34bay2egnk1wa2j": {
@@ -1659,45 +1617,45 @@ window.TOP_ARTICLES = {
       },
       "01m43wq4jh5a6amm99p0epyqf6": {
         "effort": 3,
-        "emotionalWeight": 3,
+        "emotionalWeight": 1,
         "tone": "intens",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 0,
+          "afleiding": 1,
+          "herkenning": 2,
           "verkennen": 3,
           "verdieping": 3
         },
         "activation": 3,
-        "interruptibility": 3
+        "interruptibility": 2
       },
       "01m43dhx8the2g12ar1anpr3na": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 0,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 4,
           "verkennen": 3,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 2
       },
       "01m42nfy60gm6jzew68zd47tab": {
         "effort": 2,
-        "emotionalWeight": 3,
+        "emotionalWeight": 1,
         "tone": "intens",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 4,
+          "verkennen": 2,
           "verdieping": 3
         },
         "activation": 3,
-        "interruptibility": 3
+        "interruptibility": 2
       },
       "01m40srag0pz4f6hw0hmn7xvjr": {
         "effort": 3,
@@ -1714,28 +1672,28 @@ window.TOP_ARTICLES = {
         "interruptibility": 3
       },
       "01m3xsf7y0hmmx9v9c5h5sak2f": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 4,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
+        "activation": 2,
         "interruptibility": 3
       },
       "01m3xnyrdf4c193pw1sqm67hj4": {
-        "effort": 2,
-        "emotionalWeight": 3,
+        "effort": 1,
+        "emotionalWeight": 1,
         "tone": "intens",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 4,
+          "verkennen": 1,
           "verdieping": 3
         },
         "activation": 3,
@@ -1756,102 +1714,102 @@ window.TOP_ARTICLES = {
         "interruptibility": 3
       },
       "01m3v78ns6nxcvnznp14pxqxw7": {
-        "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 1,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 1,
+          "afleiding": 1,
           "herkenning": 3,
-          "verkennen": 3,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
+        "activation": 2,
         "interruptibility": 3
       },
       "01m3ty2za1jhp6bfwwmrvwqa83": {
-        "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 1,
+        "emotionalWeight": 0,
+        "tone": "rustig",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 2,
+          "afleiding": 1,
+          "herkenning": 4,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
+        "activation": 2,
         "interruptibility": 3
       },
       "01m3tst948q776hmwh8rct7gp3": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 0,
+          "afleiding": 1,
+          "herkenning": 2,
           "verkennen": 3,
           "verdieping": 3
         },
         "activation": 3,
-        "interruptibility": 3
+        "interruptibility": 2
       },
       "01m3rbwfqmykrra79ycj6anysf": {
-        "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 1,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 2,
+          "afleiding": 1,
           "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "verkennen": 2,
+          "verdieping": 2
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 4
       },
       "01m3pjg369bw4jqvs3yyqshcxw": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 1,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 4,
           "verkennen": 3,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 2
       },
       "01m3kv2jmg7pc5ttmc0yevfm8x": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 1,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 1,
+          "afleiding": 1,
           "herkenning": 3,
           "verkennen": 3,
-          "verdieping": 3
+          "verdieping": 4
         },
-        "activation": 3,
+        "activation": 2,
         "interruptibility": 3
       },
       "01m3ks4gkwdvbpmnvzf5h5p3ww": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 0,
+        "emotionalWeight": 0,
+        "tone": "warm",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 3,
+          "afleiding": 2,
           "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "verkennen": 1,
+          "verdieping": 1
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 4
       },
       "01m3kq1j9rwm5dcer9vhmvbncx": {
         "effort": 3,
@@ -1868,157 +1826,157 @@ window.TOP_ARTICLES = {
         "interruptibility": 4
       },
       "01m3j80hydy92jffjmba3qynrb": {
-        "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 1,
+        "emotionalWeight": 2,
+        "tone": "warm",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 2,
+          "afleiding": 2,
           "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "verkennen": 2,
+          "verdieping": 2
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 2
       },
       "01m3hr7cf5azvex6ja40dky9n4": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 1,
+          "afleiding": 1,
           "herkenning": 3,
-          "verkennen": 3,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 4
       },
       "01m3hmttdtjvcq110wjk0zw9sx": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 4,
+          "verkennen": 2,
+          "verdieping": 4
         },
-        "activation": 3,
+        "activation": 2,
         "interruptibility": 3
       },
       "01m3h1gxyejcz42pg85wgrpwpe": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 0,
+        "tone": "warm",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 2,
           "verkennen": 3,
           "verdieping": 3
         },
-        "activation": 3,
+        "activation": 1,
         "interruptibility": 3
       },
       "01m3gyq5ywy4dk43ebvasvy1jw": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 1,
+        "tone": "warm",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 2,
+          "afleiding": 2,
           "herkenning": 3,
           "verkennen": 3,
-          "verdieping": 3
+          "verdieping": 2
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 2
       },
       "01m3gr6gfvpw8z714qvbjnrf43": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 1,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 4,
           "verkennen": 3,
-          "verdieping": 3
+          "verdieping": 4
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 2
       },
       "01m3gc1908kt90m70325apbz7m": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 4,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 1,
+          "verkennen": 2,
           "verdieping": 3
         },
         "activation": 3,
-        "interruptibility": 3
+        "interruptibility": 1
       },
       "01m3fe92ymyskn9x20za5fda1b": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 1,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 0,
+          "afleiding": 1,
+          "herkenning": 4,
+          "verkennen": 2,
+          "verdieping": 4
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 4
       },
       "01m3fe84fwzc84f7jtgs70hpj5": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 1,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 4,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
+        "activation": 2,
         "interruptibility": 3
       },
       "01m3fb9vd5qc5gaw8dzcre20m6": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 2,
           "verkennen": 3,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 2
       },
       "01m3ezmenqtajbtydymt9cvamt": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 1,
+        "emotionalWeight": 1,
+        "tone": "warm",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 2,
+          "afleiding": 3,
+          "herkenning": 2,
+          "verkennen": 2,
+          "verdieping": 1
         },
-        "activation": 3,
+        "activation": 1,
         "interruptibility": 3
       },
       "01m3dtcqa58z1qk7eks8ejrvxt": {
@@ -2065,72 +2023,72 @@ window.TOP_ARTICLES = {
       },
       "01m3dtajmfqyrzqccbxx6gb63p": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 1,
+          "afleiding": 1,
           "herkenning": 3,
-          "verkennen": 3,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 4
       },
       "01m3d23yzdxhdbmn7g4xd0dszh": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 1,
+          "afleiding": 1,
           "herkenning": 3,
-          "verkennen": 3,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
+        "activation": 1,
         "interruptibility": 3
       },
       "01m3d23yhmvpcn09xxn036jd3a": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 1,
+          "afleiding": 1,
           "herkenning": 3,
-          "verkennen": 3,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 4
       },
       "01m3d23y59bjbbg4m0fmbrv68n": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 1,
+          "afleiding": 1,
           "herkenning": 3,
-          "verkennen": 3,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
+        "activation": 2,
         "interruptibility": 3
       },
       "01m3d23wkezka5t8rkdmaes1kd": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 1,
+          "afleiding": 1,
           "herkenning": 3,
-          "verkennen": 3,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
+        "activation": 2,
         "interruptibility": 3
       },
       "01m3d23vwm7j1b5pgvhjmqaedm": {
@@ -2149,31 +2107,31 @@ window.TOP_ARTICLES = {
       },
       "01m3d23rpk52c2w0wbveaf1ywq": {
         "effort": 2,
-        "emotionalWeight": 3,
+        "emotionalWeight": 2,
         "tone": "intens",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 2,
           "verkennen": 3,
-          "verdieping": 3
+          "verdieping": 2
         },
         "activation": 3,
-        "interruptibility": 3
+        "interruptibility": 2
       },
       "01m3cw5hemq4cabx1jxksx7k14": {
-        "effort": 3,
+        "effort": 2,
         "emotionalWeight": 3,
-        "tone": "intens",
+        "tone": "warm",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 1,
+          "afleiding": 1,
           "herkenning": 3,
           "verkennen": 3,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 1
       },
       "01m3cb40jc9x524gherhdhpg3w": {
         "effort": 1,
@@ -2190,157 +2148,157 @@ window.TOP_ARTICLES = {
         "interruptibility": 3
       },
       "01m3cb3whaaxfkqzwdh0snehej": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 1,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 1,
+          "afleiding": 1,
           "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "verkennen": 1,
+          "verdieping": 2
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 4
       },
       "01m3cb3m7rq080qjdpzyeyd7v4": {
-        "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 1,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 1,
+          "afleiding": 1,
           "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "verkennen": 1,
+          "verdieping": 2
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 4
       },
       "01m3cb3gpqmpsv8vqrtrmk8mfa": {
-        "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 1,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 1,
+          "afleiding": 0,
           "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "verkennen": 1,
+          "verdieping": 2
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 4
       },
       "01m3cb3dw9r8bbxaervxrhm68q": {
-        "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 1,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 1,
+          "afleiding": 0,
           "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "verkennen": 1,
+          "verdieping": 2
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 4
       },
       "01m3cb3ajq0dynkav0s12cn8p9": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 1,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 0,
+          "afleiding": 0,
           "herkenning": 3,
-          "verkennen": 3,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
+        "activation": 1,
         "interruptibility": 3
       },
       "01m3cb36ep292mj3ts6059wptc": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 1,
+          "afleiding": 0,
           "herkenning": 3,
-          "verkennen": 3,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
+        "activation": 1,
         "interruptibility": 3
       },
       "01m3c9ghtxbpfsjny1mvs5epae": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 2,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 4,
+          "verkennen": 4,
           "verdieping": 3
         },
-        "activation": 3,
+        "activation": 2,
         "interruptibility": 3
       },
       "01m3c9g48smpwj7954pkvpp2zq": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 0,
+          "afleiding": 0,
           "herkenning": 3,
-          "verkennen": 3,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 2
       },
       "01m3c9fqw050mxx7dsfhet3t6b": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 1,
+          "afleiding": 1,
           "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "verkennen": 2,
+          "verdieping": 2
         },
-        "activation": 3,
+        "activation": 2,
         "interruptibility": 3
       },
       "01m3c9fnft0jarpf74b77mrne2": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 1,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 0,
+          "afleiding": 1,
+          "herkenning": 4,
           "verkennen": 3,
-          "verdieping": 3
+          "verdieping": 4
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 2
       },
       "01m3c9fkfk1r3wtzdszg03pecq": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 1,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 1,
+          "afleiding": 0,
+          "herkenning": 4,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
+        "activation": 1,
         "interruptibility": 3
       },
       "01m3c9f6tb1yxz3jq92wk72j0q": {
@@ -2359,30 +2317,30 @@ window.TOP_ARTICLES = {
       },
       "01m3bcvez8mhjr798chtpekmj1": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 0,
+          "afleiding": 1,
           "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "verkennen": 2,
+          "verdieping": 2
         },
-        "activation": 3,
+        "activation": 1,
         "interruptibility": 3
       },
       "01m3994zp56c3bka9grq2k98tp": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 2,
           "verkennen": 3,
-          "verdieping": 3
+          "verdieping": 2
         },
-        "activation": 3,
+        "activation": 1,
         "interruptibility": 3
       },
       "01m398yc7c60mgn63hvrfreqw8": {
@@ -2400,31 +2358,31 @@ window.TOP_ARTICLES = {
         "interruptibility": 3
       },
       "01m391vyzc65eeqdk1cc0ftrrp": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 1,
+        "emotionalWeight": 2,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 1,
+          "afleiding": 0,
+          "herkenning": 4,
+          "verkennen": 2,
+          "verdieping": 2
         },
-        "activation": 3,
+        "activation": 1,
         "interruptibility": 3
       },
       "01m38wkhc074q82fv1g1vzd2d4": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 2,
+        "tone": "warm",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 2,
+          "afleiding": 0,
           "herkenning": 3,
-          "verkennen": 3,
+          "verkennen": 1,
           "verdieping": 3
         },
-        "activation": 3,
+        "activation": 1,
         "interruptibility": 3
       },
       "01m37agy1w7er7trr8w91gpwwb": {
@@ -2442,410 +2400,410 @@ window.TOP_ARTICLES = {
         "interruptibility": 3
       },
       "01m36qahevs5n3f4wrdr0xegg2": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 4,
           "verkennen": 3,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 4
       },
       "01m36e0e1mne2my12ancjax0fj": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 0,
+          "afleiding": 0,
           "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "verkennen": 2,
+          "verdieping": 2
         },
-        "activation": 3,
+        "activation": 1,
         "interruptibility": 3
       },
       "01m342p2njkgrn1qpn8acvxf52": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 1,
+          "afleiding": 0,
           "herkenning": 3,
-          "verkennen": 3,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
+        "activation": 1,
         "interruptibility": 3
       },
       "01m34102prbcxcpgdx41yrr863": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 2,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 4,
+          "verkennen": 4,
+          "verdieping": 4
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 2
       },
       "01m33svedqc2ndenjb8zzp9wqw": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 2,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 0,
+          "afleiding": 1,
           "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "verkennen": 4,
+          "verdieping": 4
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 2
       },
       "01m33sv6k8pxz000kd3nv0jm5j": {
-        "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 3,
+        "emotionalWeight": 1,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 2,
+          "afleiding": 1,
+          "herkenning": 2,
+          "verkennen": 4,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 1
       },
       "01m33evj29qt4x77m8ex32erc3": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 1,
+        "tone": "speels",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 1,
+          "afleiding": 2,
+          "herkenning": 2,
           "verkennen": 3,
-          "verdieping": 3
+          "verdieping": 2
         },
-        "activation": 3,
+        "activation": 2,
         "interruptibility": 3
       },
       "01m31krew5wqhvvfn07r816aq7": {
         "effort": 2,
         "emotionalWeight": 3,
-        "tone": "intens",
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 1,
           "verkennen": 3,
-          "verdieping": 3
+          "verdieping": 1
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 4
       },
       "01m31jcfg9vjf5zwbyszy0ab04": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 1,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 2,
+          "verkennen": 1,
+          "verdieping": 2
         },
-        "activation": 3,
+        "activation": 1,
         "interruptibility": 3
       },
       "01m2yyxf6wvce5ek4b7rgq0knv": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 1,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 4,
+          "verkennen": 2,
+          "verdieping": 2
         },
-        "activation": 3,
+        "activation": 2,
         "interruptibility": 3
       },
       "01m2yqbzyzcaeyktxzs2d07g03": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 2,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 1,
+          "afleiding": 2,
+          "herkenning": 1,
           "verkennen": 3,
-          "verdieping": 3
+          "verdieping": 2
         },
         "activation": 3,
-        "interruptibility": 3
+        "interruptibility": 1
       },
       "01m2ymxwfncx98gmphge27wnje": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 1,
+        "emotionalWeight": 1,
+        "tone": "warm",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 2,
+          "afleiding": 2,
           "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "verkennen": 2,
+          "verdieping": 1
         },
-        "activation": 3,
+        "activation": 2,
         "interruptibility": 3
       },
       "01m2ykm2r74ak92tq0x6tfmr32": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 1,
+          "afleiding": 0,
           "herkenning": 3,
           "verkennen": 3,
           "verdieping": 3
         },
-        "activation": 3,
+        "activation": 2,
         "interruptibility": 3
       },
       "01m2wjkbt920wa5myh1hvz67v6": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
-        "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
-        },
-        "activation": 3,
-        "interruptibility": 3
-      },
-      "01m2w4xmwcmgdcpkjyjpqrjyjb": {
         "effort": 2,
         "emotionalWeight": 3,
         "tone": "intens",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 0,
+          "afleiding": 1,
+          "herkenning": 2,
+          "verkennen": 2,
+          "verdieping": 2
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 4,
+        "interruptibility": 2
+      },
+      "01m2w4xmwcmgdcpkjyjpqrjyjb": {
+        "effort": 3,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
+        "needFit": {
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 2,
+          "verkennen": 1,
+          "verdieping": 2
+        },
+        "activation": 1,
+        "interruptibility": 2
       },
       "01m2w4wa0sspde6x1j82q8jhrd": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 1,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 4,
           "verkennen": 3,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 2
       },
       "01m2w4q0nawzn679w0k1s4v64h": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 0,
+        "tone": "warm",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 4,
           "verkennen": 3,
           "verdieping": 3
         },
-        "activation": 3,
+        "activation": 1,
         "interruptibility": 3
       },
       "01m2v58bxx1vadmtdmrb95vdsm": {
-        "effort": 3,
+        "effort": 2,
         "emotionalWeight": 3,
-        "tone": "intens",
+        "tone": "speels",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 0,
+          "afleiding": 1,
+          "herkenning": 1,
           "verkennen": 3,
           "verdieping": 3
         },
         "activation": 3,
-        "interruptibility": 3
+        "interruptibility": 2
       },
       "01m2trsgdcxhsc4gf0trmbfvzq": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 1,
+        "tone": "speels",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 1,
+          "afleiding": 2,
+          "herkenning": 1,
           "verkennen": 3,
-          "verdieping": 3
+          "verdieping": 2
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 2
       },
       "01m2sj3crywpy57w2k9nd8x35d": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 4,
+        "emotionalWeight": 1,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 0,
+          "afleiding": 1,
+          "herkenning": 2,
+          "verkennen": 4,
+          "verdieping": 4
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 1
       },
       "01m2sj2qe8ek1zbz9kxev71gxv": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 1,
+          "afleiding": 0,
+          "herkenning": 4,
+          "verkennen": 2,
+          "verdieping": 2
         },
-        "activation": 3,
+        "activation": 1,
         "interruptibility": 3
       },
       "01m2q3jyb0n30vs5541sfrh5wk": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 2,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 4,
+          "verkennen": 4,
           "verdieping": 3
         },
-        "activation": 3,
+        "activation": 2,
         "interruptibility": 3
       },
       "01m2ptdshnt478e55y9hah3157": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 0,
+          "afleiding": 0,
           "herkenning": 3,
-          "verkennen": 3,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 2
       },
       "01m2nwzbeakn8gefz8s64p7gte": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 1,
+        "tone": "warm",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 1,
+          "afleiding": 0,
+          "herkenning": 4,
           "verkennen": 3,
           "verdieping": 3
         },
-        "activation": 3,
+        "activation": 2,
         "interruptibility": 3
       },
       "01m2n023e21pj4j48m398wy215": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 1,
+          "afleiding": 0,
+          "herkenning": 4,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 2
       },
       "01m2msap2g98nwk78n4yxf36tf": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 0,
+        "tone": "warm",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 4,
           "verkennen": 3,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 2
       },
       "01m2mpk5g0ptfm6wsn2w2db6nz": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 1,
+          "afleiding": 1,
           "herkenning": 3,
-          "verkennen": 3,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 4
       },
       "01m2mdj11mkw42apwdqw2v6ev6": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 1,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 1,
+          "afleiding": 0,
+          "herkenning": 4,
+          "verkennen": 2,
+          "verdieping": 2
         },
-        "activation": 3,
+        "activation": 1,
         "interruptibility": 3
       },
       "01m2kqe102n76g6yvve5qmew7f": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 4,
+        "emotionalWeight": 1,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 0,
+          "afleiding": 0,
           "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "verkennen": 4,
+          "verdieping": 4
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 1
       },
       "01m2kdst8ak0jx01eg6p6jg97n": {
         "effort": 3,
@@ -2904,59 +2862,59 @@ window.TOP_ARTICLES = {
         "interruptibility": 3
       },
       "01m2jr8g2y03ankmxwvt6k866v": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 4,
+        "emotionalWeight": 1,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 2,
+          "verkennen": 4,
+          "verdieping": 4
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 1
       },
       "01m2jr89jfxrk18w99tsfc48xg": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 0,
+          "afleiding": 1,
           "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "verkennen": 4,
+          "verdieping": 4
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 1
       },
       "01m2jm9r08d8ybdhqpqh2rqd3a": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 4,
+        "emotionalWeight": 1,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 1,
+          "verkennen": 2,
+          "verdieping": 4
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 1
       },
       "01m2jm9q1qegdm4sd2fdn65ajh": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 1,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 0,
+          "afleiding": 2,
+          "herkenning": 0,
           "verkennen": 3,
-          "verdieping": 3
+          "verdieping": 2
         },
-        "activation": 3,
+        "activation": 2,
         "interruptibility": 3
       },
       "01m2jkgap4b0q9s0bsftq8bgta": {
@@ -3073,45 +3031,45 @@ window.TOP_ARTICLES = {
       },
       "01m2hqbzy3gmwsq8nhwmmadjb1": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 2,
+        "tone": "warm",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 0,
+          "afleiding": 1,
           "herkenning": 3,
-          "verkennen": 3,
+          "verkennen": 4,
           "verdieping": 3
         },
         "activation": 3,
-        "interruptibility": 3
+        "interruptibility": 1
       },
       "01m2gbthqrjaxjh99tqkckbc8f": {
-        "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 1,
+        "emotionalWeight": 1,
+        "tone": "warm",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 3,
+          "afleiding": 1,
+          "herkenning": 4,
+          "verkennen": 1,
+          "verdieping": 2
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 4
       },
       "01m2f1qrd2q395gz2wkwc8x1n7": {
-        "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 1,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 1,
+          "afleiding": 1,
           "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "verkennen": 1,
+          "verdieping": 1
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 4
       },
       "01m2e4kdpwh1a7869hvqwxmkh3": {
         "effort": 1,
@@ -3129,31 +3087,31 @@ window.TOP_ARTICLES = {
       },
       "01m2dzwjcxjqdxgxt665c5b2ya": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 0,
+          "afleiding": 1,
+          "herkenning": 2,
           "verkennen": 3,
-          "verdieping": 3
+          "verdieping": 4
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 1
       },
       "01m2dzwen6cfw2jhhrnmqv43xp": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 1,
+        "tone": "speels",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 1,
+          "afleiding": 2,
+          "herkenning": 2,
+          "verkennen": 4,
+          "verdieping": 4
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 2
       },
       "01m2dwzwz5mg1nhnb11zmmxyn0": {
         "effort": 1,
@@ -3171,59 +3129,59 @@ window.TOP_ARTICLES = {
       },
       "01m2d7sherfyb949cqy4k003xt": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 1,
+        "tone": "warm",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 1,
+          "afleiding": 0,
+          "herkenning": 4,
+          "verkennen": 2,
+          "verdieping": 2
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 4
       },
       "01m2cwyrq374986jczh0y8x91b": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 2,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 0,
+          "afleiding": 1,
+          "herkenning": 1,
           "verkennen": 3,
           "verdieping": 3
         },
         "activation": 3,
-        "interruptibility": 3
+        "interruptibility": 1
       },
       "01m2a8v1prarfgvmkgwy4ercs4": {
-        "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 3,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 0,
+          "afleiding": 0,
           "herkenning": 3,
           "verkennen": 3,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 2
       },
       "01m227yg7yamdn2qq40a45gr71": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 0,
+          "afleiding": 1,
           "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "verkennen": 2,
+          "verdieping": 2
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 4
       },
       "01m207r5gtkhknjq6ezh237a4s": {
         "effort": 2,
@@ -3254,31 +3212,31 @@ window.TOP_ARTICLES = {
         "interruptibility": 4
       },
       "01m1x3j7mcz6nr1h97j6pmj0y6": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 0,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 1,
+          "afleiding": 0,
           "herkenning": 3,
-          "verkennen": 3,
+          "verkennen": 4,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 2
       },
       "01m1x3htad4kaatak8j78p7e11": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 1,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 1,
+          "afleiding": 0,
+          "herkenning": 4,
+          "verkennen": 2,
+          "verdieping": 2
         },
-        "activation": 3,
+        "activation": 1,
         "interruptibility": 3
       },
       "01m1w4fzwhgx8cz2g8nkap1pdq": {
@@ -3297,17 +3255,17 @@ window.TOP_ARTICLES = {
       },
       "01m1v3gmjamae3pe9yj4zdykh4": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 1,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 0,
+          "afleiding": 2,
+          "herkenning": 2,
+          "verkennen": 4,
+          "verdieping": 4
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 1
       },
       "01m1rqhq0jsh1hs8h8v39a8etr": {
         "effort": 2,
@@ -3325,86 +3283,86 @@ window.TOP_ARTICLES = {
       },
       "01m1qrpd5gceesywwc4xbbs2d9": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 2,
+          "verkennen": 1,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 2
       },
       "01m1qrnm32e32se2m8gp9bvx2m": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 1,
+          "verkennen": 2,
+          "verdieping": 2
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 2
       },
       "01m1q5mmmtp4bapv8zdc44zcvg": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 0,
+        "tone": "speels",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 0,
+          "afleiding": 1,
+          "herkenning": 2,
+          "verkennen": 1,
+          "verdieping": 1
         },
-        "activation": 3,
+        "activation": 1,
         "interruptibility": 3
       },
       "01m1q5mj32wmmzv65nwajcxaf3": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 2,
+          "verkennen": 1,
+          "verdieping": 2
         },
-        "activation": 3,
+        "activation": 1,
         "interruptibility": 3
       },
       "01m1q3a33tajs6z8x9f3pmvraf": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 0,
+          "afleiding": 0,
           "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "verkennen": 1,
+          "verdieping": 2
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 4
       },
       "01m1q39c2bg52c45zpapazahcw": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 2,
+          "verkennen": 0,
           "verdieping": 3
         },
-        "activation": 3,
+        "activation": 1,
         "interruptibility": 3
       },
       "01m1q397npt8pd2zgh8kkyx7g7": {
@@ -3423,408 +3381,408 @@ window.TOP_ARTICLES = {
       },
       "01m1q393yn5qpbe7gv7dq3eqv9": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 1,
+          "verkennen": 1,
+          "verdieping": 1
         },
-        "activation": 3,
+        "activation": 1,
         "interruptibility": 3
       },
       "01m1ptj29cwr9k2jg48w4nvz74": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 2,
+          "verkennen": 1,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 0,
+        "interruptibility": 4
       },
       "01m1ptghcfvreqe0a796mr3f0z": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 2,
+          "verkennen": 0,
+          "verdieping": 2
         },
-        "activation": 3,
+        "activation": 0,
         "interruptibility": 3
       },
       "01m1ptew1kmsww5mc9bbkkg26x": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 0,
+          "afleiding": 0,
           "herkenning": 3,
-          "verkennen": 3,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 4
       },
       "01m1ptdtpgacgz9tkd640axtse": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 2,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 2
       },
       "01m1pkcqybtrart8abs9dmmcqd": {
-        "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 3,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 2,
+          "verkennen": 2,
+          "verdieping": 4
         },
-        "activation": 3,
+        "activation": 1,
         "interruptibility": 3
       },
       "01m1pkcmdmv93epp6nrb29me5b": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 0,
+          "afleiding": 0,
           "herkenning": 3,
-          "verkennen": 3,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 4
       },
       "01m1pc8cz444y77ecj8rn0s6jj": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "speels",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 1,
+          "afleiding": 1,
           "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "verkennen": 2,
+          "verdieping": 2
         },
-        "activation": 3,
+        "activation": 2,
         "interruptibility": 3
       },
       "01m1pc7vnnk9e86sew4myjsr7n": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 4,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 1,
+          "verkennen": 2,
+          "verdieping": 4
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 1
       },
       "01m1pc7fdpfh7wg782tb035r64": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 0,
+          "afleiding": 0,
           "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "verkennen": 1,
+          "verdieping": 2
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 4
       },
       "01m1pc72x702cayjqqyg82aer8": {
-        "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 3,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 2,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
+        "activation": 1,
         "interruptibility": 3
       },
       "01m1pc6gr3vhv7xva2751hmj1n": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 0,
+          "afleiding": 0,
           "herkenning": 3,
           "verkennen": 3,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 2
       },
       "01m1pc5ty6322rn2cg1cjtt21p": {
-        "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 3,
+        "emotionalWeight": 0,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 0,
+          "afleiding": 1,
           "herkenning": 3,
-          "verkennen": 3,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 1
       },
       "01m1pc5k1q6bd3ywk10j54kee5": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 2,
+          "verkennen": 1,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 2
       },
       "01m1pc5bft2s8qqbgsbptmv6my": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 0,
+          "afleiding": 0,
           "herkenning": 3,
-          "verkennen": 3,
+          "verkennen": 1,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 2
       },
       "01m1p7skymwn1dbj14qd2xx2a4": {
-        "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 3,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 0,
+          "afleiding": 0,
           "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "verkennen": 2,
+          "verdieping": 2
         },
-        "activation": 3,
+        "activation": 1,
         "interruptibility": 3
       },
       "01m1p7414hg20qvstgwygjwdhv": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 0,
+          "afleiding": 0,
           "herkenning": 3,
-          "verkennen": 3,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 2
       },
       "01m1p73a3z76hwhn4t9qqvpdch": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 1,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 0,
+          "afleiding": 1,
+          "herkenning": 4,
           "verkennen": 3,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 2
       },
       "01m1p7327vfsy0dqn6zk81hgja": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 0,
+          "afleiding": 0,
           "herkenning": 3,
-          "verkennen": 3,
+          "verkennen": 1,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 2
       },
       "01m1nbjzntew83f16xt14m9r2w": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 1,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 0,
+          "afleiding": 0,
           "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "verkennen": 4,
+          "verdieping": 4
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 1
       },
       "01m1nbje7rssfyfzakc00nv9ja": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 0,
+          "afleiding": 0,
           "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "verkennen": 2,
+          "verdieping": 2
         },
-        "activation": 3,
+        "activation": 1,
         "interruptibility": 3
       },
       "01m1kscgrbsgy40tyeqfk38mb2": {
-        "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 3,
+        "emotionalWeight": 2,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 0,
+          "afleiding": 0,
           "herkenning": 3,
-          "verkennen": 3,
+          "verkennen": 4,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 2
       },
       "01m1ksca8b1devdvjcpj1ppqy1": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 4,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 2
       },
       "01m1ksc86m5k1hmr9avtmtw1eb": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 4,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 2
       },
       "01m1kppkgrbrrg09crtnnhtnr2": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 4,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 2
       },
       "01m1kpjvpkpjy10c0zp09d0hty": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 0,
+        "tone": "rustig",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 3,
+          "afleiding": 2,
+          "herkenning": 2,
+          "verkennen": 4,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 2
       },
       "01m1kbpy0d4mhwm6pmkvkvf13z": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 4,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 2
       },
       "01m1k4njhg2tq0hr2s2c7q8mc2": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 1,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 4,
           "verkennen": 3,
           "verdieping": 3
         },
-        "activation": 3,
+        "activation": 2,
         "interruptibility": 3
       },
       "01m1gp4waxm0cmf0dh788j4jvv": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 0,
+          "afleiding": 0,
           "herkenning": 3,
-          "verkennen": 3,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
+        "activation": 1,
         "interruptibility": 3
       },
       "01m1f3z0dj5te4w2sp8wkb7x1p": {
@@ -3842,116 +3800,116 @@ window.TOP_ARTICLES = {
         "interruptibility": 1
       },
       "01m19mp23fe6k9kgv4ca02h3nc": {
-        "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 1,
+        "emotionalWeight": 0,
+        "tone": "speels",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 2,
+          "afleiding": 3,
+          "herkenning": 4,
+          "verkennen": 2,
+          "verdieping": 2
         },
-        "activation": 3,
+        "activation": 1,
         "interruptibility": 3
       },
       "01m1971j070aamhztgxr4k22jg": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 1,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 1,
+          "afleiding": 0,
+          "herkenning": 1,
+          "verkennen": 4,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 1
       },
       "01m17hcyt40k1nn13p6cp7eyr9": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 1,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 1,
+          "afleiding": 1,
           "herkenning": 3,
-          "verkennen": 3,
+          "verkennen": 4,
           "verdieping": 3
         },
-        "activation": 3,
+        "activation": 2,
         "interruptibility": 3
       },
       "01m17hc9s31gyv0433ecry76qg": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 1,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 2,
+          "verkennen": 4,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 2
       },
       "01m1463q6ty4tpv1ezynjst4f5": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 1,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 0,
+          "afleiding": 1,
+          "herkenning": 4,
+          "verkennen": 2,
+          "verdieping": 2
         },
-        "activation": 3,
+        "activation": 1,
         "interruptibility": 3
       },
       "01m110gbsyqc7vv1ejwtptm5rf": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 1,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 4,
           "verkennen": 3,
-          "verdieping": 3
+          "verdieping": 2
         },
-        "activation": 3,
+        "activation": 1,
         "interruptibility": 3
       },
       "01m0zs70wqrf8nvkmrwzg9843y": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 1,
+        "emotionalWeight": 1,
+        "tone": "warm",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 3,
+          "afleiding": 3,
           "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "verkennen": 2,
+          "verdieping": 2
         },
-        "activation": 3,
+        "activation": 1,
         "interruptibility": 3
       },
       "01m0yzc8acebxvxektbepqg0kc": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 4,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 0,
+          "afleiding": 0,
           "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "verkennen": 1,
+          "verdieping": 4
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 1
       },
       "01m0yzc4t547m4zm0yvgrk39xb": {
         "effort": 4,
@@ -3968,31 +3926,31 @@ window.TOP_ARTICLES = {
         "interruptibility": 4
       },
       "01m0yytgcbktcptzp46cf14p2x": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 4,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 4,
+          "verkennen": 1,
+          "verdieping": 4
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 1
       },
       "01m0ps324qabpwbvdtsbnhmkw7": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 2,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 4,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
+        "activation": 2,
         "interruptibility": 3
       },
       "01m0pngvw1pq8s12ss8bgyz5hj": {
@@ -4010,74 +3968,74 @@ window.TOP_ARTICLES = {
         "interruptibility": 4
       },
       "01m0phz82jsqawszgfebvkggxm": {
-        "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 3,
+        "emotionalWeight": 1,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 0,
+          "afleiding": 0,
           "herkenning": 3,
-          "verkennen": 3,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 2
       },
       "01m0nepq34v9hbtcm1z1rcjn1e": {
-        "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 3,
+        "emotionalWeight": 1,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 2,
           "verkennen": 3,
-          "verdieping": 3
+          "verdieping": 2
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 1
       },
       "01m0d9rt9b3a66m87wr62cjx7g": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 1,
+        "tone": "warm",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 3,
+          "afleiding": 3,
+          "herkenning": 1,
           "verkennen": 3,
-          "verdieping": 3
+          "verdieping": 2
         },
-        "activation": 3,
+        "activation": 1,
         "interruptibility": 3
       },
       "01m0cw5jj79htrsnbqxj1qmn9x": {
         "effort": 2,
         "emotionalWeight": 3,
-        "tone": "intens",
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 0,
+          "afleiding": 0,
           "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "verkennen": 2,
+          "verdieping": 2
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 2
       },
       "01m0b3f62sb716wyqk6tqva87v": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 1,
+        "tone": "speels",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 0,
+          "afleiding": 1,
+          "herkenning": 2,
           "verkennen": 3,
-          "verdieping": 3
+          "verdieping": 2
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 1
       },
       "01m0b3f56gwerhja7mext6qpv8": {
         "effort": 3,
@@ -4095,17 +4053,17 @@ window.TOP_ARTICLES = {
       },
       "01m05be2mdpdf3vg9xy5xr0kcz": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 1,
+        "tone": "speels",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 1,
+          "afleiding": 2,
+          "herkenning": 0,
           "verkennen": 3,
-          "verdieping": 3
+          "verdieping": 2
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 2
       },
       "01m059vqea4t02392f7364m2jr": {
         "effort": 3,
@@ -4123,45 +4081,45 @@ window.TOP_ARTICLES = {
       },
       "01m059vn29v5bjn4nbhe0efecg": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 1,
           "verkennen": 3,
-          "verdieping": 3
+          "verdieping": 2
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 2
       },
       "01m02v2mszvk3cjaw44d26cmvx": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 2,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 1,
+          "afleiding": 0,
+          "herkenning": 2,
+          "verkennen": 4,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 1
       },
       "01kyy1z2njt280geg81vv0be2q": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 0,
+          "afleiding": 1,
           "herkenning": 3,
-          "verkennen": 3,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 2
       },
       "01kyxyqrfvk85easc927qpwtns": {
         "effort": 2,
@@ -4179,128 +4137,128 @@ window.TOP_ARTICLES = {
       },
       "01kyxa2yd57szp13ha57708606": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 1,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 2,
+          "afleiding": 3,
+          "herkenning": 0,
+          "verkennen": 4,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 2
       },
       "01kysnpk8azvdg0fmar8118yy0": {
         "effort": 3,
-        "emotionalWeight": 3,
+        "emotionalWeight": 4,
         "tone": "intens",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 4,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 1
       },
       "01kysnpjbzmxbkrjfbxzssm9ke": {
         "effort": 3,
         "emotionalWeight": 3,
         "tone": "intens",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 4,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 1
       },
       "01kysfkm9jz6j3neya2h22rqsb": {
         "effort": 3,
         "emotionalWeight": 3,
         "tone": "intens",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 4,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 1
       },
       "01kyexyg0m6s4a4nddcw8mm63e": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 1,
+          "afleiding": 2,
+          "herkenning": 2,
+          "verkennen": 4,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 1
       },
       "01kye6cwzsz29j9v1g53fzfy45": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 2,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 4,
           "verkennen": 3,
-          "verdieping": 3
+          "verdieping": 2
         },
-        "activation": 3,
+        "activation": 2,
         "interruptibility": 3
       },
       "01kyab47vf7vat0n76fpwrgrj6": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 2,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 1,
+          "verkennen": 4,
+          "verdieping": 4
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 1
       },
       "01ky7rxntf6dz2x70h2w6vgtqr": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 1,
+        "tone": "speels",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 1,
+          "afleiding": 2,
+          "herkenning": 1,
           "verkennen": 3,
-          "verdieping": 3
+          "verdieping": 2
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 2
       },
       "01ky7jr9fzhv4h5e988f76rxth": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 1,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 0,
+          "afleiding": 2,
+          "herkenning": 1,
           "verkennen": 3,
-          "verdieping": 3
+          "verdieping": 2
         },
-        "activation": 3,
+        "activation": 2,
         "interruptibility": 3
       },
       "01kxy1qnae4npandc4x9mv4aw0": {
@@ -4333,395 +4291,395 @@ window.TOP_ARTICLES = {
       },
       "01kxrhtjs9wgt5ta83dd02hya3": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 2,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 2,
+          "verkennen": 4,
           "verdieping": 3
         },
         "activation": 3,
-        "interruptibility": 3
+        "interruptibility": 1
       },
       "01kxn6sfvvpwapf12145w6x7sv": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "speels",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 1,
+          "afleiding": 2,
+          "herkenning": 1,
+          "verkennen": 4,
+          "verdieping": 2
         },
-        "activation": 3,
+        "activation": 1,
         "interruptibility": 3
       },
       "01kwragbn5fwjf0dvfyfvwvne8": {
-        "effort": 3,
+        "effort": 2,
         "emotionalWeight": 3,
         "tone": "intens",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 0,
+          "afleiding": 1,
+          "herkenning": 1,
           "verkennen": 3,
           "verdieping": 3
         },
         "activation": 3,
-        "interruptibility": 3
+        "interruptibility": 2
       },
       "01kwgtzbakxnx83f8txktj9t89": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 1,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 1,
+          "afleiding": 0,
+          "herkenning": 4,
+          "verkennen": 4,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 2
       },
       "01kw3yjp92dh7r7qzk3bja513n": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 1,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 4,
           "verkennen": 3,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 2
       },
       "01kvjbgrqsftb77gs496c0p12t": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 2,
+        "tone": "speels",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 1,
+          "afleiding": 3,
+          "herkenning": 0,
           "verkennen": 3,
-          "verdieping": 3
+          "verdieping": 2
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 2
       },
       "01kvhdf8kqbvctbnxfrt4r3nr5": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 1,
+        "emotionalWeight": 0,
+        "tone": "warm",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 2,
+          "verkennen": 1,
+          "verdieping": 1
         },
-        "activation": 3,
+        "activation": 1,
         "interruptibility": 3
       },
       "01kvcrmaw54bese7ww1vf68che": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
-        "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
-        },
-        "activation": 3,
-        "interruptibility": 3
-      },
-      "01ktnkd8gctpytce8pvke8za97": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
-        "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
-        },
-        "activation": 3,
-        "interruptibility": 3
-      },
-      "01ktc8xc2yj17jm5hf96e12crc": {
         "effort": 2,
         "emotionalWeight": 3,
         "tone": "intens",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 4,
+          "verkennen": 2,
+          "verdieping": 3
+        },
+        "activation": 3,
+        "interruptibility": 1
+      },
+      "01ktnkd8gctpytce8pvke8za97": {
+        "effort": 2,
+        "emotionalWeight": 1,
+        "tone": "speels",
+        "needFit": {
+          "ontspannen": 0,
+          "afleiding": 2,
           "herkenning": 3,
           "verkennen": 3,
           "verdieping": 3
         },
-        "activation": 3,
+        "activation": 2,
+        "interruptibility": 2
+      },
+      "01ktc8xc2yj17jm5hf96e12crc": {
+        "effort": 2,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
+        "needFit": {
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 3,
+          "verkennen": 2,
+          "verdieping": 2
+        },
+        "activation": 1,
         "interruptibility": 3
       },
       "01kt48nachk49100hbdvv2zqdr": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 1,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 2,
+          "verkennen": 4,
+          "verdieping": 4
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 1
       },
       "01kt3pyfje0y9z49fzqmtkjsse": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 2,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 4,
           "verkennen": 3,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 2
       },
       "01ks96dy2nfby7cyd152ev2a9k": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 1,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 0,
+          "afleiding": 1,
+          "herkenning": 4,
           "verkennen": 3,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 2
       },
       "01ks4x3trnj452tc0tmezwjcej": {
-        "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 1,
+        "emotionalWeight": 0,
+        "tone": "speels",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 4,
+          "verkennen": 1,
+          "verdieping": 2
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 4
       },
       "01ks2b50wxejwag42nf6rnrq6d": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 1,
+        "tone": "warm",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 3,
+          "afleiding": 2,
+          "herkenning": 1,
+          "verkennen": 4,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 1
       },
       "01ks0eq0r3x8h0fgzzn289mazj": {
-        "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 1,
+        "emotionalWeight": 2,
+        "tone": "warm",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 1,
+          "afleiding": 0,
+          "herkenning": 4,
+          "verkennen": 2,
+          "verdieping": 1
         },
-        "activation": 3,
+        "activation": 1,
         "interruptibility": 3
       },
       "01ks0epa8kspp83kh75k75rxss": {
-        "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 1,
+        "emotionalWeight": 1,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 4,
+          "verkennen": 0,
+          "verdieping": 2
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 4
       },
       "01krtrc68m499tqp0qe471vq9c": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 1,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 4,
           "verkennen": 3,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 2
       },
       "01krtrbnj1rtn0p7gt8fatgj7p": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 1,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 4,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
+        "activation": 2,
         "interruptibility": 3
       },
       "01krtrbe7xpgnmyq707xyfa6dw": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 2,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 4,
           "verkennen": 3,
-          "verdieping": 3
+          "verdieping": 2
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 2
       },
       "01krqmh4tqphysje012p59hxec": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 2,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 1,
+          "afleiding": 0,
+          "herkenning": 1,
+          "verkennen": 4,
+          "verdieping": 2
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 2
       },
       "01krn1jdcn6b450yv1z0j92tz3": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 4,
+        "emotionalWeight": 1,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 0,
+          "afleiding": 1,
+          "herkenning": 1,
           "verkennen": 3,
-          "verdieping": 3
+          "verdieping": 4
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 1
       },
       "01krmzwafvfaac9xjpgfsvsvyb": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 1,
+        "tone": "speels",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 0,
+          "afleiding": 2,
           "herkenning": 3,
-          "verkennen": 3,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 2
       },
       "01krm5d32nfhsa44jvbq4s6nny": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 2,
+        "tone": "speels",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 1,
+          "afleiding": 3,
+          "herkenning": 0,
           "verkennen": 3,
-          "verdieping": 3
+          "verdieping": 2
         },
-        "activation": 3,
+        "activation": 2,
         "interruptibility": 3
       },
       "01kqsnmx2rdcaktjvwsjmmq2cn": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 0,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 2,
+          "verkennen": 4,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 2
       },
       "01kn4c4mv24kk2vjxqcn0y6efj": {
+        "effort": 2,
+        "emotionalWeight": 2,
+        "tone": "reflectief",
+        "needFit": {
+          "ontspannen": 2,
+          "afleiding": 1,
+          "herkenning": 0,
+          "verkennen": 4,
+          "verdieping": 2
+        },
+        "activation": 1,
+        "interruptibility": 2
+      },
+      "01kmmsmygjapx4f6gb2bhxds2j": {
         "effort": 2,
         "emotionalWeight": 3,
         "tone": "intens",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 0,
+          "afleiding": 1,
+          "herkenning": 1,
           "verkennen": 3,
           "verdieping": 3
         },
         "activation": 3,
-        "interruptibility": 3
-      },
-      "01kmmsmygjapx4f6gb2bhxds2j": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
-        "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
-        },
-        "activation": 3,
-        "interruptibility": 3
+        "interruptibility": 2
       },
       "01kmjjs1nc96hg1tq02gmgh657": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 1,
+        "emotionalWeight": 0,
+        "tone": "speels",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 2,
+          "verkennen": 2,
+          "verdieping": 2
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 4
       },
       "01kkh0xtww0ex0apwdnpkatc8s": {
         "effort": 1,
@@ -4738,46 +4696,46 @@ window.TOP_ARTICLES = {
         "interruptibility": 3
       },
       "01kj5a1mnca55881qyj3jzm64b": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 1,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 1,
+          "verkennen": 4,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 2
       },
       "01khxyazzfph3etb69en1bhzgw": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 1,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 1,
+          "afleiding": 0,
+          "herkenning": 0,
           "verkennen": 3,
-          "verdieping": 3
+          "verdieping": 2
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 2
       },
       "01khr5h2d75yj0yt1v6seck4nt": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 2,
+        "tone": "warm",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 2,
+          "afleiding": 2,
+          "herkenning": 0,
+          "verkennen": 4,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 1
       },
       "01kh225h5t6y7800yd56j6mrkk": {
         "effort": 3,
@@ -4795,114 +4753,114 @@ window.TOP_ARTICLES = {
       },
       "01kg2bfknxdbdtasxyva7fdma3": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 2,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 0,
+          "afleiding": 1,
+          "herkenning": 1,
+          "verkennen": 4,
+          "verdieping": 4
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 1
       },
       "01kf916mwdxkdydep3wwes334d": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 1,
+        "tone": "warm",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 1,
+          "afleiding": 2,
+          "herkenning": 0,
           "verkennen": 3,
-          "verdieping": 3
+          "verdieping": 2
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 2
       },
       "01keyjrqgd6xh0svcy2ce3bb6e": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 0,
+        "tone": "speels",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 2,
+          "afleiding": 3,
+          "herkenning": 1,
           "verkennen": 3,
-          "verdieping": 3
+          "verdieping": 2
         },
-        "activation": 3,
+        "activation": 1,
         "interruptibility": 3
       },
       "01kehtft7xyq5df0c78mbcgnd0": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 4,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 0,
           "verkennen": 3,
-          "verdieping": 3
+          "verdieping": 4
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 1
       },
       "01keht5gn85sygznbg0h2ngzsm": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 4,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
+        "activation": 1,
         "interruptibility": 3
       },
       "01ke8078ppphvc7nr28ecay5nf": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 1,
+          "verkennen": 4,
+          "verdieping": 4
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 2
       },
       "01kcb7n6kftwmca7m6dgprpkwf": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 2,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 0,
+          "afleiding": 0,
           "herkenning": 3,
           "verkennen": 3,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 2
       },
       "01kc53cvnp2fqe09v8vmbym5mx": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 0,
+        "tone": "speels",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
+          "ontspannen": 2,
+          "afleiding": 3,
+          "herkenning": 1,
           "verkennen": 3,
-          "verdieping": 3
+          "verdieping": 1
         },
-        "activation": 3,
+        "activation": 1,
         "interruptibility": 3
       },
       "01kc0e03njf627g8qc72g98z28": {
@@ -4921,45 +4879,45 @@ window.TOP_ARTICLES = {
       },
       "01kbfj8h0ds5fz6sa9b7vdeh3n": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 1,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 1,
+          "afleiding": 0,
+          "herkenning": 1,
+          "verkennen": 4,
+          "verdieping": 4
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 1
       },
       "01kbdvvwhgdyvavjfx3ey7ysak": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 4,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 0,
+          "afleiding": 0,
           "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "verkennen": 1,
+          "verdieping": 4
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 2
       },
       "01k9p5pa1athkkdm2j2nxfhf26": {
-        "effort": 3,
+        "effort": 2,
         "emotionalWeight": 3,
-        "tone": "intens",
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 0,
+          "verkennen": 4,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 2
       },
       "01k8v9cz0ah2x4qddn265e4cnt": {
         "effort": 1,
@@ -4977,72 +4935,72 @@ window.TOP_ARTICLES = {
       },
       "01k88fp60409w7wsaz01a69vq4": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 2,
+          "verkennen": 4,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 1
       },
       "01k7shq7r399ekxt6pavj3t3aa": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 2,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 0,
+          "afleiding": 0,
           "herkenning": 3,
           "verkennen": 3,
-          "verdieping": 3
+          "verdieping": 2
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 2
       },
       "01k7j6p8a88r4t4zarr6pqya82": {
         "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 1,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 2,
+          "afleiding": 1,
+          "herkenning": 2,
+          "verkennen": 4,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 2
       },
       "01k7j6nyeb06gx7dcdxjaqp5ps": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 1,
+        "tone": "reflectief",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 1,
+          "afleiding": 0,
+          "herkenning": 2,
+          "verkennen": 4,
+          "verdieping": 4
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 2,
+        "interruptibility": 2
       },
       "01k7h9szzyxzgn4ywcv20zas73": {
         "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 1,
+          "afleiding": 1,
+          "herkenning": 4,
+          "verkennen": 2,
           "verdieping": 3
         },
-        "activation": 3,
+        "activation": 1,
         "interruptibility": 3
       },
       "01k6c63we3f9ftg7xqkj272e01": {
@@ -5060,46 +5018,46 @@ window.TOP_ARTICLES = {
         "interruptibility": 3
       },
       "01k53c86shnrvw46eb6mbrn6dt": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 1,
+        "emotionalWeight": 2,
+        "tone": "speels",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 0,
+          "afleiding": 2,
+          "herkenning": 4,
+          "verkennen": 1,
+          "verdieping": 1
         },
-        "activation": 3,
+        "activation": 2,
         "interruptibility": 3
       },
       "01jzcewgkt8vr8w5y9c16rq55v": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 1,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 4,
+          "verkennen": 1,
           "verdieping": 3
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 4
       },
       "01jkh2w2capy38f589kqkvyt4s": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 1,
+        "tone": "warm",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 3,
+          "afleiding": 2,
+          "herkenning": 2,
+          "verkennen": 4,
+          "verdieping": 2
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 2
       },
       "01j79kewgmtnzh90zqn8ecv0at": {
         "effort": 3,
@@ -5130,50 +5088,50 @@ window.TOP_ARTICLES = {
         "interruptibility": 3
       },
       "01hzhvw6ytx5jnvzs4ppx7zc38": {
-        "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 1,
+        "emotionalWeight": 0,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "ontspannen": 1,
+          "afleiding": 0,
+          "herkenning": 2,
+          "verkennen": 1,
+          "verdieping": 1
         },
-        "activation": 3,
-        "interruptibility": 3
+        "activation": 1,
+        "interruptibility": 4
       },
       "01hzhvtw596p747p5hysvhdndz": {
-        "effort": 3,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 2,
+        "emotionalWeight": 1,
+        "tone": "zakelijk",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
-          "herkenning": 3,
-          "verkennen": 3,
+          "ontspannen": 0,
+          "afleiding": 0,
+          "herkenning": 2,
+          "verkennen": 1,
           "verdieping": 3
         },
-        "activation": 3,
+        "activation": 1,
         "interruptibility": 3
       },
       "01hvgq17yct5zke2svk47k1148": {
-        "effort": 2,
-        "emotionalWeight": 3,
-        "tone": "intens",
+        "effort": 1,
+        "emotionalWeight": 0,
+        "tone": "rustig",
         "needFit": {
-          "ontspannen": 4,
-          "afleiding": 4,
+          "ontspannen": 2,
+          "afleiding": 0,
           "herkenning": 3,
-          "verkennen": 3,
-          "verdieping": 3
+          "verkennen": 2,
+          "verdieping": 2
         },
-        "activation": 3,
+        "activation": 1,
         "interruptibility": 3
       }
     }
   },
-  "generatedAt": "2026-12-27T11:41:55.497Z",
+  "generatedAt": "2026-12-28T14:36:34.568Z",
   "families": [
     {
       "id": "algemeen",
@@ -8125,7 +8083,9 @@ window.TOP_ARTICLES = {
               "coreInterests": [],
               "alsoIn": [
                 "aaa-software-development-top-10",
-                "aaa-software-development-top-100"
+                "aaa-software-development-top-100",
+                "aaa-front-end-development-top-10",
+                "aaa-front-end-development-top-100"
               ]
             },
             {
@@ -10698,7 +10658,9 @@ window.TOP_ARTICLES = {
                 "agile"
               ],
               "alsoIn": [
-                "aaa-software-development-top-100"
+                "aaa-software-development-top-100",
+                "aaa-front-end-development-top-10",
+                "aaa-front-end-development-top-100"
               ]
             },
             {
@@ -24663,7 +24625,9 @@ window.TOP_ARTICLES = {
               "coreInterests": [],
               "alsoIn": [
                 "aaa-top-100",
-                "aaa-software-development-top-100"
+                "aaa-software-development-top-100",
+                "aaa-front-end-development-top-10",
+                "aaa-front-end-development-top-100"
               ]
             },
             {
@@ -25002,7 +24966,9 @@ window.TOP_ARTICLES = {
               "coreInterests": [],
               "alsoIn": [
                 "aaa-top-100",
-                "aaa-software-development-top-10"
+                "aaa-software-development-top-10",
+                "aaa-front-end-development-top-10",
+                "aaa-front-end-development-top-100"
               ]
             },
             {
@@ -26231,7 +26197,10 @@ window.TOP_ARTICLES = {
                 "technology"
               ],
               "coreInterests": [],
-              "alsoIn": []
+              "alsoIn": [
+                "aaa-front-end-development-top-10",
+                "aaa-front-end-development-top-100"
+              ]
             },
             {
               "position": 46,
@@ -26291,7 +26260,9 @@ window.TOP_ARTICLES = {
                 "agile"
               ],
               "alsoIn": [
-                "aaa-short-top-100"
+                "aaa-short-top-100",
+                "aaa-front-end-development-top-10",
+                "aaa-front-end-development-top-100"
               ]
             },
             {
@@ -26559,7 +26530,10 @@ window.TOP_ARTICLES = {
               "coreInterests": [
                 "filosofie"
               ],
-              "alsoIn": []
+              "alsoIn": [
+                "aaa-front-end-development-top-10",
+                "aaa-front-end-development-top-100"
+              ]
             },
             {
               "position": 57,
@@ -26710,7 +26684,9 @@ window.TOP_ARTICLES = {
               "coreInterests": [
                 "agile"
               ],
-              "alsoIn": []
+              "alsoIn": [
+                "aaa-front-end-development-top-100"
+              ]
             },
             {
               "position": 62,
@@ -26768,7 +26744,9 @@ window.TOP_ARTICLES = {
                 "software development"
               ],
               "coreInterests": [],
-              "alsoIn": []
+              "alsoIn": [
+                "aaa-front-end-development-top-100"
+              ]
             },
             {
               "position": 64,
@@ -26795,7 +26773,10 @@ window.TOP_ARTICLES = {
                 "software development"
               ],
               "coreInterests": [],
-              "alsoIn": []
+              "alsoIn": [
+                "aaa-front-end-development-top-10",
+                "aaa-front-end-development-top-100"
+              ]
             },
             {
               "position": 65,
@@ -26822,7 +26803,10 @@ window.TOP_ARTICLES = {
                 "software development"
               ],
               "coreInterests": [],
-              "alsoIn": []
+              "alsoIn": [
+                "aaa-front-end-development-top-10",
+                "aaa-front-end-development-top-100"
+              ]
             },
             {
               "position": 66,
@@ -26878,7 +26862,10 @@ window.TOP_ARTICLES = {
                 "software development"
               ],
               "coreInterests": [],
-              "alsoIn": []
+              "alsoIn": [
+                "aaa-front-end-development-top-10",
+                "aaa-front-end-development-top-100"
+              ]
             },
             {
               "position": 68,
@@ -27886,6 +27873,160 @@ window.TOP_ARTICLES = {
           "items": [
             {
               "position": 1,
+              "id": "01m3fb9vd5qc5gaw8dzcre20m6",
+              "title": "Plan mode is dead",
+              "author": "Ayman Nadeem",
+              "siteName": "Ayman Nadeem",
+              "category": "article",
+              "language": null,
+              "readingTime": "8 mins",
+              "readingMinutes": 8,
+              "wordCount": 1875,
+              "publishedDate": "2026-09-24",
+              "savedDate": "2026-09-26T17:13:14.405000+00:00",
+              "imageUrl": "https://www.aymannadeem.com/assets/images/plan-mode-is-dead/code-generation-vs-interfaces.png",
+              "sourceUrl": "https://www.aymannadeem.com/artificial/intelligence,/developer/tools/2026/09/24/plan-mode-is-dead.html",
+              "readwiseUrl": "https://read.readwise.io/read/01m3fb9vd5qc5gaw8dzcre20m6",
+              "summary": "Earlier this year, I believed planning was going to become the most important part of building software with AI.",
+              "whyRead": "Raakt je interesse in softwareontwikkeling en front-end productontwerp: een oprichter beschrijft hoe AI-codingtools de menselijke manier van plannen en begrijpen veranderen. De praktijklessen over mentale modellen, feedback en cognitieve belasting zijn relevant voor developer experience.",
+              "bestMoment": "analytisch",
+              "tags": [
+                "front-end software development",
+                "software development"
+              ],
+              "coreInterests": [],
+              "alsoIn": [
+                "aaa-top-100",
+                "aaa-software-development-top-10",
+                "aaa-software-development-top-100",
+                "aaa-front-end-development-top-100"
+              ]
+            },
+            {
+              "position": 2,
+              "id": "01m1q3a33tajs6z8x9f3pmvraf",
+              "title": "Responsive Deliverables",
+              "author": "daverupert.com",
+              "siteName": "daverupert.com",
+              "category": "article",
+              "language": null,
+              "readingTime": "3 mins",
+              "readingMinutes": 3,
+              "wordCount": 609,
+              "publishedDate": "2013-04-02",
+              "savedDate": "2026-09-04T20:56:05.498000+00:00",
+              "imageUrl": "https://daverupert.com/images/global/newshammericon.png",
+              "sourceUrl": "http://daverupert.com/2013/04/responsive-deliverables/",
+              "readwiseUrl": "https://read.readwise.io/read/01m1q3a33tajs6z8x9f3pmvraf",
+              "summary": "In a world of growing front-end complexity, what are we handing off to clients?",
+              "whyRead": "Een praktisch model voor responsive deliverables: ontwerp- en ontwikkelartefacten die leven en meegroeien in plaats van één statische oplevering te beloven. Het past bij je interesse in front-end en samenwerking over disciplines heen.",
+              "bestMoment": "leergierig",
+              "tags": [
+                "front-end software development",
+                "software development",
+                "team dynamics & collaboration"
+              ],
+              "coreInterests": [
+                "agile"
+              ],
+              "alsoIn": [
+                "aaa-short-top-100",
+                "aaa-software-development-top-100",
+                "aaa-front-end-development-top-100"
+              ]
+            },
+            {
+              "position": 3,
+              "id": "01m1ptdtpgacgz9tkd640axtse",
+              "title": "Future-Ready Content",
+              "author": "alistapart.com",
+              "siteName": "A List Apart",
+              "category": "article",
+              "language": null,
+              "readingTime": "9 mins",
+              "readingMinutes": 9,
+              "wordCount": 2244,
+              "publishedDate": "2012-02-28",
+              "savedDate": "2026-09-04T18:20:50.766000+00:00",
+              "imageUrl": "https://alistapart.com/wp-content/uploads/2013/01/ALA345_fureadcontent_300.png?fit=1920%2C904",
+              "sourceUrl": "http://www.alistapart.com/articles/future-ready-content/",
+              "readwiseUrl": "https://read.readwise.io/read/01m1ptdtpgacgz9tkd640axtse",
+              "summary": "The future is flexible, and we’re bending with it. From responsive web design to futurefriend.ly thinking, we’re moving quickly toward a web that’s more fluid, less fixed, and mor…",
+              "whyRead": "Een essay over content die betekenisvol en bruikbaar moet blijven over apparaten, kanalen en toekomstige contexten heen. Het verbindt contentstrategie aan de vraag hoe informatie niet alleen vandaag werkt, maar ook later nog begrijpelijk en herbruikbaar is.",
+              "bestMoment": "leergierig",
+              "tags": [
+                "front-end software development",
+                "professional development",
+                "software development"
+              ],
+              "coreInterests": [],
+              "alsoIn": [
+                "aaa-software-development-top-100",
+                "aaa-front-end-development-top-100"
+              ]
+            },
+            {
+              "position": 4,
+              "id": "01m1ptew1kmsww5mc9bbkkg26x",
+              "title": "Atomic Design",
+              "author": "bradfrost.com",
+              "siteName": "Brad Frost",
+              "category": "article",
+              "language": null,
+              "readingTime": "5 mins",
+              "readingMinutes": 5,
+              "wordCount": 1324,
+              "publishedDate": "2013-06-10",
+              "savedDate": "2026-09-04T18:21:24.916000+00:00",
+              "imageUrl": "http://bradfrost.com/wp-content/uploads/2012/11/Screen-Shot-2012-11-13-at-5.15.05-PM.png",
+              "sourceUrl": "http://bradfrost.com/blog/post/atomic-web-design/",
+              "readwiseUrl": "https://read.readwise.io/read/01m1ptew1kmsww5mc9bbkkg26x",
+              "summary": "Hey there! I wrote a book called Atomic Design that dives into this topic in more detail, which you can buy as an ebook.\nWe’re not designing pages, we’re designing systems of components.—Stephen Hay\nAs the craft of Web design continues to evolve, we're recognizing the need to develop thoughtful de",
+              "whyRead": "Atomic Design biedt een helder vocabulaire om losse interfaceonderdelen te verbinden met herbruikbare patronen en complete pagina’s. Het is bruikbaar als denkkader voor design systems, samenwerking tussen design en development en onderhoud op schaal.",
+              "bestMoment": "leergierig",
+              "tags": [
+                "front-end software development",
+                "professional development",
+                "software development"
+              ],
+              "coreInterests": [],
+              "alsoIn": [
+                "aaa-software-development-top-100",
+                "aaa-front-end-development-top-100"
+              ]
+            },
+            {
+              "position": 5,
+              "id": "01m1qrnm32e32se2m8gp9bvx2m",
+              "title": "Content Strategy: The Philosophy of Data",
+              "author": "boxesandarrows.com",
+              "siteName": "Boxes and Arrows",
+              "category": "article",
+              "language": null,
+              "readingTime": "7 mins",
+              "readingMinutes": 7,
+              "wordCount": 1639,
+              "publishedDate": "2007-03-27",
+              "savedDate": "2026-09-05T03:09:23.426000+00:00",
+              "imageUrl": "https://boxesandarrows.com/files/banda/content-strategy-the/helloworld.jpg",
+              "sourceUrl": "http://www.boxesandarrows.com/view/content-strategy-the",
+              "readwiseUrl": "https://read.readwise.io/read/01m1qrnm32e32se2m8gp9bvx2m",
+              "summary": "As interactions proliferate, so does the content that supports them. Why should software professionals take a step back and examine their content from a philosophical perch? Rachel Lovinger takes a look at content strategy and the benefits of its perspectives.",
+              "whyRead": "Een essay over contentstrategie als onderdeel van informatiearchitectuur, metadata, CMS’en en softwareontwerp. Het maakt duidelijk dat digitale inhoud een product met eigenaarschap, onderhoud en governance is — geen restpost na de interface.",
+              "bestMoment": "leergierig",
+              "tags": [
+                "front-end software development",
+                "professional development",
+                "software development"
+              ],
+              "coreInterests": [],
+              "alsoIn": [
+                "aaa-software-development-top-100",
+                "aaa-front-end-development-top-100"
+              ]
+            },
+            {
+              "position": 6,
               "id": "01m1pc7fdpfh7wg782tb035r64",
               "title": "JavaScript isn’t always available and it’s not the user’s fault",
               "author": "adamsilver.io",
@@ -27916,7 +28057,38 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 2,
+              "position": 7,
+              "id": "01m1pc6gr3vhv7xva2751hmj1n",
+              "title": "Second-guessing the modern web",
+              "author": "macwright.org",
+              "siteName": "macwright.com",
+              "category": "article",
+              "language": null,
+              "readingTime": "8 mins",
+              "readingMinutes": 8,
+              "wordCount": 1954,
+              "publishedDate": "2020-05-10",
+              "savedDate": "2026-09-04T14:12:11.139000+00:00",
+              "imageUrl": null,
+              "sourceUrl": "https://macwright.org/2020/05/10/spa-fatigue.html",
+              "readwiseUrl": "https://read.readwise.io/read/01m1pc6gr3vhv7xva2751hmj1n",
+              "summary": "What if everyone's wrong?",
+              "whyRead": "Een genuanceerde kritiek op de moderne webstack en single-page-applicaties. Het artikel erkent legitieme voordelen, maar maakt zichtbaar hoeveel optimalisatie nodig is om voor eenvoudige sites het robuuste gedrag van het oude web terug te krijgen.",
+              "bestMoment": "kritisch",
+              "tags": [
+                "front-end software development",
+                "professional development",
+                "software development",
+                "technology"
+              ],
+              "coreInterests": [],
+              "alsoIn": [
+                "aaa-software-development-top-100",
+                "aaa-front-end-development-top-100"
+              ]
+            },
+            {
+              "position": 8,
               "id": "01m1pkcmdmv93epp6nrb29me5b",
               "title": "The problem with single page applications",
               "author": "adamsilver.io",
@@ -27946,7 +28118,40 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 3,
+              "position": 9,
+              "id": "01m1pkcqybtrart8abs9dmmcqd",
+              "title": "Principles of Design",
+              "author": "w3.org",
+              "siteName": "W3C",
+              "category": "article",
+              "language": null,
+              "readingTime": "5 mins",
+              "readingMinutes": 5,
+              "wordCount": 1304,
+              "publishedDate": "2013-03-04",
+              "savedDate": "2026-09-04T16:17:55.147000+00:00",
+              "imageUrl": null,
+              "sourceUrl": "https://www.w3.org/DesignIssues/Principles.html",
+              "readwiseUrl": "https://read.readwise.io/read/01m1pkcqybtrart8abs9dmmcqd",
+              "summary": "Again and again we fall back on the folklore of the principles of good design. Sometimes I need a URI for them so this is started as collection of them.",
+              "whyRead": "Een compacte verzameling ontwerpprincipes over eenvoud, modulariteit, tolerantie en decentralisatie. De principes bieden een filosofische onderlaag voor web- en softwarearchitectuur, voorbij de keuze voor één framework.",
+              "bestMoment": "reflectief",
+              "tags": [
+                "front-end software development",
+                "philosophy",
+                "professional development",
+                "software development"
+              ],
+              "coreInterests": [
+                "filosofie"
+              ],
+              "alsoIn": [
+                "aaa-software-development-top-100",
+                "aaa-front-end-development-top-100"
+              ]
+            },
+            {
+              "position": 10,
               "id": "01m1pc5bft2s8qqbgsbptmv6my",
               "title": "The Cost of Javascript Frameworks",
               "author": "timkadlec.com",
@@ -27973,211 +28178,6 @@ window.TOP_ARTICLES = {
               "coreInterests": [],
               "alsoIn": [
                 "aaa-software-development-top-100",
-                "aaa-front-end-development-top-100"
-              ]
-            },
-            {
-              "position": 4,
-              "id": "01m1qrpd5gceesywwc4xbbs2d9",
-              "title": "Use of ALT texts in IMGs",
-              "author": "htmlhelp.com",
-              "siteName": "htmlhelp.com",
-              "category": "article",
-              "language": null,
-              "readingTime": "15 mins",
-              "readingMinutes": 15,
-              "wordCount": 3908,
-              "publishedDate": "1995-12-01",
-              "savedDate": "2026-09-05T03:09:49.104000+00:00",
-              "imageUrl": null,
-              "sourceUrl": "http://www.htmlhelp.com/feature/art3.htm",
-              "readwiseUrl": "https://read.readwise.io/read/01m1qrpd5gceesywwc4xbbs2d9",
-              "summary": "The Web Design Group's Feature Article, by Alan Flavell, discusses the proper use of ALT texts in IMGs.",
-              "whyRead": "Een uitvoerige uitleg waarom alt-tekst een functioneel alternatief voor een afbeelding is, niet simpelweg een visuele beschrijving. Het is een nuttige front-endreferentie voor toegankelijke interfaces en semantische informatieoverdracht.",
-              "bestMoment": "leergierig",
-              "tags": [
-                "accessibility",
-                "front-end software development",
-                "software development"
-              ],
-              "coreInterests": [],
-              "alsoIn": [
-                "aaa-front-end-development-top-100"
-              ]
-            },
-            {
-              "position": 5,
-              "id": "01m3hr7cf5azvex6ja40dky9n4",
-              "title": "Design Systems for Startups: How I Built Mine Backwards",
-              "author": "blakecrosley.com",
-              "siteName": "Blake Crosley",
-              "category": "article",
-              "language": null,
-              "readingTime": "7 mins",
-              "readingMinutes": 7,
-              "wordCount": 1814,
-              "publishedDate": "2026-02-08",
-              "savedDate": "2026-09-27T15:37:33.926000+00:00",
-              "imageUrl": "https://blakecrosley.com/og/blog/design-systems-startups.png",
-              "sourceUrl": "https://blakecrosley.com/blog/design-systems-startups",
-              "readwiseUrl": "https://read.readwise.io/read/01m3hr7cf5azvex6ja40dky9n4",
-              "summary": "I built my design system backwards: tokens first, components never. A CLS bug taught me the cost of skipping tokens. I stopped debating when to invest.",
-              "whyRead": "Raakt je kerninteresse in front-endontwikkeling: Blake Crosley laat met concrete CSS-voorbeelden zien hoe design tokens layoutfouten en inconsistenties kunnen voorkomen, terwijl zwaardere componentbibliotheken kunnen wachten tot er echt een teamcoördinatieprobleem is.",
-              "bestMoment": "leergierig",
-              "tags": [
-                "accessibility",
-                "front-end software development",
-                "technology"
-              ],
-              "coreInterests": [],
-              "alsoIn": [
-                "aaa-front-end-development-top-100"
-              ]
-            },
-            {
-              "position": 6,
-              "id": "01m1pc5k1q6bd3ywk10j54kee5",
-              "title": "Missed Connections",
-              "author": "aaron-gustafson.com",
-              "siteName": "aaron-gustafson.com",
-              "category": "article",
-              "language": null,
-              "readingTime": "9 mins",
-              "readingMinutes": 9,
-              "wordCount": 2355,
-              "publishedDate": "2014-09-19",
-              "savedDate": "2026-09-04T14:11:40.725000+00:00",
-              "imageUrl": "https://res.cloudinary.com/aarongustafson/image/upload/w_1280,h_669,c_fill,q_auto,f_auto/w_760,c_fit,co_rgb:2C2825,g_south_west,x_480,y_205,l_text:Source%20Serif%20Pro_72_700_line_spacing_-18:Missed%20Connections/w_760,c_fit,co_rgb:505050,g_north_west,x_480,y_505,l_text:Open%20Sans_36_light_line_spacing_-5:%2523web-design%20%2523web-development%20%2523javascript/share-card",
-              "sourceUrl": "http://aaron-gustafson.com/notebook/2014/missed-connections/",
-              "readwiseUrl": "https://read.readwise.io/read/01m1pc5k1q6bd3ywk10j54kee5",
-              "summary": "Earlier today, Stuart Langridge—who I worked with on WaSP’s DOM Scripting Task Force and have the utmost respect for—published a blog response to my last post. In it, he made some good points I wanted to highlight, but he also misunderstood one thing I said and managed to avoid addressing the core of my argument. As comments aren’t enabled on his site, I thought I’d respond here.",
-              "whyRead": "Een essay over de verborgen afhankelijkheid van client-side JavaScript. Het maakt duidelijk dat ontwikkelaars niet bepalen of, wanneer en onder welke omstandigheden code uiteindelijk bij een gebruiker draait.",
-              "bestMoment": "kritisch",
-              "tags": [
-                "accessibility",
-                "front-end software development",
-                "professional development",
-                "software development"
-              ],
-              "coreInterests": [],
-              "alsoIn": [
-                "aaa-front-end-development-top-100"
-              ]
-            },
-            {
-              "position": 7,
-              "id": "01m1pc8cz444y77ecj8rn0s6jj",
-              "title": "Support Vs Optimization",
-              "author": "bradfrost.com",
-              "siteName": "Brad Frost",
-              "category": "article",
-              "language": null,
-              "readingTime": "6 mins",
-              "readingMinutes": 6,
-              "wordCount": 1460,
-              "publishedDate": "2011-12-20",
-              "savedDate": "2026-09-04T14:13:12.804000+00:00",
-              "imageUrl": "https://bradfrost.com/wp-content/uploads/2011/12/34-Brad-Frosts-conflicted-copy-2011-09-11.png",
-              "sourceUrl": "https://bradfrost.com/blog/mobile/support-vs-optimization/",
-              "readwiseUrl": "https://read.readwise.io/read/01m1pc8cz444y77ecj8rn0s6jj",
-              "summary": "A few things usually happen when I bring up the existence of mobile devices/browsers that aren’t iOS and Android. First, people give me a blank stare. Then they respond, “Well...fuck them”. (I’m not just being cheeky here, this sentiment has been expressed to me on multiple occasions.)\n\nAs more co",
-              "whyRead": "Een normatieve maar praktische uitleg van het verschil tussen een interface ondersteunen en haar voor één ideale omgeving optimaliseren. Het stuk verbindt webperformance aan toegankelijkheid en de maatschappelijke belofte van het web.",
-              "bestMoment": "kritisch",
-              "tags": [
-                "accessibility",
-                "front-end software development",
-                "professional development",
-                "software development"
-              ],
-              "coreInterests": [],
-              "alsoIn": [
-                "aaa-front-end-development-top-100"
-              ]
-            },
-            {
-              "position": 8,
-              "id": "01m1ptghcfvreqe0a796mr3f0z",
-              "title": "Skip Navigation Links",
-              "author": "webaim.org",
-              "siteName": "webaim.org",
-              "category": "article",
-              "language": null,
-              "readingTime": "6 mins",
-              "readingMinutes": 6,
-              "wordCount": 1385,
-              "publishedDate": "2021-09-22",
-              "savedDate": "2026-09-04T18:22:19.535000+00:00",
-              "imageUrl": null,
-              "sourceUrl": "https://webaim.org/techniques/skipnav/",
-              "readwiseUrl": "https://read.readwise.io/read/01m1ptghcfvreqe0a796mr3f0z",
-              "summary": "On most pages, keyboard and screen reader users must navigate a long list of navigation links and other elements before ever arriving at the main content.",
-              "whyRead": "Een praktisch voorbeeld van hoe bronvolgorde, focusbeheer en CSS samenkomen in toegankelijke navigatie. Skiplinks zijn klein, maar maken een fundamenteel verschil voor toetsenbordgebruikers en mensen die herhaalde interfaceblokken niet telkens willen doorlopen.",
-              "bestMoment": "leergierig",
-              "tags": [
-                "accessibility",
-                "front-end software development",
-                "software development"
-              ],
-              "coreInterests": [],
-              "alsoIn": [
-                "aaa-front-end-development-top-100"
-              ]
-            },
-            {
-              "position": 9,
-              "id": "01m1q397npt8pd2zgh8kkyx7g7",
-              "title": "Accessible JavaScript JavaScript Event Handlers",
-              "author": "webaim.org",
-              "siteName": "webaim.org",
-              "category": "article",
-              "language": null,
-              "readingTime": "5 mins",
-              "readingMinutes": 5,
-              "wordCount": 1140,
-              "publishedDate": "2020-06-27",
-              "savedDate": "2026-09-04T20:55:37.398000+00:00",
-              "imageUrl": null,
-              "sourceUrl": "https://webaim.org/techniques/javascript/eventhandlers",
-              "readwiseUrl": "https://read.readwise.io/read/01m1q397npt8pd2zgh8kkyx7g7",
-              "summary": "Event handlers are triggered by a browser or user event - such as when the page loads, when the user clicks the mouse, or when the time is 8AM.",
-              "whyRead": "Een WebAIM-overzicht van toegankelijke JavaScript-eventhandlers. Het maakt concreet waarom interactie niet afhankelijk mag zijn van één invoerapparaat of één veronderstelling over hoe gebruikers een interface bedienen.",
-              "bestMoment": "leergierig",
-              "tags": [
-                "accessibility",
-                "front-end software development",
-                "software development"
-              ],
-              "coreInterests": [],
-              "alsoIn": [
-                "aaa-front-end-development-top-100"
-              ]
-            },
-            {
-              "position": 10,
-              "id": "01m1q39c2bg52c45zpapazahcw",
-              "title": "How do you figure?",
-              "author": "scottohara.me",
-              "siteName": "scottohara.me",
-              "category": "article",
-              "language": null,
-              "readingTime": "8 mins",
-              "readingMinutes": 8,
-              "wordCount": 1970,
-              "publishedDate": "2019-01-20",
-              "savedDate": "2026-09-04T20:55:41.900000+00:00",
-              "imageUrl": null,
-              "sourceUrl": "https://www.scottohara.me/blog/2019/01/21/how-do-you-figure.html",
-              "readwiseUrl": "https://read.readwise.io/read/01m1q39c2bg52c45zpapazahcw",
-              "summary": "Introduced as part of HTML5, the figure and figcaption elements are meant to create a meaningful markup structure that:  provides a descriptive label to a pi...",
-              "whyRead": "Een precies front-endstuk over semantische HTML, alt-tekst en de rol van figcaptions voor screenreaders. Het is een nuttige referentie voor toegankelijk markup- en contentontwerp.",
-              "bestMoment": "leergierig",
-              "tags": [
-                "accessibility",
-                "front-end software development",
-                "software development"
-              ],
-              "coreInterests": [],
-              "alsoIn": [
                 "aaa-front-end-development-top-100"
               ]
             }
@@ -28188,6 +28188,160 @@ window.TOP_ARTICLES = {
           "items": [
             {
               "position": 1,
+              "id": "01m3fb9vd5qc5gaw8dzcre20m6",
+              "title": "Plan mode is dead",
+              "author": "Ayman Nadeem",
+              "siteName": "Ayman Nadeem",
+              "category": "article",
+              "language": null,
+              "readingTime": "8 mins",
+              "readingMinutes": 8,
+              "wordCount": 1875,
+              "publishedDate": "2026-09-24",
+              "savedDate": "2026-09-26T17:13:14.405000+00:00",
+              "imageUrl": "https://www.aymannadeem.com/assets/images/plan-mode-is-dead/code-generation-vs-interfaces.png",
+              "sourceUrl": "https://www.aymannadeem.com/artificial/intelligence,/developer/tools/2026/09/24/plan-mode-is-dead.html",
+              "readwiseUrl": "https://read.readwise.io/read/01m3fb9vd5qc5gaw8dzcre20m6",
+              "summary": "Earlier this year, I believed planning was going to become the most important part of building software with AI.",
+              "whyRead": "Raakt je interesse in softwareontwikkeling en front-end productontwerp: een oprichter beschrijft hoe AI-codingtools de menselijke manier van plannen en begrijpen veranderen. De praktijklessen over mentale modellen, feedback en cognitieve belasting zijn relevant voor developer experience.",
+              "bestMoment": "analytisch",
+              "tags": [
+                "front-end software development",
+                "software development"
+              ],
+              "coreInterests": [],
+              "alsoIn": [
+                "aaa-top-100",
+                "aaa-software-development-top-10",
+                "aaa-software-development-top-100",
+                "aaa-front-end-development-top-10"
+              ]
+            },
+            {
+              "position": 2,
+              "id": "01m1q3a33tajs6z8x9f3pmvraf",
+              "title": "Responsive Deliverables",
+              "author": "daverupert.com",
+              "siteName": "daverupert.com",
+              "category": "article",
+              "language": null,
+              "readingTime": "3 mins",
+              "readingMinutes": 3,
+              "wordCount": 609,
+              "publishedDate": "2013-04-02",
+              "savedDate": "2026-09-04T20:56:05.498000+00:00",
+              "imageUrl": "https://daverupert.com/images/global/newshammericon.png",
+              "sourceUrl": "http://daverupert.com/2013/04/responsive-deliverables/",
+              "readwiseUrl": "https://read.readwise.io/read/01m1q3a33tajs6z8x9f3pmvraf",
+              "summary": "In a world of growing front-end complexity, what are we handing off to clients?",
+              "whyRead": "Een praktisch model voor responsive deliverables: ontwerp- en ontwikkelartefacten die leven en meegroeien in plaats van één statische oplevering te beloven. Het past bij je interesse in front-end en samenwerking over disciplines heen.",
+              "bestMoment": "leergierig",
+              "tags": [
+                "front-end software development",
+                "software development",
+                "team dynamics & collaboration"
+              ],
+              "coreInterests": [
+                "agile"
+              ],
+              "alsoIn": [
+                "aaa-short-top-100",
+                "aaa-software-development-top-100",
+                "aaa-front-end-development-top-10"
+              ]
+            },
+            {
+              "position": 3,
+              "id": "01m1ptdtpgacgz9tkd640axtse",
+              "title": "Future-Ready Content",
+              "author": "alistapart.com",
+              "siteName": "A List Apart",
+              "category": "article",
+              "language": null,
+              "readingTime": "9 mins",
+              "readingMinutes": 9,
+              "wordCount": 2244,
+              "publishedDate": "2012-02-28",
+              "savedDate": "2026-09-04T18:20:50.766000+00:00",
+              "imageUrl": "https://alistapart.com/wp-content/uploads/2013/01/ALA345_fureadcontent_300.png?fit=1920%2C904",
+              "sourceUrl": "http://www.alistapart.com/articles/future-ready-content/",
+              "readwiseUrl": "https://read.readwise.io/read/01m1ptdtpgacgz9tkd640axtse",
+              "summary": "The future is flexible, and we’re bending with it. From responsive web design to futurefriend.ly thinking, we’re moving quickly toward a web that’s more fluid, less fixed, and mor…",
+              "whyRead": "Een essay over content die betekenisvol en bruikbaar moet blijven over apparaten, kanalen en toekomstige contexten heen. Het verbindt contentstrategie aan de vraag hoe informatie niet alleen vandaag werkt, maar ook later nog begrijpelijk en herbruikbaar is.",
+              "bestMoment": "leergierig",
+              "tags": [
+                "front-end software development",
+                "professional development",
+                "software development"
+              ],
+              "coreInterests": [],
+              "alsoIn": [
+                "aaa-software-development-top-100",
+                "aaa-front-end-development-top-10"
+              ]
+            },
+            {
+              "position": 4,
+              "id": "01m1ptew1kmsww5mc9bbkkg26x",
+              "title": "Atomic Design",
+              "author": "bradfrost.com",
+              "siteName": "Brad Frost",
+              "category": "article",
+              "language": null,
+              "readingTime": "5 mins",
+              "readingMinutes": 5,
+              "wordCount": 1324,
+              "publishedDate": "2013-06-10",
+              "savedDate": "2026-09-04T18:21:24.916000+00:00",
+              "imageUrl": "http://bradfrost.com/wp-content/uploads/2012/11/Screen-Shot-2012-11-13-at-5.15.05-PM.png",
+              "sourceUrl": "http://bradfrost.com/blog/post/atomic-web-design/",
+              "readwiseUrl": "https://read.readwise.io/read/01m1ptew1kmsww5mc9bbkkg26x",
+              "summary": "Hey there! I wrote a book called Atomic Design that dives into this topic in more detail, which you can buy as an ebook.\nWe’re not designing pages, we’re designing systems of components.—Stephen Hay\nAs the craft of Web design continues to evolve, we're recognizing the need to develop thoughtful de",
+              "whyRead": "Atomic Design biedt een helder vocabulaire om losse interfaceonderdelen te verbinden met herbruikbare patronen en complete pagina’s. Het is bruikbaar als denkkader voor design systems, samenwerking tussen design en development en onderhoud op schaal.",
+              "bestMoment": "leergierig",
+              "tags": [
+                "front-end software development",
+                "professional development",
+                "software development"
+              ],
+              "coreInterests": [],
+              "alsoIn": [
+                "aaa-software-development-top-100",
+                "aaa-front-end-development-top-10"
+              ]
+            },
+            {
+              "position": 5,
+              "id": "01m1qrnm32e32se2m8gp9bvx2m",
+              "title": "Content Strategy: The Philosophy of Data",
+              "author": "boxesandarrows.com",
+              "siteName": "Boxes and Arrows",
+              "category": "article",
+              "language": null,
+              "readingTime": "7 mins",
+              "readingMinutes": 7,
+              "wordCount": 1639,
+              "publishedDate": "2007-03-27",
+              "savedDate": "2026-09-05T03:09:23.426000+00:00",
+              "imageUrl": "https://boxesandarrows.com/files/banda/content-strategy-the/helloworld.jpg",
+              "sourceUrl": "http://www.boxesandarrows.com/view/content-strategy-the",
+              "readwiseUrl": "https://read.readwise.io/read/01m1qrnm32e32se2m8gp9bvx2m",
+              "summary": "As interactions proliferate, so does the content that supports them. Why should software professionals take a step back and examine their content from a philosophical perch? Rachel Lovinger takes a look at content strategy and the benefits of its perspectives.",
+              "whyRead": "Een essay over contentstrategie als onderdeel van informatiearchitectuur, metadata, CMS’en en softwareontwerp. Het maakt duidelijk dat digitale inhoud een product met eigenaarschap, onderhoud en governance is — geen restpost na de interface.",
+              "bestMoment": "leergierig",
+              "tags": [
+                "front-end software development",
+                "professional development",
+                "software development"
+              ],
+              "coreInterests": [],
+              "alsoIn": [
+                "aaa-software-development-top-100",
+                "aaa-front-end-development-top-10"
+              ]
+            },
+            {
+              "position": 6,
               "id": "01m1pc7fdpfh7wg782tb035r64",
               "title": "JavaScript isn’t always available and it’s not the user’s fault",
               "author": "adamsilver.io",
@@ -28218,7 +28372,38 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 2,
+              "position": 7,
+              "id": "01m1pc6gr3vhv7xva2751hmj1n",
+              "title": "Second-guessing the modern web",
+              "author": "macwright.org",
+              "siteName": "macwright.com",
+              "category": "article",
+              "language": null,
+              "readingTime": "8 mins",
+              "readingMinutes": 8,
+              "wordCount": 1954,
+              "publishedDate": "2020-05-10",
+              "savedDate": "2026-09-04T14:12:11.139000+00:00",
+              "imageUrl": null,
+              "sourceUrl": "https://macwright.org/2020/05/10/spa-fatigue.html",
+              "readwiseUrl": "https://read.readwise.io/read/01m1pc6gr3vhv7xva2751hmj1n",
+              "summary": "What if everyone's wrong?",
+              "whyRead": "Een genuanceerde kritiek op de moderne webstack en single-page-applicaties. Het artikel erkent legitieme voordelen, maar maakt zichtbaar hoeveel optimalisatie nodig is om voor eenvoudige sites het robuuste gedrag van het oude web terug te krijgen.",
+              "bestMoment": "kritisch",
+              "tags": [
+                "front-end software development",
+                "professional development",
+                "software development",
+                "technology"
+              ],
+              "coreInterests": [],
+              "alsoIn": [
+                "aaa-software-development-top-100",
+                "aaa-front-end-development-top-10"
+              ]
+            },
+            {
+              "position": 8,
               "id": "01m1pkcmdmv93epp6nrb29me5b",
               "title": "The problem with single page applications",
               "author": "adamsilver.io",
@@ -28248,7 +28433,40 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 3,
+              "position": 9,
+              "id": "01m1pkcqybtrart8abs9dmmcqd",
+              "title": "Principles of Design",
+              "author": "w3.org",
+              "siteName": "W3C",
+              "category": "article",
+              "language": null,
+              "readingTime": "5 mins",
+              "readingMinutes": 5,
+              "wordCount": 1304,
+              "publishedDate": "2013-03-04",
+              "savedDate": "2026-09-04T16:17:55.147000+00:00",
+              "imageUrl": null,
+              "sourceUrl": "https://www.w3.org/DesignIssues/Principles.html",
+              "readwiseUrl": "https://read.readwise.io/read/01m1pkcqybtrart8abs9dmmcqd",
+              "summary": "Again and again we fall back on the folklore of the principles of good design. Sometimes I need a URI for them so this is started as collection of them.",
+              "whyRead": "Een compacte verzameling ontwerpprincipes over eenvoud, modulariteit, tolerantie en decentralisatie. De principes bieden een filosofische onderlaag voor web- en softwarearchitectuur, voorbij de keuze voor één framework.",
+              "bestMoment": "reflectief",
+              "tags": [
+                "front-end software development",
+                "philosophy",
+                "professional development",
+                "software development"
+              ],
+              "coreInterests": [
+                "filosofie"
+              ],
+              "alsoIn": [
+                "aaa-software-development-top-100",
+                "aaa-front-end-development-top-10"
+              ]
+            },
+            {
+              "position": 10,
               "id": "01m1pc5bft2s8qqbgsbptmv6my",
               "title": "The Cost of Javascript Frameworks",
               "author": "timkadlec.com",
@@ -28279,7 +28497,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 4,
+              "position": 11,
               "id": "01m1qrpd5gceesywwc4xbbs2d9",
               "title": "Use of ALT texts in IMGs",
               "author": "htmlhelp.com",
@@ -28303,12 +28521,10 @@ window.TOP_ARTICLES = {
                 "software development"
               ],
               "coreInterests": [],
-              "alsoIn": [
-                "aaa-front-end-development-top-10"
-              ]
+              "alsoIn": []
             },
             {
-              "position": 5,
+              "position": 12,
               "id": "01m3hr7cf5azvex6ja40dky9n4",
               "title": "Design Systems for Startups: How I Built Mine Backwards",
               "author": "blakecrosley.com",
@@ -28332,12 +28548,42 @@ window.TOP_ARTICLES = {
                 "technology"
               ],
               "coreInterests": [],
+              "alsoIn": []
+            },
+            {
+              "position": 13,
+              "id": "01m1p73a3z76hwhn4t9qqvpdch",
+              "title": "The Single-Page-App Morality Play",
+              "author": "baldurbjarnason.com",
+              "siteName": "baldurbjarnason.com",
+              "category": "article",
+              "language": null,
+              "readingTime": "15 mins",
+              "readingMinutes": 15,
+              "wordCount": 3929,
+              "publishedDate": "2021-09-06",
+              "savedDate": "2026-09-04T12:43:03.167000+00:00",
+              "imageUrl": "https://www.baldurbjarnason.com/icon.png",
+              "sourceUrl": "https://www.baldurbjarnason.com/2021/single-page-app-morality-play/",
+              "readwiseUrl": "https://read.readwise.io/read/01m1p73a3z76hwhn4t9qqvpdch",
+              "summary": "Progress in web development is meaningless if nobody can sustain it.",
+              "whyRead": "Een essay dat de SPA/MPA-keuze herkadert als vraag over scope, managementkwaliteit en herstelvermogen van teams. Het past bij je werk omdat technische architectuur hier wordt verbonden aan organisatorische capaciteit en samenwerking.",
+              "bestMoment": "kritisch",
+              "tags": [
+                "agile",
+                "front-end software development",
+                "organizational behavior & culture",
+                "software development"
+              ],
+              "coreInterests": [
+                "agile"
+              ],
               "alsoIn": [
-                "aaa-front-end-development-top-10"
+                "aaa-software-development-top-100"
               ]
             },
             {
-              "position": 6,
+              "position": 14,
               "id": "01m1pc5k1q6bd3ywk10j54kee5",
               "title": "Missed Connections",
               "author": "aaron-gustafson.com",
@@ -28362,12 +28608,39 @@ window.TOP_ARTICLES = {
                 "software development"
               ],
               "coreInterests": [],
+              "alsoIn": []
+            },
+            {
+              "position": 15,
+              "id": "01m1pc7vnnk9e86sew4myjsr7n",
+              "title": "Everything You Know About Latency Is Wrong",
+              "author": "bravenewgeek.com",
+              "siteName": "Brave New Geek",
+              "category": "article",
+              "language": null,
+              "readingTime": "11 mins",
+              "readingMinutes": 11,
+              "wordCount": 2691,
+              "publishedDate": "2015-12-12",
+              "savedDate": "2026-09-04T14:12:55.093000+00:00",
+              "imageUrl": "https://bravenewgeek.com/wp-content/uploads/2015/10/Screen-Shot-2015-10-04-at-4.32.24-PM.png",
+              "sourceUrl": "https://bravenewgeek.com/everything-you-know-about-latency-is-wrong/",
+              "readwiseUrl": "https://read.readwise.io/read/01m1pc7vnnk9e86sew4myjsr7n",
+              "summary": "Okay, maybe not everything you know about latency is wrong. But now that I have your attention, we can talk about why the tools and methodologies you use to measure and reason about latency are lik…",
+              "whyRead": "Een waarschuwing tegen te simpele latency-metrics en benchmarks. Het laat zien hoe een systeem gezond kan lijken op basis van gemiddelden terwijl gebruikers in specifieke omstandigheden juist veel vertraging ervaren.",
+              "bestMoment": "kritisch",
+              "tags": [
+                "front-end software development",
+                "professional development",
+                "software development"
+              ],
+              "coreInterests": [],
               "alsoIn": [
-                "aaa-front-end-development-top-10"
+                "aaa-software-development-top-100"
               ]
             },
             {
-              "position": 7,
+              "position": 16,
               "id": "01m1pc8cz444y77ecj8rn0s6jj",
               "title": "Support Vs Optimization",
               "author": "bradfrost.com",
@@ -28392,12 +28665,10 @@ window.TOP_ARTICLES = {
                 "software development"
               ],
               "coreInterests": [],
-              "alsoIn": [
-                "aaa-front-end-development-top-10"
-              ]
+              "alsoIn": []
             },
             {
-              "position": 8,
+              "position": 17,
               "id": "01m1ptghcfvreqe0a796mr3f0z",
               "title": "Skip Navigation Links",
               "author": "webaim.org",
@@ -28421,12 +28692,10 @@ window.TOP_ARTICLES = {
                 "software development"
               ],
               "coreInterests": [],
-              "alsoIn": [
-                "aaa-front-end-development-top-10"
-              ]
+              "alsoIn": []
             },
             {
-              "position": 9,
+              "position": 18,
               "id": "01m1q397npt8pd2zgh8kkyx7g7",
               "title": "Accessible JavaScript JavaScript Event Handlers",
               "author": "webaim.org",
@@ -28450,12 +28719,10 @@ window.TOP_ARTICLES = {
                 "software development"
               ],
               "coreInterests": [],
-              "alsoIn": [
-                "aaa-front-end-development-top-10"
-              ]
+              "alsoIn": []
             },
             {
-              "position": 10,
+              "position": 19,
               "id": "01m1q39c2bg52c45zpapazahcw",
               "title": "How do you figure?",
               "author": "scottohara.me",
@@ -28479,12 +28746,10 @@ window.TOP_ARTICLES = {
                 "software development"
               ],
               "coreInterests": [],
-              "alsoIn": [
-                "aaa-front-end-development-top-10"
-              ]
+              "alsoIn": []
             },
             {
-              "position": 11,
+              "position": 20,
               "id": "01m2jm9r08d8ybdhqpqh2rqd3a",
               "title": "A Personalized and Adaptable User Interface for a Speech and Cursor Brain-Computer Interface | Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems",
               "author": "dl.acm.org",
@@ -28511,7 +28776,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 12,
+              "position": 21,
               "id": "01m2e4kdpwh1a7869hvqwxmkh3",
               "title": "Intermezzo 'Inclusie anders berekenen: inclusie als oplossing.'",
               "author": "Pauline Gransier",
@@ -28542,7 +28807,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 13,
+              "position": 22,
               "id": "01m1p7327vfsy0dqn6zk81hgja",
               "title": "What I’ve learned about accessibility in SPAs",
               "author": "nolanlawson.com",
@@ -28570,7 +28835,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 14,
+              "position": 23,
               "id": "01m1p7414hg20qvstgwygjwdhv",
               "title": "Be progressive",
               "author": "adactio.com",
@@ -28598,7 +28863,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 15,
+              "position": 24,
               "id": "01m1q5mj32wmmzv65nwajcxaf3",
               "title": "Pocket-Sized Design: Taking Your Website to the Small Screen",
               "author": "alistapart.com",
@@ -28625,7 +28890,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 16,
+              "position": 25,
               "id": "01m1pc5ty6322rn2cg1cjtt21p",
               "title": "Fundamentally connected",
               "author": "kryogenix.org",
@@ -28653,7 +28918,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 17,
+              "position": 26,
               "id": "01m1q393yn5qpbe7gv7dq3eqv9",
               "title": "The Resurgence of ZoomText and Window-Eyes",
               "author": "webaim.org",
@@ -28680,7 +28945,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 18,
+              "position": 27,
               "id": "01m7f3gf77568bhwtgj0wcy0v0",
               "title": "“Inclusion is a team job.”",
               "author": "Sven Brodmerkel | The Reception Gap",
@@ -28709,7 +28974,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 19,
+              "position": 28,
               "id": "01m33evj29qt4x77m8ex32erc3",
               "title": "Proper English is a Myth: There's No 'Correct' Way to Write",
               "author": "Brennan Kenneth Brown",
@@ -28740,7 +29005,7 @@ window.TOP_ARTICLES = {
               ]
             },
             {
-              "position": 20,
+              "position": 29,
               "id": "01m1q5mmmtp4bapv8zdc44zcvg",
               "title": "Put Your Content in My Pocket",
               "author": "alistapart.com",
@@ -28767,7 +29032,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 21,
+              "position": 30,
               "id": "01m2jkgap4b0q9s0bsftq8bgta",
               "title": "Brain implant lets people with paralysis speak and gesture at the same time",
               "author": "newscientist.com",
@@ -28794,7 +29059,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 22,
+              "position": 31,
               "id": "01m2k26569pzgzcmt79m9fyr5c",
               "title": "Mind-control exoskeleton gives unprecedented paralysis recovery",
               "author": "newscientist.com",
@@ -28821,7 +29086,7 @@ window.TOP_ARTICLES = {
               "alsoIn": []
             },
             {
-              "position": 23,
+              "position": 32,
               "id": "01m2jm9q1qegdm4sd2fdn65ajh",
               "title": "Mind-reading AI turns paralysed man's brainwaves into instant speech",
               "author": "newscientist.com",
@@ -43971,7 +44236,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "front-end-development",
             "size": "top-100",
-            "position": 18
+            "position": 27
           }
         ]
       },
@@ -52146,19 +52411,13 @@ window.TOP_ARTICLES = {
         ],
         "coreInterests": [],
         "alsoIn": [
-          "aaa-front-end-development-top-10",
           "aaa-front-end-development-top-100"
         ],
         "memberships": [
           {
             "familyId": "front-end-development",
-            "size": "top-10",
-            "position": 5
-          },
-          {
-            "familyId": "front-end-development",
             "size": "top-100",
-            "position": 5
+            "position": 12
           }
         ]
       },
@@ -52532,7 +52791,9 @@ window.TOP_ARTICLES = {
         "alsoIn": [
           "aaa-top-100",
           "aaa-software-development-top-10",
-          "aaa-software-development-top-100"
+          "aaa-software-development-top-100",
+          "aaa-front-end-development-top-10",
+          "aaa-front-end-development-top-100"
         ],
         "memberships": [
           {
@@ -52549,6 +52810,16 @@ window.TOP_ARTICLES = {
             "familyId": "software-development",
             "size": "top-100",
             "position": 5
+          },
+          {
+            "familyId": "front-end-development",
+            "size": "top-10",
+            "position": 1
+          },
+          {
+            "familyId": "front-end-development",
+            "size": "top-100",
+            "position": 1
           }
         ]
       },
@@ -54627,7 +54898,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "front-end-development",
             "size": "top-100",
-            "position": 19
+            "position": 28
           }
         ]
       },
@@ -55772,7 +56043,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "front-end-development",
             "size": "top-100",
-            "position": 22
+            "position": 31
           }
         ]
       },
@@ -55899,7 +56170,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "front-end-development",
             "size": "top-100",
-            "position": 11
+            "position": 20
           }
         ]
       },
@@ -55935,7 +56206,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "front-end-development",
             "size": "top-100",
-            "position": 23
+            "position": 32
           }
         ]
       },
@@ -55971,7 +56242,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "front-end-development",
             "size": "top-100",
-            "position": 21
+            "position": 30
           }
         ]
       },
@@ -56511,7 +56782,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "front-end-development",
             "size": "top-100",
-            "position": 12
+            "position": 21
           }
         ]
       },
@@ -57307,19 +57578,13 @@ window.TOP_ARTICLES = {
         ],
         "coreInterests": [],
         "alsoIn": [
-          "aaa-front-end-development-top-10",
           "aaa-front-end-development-top-100"
         ],
         "memberships": [
           {
             "familyId": "front-end-development",
-            "size": "top-10",
-            "position": 4
-          },
-          {
-            "familyId": "front-end-development",
             "size": "top-100",
-            "position": 4
+            "position": 11
           }
         ]
       },
@@ -57349,13 +57614,25 @@ window.TOP_ARTICLES = {
         ],
         "coreInterests": [],
         "alsoIn": [
-          "aaa-software-development-top-100"
+          "aaa-software-development-top-100",
+          "aaa-front-end-development-top-10",
+          "aaa-front-end-development-top-100"
         ],
         "memberships": [
           {
             "familyId": "software-development",
             "size": "top-100",
             "position": 67
+          },
+          {
+            "familyId": "front-end-development",
+            "size": "top-10",
+            "position": 5
+          },
+          {
+            "familyId": "front-end-development",
+            "size": "top-100",
+            "position": 5
           }
         ]
       },
@@ -57391,7 +57668,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "front-end-development",
             "size": "top-100",
-            "position": 20
+            "position": 29
           }
         ]
       },
@@ -57427,7 +57704,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "front-end-development",
             "size": "top-100",
-            "position": 15
+            "position": 24
           }
         ]
       },
@@ -57460,7 +57737,9 @@ window.TOP_ARTICLES = {
         ],
         "alsoIn": [
           "aaa-short-top-100",
-          "aaa-software-development-top-100"
+          "aaa-software-development-top-100",
+          "aaa-front-end-development-top-10",
+          "aaa-front-end-development-top-100"
         ],
         "memberships": [
           {
@@ -57472,6 +57751,16 @@ window.TOP_ARTICLES = {
             "familyId": "software-development",
             "size": "top-100",
             "position": 47
+          },
+          {
+            "familyId": "front-end-development",
+            "size": "top-10",
+            "position": 2
+          },
+          {
+            "familyId": "front-end-development",
+            "size": "top-100",
+            "position": 2
           }
         ]
       },
@@ -57501,19 +57790,13 @@ window.TOP_ARTICLES = {
         ],
         "coreInterests": [],
         "alsoIn": [
-          "aaa-front-end-development-top-10",
           "aaa-front-end-development-top-100"
         ],
         "memberships": [
           {
             "familyId": "front-end-development",
-            "size": "top-10",
-            "position": 10
-          },
-          {
-            "familyId": "front-end-development",
             "size": "top-100",
-            "position": 10
+            "position": 19
           }
         ]
       },
@@ -57543,19 +57826,13 @@ window.TOP_ARTICLES = {
         ],
         "coreInterests": [],
         "alsoIn": [
-          "aaa-front-end-development-top-10",
           "aaa-front-end-development-top-100"
         ],
         "memberships": [
           {
             "familyId": "front-end-development",
-            "size": "top-10",
-            "position": 9
-          },
-          {
-            "familyId": "front-end-development",
             "size": "top-100",
-            "position": 9
+            "position": 18
           }
         ]
       },
@@ -57591,7 +57868,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "front-end-development",
             "size": "top-100",
-            "position": 17
+            "position": 26
           }
         ]
       },
@@ -57659,19 +57936,13 @@ window.TOP_ARTICLES = {
         ],
         "coreInterests": [],
         "alsoIn": [
-          "aaa-front-end-development-top-10",
           "aaa-front-end-development-top-100"
         ],
         "memberships": [
           {
             "familyId": "front-end-development",
-            "size": "top-10",
-            "position": 8
-          },
-          {
-            "familyId": "front-end-development",
             "size": "top-100",
-            "position": 8
+            "position": 17
           }
         ]
       },
@@ -57701,13 +57972,25 @@ window.TOP_ARTICLES = {
         ],
         "coreInterests": [],
         "alsoIn": [
-          "aaa-software-development-top-100"
+          "aaa-software-development-top-100",
+          "aaa-front-end-development-top-10",
+          "aaa-front-end-development-top-100"
         ],
         "memberships": [
           {
             "familyId": "software-development",
             "size": "top-100",
             "position": 65
+          },
+          {
+            "familyId": "front-end-development",
+            "size": "top-10",
+            "position": 4
+          },
+          {
+            "familyId": "front-end-development",
+            "size": "top-100",
+            "position": 4
           }
         ]
       },
@@ -57737,13 +58020,25 @@ window.TOP_ARTICLES = {
         ],
         "coreInterests": [],
         "alsoIn": [
-          "aaa-software-development-top-100"
+          "aaa-software-development-top-100",
+          "aaa-front-end-development-top-10",
+          "aaa-front-end-development-top-100"
         ],
         "memberships": [
           {
             "familyId": "software-development",
             "size": "top-100",
             "position": 64
+          },
+          {
+            "familyId": "front-end-development",
+            "size": "top-10",
+            "position": 3
+          },
+          {
+            "familyId": "front-end-development",
+            "size": "top-100",
+            "position": 3
           }
         ]
       },
@@ -57776,13 +58071,25 @@ window.TOP_ARTICLES = {
           "filosofie"
         ],
         "alsoIn": [
-          "aaa-software-development-top-100"
+          "aaa-software-development-top-100",
+          "aaa-front-end-development-top-10",
+          "aaa-front-end-development-top-100"
         ],
         "memberships": [
           {
             "familyId": "software-development",
             "size": "top-100",
             "position": 56
+          },
+          {
+            "familyId": "front-end-development",
+            "size": "top-10",
+            "position": 9
+          },
+          {
+            "familyId": "front-end-development",
+            "size": "top-100",
+            "position": 9
           }
         ]
       },
@@ -57825,12 +58132,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "front-end-development",
             "size": "top-10",
-            "position": 2
+            "position": 8
           },
           {
             "familyId": "front-end-development",
             "size": "top-100",
-            "position": 2
+            "position": 8
           }
         ]
       },
@@ -57861,19 +58168,13 @@ window.TOP_ARTICLES = {
         ],
         "coreInterests": [],
         "alsoIn": [
-          "aaa-front-end-development-top-10",
           "aaa-front-end-development-top-100"
         ],
         "memberships": [
           {
             "familyId": "front-end-development",
-            "size": "top-10",
-            "position": 7
-          },
-          {
-            "familyId": "front-end-development",
             "size": "top-100",
-            "position": 7
+            "position": 16
           }
         ]
       },
@@ -57903,13 +58204,19 @@ window.TOP_ARTICLES = {
         ],
         "coreInterests": [],
         "alsoIn": [
-          "aaa-software-development-top-100"
+          "aaa-software-development-top-100",
+          "aaa-front-end-development-top-100"
         ],
         "memberships": [
           {
             "familyId": "software-development",
             "size": "top-100",
             "position": 63
+          },
+          {
+            "familyId": "front-end-development",
+            "size": "top-100",
+            "position": 15
           }
         ]
       },
@@ -57958,12 +58265,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "front-end-development",
             "size": "top-10",
-            "position": 1
+            "position": 6
           },
           {
             "familyId": "front-end-development",
             "size": "top-100",
-            "position": 1
+            "position": 6
           }
         ]
       },
@@ -58038,13 +58345,25 @@ window.TOP_ARTICLES = {
         ],
         "coreInterests": [],
         "alsoIn": [
-          "aaa-software-development-top-100"
+          "aaa-software-development-top-100",
+          "aaa-front-end-development-top-10",
+          "aaa-front-end-development-top-100"
         ],
         "memberships": [
           {
             "familyId": "software-development",
             "size": "top-100",
             "position": 45
+          },
+          {
+            "familyId": "front-end-development",
+            "size": "top-10",
+            "position": 7
+          },
+          {
+            "familyId": "front-end-development",
+            "size": "top-100",
+            "position": 7
           }
         ]
       },
@@ -58081,7 +58400,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "front-end-development",
             "size": "top-100",
-            "position": 16
+            "position": 25
           }
         ]
       },
@@ -58112,19 +58431,13 @@ window.TOP_ARTICLES = {
         ],
         "coreInterests": [],
         "alsoIn": [
-          "aaa-front-end-development-top-10",
           "aaa-front-end-development-top-100"
         ],
         "memberships": [
           {
             "familyId": "front-end-development",
-            "size": "top-10",
-            "position": 6
-          },
-          {
-            "familyId": "front-end-development",
             "size": "top-100",
-            "position": 6
+            "position": 14
           }
         ]
       },
@@ -58168,12 +58481,12 @@ window.TOP_ARTICLES = {
           {
             "familyId": "front-end-development",
             "size": "top-10",
-            "position": 3
+            "position": 10
           },
           {
             "familyId": "front-end-development",
             "size": "top-100",
-            "position": 3
+            "position": 10
           }
         ]
       },
@@ -58254,7 +58567,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "front-end-development",
             "size": "top-100",
-            "position": 14
+            "position": 23
           }
         ]
       },
@@ -58287,13 +58600,19 @@ window.TOP_ARTICLES = {
           "agile"
         ],
         "alsoIn": [
-          "aaa-software-development-top-100"
+          "aaa-software-development-top-100",
+          "aaa-front-end-development-top-100"
         ],
         "memberships": [
           {
             "familyId": "software-development",
             "size": "top-100",
             "position": 61
+          },
+          {
+            "familyId": "front-end-development",
+            "size": "top-100",
+            "position": 13
           }
         ]
       },
@@ -58330,7 +58649,7 @@ window.TOP_ARTICLES = {
           {
             "familyId": "front-end-development",
             "size": "top-100",
-            "position": 13
+            "position": 22
           }
         ]
       },
@@ -67915,63 +68234,63 @@ window.TOP_ARTICLES = {
           "position": 13
         },
         {
-          "id": "01m3pjg369bw4jqvs3yyqshcxw",
-          "title": "The Power That Shapes Who You Think You Should Be (Often Without You Even Noticing)",
-          "position": 14
-        },
-        {
           "id": "01m4yvw2405j0m7sdqs200ng1s",
           "title": "To Switch, or Not to Switch the AI Model",
-          "position": 15
+          "position": 14
         },
         {
           "id": "01m630n1qbyvwk2m7e32eefkbv",
           "title": "The Product Backlog Refinement Agent",
-          "position": 16
+          "position": 15
         },
         {
           "id": "01m4jp40rkevzjv5xyngmtthj0",
           "title": "How to make your team read your mind",
-          "position": 17
+          "position": 16
         },
         {
           "id": "01m4z5q54rtrdm9myd5phvam7t",
           "title": "Why does music move us?",
-          "position": 18
+          "position": 17
         },
         {
           "id": "01m45a14vq9drbgqajeqxzh3ge",
           "title": "First women of philosophy",
-          "position": 19
+          "position": 18
         },
         {
           "id": "01m2a8v1prarfgvmkgwy4ercs4",
           "title": "Beyond Autonomous Teams in Software Product Development",
-          "position": 20
+          "position": 19
         },
         {
           "id": "01m43x3maqp34bay2egnk1wa2j",
           "title": "I don't want the details",
-          "position": 21
+          "position": 20
         },
         {
           "id": "01m5m4makfc0pnx0qq5sdbff6g",
           "title": "Je kunt ambitie niet wegmediteren",
-          "position": 22
+          "position": 21
         },
         {
           "id": "01m649bjfce5r8g5khpzxmmtb5",
           "title": "What I learned about power from LBJ and Robert Moses",
-          "position": 23
+          "position": 22
         },
         {
           "id": "01m3xsf7y0hmmx9v9c5h5sak2f",
           "title": "Inventing and Implementing “The Scrum Master Dilemma Game”",
-          "position": 24
+          "position": 23
         },
         {
           "id": "01m42nfy60gm6jzew68zd47tab",
           "title": "The Ticket Is Not The Work",
+          "position": 24
+        },
+        {
+          "id": "01m4zyxsb59qr3v6e8t0tvtn61",
+          "title": "I'm not asking for a Scrum Master. I'm asking for a name on a line.",
           "position": 25
         }
       ]
