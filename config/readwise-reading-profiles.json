@@ -3784,28 +3784,15 @@
       "sourceFingerprint": "ca612240d8e54f5a7ddb8d2bf858237b3ea0b1aeeaa02533c1270d75ffbc15a6",
       "evidenceFingerprint": "bdb9cbc44954cc803206076c69fd000d918c0e56304fa0f859fe23df60685dfe",
       "preferencesFingerprint": "c1486cebcec75197eec6fd6db5ba18cdab9b05e4813eae0df5a7d3fe86bde8e7",
-      "judgedBy": "claude-reading-menu-rerating-2026-12-27",
-      "judgedAt": "2026-12-27T14:15:54Z",
+      "judgedBy": "claude-reading-menu-podcast-review-2026-12-28",
+      "judgedAt": "2026-12-28T17:51:24Z",
       "evidenceRefs": [
         "content"
       ],
-      "status": "accepted",
-      "confidence": "medium",
-      "reason": "Beoordeeld op de brontekst; geen inhoudelijke toelichting omdat dit item geen openbare webbron heeft.",
-      "traits": {
-        "effort": 2,
-        "emotionalWeight": 1,
-        "tone": "warm",
-        "needFit": {
-          "ontspannen": 3,
-          "afleiding": 3,
-          "herkenning": 1,
-          "verkennen": 3,
-          "verdieping": 2
-        },
-        "activation": 1,
-        "interruptibility": 3
-      }
+      "status": "rejected",
+      "confidence": "high",
+      "reason": "Podcastaflevering; podcasts horen niet in het leesmenu of de toplijsten, ook niet met een volledig transcript.",
+      "format": "podcast"
     },
     "01m0f29337jsph1jwqq3njdbkc": {
       "rubricVersion": "reading-profile-v2",
@@ -4136,13 +4123,14 @@
       "evidenceFingerprint": "3add3a633782d7682625af24439ce081574acfc16c5ac553bc65e5bbe53dc1ef",
       "preferencesFingerprint": "c1486cebcec75197eec6fd6db5ba18cdab9b05e4813eae0df5a7d3fe86bde8e7",
       "judgedBy": "claude-reading-menu-podcast-review-2026-12-28",
-      "judgedAt": "2026-12-28T17:43:02Z",
+      "judgedAt": "2026-12-28T17:51:24Z",
       "evidenceRefs": [
         "content"
       ],
       "status": "rejected",
       "confidence": "high",
-      "reason": "Podcastaflevering met alleen begeleidende tekst; de leestijd is niet de luistertijd en er is geen volledig transcript."
+      "reason": "Podcastaflevering; podcasts horen niet in het leesmenu of de toplijsten, ook niet met een volledig transcript.",
+      "format": "podcast"
     },
     "01m0q9g0mw4fqpnb351j8763gb": {
       "rubricVersion": "reading-profile-v2",
@@ -4261,28 +4249,15 @@
       "sourceFingerprint": "38b808ede4587e5a4b528a5a44c773672548c617b040ded9764da6e141fc440a",
       "evidenceFingerprint": "7998a620928a9af9f4f52cd6d71fd5a063c55537caf5b134ad0cd3c7a61063a5",
       "preferencesFingerprint": "c1486cebcec75197eec6fd6db5ba18cdab9b05e4813eae0df5a7d3fe86bde8e7",
-      "judgedBy": "claude-reading-menu-rerating-2026-12-27",
-      "judgedAt": "2026-12-27T14:15:54Z",
+      "judgedBy": "claude-reading-menu-podcast-review-2026-12-28",
+      "judgedAt": "2026-12-28T17:51:24Z",
       "evidenceRefs": [
         "content"
       ],
-      "status": "accepted",
-      "confidence": "medium",
-      "reason": "Beoordeeld op de brontekst; geen inhoudelijke toelichting omdat dit item geen openbare webbron heeft.",
-      "traits": {
-        "effort": 1,
-        "emotionalWeight": 1,
-        "tone": "warm",
-        "needFit": {
-          "ontspannen": 3,
-          "afleiding": 3,
-          "herkenning": 3,
-          "verkennen": 2,
-          "verdieping": 2
-        },
-        "activation": 1,
-        "interruptibility": 3
-      }
+      "status": "rejected",
+      "confidence": "high",
+      "reason": "Podcastaflevering; podcasts horen niet in het leesmenu of de toplijsten, ook niet met een volledig transcript.",
+      "format": "podcast"
     },
     "01m10yhg1v62pzt1tqg88gy59z": {
       "status": "rejected",
@@ -7858,28 +7833,15 @@
       "sourceFingerprint": "b99ecd16e34a61a2312d744d3f4d5ed4f0c46c7f1b903d3c035d29591e80084b",
       "evidenceFingerprint": "75aefc65b6e6158f268de1491d21c6e60f656a1b4ccc0b9bd934f8071ebc3e60",
       "preferencesFingerprint": "c1486cebcec75197eec6fd6db5ba18cdab9b05e4813eae0df5a7d3fe86bde8e7",
-      "judgedBy": "claude-reading-menu-rerating-2026-12-27",
-      "judgedAt": "2026-12-27T14:15:54Z",
+      "judgedBy": "claude-reading-menu-podcast-review-2026-12-28",
+      "judgedAt": "2026-12-28T17:51:24Z",
       "evidenceRefs": [
         "content"
       ],
-      "status": "accepted",
-      "confidence": "medium",
-      "reason": "Gespreksverslag over systeemdenken en cultuur in technische organisaties, in korte delen.",
-      "traits": {
-        "effort": 2,
-        "emotionalWeight": 0,
-        "tone": "warm",
-        "needFit": {
-          "ontspannen": 1,
-          "afleiding": 1,
-          "herkenning": 4,
-          "verkennen": 3,
-          "verdieping": 3
-        },
-        "activation": 1,
-        "interruptibility": 3
-      }
+      "status": "rejected",
+      "confidence": "high",
+      "reason": "Podcastaflevering; podcasts horen niet in het leesmenu of de toplijsten, ook niet met een volledig transcript.",
+      "format": "podcast"
     },
     "01m2w4wa0sspde6x1j82q8jhrd": {
       "rubricVersion": "reading-profile-v2",
@@ -14226,13 +14188,14 @@
       "evidenceFingerprint": "c1dfa93746954b5a2ad596ed37a71be13ddb19093372b99be4ff0af161735bb8",
       "preferencesFingerprint": "c1486cebcec75197eec6fd6db5ba18cdab9b05e4813eae0df5a7d3fe86bde8e7",
       "judgedBy": "claude-reading-menu-podcast-review-2026-12-28",
-      "judgedAt": "2026-12-28T17:43:02Z",
+      "judgedAt": "2026-12-28T17:51:24Z",
       "evidenceRefs": [
         "content"
       ],
       "status": "rejected",
       "confidence": "high",
-      "reason": "Podcastaflevering met alleen begeleidende tekst; de leestijd is niet de luistertijd en er is geen volledig transcript."
+      "reason": "Podcastaflevering; podcasts horen niet in het leesmenu of de toplijsten, ook niet met een volledig transcript.",
+      "format": "podcast"
     },
     "01m56pcg1mnefzyy8geb24p9bg": {
       "rubricVersion": "reading-profile-v2",
@@ -19799,11 +19762,12 @@
       "evidenceFingerprint": "d1d2443c0cf0c4a4dee946eb5d8566adf1ecb5e45e7f3798b645037edfe9986a",
       "preferencesFingerprint": "c1486cebcec75197eec6fd6db5ba18cdab9b05e4813eae0df5a7d3fe86bde8e7",
       "judgedBy": "claude-reading-menu-podcast-review-2026-12-28",
-      "judgedAt": "2026-12-28T17:43:02Z",
+      "judgedAt": "2026-12-28T17:51:24Z",
       "evidenceRefs": [
         "content"
       ],
-      "reason": "Podcastaflevering met alleen begeleidende tekst; de leestijd is niet de luistertijd en er is geen volledig transcript."
+      "reason": "Podcastaflevering; podcasts horen niet in het leesmenu of de toplijsten, ook niet met een volledig transcript.",
+      "format": "podcast"
     },
     "01m6br48b9b1nmpr3y24rq1srh": {
       "status": "accepted",
@@ -19918,11 +19882,12 @@
       "evidenceFingerprint": "3752f06f0b0d90d3c9ef5aae82cb7398020c253a08c48ad29f8f35bbde24b393",
       "preferencesFingerprint": "c1486cebcec75197eec6fd6db5ba18cdab9b05e4813eae0df5a7d3fe86bde8e7",
       "judgedBy": "claude-reading-menu-podcast-review-2026-12-28",
-      "judgedAt": "2026-12-28T17:43:02Z",
+      "judgedAt": "2026-12-28T17:51:24Z",
       "evidenceRefs": [
         "content"
       ],
-      "reason": "Podcastaflevering met alleen begeleidende tekst; de leestijd is niet de luistertijd en er is geen volledig transcript."
+      "reason": "Podcastaflevering; podcasts horen niet in het leesmenu of de toplijsten, ook niet met een volledig transcript.",
+      "format": "podcast"
     },
     "01m6b01e9q8w5gqzzdas6xbvqq": {
       "status": "rejected",
@@ -19932,11 +19897,12 @@
       "evidenceFingerprint": "e2a69c5624b5489cf5192ed2a12188c9c1e3ae81672d3be8b549ef6e647c14a8",
       "preferencesFingerprint": "c1486cebcec75197eec6fd6db5ba18cdab9b05e4813eae0df5a7d3fe86bde8e7",
       "judgedBy": "claude-reading-menu-podcast-review-2026-12-28",
-      "judgedAt": "2026-12-28T17:43:02Z",
+      "judgedAt": "2026-12-28T17:51:24Z",
       "evidenceRefs": [
         "content"
       ],
-      "reason": "Podcastaflevering met alleen begeleidende tekst; de leestijd is niet de luistertijd en er is geen volledig transcript."
+      "reason": "Podcastaflevering; podcasts horen niet in het leesmenu of de toplijsten, ook niet met een volledig transcript.",
+      "format": "podcast"
     },
     "01m6b01a21mm1nznhemztgssdb": {
       "status": "accepted",
@@ -20884,34 +20850,19 @@
       }
     },
     "01m66xp7tm3cy6h89g8pky6gwg": {
-      "status": "accepted",
-      "confidence": "medium",
+      "status": "rejected",
+      "confidence": "high",
       "rubricVersion": "reading-profile-v2",
       "sourceFingerprint": "53441a91288491df6eda13961b9fad4b743ef248ae38d9a0700b98ffe7a1949a",
       "evidenceFingerprint": "7cef2046fbf59b4218d178f5658a239146f822010715ae73a9996abe8e32733c",
       "preferencesFingerprint": "c1486cebcec75197eec6fd6db5ba18cdab9b05e4813eae0df5a7d3fe86bde8e7",
-      "judgedBy": "codex-local-reading-profile-review",
-      "judgedAt": "2026-11-08T09:07:51.565Z",
+      "judgedBy": "claude-reading-menu-podcast-review-2026-12-28",
+      "judgedAt": "2026-12-28T17:51:24Z",
       "evidenceRefs": [
-        "content",
-        "notes",
-        "summary"
+        "content"
       ],
-      "reason": "Actuele inhoudelijke leesprofielbeoordeling op basis van beschikbare broninhoud, notities en samenvatting.",
-      "traits": {
-        "effort": 2,
-        "emotionalWeight": 0,
-        "tone": "intens",
-        "needFit": {
-          "ontspannen": 2,
-          "afleiding": 2,
-          "herkenning": 1,
-          "verkennen": 2,
-          "verdieping": 2
-        },
-        "activation": 2,
-        "interruptibility": 3
-      }
+      "reason": "Podcastaflevering; podcasts horen niet in het leesmenu of de toplijsten, ook niet met een volledig transcript.",
+      "format": "podcast"
     },
     "01m66vzks3gb61wz1fc1e3epsv": {
       "status": "accepted",

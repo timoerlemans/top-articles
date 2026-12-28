@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-import { publicReadingMenu, validateReadingProfiles } from "./lib/reading-profiles.js";
+import { podcastIds, publicReadingMenu, validateReadingProfiles } from "./lib/reading-profiles.js";
 // Haalt actuele Reader later-documenten op en schrijft de uniforme appdata.
 // Vereist de @readwise/cli, al ingelogd (lokaal) of via `readwise login-with-token` (CI).
 
@@ -65,8 +65,12 @@ async function main() {
     }
     return { ...item, priority: itemPriority };
   });
+  const profileValue: unknown = JSON.parse(await readFile(join(ROOT, "config", "readwise-reading-profiles.json"), "utf8"));
+  if (!validateReadingProfiles(profileValue)) { throw new Error("Ongeldige leesprofielenconfig"); }
+  const podcasts = podcastIds(laterDocs, profileValue);
+  // Podcasts blijven in de catalogus vindbaar, maar staan in geen enkele toplijst of ontdeklijst.
   const ranked = buildUnifiedLists(
-    rankedCatalog,
+    rankedCatalog.filter(({ id }) => !podcasts.has(id)),
     generatedAt,
   );
   const catalogById = new Map(baseCatalog.map((item) => [item.id, item]));
@@ -124,8 +128,6 @@ async function main() {
     memberships: membershipById.get(item.id) ?? [],
   }));
 
-  const profileValue: unknown = JSON.parse(await readFile(join(ROOT, "config", "readwise-reading-profiles.json"), "utf8"));
-  if (!validateReadingProfiles(profileValue)) { throw new Error("Ongeldige leesprofielenconfig"); }
   const preferences = await readFile(join(ROOT, "config", "readwise-reading-preferences.md"), "utf8");
   const data = {
     readingMenu: publicReadingMenu(laterDocs, profileValue, preferences),

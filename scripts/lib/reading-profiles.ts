@@ -18,6 +18,8 @@ export interface ReadingProfile {
   evidenceRefs: string[];
   reason: string;
   traits?: MenuTraits;
+  /** Podcasts horen niet in het leesmenu of de toplijsten, ook niet met een volledig transcript. */
+  format?: "podcast";
 }
 export interface ReadingProfilesConfig { version: 1; activeRubric?: "reading-profile-v2"; items: Record<string, ReadingProfile>; }
 export interface ReadingProfileEvidenceRecord {
@@ -54,11 +56,17 @@ export function validateReadingProfiles(value: unknown): value is ReadingProfile
     && typeof item.reason === "string" && item.reason.trim().length > 0
     && Array.isArray(item.evidenceRefs) && item.evidenceRefs.every((ref) => typeof ref === "string" && ref.length > 0)
     && (item.traits === undefined || (item.rubricVersion === LEGACY_RUBRIC ? isLegacyReadingTraits(item.traits) : isReadingTraits(item.traits)))
+    && (item.format === undefined || (item.format === "podcast" && item.status === "rejected"))
     && (item.status !== "accepted" || (item.traits !== undefined && item.confidence !== "low" && item.evidenceRefs.length > 0)));
 }
 export function profileIsCurrent(profile: ReadingProfile, doc: PriorityDocument, preferences: string): boolean {
   return profile.rubricVersion === PROFILE_RUBRIC && profile.sourceFingerprint === profileSourceFingerprint(doc)
     && profile.preferencesFingerprint === fingerprint(preferences);
+}
+/** Reader bewaart podcastpagina's vaak als artikel of e-mail; de beoordeling legt dan vast dat het een podcast is. */
+export function podcastIds(documents: readonly PriorityDocument[], config: ReadingProfilesConfig): Set<string> {
+  return new Set(documents.flatMap(({ id, category }) =>
+    id && (category === "podcast" || config.items[id]?.format === "podcast") ? [id] : []));
 }
 export function publicReadingMenu(documents: readonly PriorityDocument[], config: ReadingProfilesConfig, preferences: string): ReadingMenuData {
   // Keep the published legacy contract usable until every current document is reviewed.
