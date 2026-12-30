@@ -81241,6 +81241,52 @@
       ],
       "judgedBy": "automated-fallback-v1",
       "judgedAt": "2026-12-29T12:10:31.352Z"
+    },
+    "01mayc5dmatnafvy9ftm48pvyc": {
+      "sourceFingerprint": "8313ac066e794f5bdfe2f3cfe9b556531612b393fe9c8a5a8f7ef64bbeb485f4",
+      "relevance": 1,
+      "substance": 1,
+      "durability": 1,
+      "usefulness": 4,
+      "sequenceFit": {
+        "video": 0,
+        "boek": 0,
+        "pdf": 0,
+        "lees": 0,
+        "dutch": 0,
+        "short": 1,
+        "short-dutch": 1,
+        "luchtig": 1,
+        "luchtig-nederlands": 1,
+        "scrum": 0,
+        "software-development": 0,
+        "front-end-development": 0,
+        "social-studies": 0,
+        "adhd": 0,
+        "philosophy": 0
+      },
+      "confidence": "low",
+      "reasonCodes": [
+        "fallback-no-label",
+        "usefulness-signal",
+        "automated-fallback"
+      ],
+      "topicRelevance": {
+        "scrum": 0,
+        "software-development": 0,
+        "front-end-development": 0,
+        "social-studies": 0,
+        "adhd": 0,
+        "philosophy": 1
+      },
+      "evidenceFingerprint": "5cf765484d46c3fc46afb6aef065e66f05c794c3077d60bbe4ff192223d5509a",
+      "status": "accepted",
+      "rubricVersion": "semantic-v1",
+      "evidenceRefs": [
+        "metadata"
+      ],
+      "judgedBy": "automated-fallback-v1",
+      "judgedAt": "2026-12-30T11:41:23.757Z"
     }
   }
 }
