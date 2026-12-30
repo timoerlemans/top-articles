@@ -1,11 +1,11 @@
 // Automatisch gegenereerd door scripts/build-data.ts — niet handmatig bewerken.
 window.TOP_ARTICLE_PRIORITY = {
-  "generatedAt": "2026-12-29T12:48:10.252Z",
+  "generatedAt": "2026-12-30T12:18:59.121Z",
   "model": "readwise-priority-v8",
   "scope": "later",
   "coreInterestPriority": {
     "version": 1,
-    "generatedAt": "2026-12-29T12:48:10.252Z",
+    "generatedAt": "2026-12-30T12:18:59.121Z",
     "order": [
       "agile",
       "adhd",
@@ -284,7 +284,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "pdf": 35,
-        "short": 111,
+        "short": 112,
         "social-studies": 316
       }
     },
@@ -28637,7 +28637,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "video": 37,
-        "luchtig": 115
+        "luchtig": 116
       }
     },
     "01m3v78rp47de54c59j26vxrnn": {
@@ -39385,7 +39385,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "lees": 409,
-        "luchtig": 113,
+        "luchtig": 114,
         "front-end-development": 31
       }
     },
@@ -60244,7 +60244,7 @@ window.TOP_ARTICLE_PRIORITY = {
       },
       "actualPositions": {
         "video": 36,
-        "luchtig": 114,
+        "luchtig": 115,
         "social-studies": 317
       }
     },
