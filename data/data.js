@@ -5005,7 +5005,7 @@ window.TOP_ARTICLES = {
       }
     }
   },
-  "generatedAt": "2026-12-30T12:18:59.121Z",
+  "generatedAt": "2026-12-31T12:24:14.450Z",
   "families": [
     {
       "id": "algemeen",
@@ -68109,28 +68109,28 @@ window.TOP_ARTICLES = {
           "position": 20
         },
         {
-          "id": "01m3xsf7y0hmmx9v9c5h5sak2f",
-          "title": "Inventing and Implementing “The Scrum Master Dilemma Game”",
-          "position": 21
-        },
-        {
           "id": "01m42nfy60gm6jzew68zd47tab",
           "title": "The Ticket Is Not The Work",
-          "position": 22
+          "position": 21
         },
         {
           "id": "01m4zyxsb59qr3v6e8t0tvtn61",
           "title": "I'm not asking for a Scrum Master. I'm asking for a name on a line.",
-          "position": 23
+          "position": 22
         },
         {
           "id": "01m57q748ckep9x7ma8d1fqjsk",
           "title": "Why not to hire a Scrum Master",
-          "position": 24
+          "position": 23
         },
         {
           "id": "01m60mzr2a4tdwwsbbzz1m6e8n",
           "title": "More output, less progress?",
+          "position": 24
+        },
+        {
+          "id": "01m6jzfg5wdcs3hvzsat1trtgn",
+          "title": "The 60-Minute Project Kick-Off That Saves You Six Months of Arguments",
           "position": 25
         }
       ]
