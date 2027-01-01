@@ -5005,7 +5005,7 @@ window.TOP_ARTICLES = {
       }
     }
   },
-  "generatedAt": "2026-12-31T12:24:14.450Z",
+  "generatedAt": "2027-01-01T12:44:47.587Z",
   "families": [
     {
       "id": "algemeen",
@@ -68009,128 +68009,128 @@ window.TOP_ARTICLES = {
       "label": "Nieuw",
       "items": [
         {
-          "id": "01m40srag0pz4f6hw0hmn7xvjr",
-          "title": "Why I Write (and Care) About the Internet, and What So Many People Get Wrong",
-          "position": 1
-        },
-        {
           "id": "01m4arvyk84mgrbdaeptexwsa3",
           "title": "Training vs Facilitation: How to Tell Which One Your Session Needs",
-          "position": 2
+          "position": 1
         },
         {
           "id": "01m3c9f6tb1yxz3jq92wk72j0q",
           "title": "As a Scrum Master - How Do You Prove Your Impact?",
-          "position": 3
+          "position": 2
         },
         {
           "id": "01m4mxpcrp5ecfe1jnmgw97p9f",
           "title": "If your team is happy, are you doing a good job?",
-          "position": 4
+          "position": 3
         },
         {
           "id": "01m4mxpxrevf72qey9pd30habf",
           "title": "Difficult Team Member? Change the Situation, Not the Person",
-          "position": 5
+          "position": 4
         },
         {
           "id": "01m4mxqnhzkjb13x7bdxszs4pa",
           "title": "Mapping power in a matrix organisation: Seeing who can really make things happen",
-          "position": 6
+          "position": 5
         },
         {
           "id": "01m43dhx8the2g12ar1anpr3na",
           "title": "Communication Is ... Translation",
-          "position": 7
+          "position": 6
         },
         {
           "id": "01m4sk7xbev0csngrkw7ezxfh0",
           "title": "Welcome to the Workplace. Good Luck Figuring It Out.",
-          "position": 8
+          "position": 7
         },
         {
           "id": "01m6gbsmqtbdk0m3gejz91p6rx",
           "title": "Four useful questions",
-          "position": 9
+          "position": 8
         },
         {
           "id": "01m6knewadxyksngqcjeq605c9",
           "title": "🎓 Why Redistribution Alone Doesn't Move People Between Social Classes",
-          "position": 10
+          "position": 9
         },
         {
           "id": "01m5pjg0w7090h1rpxgn62420x",
           "title": "Interessante dingen bestaan niet; geïnteresseerde mensen wel",
-          "position": 11
+          "position": 10
         },
         {
           "id": "01m95ghnz1jxm7dv1w3pkxyar2",
           "title": "Bliss—a-second-by-second joy and gratitude at the gift of being alive, conscious—lies on the other side of crushin…",
-          "position": 12
+          "position": 11
         },
         {
           "id": "01m4yvw2405j0m7sdqs200ng1s",
           "title": "To Switch, or Not to Switch the AI Model",
-          "position": 13
+          "position": 12
         },
         {
           "id": "01m630n1qbyvwk2m7e32eefkbv",
           "title": "The Product Backlog Refinement Agent",
-          "position": 14
+          "position": 13
         },
         {
           "id": "01m4jp40rkevzjv5xyngmtthj0",
           "title": "How to make your team read your mind",
-          "position": 15
+          "position": 14
         },
         {
           "id": "01m4z5q54rtrdm9myd5phvam7t",
           "title": "Why does music move us?",
-          "position": 16
+          "position": 15
         },
         {
           "id": "01m45a14vq9drbgqajeqxzh3ge",
           "title": "First women of philosophy",
-          "position": 17
+          "position": 16
         },
         {
           "id": "01m43x3maqp34bay2egnk1wa2j",
           "title": "I don't want the details",
-          "position": 18
+          "position": 17
         },
         {
           "id": "01m5m4makfc0pnx0qq5sdbff6g",
           "title": "Je kunt ambitie niet wegmediteren",
-          "position": 19
+          "position": 18
         },
         {
           "id": "01m649bjfce5r8g5khpzxmmtb5",
           "title": "What I learned about power from LBJ and Robert Moses",
-          "position": 20
+          "position": 19
         },
         {
           "id": "01m42nfy60gm6jzew68zd47tab",
           "title": "The Ticket Is Not The Work",
-          "position": 21
+          "position": 20
         },
         {
           "id": "01m4zyxsb59qr3v6e8t0tvtn61",
           "title": "I'm not asking for a Scrum Master. I'm asking for a name on a line.",
-          "position": 22
+          "position": 21
         },
         {
           "id": "01m57q748ckep9x7ma8d1fqjsk",
           "title": "Why not to hire a Scrum Master",
-          "position": 23
+          "position": 22
         },
         {
           "id": "01m60mzr2a4tdwwsbbzz1m6e8n",
           "title": "More output, less progress?",
-          "position": 24
+          "position": 23
         },
         {
           "id": "01m6jzfg5wdcs3hvzsat1trtgn",
           "title": "The 60-Minute Project Kick-Off That Saves You Six Months of Arguments",
+          "position": 24
+        },
+        {
+          "id": "01m77j3m6vqxmhbxjh8bwcxywc",
+          "title": "The Fine Art of Doing Nothing (Useful)",
           "position": 25
         }
       ]
