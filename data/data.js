@@ -5005,7 +5005,7 @@ window.TOP_ARTICLES = {
       }
     }
   },
-  "generatedAt": "2027-01-01T12:44:47.587Z",
+  "generatedAt": "2027-01-02T11:35:06.766Z",
   "families": [
     {
       "id": "algemeen",
@@ -68104,33 +68104,33 @@ window.TOP_ARTICLES = {
           "position": 19
         },
         {
-          "id": "01m42nfy60gm6jzew68zd47tab",
-          "title": "The Ticket Is Not The Work",
-          "position": 20
-        },
-        {
           "id": "01m4zyxsb59qr3v6e8t0tvtn61",
           "title": "I'm not asking for a Scrum Master. I'm asking for a name on a line.",
-          "position": 21
+          "position": 20
         },
         {
           "id": "01m57q748ckep9x7ma8d1fqjsk",
           "title": "Why not to hire a Scrum Master",
-          "position": 22
+          "position": 21
         },
         {
           "id": "01m60mzr2a4tdwwsbbzz1m6e8n",
           "title": "More output, less progress?",
-          "position": 23
+          "position": 22
         },
         {
           "id": "01m6jzfg5wdcs3hvzsat1trtgn",
           "title": "The 60-Minute Project Kick-Off That Saves You Six Months of Arguments",
-          "position": 24
+          "position": 23
         },
         {
           "id": "01m77j3m6vqxmhbxjh8bwcxywc",
           "title": "The Fine Art of Doing Nothing (Useful)",
+          "position": 24
+        },
+        {
+          "id": "01m781fb1vp5448fp7vz91shcm",
+          "title": "How to Unblock a Cross-Team Decision Quickly",
           "position": 25
         }
       ]
